@@ -5,8 +5,6 @@ categories:
     subcategories:
       - name: Code Assistants
         repos:
-          - url: https://github.com/Shashankss1205/CodeGraphContext
-            description: Code graph indexing for AI context
           - url: https://github.com/ezyang/codemcp
           - url: https://github.com/gabrielmaialva33/winx-code-agent
             description: MCP-powered code agent for development
@@ -24,8 +22,6 @@ categories:
           - url: https://github.com/ref-tools/ref-tools-mcp
             description: Reference tools for coding agents
           - url: https://github.com/SDGLBL/mcp-claude-code
-          - url: https://github.com/zilliztech/claude-context
-            description: Code search for Claude Code agents
           - url: https://github.com/fortytwode/10xer
             description: "MCP server for Facebook Ads data, insights, and accounts"
           - url: https://github.com/wende/cicada
@@ -78,6 +74,8 @@ categories:
             description: "Local desktop coding agent, bring your own key"
           - url: https://github.com/xianyu-sheng/Xenon
             description: "Verifiable AI coding agent harness with an evidence hash-chain"
+          - url: https://github.com/yolfinance/yolfi-agent
+            description: "Yolfi Agent Kit SDK, CLI, and MCP server for AI coding agents."
       - name: Human-in-the-Loop
         repos:
           - url: https://github.com/ttommyth/interactive-mcp
@@ -252,8 +250,6 @@ categories:
             description: "Graded fixes for failures an agent has already solved"
           - url: https://github.com/syncable-dev/memtrace-public
             description: "Structural memory graph, with no model call"
-          - url: https://github.com/mcpware/cross-code-organizer
-            description: "Dashboard for Claude Code, Codex, skills and sessions"
           - url: https://github.com/Goldentrii/AgentRecall-X
             description: "Memory that keeps corrections across sessions"
           - url: https://github.com/qualixar/superlocalmemory
@@ -290,24 +286,18 @@ categories:
             description: "Start a CrewAI deployment and check its status"
           - url: https://github.com/IzumiSy/mcp-duckdb-memory-server
             description: "MCP Memory Server with DuckDB backend"
-          - url: https://github.com/JinyangWang27/people-context
-            description: "Local notes about the people in your life, for agents"
           - url: https://github.com/roampal-ai/roampal-core
             description: "Memory that promotes advice that worked and demotes what failed"
           - url: https://github.com/T1nker-1220/memories-with-lessons-mcp-server
             description: "Memory server extended with lessons"
           - url: https://github.com/BetaBots-LLC/callimachus
             description: "Searchable local index of coding-agent session history"
-          - url: https://github.com/DollhouseMCP/mcp-server
-            description: "Swap personas, skills and templates from a public collection"
           - url: https://github.com/Abhigyan-Shekhar/Waggle-mcp
             description: "External memory layer for agents, installable from PyPI"
           - url: https://github.com/Sivan22/mcp-sefaria-server
             description: "Fetch and read Jewish texts through the API of Sefaria.org"
           - url: https://github.com/majiayu000/remem
             description: "Local memory for long coding sessions, with an audit trail"
-          - url: https://github.com/knaisoma/data-olympus
-            description: "Knowledge-base format with a single-writer server and CLI"
           - url: https://github.com/nicholasglazer/gnosis-mcp
             description: "Searchable docs, in SQLite by default or PostgreSQL"
           - url: https://github.com/stagsz/Unconventional-thinking
@@ -324,8 +314,6 @@ categories:
             description: "3D orb that shows Claude Code reasoning as it happens"
           - url: https://github.com/terrizoaguimor/celiums-memory
             description: "Memory, a journal and an ethics layer for agents"
-          - url: https://github.com/Destrayon/Connapse
-            description: "Self-hosted knowledge base with hybrid search and permissions"
           - url: https://github.com/get-engram/engram
             description: "Searchable long-term memory for agents"
           - url: https://github.com/VonderVuflya/Yggdrasil
@@ -654,10 +642,6 @@ categories:
             description: "Create and run custom MCP servers on your own machines"
           - url: https://github.com/profullstack/mcp-server
             description: "Modular skeleton for implementing an MCP server"
-          - url: https://github.com/tadas-github/a2asearch-mcp
-            description: "Search for agents, MCP servers, CLIs and skills"
-          - url: https://github.com/isaac-levine/forage
-            description: "Agents find, install and learn new MCP tools on their own"
           - url: https://github.com/Markgatcha/universal-mcp-toolkit
             description: "The canonical open-source monorepo"
           - url: https://github.com/Work90210/APIFold
@@ -872,6 +856,12 @@ categories:
             description: "Find, build and deploy MCP servers and clients"
           - url: https://github.com/tolkonepiu/best-of-mcp-servers
             description: "A ranked list of MCP servers. Updated weekly."
+          - url: https://github.com/DollhouseMCP/mcp-server
+            description: "Swap personas, skills and templates from a public collection"
+          - url: https://github.com/tadas-github/a2asearch-mcp
+            description: "Search for agents, MCP servers, CLIs and skills"
+          - url: https://github.com/isaac-levine/forage
+            description: "Agents find, install and learn new MCP tools on their own"
   - name: Browser Automation
     subcategories:
       - name: AI Automation
@@ -1111,8 +1101,6 @@ categories:
         description: "SSH connection manager with a terminal UI and an MCP server"
       - url: https://github.com/JonathanRReed/Apple-MCPs
         description: "Mail, Calendar, Reminders, Messages and other Mac apps"
-      - url: https://github.com/zb-ss/servonaut
-        description: "One terminal UI for AWS, Hetzner, OVH and your own servers"
       - url: https://github.com/ferodrigop/forge
         description: "Spawn and watch terminal sessions for coding agents"
       - url: https://github.com/munimtechnologies/munim-computer-use
@@ -1354,6 +1342,8 @@ categories:
             description: "MCP server for Fly.io CLI integration with Claude Desktop"
           - url: https://github.com/Tencent/cos-mcp
             description: Tencent Cloud COS storage integration
+          - url: https://github.com/zb-ss/servonaut
+            description: "One terminal UI for AWS, Hetzner, OVH and your own servers"
       - name: Kubernetes
         repos:
           - url: https://github.com/alexei-led/k8s-mcp-server
@@ -2510,6 +2500,10 @@ categories:
             description: "Snyk checks on AI-written code and existing vulnerabilities"
           - url: https://github.com/Synvoya/codeinspectus
             description: "Security scan of an AI-generated app, then a rescan after fixes"
+          - url: https://github.com/Shashankss1205/CodeGraphContext
+            description: Code graph indexing for AI context
+          - url: https://github.com/zilliztech/claude-context
+            description: Code search for Claude Code agents
       - name: Debuggers
         repos:
           - url: https://github.com/cameroncooke/reloaderoo
@@ -2537,6 +2531,8 @@ categories:
             description: "Debug ARM, RISC-V and ESP32 via probe-rs or OpenOCD"
           - url: https://github.com/muppet-dev/kit
             description: "Debugging and Testing tool for MCP servers"
+          - url: https://github.com/hechtcarmel/jetbrains-debugger-mcp-plugin
+            description: JetBrains debugger control via MCP
       - name: Design & UI
         repos:
           - url: https://github.com/21st-dev/magic-mcp
@@ -2754,8 +2750,6 @@ categories:
           - url: https://github.com/cameroncooke/xcodebuildmcp
             description: MCP server for Xcode build operations
           - url: https://github.com/dotemacs/domain-lookup-mcp
-          - url: https://github.com/hechtcarmel/jetbrains-debugger-mcp-plugin
-            description: JetBrains debugger control via MCP
           - url: https://github.com/hechtcarmel/jetbrains-index-mcp-plugin
             description: JetBrains plugin for MCP index integration
           - url: https://github.com/isaacphi/mcp-language-server
@@ -4176,8 +4170,6 @@ categories:
           - url: https://github.com/marctheshark3/ergo-mcp
           - url: https://github.com/atilaahmettaner/tradingview-mcp
             description: "Screeners and backtests for crypto, stocks and forex"
-          - url: https://github.com/yolfinance/yolfi-agent
-            description: "Yolfi Agent Kit SDK, CLI, and MCP server for AI coding agents."
           - url: https://github.com/sendaifun/solana-mcp
             description: "Solana actions through the Solana Agent Kit"
           - url: https://github.com/Scottcjn/rustchain-mcp
@@ -5071,6 +5063,8 @@ categories:
         description: "LangChain.js client for Model Context Protocol."
       - url: https://github.com/zueai/mcp-manager
         description: Web UI to manage MCP servers in Claude
+      - url: https://github.com/mcpware/cross-code-organizer
+        description: "Dashboard for Claude Code, Codex, skills and sessions"
   - name: Marketing & Analytics
     repos:
       - url: https://github.com/AdsMCP/tiktok-ads-mcp-server
@@ -5961,6 +5955,8 @@ categories:
             description: HackMD note-taking integration
           - url: https://github.com/paulhkang94/markview
             description: "Native Mac markdown preview, with Mermaid"
+          - url: https://github.com/JinyangWang27/people-context
+            description: "Local notes about the people in your life, for agents"
       - name: Notion
         repos:
           - url: https://github.com/Badhansen/notion-mcp
@@ -6209,6 +6205,10 @@ categories:
             description: "MCP server for operating on Markdown knowledge bases"
           - url: https://github.com/StitchAI/stitch-ai-mcp
             description: Decentralized Knowledge Hub for AI
+          - url: https://github.com/knaisoma/data-olympus
+            description: "Knowledge-base format with a single-writer server and CLI"
+          - url: https://github.com/Destrayon/Connapse
+            description: "Self-hosted knowledge base with hybrid search and permissions"
       - name: Education
         repos:
           - url: https://github.com/RohanMuppa/brightspace-mcp-server
