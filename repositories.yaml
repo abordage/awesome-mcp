@@ -4294,6 +4294,8 @@ categories:
             description: "Paddle for AI agents: your agent sets up products"
           - url: https://github.com/gabrielmahia/mpesa-mcp
             description: "MCP server for M-PESA Daraja API - STK push, B2C, balance, status"
+          - url: https://github.com/craigmbrown/blindoracle-mcp
+            description: ERC-8004 agent passports, x402 USDC on Base, MASSAT audits
       - name: Stock Data & Analytics
         repos:
           - url: https://github.com/anirbanbasu/frankfurtermcp
