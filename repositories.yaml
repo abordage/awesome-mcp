@@ -5828,6 +5828,8 @@ categories:
             description: "Novels and screenplays in Scrivener"
           - url: https://github.com/SecurityRonin/docx-mcp
             description: "Word documents with track changes, comments and footnotes"
+          - url: https://github.com/benjammartin/formsdot-mcp
+            description: "Fills official IRS, USCIS and passport PDF forms (hosted)"
           - url: https://github.com/dengls24/annota
             description: "Read a PDF, highlight findings and write structured notes"
           - url: https://github.com/johannesbrandenburger/typst-mcp
