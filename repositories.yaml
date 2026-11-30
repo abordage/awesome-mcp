@@ -500,6 +500,8 @@ categories:
             description: Shared project context for AI coding agents across MCP clients
           - url: https://github.com/delorenj/mcp-qdrant-memory
             description: "Knowledge graph with semantic search in Qdrant"
+          - url: https://github.com/walkover-mcp/liliphant
+            description: "Liliphant joins your meetings and remembers the work across all of them."
       - name: RAG
         repos:
 
