@@ -1765,6 +1765,8 @@ categories:
             description: "US Treasury fiscal data"
           - url: https://github.com/aviveldan/datagov-mcp
             description: "MCP server for Israel Government Data"
+          - url: https://github.com/paperandbeyond23-gif/edgrapi-skills
+            description: "US government and SEC data: SAM.gov, grants, EDGAR"
       - name: Data Exploration
         repos:
           - url: https://github.com/kdqed/zaturn
