@@ -6342,6 +6342,8 @@ categories:
         description: "Autonomous research agent that can use any LLM provider"
       - url: https://github.com/ameeralns/DeepResearchMCP
         description: "Multi-step research assistant over MCP"
+      - url: https://github.com/marcello-pichini/ai-science-tracker
+        description: Open catalog of AI-enabled scientific discoveries.
   - name: Sandboxing & Execution
     repos:
       - url: https://github.com/alfonsograziano/node-code-sandbox-mcp
