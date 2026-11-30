@@ -6844,6 +6844,8 @@ categories:
             description: "Secrets management for AI agents via MCP • @janeesecure"
       - name: MCP Security
         repos:
+          - url: https://github.com/z99wE/soloknuckle
+            description: "Local secret scan, command firewall and mutation checks"
           - url: https://github.com/doomsday-network/bounty-guard
             description: Pre-flight GitHub bounty security scanner and on-chain Proof-of-Escrow MCP verifier
           - url: https://github.com/doomsday-network/doom-pay
