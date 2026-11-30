@@ -678,6 +678,10 @@ categories:
             description: "Hosted MCP gateway to paid data and media tools from many"
           - url: https://github.com/pipeshub-ai/mcp-server
             description: "Ask across Jira, Slack, GitHub and Drive with your own rights"
+          - url: https://github.com/walkover-mcp/viasocket
+            description: "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities."
+
+
       - name: Gateways & Proxies
         repos:
           - url: https://github.com/HelpCode-ai/anythingmcp
