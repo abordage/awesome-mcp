@@ -1724,6 +1724,8 @@ categories:
           - url: https://github.com/prassanna-ravishankar/clearml-mcp
       - name: Data APIs
         repos:
+          - url: https://github.com/paperandbeyond23-gif/restosignals-mcp
+            description: "US restaurants and bars 1-6 months before they open, scored"
           - url: https://github.com/YILDIZ-TOLGA/verif-entreprise-mcp
             description: "French company verification (KYB) by SIREN"
           - url: https://github.com/estevecastells/invokely-mcp-connector
