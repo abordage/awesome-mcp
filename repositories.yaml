@@ -1612,6 +1612,8 @@ categories:
             description: "MCP server for Huddo: a group chat where people and AI agents talk"
           - url: https://github.com/sparfenyuk/mcp-telegram
             description: "MCP server to work with Telegram through MTProto"
+          - url: https://github.com/walkover-mcp/msg91
+            description: "MSG91 is a cloud communication platform that helps businesses improve customer engagement."
       - name: Notifications
         repos:
           - url: https://github.com/Cactusinhand/mcp_server_notify
