@@ -6845,7 +6845,7 @@ categories:
       - name: MCP Security
         repos:
           - url: https://github.com/z99wE/soloknuckle
-            description: Local hygiene checks: secret scan, command firewall, mutation scoring
+            description: "Local hygiene checks for agent code: secret scan, command firewall, mutation scoring"
           - url: https://github.com/doomsday-network/bounty-guard
             description: Pre-flight GitHub bounty security scanner and on-chain Proof-of-Escrow MCP verifier
           - url: https://github.com/doomsday-network/doom-pay
