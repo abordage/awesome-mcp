@@ -2645,6 +2645,7 @@
 - [garylab/serper-mcp-server](https://github.com/garylab/serper-mcp-server) — A Serper MCP Server ☆`40`
 - [dreamworkhq/mcp](https://github.com/dreamworkhq/mcp) — Dreamwork MCP server: job search, tailored application materials ☆`16`
 - [oso95/domain-suite-mcp](https://github.com/oso95/domain-suite-mcp) — Domains and DNS on Porkbun, Namecheap, GoDaddy and Cloudflare ☆`24`
+- [scaff-search/scaff-search](https://github.com/scaff-search/scaff-search) — Free web search API and remote MCP server for AI agents ☆`0`
 ## Security
 
 ### Identity & Access
