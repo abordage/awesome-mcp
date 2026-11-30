@@ -501,7 +501,7 @@ categories:
           - url: https://github.com/delorenj/mcp-qdrant-memory
             description: "Knowledge graph with semantic search in Qdrant"
           - url: https://github.com/walkover-mcp/liliphant
-            description: "Liliphant joins your meetings and remembers the work across all of them."
+            description: "Liliphant joins your meetings and remembers the work"
       - name: RAG
         repos:
 
