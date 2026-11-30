@@ -4426,6 +4426,8 @@ categories:
             description: "KOSPI and KOSDAQ stock data"
           - url: https://github.com/ZhuLinsen/alphasift
             description: "Read-only MCP server for multi-market stock screening"
+          - url: https://github.com/assetfeed/assetfeed-mcp
+            description: "Hosted market data: crypto, stocks, ETFs, forex, commodities"
       - name: Trading & Exchanges
         repos:
           - url: https://github.com/ariadng/metatrader-mcp-server
