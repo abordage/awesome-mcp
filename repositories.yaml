@@ -587,8 +587,6 @@ categories:
         description: "Pipeline engine for LLM workflows, with a C++ core"
       - url: https://github.com/Perspective-AI/mcp
         description: "MCP server for Perspective AI"
-      - url: https://github.com/modelsalt/model-salt
-        description: "Outside randomness for creative requests"
       - url: https://github.com/oculairmedia/Letta-MCP-server
         description: "Manage a Letta server and talk to its agents"
   - name: Aggregators & Gateways
