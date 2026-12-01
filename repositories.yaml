@@ -92,6 +92,8 @@ categories:
             description: Human-in-the-loop workflow for Cursor
           - url: https://github.com/qpd-v/mcp-communicator-telegram
             description: "Ask the user a question through a Telegram bot and wait"
+          - url: https://github.com/hon2be/webmcp-gate
+            description: "Logged-in tab tools for agents, approved in page, WebSocket bridge."
       - name: Multi-Agent
         repos:
           - url: https://github.com/rinadelph/Agent-MCP
