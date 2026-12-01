@@ -631,6 +631,8 @@ categories:
             description: Local MCP workspace organization
           - url: https://github.com/OldJii/mcp-dock
             description: Desktop manager for 14 AI clients and 9200+ MCP servers
+          - url: https://github.com/nitrographtech/cli
+            description: Agent-native API discovery, spend caps, and pay-per-call MCP gateway
           - url: https://github.com/Intelligent-Internet/gemini-cli-mcp-openai-bridge
             description: Gemini CLI to MCP/OpenAI bridge
           - url: https://github.com/membranehq/mcp-server
