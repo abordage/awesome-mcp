@@ -1683,6 +1683,8 @@ categories:
             description: "Read extensions, trunks and tenants on ICTPBX"
           - url: https://github.com/callforme-tel/callforme
             description: "Remote MCP server that phones businesses for your agent"
+          - url: https://github.com/Hire-Overseas/humancalls-mcp
+            description: "A person phones a US or Canadian business for your agent"
           - url: https://github.com/winfunc/asterisk-mcp-server
             description: "Asterisk Model Context Protocol (MCP) server."
           - url: https://github.com/skeptrunedev/call4me
