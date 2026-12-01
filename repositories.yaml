@@ -842,6 +842,8 @@ categories:
             description: "Hosted, read-only MCP server (https://kitbay.app/mcp)"
           - url: https://github.com/northlarkhq/tresca-mcp
             description: "Hosted, read-only MCP server (https://tresca.app/mcp)"
+          - url: https://github.com/Jackalope-Dev/allmcps-server
+            description: "Search the AllMCPs directory and get install configs"
           - url: https://github.com/badkk/awesome-crypto-mcp-servers
           - url: https://github.com/orliesaurus/pulsemcp-server
             description: "Find MCP servers listed on PulseMCP"
