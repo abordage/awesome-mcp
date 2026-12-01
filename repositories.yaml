@@ -5784,6 +5784,8 @@ categories:
             description: "mcp for handling hwp"
           - url: https://github.com/AryanBV/pdf-toolkit-mcp
             description: "Read, create, and encrypt PDFs from any MCP client"
+          - url: https://github.com/wilsonbright/ilolink-mcp
+            description: "Publish docs to shareable links with read analytics, plus a team skill registry"
       - name: Google Workspace
         repos:
           - url: https://github.com/giuseppe-coco/Google-Workspace-MCP-Server
