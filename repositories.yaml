@@ -334,8 +334,6 @@ categories:
             description: "Ledger of decisions, evidence and checkpoints"
           - url: https://github.com/AtlasCloudAI/mcp-server
             description: "Image, video and LLM APIs through Atlas Cloud"
-          - url: https://github.com/epicsagas/alcove
-            description: "Hybrid search over private project docs for coding agents"
           - url: https://github.com/michielinksee/linksee-memory
             description: "Local cross-agent memory, with a cache of file diffs"
           - url: https://github.com/remembra-ai/remembra
@@ -358,8 +356,6 @@ categories:
             description: "MCP server that puts 269 episodes of Lenny's Podcast product"
           - url: https://github.com/SynapseLayer/synapse-layer
             description: "MCP-native infrastructure for persistent AI agent memory"
-          - url: https://github.com/XAGI-Lab/melra
-            description: "Open-source local MCP runtime that checks AI-agent tool calls"
           - url: https://github.com/yonro/memory-os-cli
             description: "XMemo: user-owned Memory OS for AI agents"
           - url: https://github.com/STiFLeR7/memex
@@ -545,6 +541,8 @@ categories:
             description: "Self-hosted RAG, browser agents and LoRA training"
           - url: https://github.com/CorpusIQ/corpusiq-docs
             description: "Ask questions over live business data from the tools you use"
+          - url: https://github.com/epicsagas/alcove
+            description: "Hybrid search over private project docs for coding agents"
   - name: AI Platforms
     repos:
       - url: https://github.com/atlanhq/agent-toolkit
@@ -619,8 +617,6 @@ categories:
             description: Local MCP workspace organization
           - url: https://github.com/OldJii/mcp-dock
             description: Desktop manager for 14 AI clients and 9200+ MCP servers
-          - url: https://github.com/nitrographtech/cli
-            description: Agent-native API discovery, spend caps, and pay-per-call MCP gateway
           - url: https://github.com/Intelligent-Internet/gemini-cli-mcp-openai-bridge
             description: Gemini CLI to MCP/OpenAI bridge
           - url: https://github.com/membranehq/mcp-server
@@ -780,6 +776,8 @@ categories:
             description: "One proxy in front of several MCP resource servers"
           - url: https://github.com/kaichen/mcp-local-router
             description: "Local proxy that aggregates several MCP servers"
+          - url: https://github.com/nitrographtech/cli
+            description: Agent-native API discovery, spend caps, and pay-per-call MCP gateway
       - name: Platforms & Registries
         repos:
           - url: https://github.com/juspay/neurolink
@@ -894,8 +892,6 @@ categories:
             description: "Local MCP for verification detection, authorized test-flow actions"
           - url: https://github.com/BB-fat/browser-use-rs
             description: Rust-based browser automation MCP server
-          - url: https://github.com/swimmwatch/cloakbrowser-mcp
-            description: "Playwright MCP on CloakBrowser Chromium"
           - url: https://github.com/browsermcp/mcp
             description: Browser control for AI applications
           - url: https://github.com/kontext-dev/browser-use-mcp-server
@@ -1027,6 +1023,8 @@ categories:
             description: "Web-app QA, testing & analysis for AI agents"
           - url: https://github.com/karyaboyraz/mockit-mcp
             description: "MCP server that turns text prompts into premium iOS mobile UI mockups (PNG + HTML). Powered by Claude (Opus 4.7) + Playwright. Two backends: local CLI or Anthropic API. MIT."
+          - url: https://github.com/swimmwatch/cloakbrowser-mcp
+            description: "Playwright MCP on CloakBrowser Chromium"
   - name: CLI Tools
     repos:
       - url: https://github.com/Coding-Dev-Tools/click-to-mcp
@@ -1222,6 +1220,8 @@ categories:
         description: "CRM for companies, people and deals that an agent can update"
       - url: https://github.com/infaton/MCP35
         description: "Tools for 1C:Enterprise ERP"
+      - url: https://github.com/baryhuang/mcp-hubspot
+        description: "Read and update HubSpot CRM records"
   - name: Cloud & Infrastructure
     subcategories:
       - name: AWS
@@ -1854,8 +1854,6 @@ categories:
             description: "Colab notebooks with GPU control, including on Windows"
       - name: Visualization
         repos:
-          - url: https://github.com/open-kanvas/kanvas
-            description: "Screen in any browser that agents draw on"
           - url: https://github.com/isaacwasserman/mcp-vegalite-server
             description: MCP server for Vega-Lite data visualization
           - url: https://github.com/antvis/mcp-server-chart
@@ -2655,6 +2653,8 @@ categories:
             description: "Diagrams to and from Terraform"
           - url: https://github.com/cisco-open/network-sketcher
             description: "Design a network and export PowerPoint and Excel"
+          - url: https://github.com/open-kanvas/kanvas
+            description: "Screen in any browser that agents draw on"
       - name: Documentation
         repos:
           - url: https://github.com/upstash/context7
@@ -3316,8 +3316,6 @@ categories:
             description: "Azure Functions template for a remote MCP"
           - url: https://github.com/stefanoamorelli/fred-mcp-server
             description: "Economic series from FRED"
-          - url: https://github.com/baryhuang/mcp-hubspot
-            description: "Read and update HubSpot CRM records"
           - url: https://github.com/yylo-dev/roundtable
             description: "One interface that discovers Codex, Claude Code, Cursor and Gemini"
           - url: https://github.com/dhakalnirajan/blender-open-mcp
@@ -4247,8 +4245,6 @@ categories:
             description: "MCP server for crypto portfolio tracking"
           - url: https://github.com/dan1d/dolar-mcp
             description: "Argentine exchange rates MCP server"
-          - url: https://github.com/tickerdb/tickerdb-mcp
-            description: "Stock market data for Claude, ChatGPT, and Cursor"
           - url: https://github.com/tonnode/mcp
             description: "TON balances, account state and transactions over ADNL"
           - url: https://github.com/Quantum3-Labs/ARBuilder
@@ -4419,6 +4415,8 @@ categories:
             description: "Read-only MCP server for multi-market stock screening"
           - url: https://github.com/assetfeed/assetfeed-mcp
             description: "Hosted market data: crypto, stocks, ETFs, forex, commodities"
+          - url: https://github.com/tickerdb/tickerdb-mcp
+            description: "Stock market data for Claude, ChatGPT, and Cursor"
       - name: Trading & Exchanges
         repos:
           - url: https://github.com/ariadng/metatrader-mcp-server
@@ -6590,8 +6588,6 @@ categories:
             description: "New jobs from Ashby, Greenhouse, Lever, SmartRecruiters"
           - url: https://github.com/GeminiGeorge22/gov-tenders-mcp
             description: "Official tenders, grants, awards, council meetings"
-          - url: https://github.com/GeminiGeorge22/publicrecords-mcp
-            description: "Skool communities: members, price, rating, growth"
           - url: https://github.com/theluckystrike/powerball-mega-millions-winning-numbers-mcp
             description: "Powerball and Mega Millions"
           - url: https://github.com/Recall-Kitchen/rk-mcp
@@ -6974,6 +6970,8 @@ categories:
             description: "Firewall for agent traffic: HTTP, MCP and WebSocket"
           - url: https://github.com/Rul1an/assay
             description: "Open evidence profile for MCP tool actions"
+          - url: https://github.com/XAGI-Lab/melra
+            description: "Open-source local MCP runtime that checks AI-agent tool calls"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
@@ -7308,6 +7306,8 @@ categories:
         description: "Hosted MCP for public social data, 70+ platforms"
       - url: https://github.com/benjaminb10/viewlify-mcp
         description: "TikTok videos that beat their creator's usual views, by niche"
+      - url: https://github.com/GeminiGeorge22/publicrecords-mcp
+        description: "Skool communities: members, price, rating, growth"
     subcategories:
       - name: LinkedIn
         repos:
