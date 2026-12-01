@@ -4124,7 +4124,6 @@ categories:
           - url: https://github.com/kukapay/jupiter-mcp
             description: Jupiter DEX token swaps on Solana
           - url: https://github.com/kukapay/pancakeswap-poolspy-mcp
-          - url: https://github.com/kukapay/polymarket-predictions-mcp
           - url: https://github.com/kukapay/pumpswap-mcp
           - url: https://github.com/kukapay/raydium-launchlab-mcp
           - url: https://github.com/kukapay/rug-check-mcp
@@ -4252,8 +4251,6 @@ categories:
             description: "Stock market data for Claude, ChatGPT, and Cursor"
           - url: https://github.com/tonnode/mcp
             description: "TON balances, account state and transactions over ADNL"
-          - url: https://github.com/agent-next/polymarket-paper-trader
-            description: "Paper trading simulator for Polymarket"
           - url: https://github.com/Quantum3-Labs/ARBuilder
             description: "Generate Arbitrum Stylus contracts and Orbit chain code"
           - url: https://github.com/coinpaprika/coinpaprika-mcp
@@ -4311,8 +4308,6 @@ categories:
             description: Real-time news with bias scoring, balanced synthesis, live market data, options pricing, and meme search.
           - url: https://github.com/HuggingAGI/mcp-baostock-server
             description: MCP server for BaoStock Chinese stock market data
-          - url: https://github.com/JamesANZ/prediction-market-mcp
-            description: Polymarket, PredictIt, Kalshi data
           - url: https://github.com/jjlabsio/korea-stock-mcp
             description: MCP Server for Korean stock analysis
           - url: https://github.com/kukapay/crypto-stocks-mcp
@@ -4352,8 +4347,6 @@ categories:
             description: "Trending China A-share concepts, sectors and tickers"
           - url: https://github.com/rootSunc/CNEquity
             description: "Local data lake for China A-share research, with an MCP server"
-          - url: https://github.com/berlinbra/polymarket-mcp
-            description: "MCP Server for PolyMarket API"
           - url: https://github.com/unusual-whales/unusual-whales-official-mcp
             description: "Official MCP server for Unusual Whales"
           - url: https://github.com/calvernaz/alphavantage
@@ -4362,8 +4355,6 @@ categories:
             description: "Stock screening provider for Claude Desktop using MCP"
           - url: https://github.com/twolven/mcp-optionsflow
             description: "Options greeks and strategies from Yahoo Finance"
-          - url: https://github.com/9crusher/mcp-server-kalshi
-            description: "A MCP server to interact with Kalshi prediction markets"
           - url: https://github.com/twolven/mcp-stockflow
             description: "Stock market data provider for Claude Desktop using MCP"
           - url: https://github.com/danishashko/yahoo-finance-mcp
@@ -4452,8 +4443,6 @@ categories:
           - url: https://github.com/coinexcom/coinex_mcp_server
           - url: https://github.com/paperinvest/mcp-server
             description: Paper trading platform integration
-          - url: https://github.com/ozgureyilmaz/polymarket-mcp
-            description: Polymarket prediction markets data
           - url: https://github.com/ethancod1ng/binance-mcp-server
             description: Binance exchange API integration
           - url: https://github.com/ethancod1ng/bybit-mcp-server
@@ -4478,8 +4467,6 @@ categories:
             description: "AI-based stock analysis and trading system"
           - url: https://github.com/YoungCan-Wang/WyckoffTradingAgent
             description: "Wyckoff trading agent and stock screener with MCP"
-          - url: https://github.com/caiovicentino/polymarket-mcp-server
-            description: "Read and trade Polymarket prediction markets"
           - url: https://github.com/wshobson/maverick-mcp
             description: "Yahoo Finance data, technicals and local Python backtests"
           - url: https://github.com/okx/agent-trade-kit
@@ -4506,8 +4493,6 @@ categories:
             description: "Perpetual futures on several DEXes"
           - url: https://github.com/saintdoresh/YFinance-Trader-MCP-ClaudeDesktop
             description: "Stock data and trades through yfinance"
-          - url: https://github.com/demwick/polymarket-agent-mcp
-            description: "Discover, trade and backtest Polymarket markets"
           - url: https://github.com/SidneyBissoli/bcb-br-mcp
             description: "MCP server for Brazil Central Bank (BCB) data - Selic, IPCA"
           - url: https://github.com/justadityaraj/amazon-in-mcp
@@ -4526,8 +4511,6 @@ categories:
             description: "Stock market & financial data MCP server for Claude"
           - url: https://github.com/pineforge-4pass/pineforge-backtest-mcp
             description: "Offline MCP server: an AI agent transpiles"
-          - url: https://github.com/Liquidiction/liquidiction-mcp
-            description: "MCP server for Hyperliquid HIP-4 prediction markets"
           - url: https://github.com/martinhavel/cz-agents-mcp
             description: "Czech & EU due-diligence / KYC-AML MCP servers"
           - url: https://github.com/koreainvestment/open-trading-api
@@ -4536,6 +4519,25 @@ categories:
             description: "Trade Robinhood via Claude Code - MCP Server"
           - url: https://github.com/tedlikeskix/alpaca-mcp-server
             description: "Trading through the Alpaca API"
+      - name: Prediction Markets
+        repos:
+          - url: https://github.com/caiovicentino/polymarket-mcp-server
+            description: "Read and trade Polymarket prediction markets"
+          - url: https://github.com/agent-next/polymarket-paper-trader
+            description: "Paper trading simulator for Polymarket"
+          - url: https://github.com/berlinbra/polymarket-mcp
+            description: "MCP Server for PolyMarket API"
+          - url: https://github.com/ozgureyilmaz/polymarket-mcp
+            description: Polymarket prediction markets data
+          - url: https://github.com/demwick/polymarket-agent-mcp
+            description: "Discover, trade and backtest Polymarket markets"
+          - url: https://github.com/JamesANZ/prediction-market-mcp
+            description: Polymarket, PredictIt, Kalshi data
+          - url: https://github.com/9crusher/mcp-server-kalshi
+            description: "A MCP server to interact with Kalshi prediction markets"
+          - url: https://github.com/kukapay/polymarket-predictions-mcp
+          - url: https://github.com/Liquidiction/liquidiction-mcp
+            description: "MCP server for Hyperliquid HIP-4 prediction markets"
   - name: Frameworks & SDKs
     repos:
       - url: https://github.com/basementstudio/xmcp
