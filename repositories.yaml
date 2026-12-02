@@ -1222,6 +1222,8 @@ categories:
         description: "Tools for 1C:Enterprise ERP"
       - url: https://github.com/baryhuang/mcp-hubspot
         description: "Read and update HubSpot CRM records"
+      - url: https://github.com/Eventtia/connect-mcp-server
+        description: "Manage events and attendees on Eventtia from any AI"
   - name: Cloud & Infrastructure
     subcategories:
       - name: AWS
