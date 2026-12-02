@@ -4299,6 +4299,8 @@ categories:
             description: "Stock market data for Claude, ChatGPT, and Cursor"
           - url: https://github.com/stefanoamorelli/nasdaq-data-link-mcp
             description: "Datasets from Nasdaq Data Link"
+          - url: https://github.com/TillaCrypto/tilla
+            description: "Stocks, coins, futures, FX, macro and ETF flows on one UTC clock"
       - name: Trading & Exchanges
         repos:
           - url: https://github.com/ariadng/metatrader-mcp-server
