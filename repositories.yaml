@@ -5154,6 +5154,8 @@ categories:
         description: "MCP server for Facebook Ads data, insights, and accounts"
       - url: https://github.com/proxy-intell/facebook-ads-library-mcp
         description: "Search the Facebook ads library"
+      - url: https://github.com/akii-technologies/revenue-scout-plugins
+        description: "Review social leads and draft sales replies"
   - name: Media Processing
     subcategories:
       - name: 3D & Animation
