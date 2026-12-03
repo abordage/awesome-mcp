@@ -7642,8 +7642,6 @@ categories:
         description: "Seller and ads APIs for an Ozon shop"
       - url: https://github.com/shaodianzuo-code/zeroai-mcp
         description: "Read-only ZeroAi storefront catalog: AI membership and CDK products, stock, purchase links"
-
-
   - name: Legal
     repos:
       - url: https://github.com/chrisryugj/korean-law-mcp
