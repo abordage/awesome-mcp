@@ -6555,8 +6555,6 @@ categories:
             description: "A Model Context Protocol (MCP) server"
           - url: https://github.com/alice51849/lumi-mcp
             description: "Read-only first-party iOS app finder for 29 verified live apps"
-          - url: https://github.com/movahedi-ca/movahedi-ca
-            description: "Canadian privacy law: enforcement actions, glossary, Law 25."
           - url: https://github.com/GeminiGeorge22/ats-jobs-mcp
             description: "New jobs from Ashby, Greenhouse, Lever, SmartRecruiters"
           - url: https://github.com/GeminiGeorge22/gov-tenders-mcp
