@@ -7210,7 +7210,7 @@ categories:
       - url: https://github.com/king-of-the-grackles/reddit-research-mcp
         description: Reddit research with structured insights
       - url: https://github.com/amflimited/threadfox-lite
-        description: Read-only Reddit research via your own Chrome - subreddit rules, communities, account standing, post status
+        description: Read-only Reddit research via your signed-in Chrome
       - url: https://github.com/LuniaKunal/mcp-twitter
       - url: https://github.com/macrocosm-os/macrocosmos-mcp
       - url: https://github.com/sinanefeozler/reddit-summarizer-mcp
