@@ -1734,6 +1734,8 @@ categories:
             description: "US restaurants and bars before they open, scored"
           - url: https://github.com/YILDIZ-TOLGA/verif-entreprise-mcp
             description: "French company verification (KYB) by SIREN"
+          - url: https://github.com/luxiaolei/b2b-permits-formd-mcp-workflows
+            description: "US permits, TX filings and SEC Form D KYB"
           - url: https://github.com/estevecastells/invokely-mcp-connector
             description: "MIT-licensed local stdio adapter"
           - url: https://github.com/davidf9999/gx-mcp-server
