@@ -5199,6 +5199,8 @@ categories:
             description: "MCP for Blender Using Open Weights Models"
           - url: https://github.com/Pantani/tdmcp
             description: "Build a playable TouchDesigner network from a description"
+          - url: https://github.com/mintdotgg/mint-threejs-skills
+            description: "Three.js agent skills using the hosted Mint MCP for 3D"
       - name: 3D Printing
         repos:
           - url: https://github.com/DMontgomery40/mcp-3D-printer-server
