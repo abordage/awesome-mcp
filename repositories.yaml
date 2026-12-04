@@ -4638,6 +4638,8 @@ categories:
         description: "2D and 3D game assets from text, using Hugging Face models"
   - name: Healthcare & Bioinformatics
     repos:
+      - url: https://github.com/founden-bot/glp1-price-index
+        description: "Open keyless remote MCP server (https://glp1prices.co/api/mcp) and CC BY 4.0 US GLP-1 cash-pay price index tracking 1,243 prices across 517 providers and 71 major 2027 insurance plans"
       - url: https://github.com/helena-bioinformatics/folklore-mcp
         description: "Public Python adapter for read-only germline variant"
       - url: https://github.com/costkits/costkits-mcp
