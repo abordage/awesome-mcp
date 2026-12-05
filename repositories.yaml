@@ -5164,6 +5164,8 @@ categories:
         description: "Search the Facebook ads library"
       - url: https://github.com/akii-technologies/revenue-scout-plugins
         description: "Review social leads and draft sales replies"
+      - url: https://github.com/sprites-ai/ads-mcp-servers
+        description: Hosted ads and SEO agent where you approve every change.
   - name: Media Processing
     subcategories:
       - name: 3D & Animation
