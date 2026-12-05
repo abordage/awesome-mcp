@@ -4734,6 +4734,8 @@ categories:
         description: "BioMCP: Enabling agent-based biomedical R&D"
       - url: https://github.com/chia-health/chia-mcp
         description: "Chia Health MCP Server - Patient workflow integration"
+      - url: https://github.com/MarrowHealth/marrow-mcp
+        description: "Self-hosted mirror of your Apple Health data for AI agents"
   - name: LLM Bridges
     repos:
       - url: https://github.com/perplexityai/modelcontextprotocol
