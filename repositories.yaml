@@ -4414,6 +4414,8 @@ categories:
             description: "Interactive Brokers MCP Server"
           - url: https://github.com/rcontesti/IB_MCP
             description: "Market data and orders through the Interactive Brokers API"
+          - url: https://github.com/muranwirebaugh-cmyk/ours-mcp
+            description: "BNB Chain perp DEX MCP for BTC, ETH, and 24/7 Gold"
       - name: Prediction Markets
         repos:
           - url: https://github.com/caiovicentino/polymarket-mcp-server
