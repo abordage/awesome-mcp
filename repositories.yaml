@@ -5203,6 +5203,8 @@ categories:
             description: "Build a playable TouchDesigner network from a description"
           - url: https://github.com/mintdotgg/mint-threejs-skills
             description: "Three.js agent skills using the hosted Mint MCP for 3D"
+          - url: https://github.com/ThreeNativeHQ/threenative-sculpt-mcp
+            description: "Gated reference-image to Three.js workflow"
       - name: 3D Printing
         repos:
           - url: https://github.com/DMontgomery40/mcp-3D-printer-server
