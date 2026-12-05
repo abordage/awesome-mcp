@@ -7539,6 +7539,8 @@ categories:
       - url: https://github.com/apify/apify-mcp-server
         description: MCP server for Apify web scraping and data extraction
       - url: https://github.com/apify/mcp-server-rag-web-browser
+      - url: https://github.com/CraftCamp1/apify-mcp-servers
+        description: Hosted Apify MCP servers for jobs, domains, Shopify, SEO
       - url: https://github.com/chasesaurabh/mcp-page-capture
       - url: https://github.com/jae-jae/fetcher-mcp
         description: Playwright web page content fetching
