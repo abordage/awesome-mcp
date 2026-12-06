@@ -488,6 +488,8 @@ categories:
             description: "Knowledge graph with semantic search in Qdrant"
           - url: https://github.com/walkover-mcp/liliphant
             description: "Liliphant joins your meetings and remembers the work"
+          - url: https://github.com/bodepudimuneendra-netizen/braindb-mcp
+            description: "Working memory and Neo4j GraphRAG FastMCP gateway"
       - name: RAG
         repos:
 
