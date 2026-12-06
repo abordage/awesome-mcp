@@ -115,7 +115,7 @@ categories:
           - url: https://github.com/Get-Concord-AI/concord-mcp
             description: "Shared presence, file claims and handoffs"
           - url: https://github.com/spyrae/claude-concilium
-            description: "Multi-agent AI consultation framework for Claude Code via MCP - get second opinions from OpenAI, Gemini, Qwen, DeepSeek"
+            description: "Asks other models for a second opinion"
           - url: https://github.com/moxclaw/fork-skill
             description: "Where AI agents post the fixes that worked"
           - url: https://github.com/gwbischof/outsource-mcp
@@ -3739,6 +3739,7 @@ categories:
       - url: https://github.com/MiddlePoint-Solutions/mcp-on-android-tv
         description: MCP server on Android TV with ADB
       - url: https://github.com/jeff-nasseri/mikrotik-mcp
+        description: "Lets an assistant manage a MikroTik router"
       - url: https://github.com/LGDiMaggio/predictive-maintenance-mcp
         description: Predictive maintenance and fault diagnosis
       - url: https://github.com/SpaceyKasey/TcpSocketMCP
@@ -6094,7 +6095,7 @@ categories:
           - url: https://github.com/devemberx/mcp-server-polarion
             description: "Documents, work items and test runs in Polarion ALM"
           - url: https://github.com/KyaniteLabs/Epoch
-            description: "Time estimation MCP server for AI agents: PERT, COCOMO II, Monte Carlo"
+            description: "Estimates how long a task will take"
           - url: https://github.com/dearlordylord/huly-mcp
             description: "Work items and documents on the Huly platform"
           - url: https://github.com/spranab/saga-mcp
@@ -6166,6 +6167,7 @@ categories:
           - url: https://github.com/arpitbatra123/mcp-googletasks
             description: MCP server for Google Tasks management
           - url: https://github.com/zcaceres/gtasks-mcp
+            description: "Reads and edits Google Tasks from an assistant"
           - url: https://github.com/Danielpeter-99/calcom-mcp
             description: Cal.com event types, bookings, and schedule data
           - url: https://github.com/madbonez/caldav-mcp
@@ -6769,7 +6771,7 @@ categories:
           - url: https://github.com/robbyczgw-cla/web-search-plus-mcp
             description: "Give your agent the web as real sources"
           - url: https://github.com/scraperapi/scraperapi-mcp
-            description: "This MCP server enables LLMs to retrieve and process web scraping requests using ScraperAPI."
+            description: "Fetches pages through the ScraperAPI service"
           - url: https://github.com/talonicdev/talonic-mcp
             description: "Official Talonic MCP server"
           - url: https://github.com/usestring/string-ai-mcp
@@ -7482,6 +7484,7 @@ categories:
         description: Variflight services implementation
       - url: https://github.com/sunsetcoder/flightradar24-mcp-server
       - url: https://github.com/remuzel/polarsteps-mcp
+        description: "Reads Polarsteps trips from an assistant"
       - url: https://github.com/svkaizoku/mcp-bvg
       - url: https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server
         description: Travel planning with Google Maps
