@@ -898,6 +898,8 @@ categories:
             description: Rust-based browser automation MCP server
           - url: https://github.com/browsermcp/mcp
             description: Browser control for AI applications
+          - url: https://github.com/gmapsscraper/gmapsscraper-mcp
+            description: "Extract Google Maps business leads for MCP clients"
           - url: https://github.com/kontext-dev/browser-use-mcp-server
           - url: https://github.com/ndthanhdev/mcp-browser-kit
             description: AI assistants interact with local browser
