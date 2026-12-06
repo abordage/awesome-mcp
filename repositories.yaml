@@ -7315,6 +7315,8 @@ categories:
         description: "Fetch and analyze Reddit posts and comments"
       - url: https://github.com/EnesCinr/twitter-mcp
         description: "Post and search on Twitter"
+      - url: https://github.com/nicklaunches/youtube-advanced-suite
+        description: "Read-only MCP over your own YouTube channel analytics, local SQLite (unofficial)"
     subcategories:
       - name: LinkedIn
         repos:
