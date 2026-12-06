@@ -96,6 +96,7 @@ categories:
           - url: https://github.com/hon2be/webmcp-gate
             description: "Logged-in tab tools for agents, approved in page, WebSocket bridge."
           - url: https://github.com/Minidoracat/mcp-feedback-enhanced
+            description: "Asks the user for feedback before continuing"
       - name: Multi-Agent
         repos:
           - url: https://github.com/rinadelph/Agent-MCP
@@ -782,6 +783,7 @@ categories:
           - url: https://github.com/nitrographtech/cli
             description: Agent-native API discovery, spend caps, and pay-per-call MCP gateway
           - url: https://github.com/TykTechnologies/tyk
+            description: "API gateway for REST, GraphQL, gRPC, and MCP"
       - name: Platforms & Registries
         repos:
           - url: https://github.com/juspay/neurolink
@@ -986,6 +988,7 @@ categories:
           - url: https://github.com/mcpware/ui-annotator-mcp
             description: "Hover labels on any web page, with no browser extension"
           - url: https://github.com/hangwin/mcp-chrome
+            description: "Chrome extension that gives an agent the open browser"
       - name: Cloud Services
         repos:
           - url: https://github.com/browserbase/mcp-server-browserbase
@@ -1011,6 +1014,7 @@ categories:
           - url: https://github.com/robertheadley/chrome-debug-mcp
             description: "An MCP server to allow you to debug webpages using LLMs"
           - url: https://github.com/AgentDeskAI/browser-tools-mcp
+            description: "Shows browser logs in Cursor and other MCP IDEs"
       - name: Playwright
         repos:
           - url: https://github.com/VikashLoomba/MCP-Server-Playwright
@@ -1175,7 +1179,9 @@ categories:
         description: "Hosted MCP to run commands and edit files on your PCs"
       - url: https://github.com/CursorTouch/Windows-MCP
       - url: https://github.com/openclaw/mcporter
+        description: "Calls MCP servers from TypeScript or the command line"
       - url: https://github.com/knowsuchagency/mcp2cli
+        description: "Turns an MCP, OpenAPI, or GraphQL server into a CLI"
   - name: CRM & ERP
     repos:
       - url: https://github.com/iaptic/mcp-server-iaptic
@@ -1869,7 +1875,9 @@ categories:
           - url: https://github.com/mindsdb/mindsdb
             description: Query Engine for AI Analytics - self-reasoning agents on live data
           - url: https://github.com/microsoft/powerbi-modeling-mcp
+            description: "Edits Power BI semantic models from an agent"
           - url: https://github.com/tableau/tableau-mcp
+            description: "Official MCP server for Tableau data"
       - name: Jupyter & Notebooks
         repos:
           - url: https://github.com/datalayer/jupyter-mcp-server
@@ -2063,6 +2071,7 @@ categories:
           - url: https://github.com/busabase/busabase
             description: "Local database and workspace where agents store data and skills"
           - url: https://github.com/prest/prest
+            description: "REST and MCP API for an existing PostgreSQL or MySQL database"
       - name: NoSQL & Document
         repos:
           - url: https://github.com/Couchbase-Ecosystem/mcp-server-couchbase
@@ -2715,6 +2724,7 @@ categories:
           - url: https://github.com/erajasekar/ai-diagram-maker-mcp
             description: "AI Diagram Maker: generate flowcharts, sequence diagrams, ERDs, architecture, UML and mind maps from text, code, ASCII, images or Mermaid, rendered inline."
           - url: https://github.com/yctimlin/mcp_excalidraw
+            description: "Creates and edits Excalidraw diagrams from an agent"
       - name: Documentation
         repos:
           - url: https://github.com/upstash/context7
@@ -3090,6 +3100,7 @@ categories:
           - url: https://github.com/axonixtools/PocketMCP
             description: "Expose an Android phone as an MCP server on the local network"
           - url: https://github.com/getsentry/MobileBuildMCP
+            description: "Builds and inspects iOS and macOS apps from an agent"
       - name: OpenAPI
         repos:
           - url: https://github.com/bbonnin/openapi-to-mcp
@@ -3674,6 +3685,7 @@ categories:
           - url: https://github.com/321zz321/computefirst-skill
             description: "Setup kit (Agent Skill, Claude Code plugin, .mcp.json)"
           - url: https://github.com/netboxlabs/netbox-mcp-server
+            description: "Reads NetBox inventory from an agent"
       - name: Version Control
         repos:
           - url: https://github.com/adhikasp/mcp-git-ingest
@@ -3833,7 +3845,9 @@ categories:
       - url: https://github.com/SWITCHSCIENCE/mcp-micropython-bridge
         description: "MCP bridge server for MicroPython (ESP32, RP2040, etc.) via USB serial"
       - url: https://github.com/homeassistant-ai/ha-mcp
+        description: "Configures and runs Home Assistant automations"
       - url: https://github.com/78/xiaozhi-esp32
+        description: "Voice chatbot firmware for ESP32, spoken over MCP"
   - name: File Systems & Storage
     repos:
 
@@ -3897,6 +3911,7 @@ categories:
       - url: https://github.com/gomcpgo/filesys
         description: "Enhanced FileSystem MCP server"
       - url: https://github.com/atom2ueki/mcp-server-synology
+        description: "Manages files and downloads on a Synology NAS"
   - name: Finance
     subcategories:
       - name: Accounting & Budgeting
@@ -4539,6 +4554,7 @@ categories:
       - url: https://github.com/hanweg/mcp-tool-builder
         description: "MCP server that creates its own tools as needed"
       - url: https://github.com/MCP-UI-Org/mcp-ui
+        description: "SDK for building user interfaces over MCP"
   - name: Gaming
     repos:
       - url: https://github.com/CoderGamester/mcp-unity
@@ -4666,6 +4682,7 @@ categories:
       - url: https://github.com/sato942/game-asset-mcp
         description: "2D and 3D game assets from text, using Hugging Face models"
       - url: https://github.com/CoplayDev/unity-mcp
+        description: "Controls the Unity Editor from an AI assistant"
   - name: Healthcare & Bioinformatics
     repos:
       - url: https://github.com/helena-bioinformatics/folklore-mcp
@@ -5199,7 +5216,9 @@ categories:
       - url: https://github.com/sprites-ai/ads-mcp-servers
         description: Hosted ads and SEO agent where you approve every change.
       - url: https://github.com/googleads/google-ads-mcp
+        description: "Official MCP server for the Google Ads API"
       - url: https://github.com/googleanalytics/google-analytics-mcp
+        description: "Official MCP server for Google Analytics"
       - url: https://github.com/dataforseo/mcp-server-typescript
   - name: Media Processing
     subcategories:
@@ -5290,6 +5309,7 @@ categories:
           - url: https://github.com/hjbaard/SolidWorks-MCP
             description: "Build and measure parts in a running SolidWorks session"
           - url: https://github.com/pascalorg/editor
+            description: "3D architecture editor that agents drive over MCP"
           - url: https://github.com/faust-machines/fusion360-mcp-server
       - name: Audio & Music
         repos:
@@ -5395,6 +5415,7 @@ categories:
           - url: https://github.com/mikeyny/ai-image-gen-mcp
             description: "Generate images from text through Replicate"
           - url: https://github.com/Comfy-Org/comfy-mcp
+            description: "Runs a local ComfyUI instance from an AI agent"
       - name: Image Processing
         repos:
           - url: https://github.com/stass/exif-mcp
@@ -5560,6 +5581,7 @@ categories:
           - url: https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp
             description: "Cut and grade a DaVinci Resolve timeline"
           - url: https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP
+            description: "Edits a Premiere Pro timeline from an agent"
   - name: Monitoring & Observability
     repos:
       - url: https://github.com/edgedelta/edgedelta-mcp-server
@@ -6148,6 +6170,7 @@ categories:
           - url: https://github.com/3KniGHtcZ/codebeamer-mcp
             description: "Codebeamer ALM: read and write work items, trackers, projects, associations, references, comments and risk management data via the REST API."
           - url: https://github.com/nulab/backlog-mcp-server
+            description: "Official MCP server for Nulab Backlog"
       - name: Jobs
         repos:
           - url: https://github.com/workopia/workopia-mcp
@@ -6289,6 +6312,7 @@ categories:
           - url: https://github.com/wilsonbright/clema-mcp
             description: "Higher-ed IR requests plus IPEDS and College Scorecard SQL"
           - url: https://github.com/vishalsachdev/canvas-mcp
+            description: "Reads courses, grades, and files in Canvas LMS"
   - name: Research & Science
     repos:
       - url: https://github.com/haoming-luo/agentfem-mcp
@@ -6381,6 +6405,7 @@ categories:
       - url: https://github.com/marcello-pichini/ai-science-tracker
         description: Open catalog of AI-enabled scientific discoveries.
       - url: https://github.com/mjyoo2/OverleafMCP
+        description: "Reads Overleaf projects and edits LaTeX through Git"
   - name: Sandboxing & Execution
     repos:
       - url: https://github.com/alfonsograziano/node-code-sandbox-mcp
@@ -7004,6 +7029,7 @@ categories:
           - url: https://github.com/XAGI-Lab/melra
             description: "Open-source local MCP runtime that checks AI-agent tool calls"
           - url: https://github.com/cisco-ai-defense/mcp-scanner
+            description: "Scans MCP servers for security findings"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
@@ -7028,6 +7054,7 @@ categories:
           - url: https://github.com/CheckPointSW/mcp-servers
             description: "AI-accessible Check Point firewall and threat management."
           - url: https://github.com/sirkirby/unifi-mcp
+            description: "Controls UniFi Network, Protect, and Access"
       - name: Pentesting & OSINT
         repos:
           - url: https://github.com/renduples/sitepassport-mcp
@@ -7155,6 +7182,7 @@ categories:
           - url: https://github.com/ADEOSec/mcp-shodan
             description: "Query Shodan for host and search reconnaissance"
           - url: https://github.com/0x4m4/hexstrike-ai
+            description: "Gives an agent a local pentest tool set"
       - name: Reverse Engineering
         repos:
           - url: https://github.com/morluto/rea
@@ -7671,6 +7699,7 @@ categories:
       - url: https://github.com/ofershap/mcp-server-scraper
         description: "MCP server for web scraping - extract clean markdown, links, metadata from any URL"
       - url: https://github.com/Evil0ctal/Douyin_TikTok_Download_API
+        description: "Self-hosted Douyin and TikTok download API"
   - name: E-Commerce
     repos:
       - url: https://github.com/Azure-Samples/eShopLite
