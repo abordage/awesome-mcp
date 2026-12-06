@@ -5436,6 +5436,8 @@ categories:
           - url: https://github.com/joelio/stocky
           - url: https://github.com/cevatkerim/unsplash-mcp
             description: "Search Unsplash photos and get ready-to-use attribution"
+          - url: https://github.com/cooldk/kunavo-mcp
+            description: "Paid media tasks, status polling and usage via Kunavo."
       - name: Video
         repos:
           - url: https://github.com/klingai-tech/claude-plugin
