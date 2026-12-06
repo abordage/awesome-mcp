@@ -7214,6 +7214,8 @@ categories:
             description: "AI governance measurement MCP: governance/safety/provenance/continuity axes, signed measurement cards"
   - name: Social Media
     repos:
+      - url: https://github.com/aistudio12/socialmediascraper-mcp-node
+        description: "Offline social-data plans; paid retrieval opt-in."
       - url: https://github.com/azeemkafridi/bulkpublish-api
         description: "BulkPublish API and hosted MCP"
       - url: https://github.com/abrahimceylan/kreatix-mcp
