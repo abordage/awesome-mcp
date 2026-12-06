@@ -7316,7 +7316,7 @@ categories:
       - url: https://github.com/EnesCinr/twitter-mcp
         description: "Post and search on Twitter"
       - url: https://github.com/nicklaunches/youtube-advanced-suite
-        description: "Read-only MCP over your own YouTube channel analytics, local SQLite (unofficial)"
+        description: "Your own YouTube channel analytics, read-only"
     subcategories:
       - name: LinkedIn
         repos:
