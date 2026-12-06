@@ -5145,6 +5145,8 @@ categories:
         description: "Competitor Google ads: new, running, stopped"
       - url: https://github.com/nowork-studio/notfair-plugin
         description: "SEO and marketing skills for agents"
+      - url: https://github.com/burmanharry/spillmark-mcp
+        description: "Amazon ads calculators and supplement listing checks over MCP."
       - url: https://github.com/bzsasson/screaming-frog-mcp
         description: "Run Screaming Frog crawls and read the exports"
       - url: https://github.com/mikusnuz/meta-ads-mcp
