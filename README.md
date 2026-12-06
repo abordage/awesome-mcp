@@ -1548,7 +1548,7 @@
 ## Embedded & IoT
 
 - [tevonsb/homeassistant-mcp](https://github.com/tevonsb/homeassistant-mcp) — A MCP server for Home Assistant ☆`573`
-- [wiresage/mikrotik-mcp](https://github.com/wiresage/mikrotik-mcp) — MCP server for MikroTik. Enable your AI harness to communicate with MikroTik devices by accessing hundreds of tool calls in RouterOS. ☆`369`
+- [wiresage/mikrotik-mcp](https://github.com/wiresage/mikrotik-mcp) — Lets an assistant manage a MikroTik router ☆`369`
 - [voska/hass-mcp](https://github.com/voska/hass-mcp) — Home Assistant control and queries from LLMs ☆`353`
 - [mcp2everything/mcp2mqtt](https://github.com/mcp2everything/mcp2mqtt) — Bridge from MCP to MQTT for smart home devices and hardware ☆`373`
 - [recursechat/mcp-server-apple-shortcuts](https://github.com/recursechat/mcp-server-apple-shortcuts) — Apple Shortcuts automation on macOS ☆`358`
@@ -2424,7 +2424,7 @@
 - [abhiz123/todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server) — Todoist natural language task management ☆`392`
 - [Omar-V2/mcp-ical](https://github.com/Omar-V2/mcp-ical) — Interact with MacOS Calendar ☆`335`
 - [FradSer/mcp-server-apple-events](https://github.com/FradSer/mcp-server-apple-events) — Native integration with Apple Reminders and Calendar ☆`244`
-- [zcaceres/gtasks-mcp](https://github.com/zcaceres/gtasks-mcp) — Agent-friendly Google Tasks MCP server (stdio & 2025-11-25 Streamable HTTP) and local CLI for task lists, tasks, and subtasks ☆`180`
+- [zcaceres/gtasks-mcp](https://github.com/zcaceres/gtasks-mcp) — Reads and edits Google Tasks from an assistant ☆`180`
 - [dev-mirzabicer/ticktick-sdk](https://github.com/dev-mirzabicer/ticktick-sdk) — Async Python client for TickTick, with MCP tools ☆`149`
 - [langmail/caldav-mcp](https://github.com/langmail/caldav-mcp) — CalDAV calendar sync ☆`118`
 - [alexarevalo9/ticktick-mcp-server](https://github.com/alexarevalo9/ticktick-mcp-server) — TickTick task management ☆`73`
@@ -3120,7 +3120,7 @@
 1. [askads/mcp-yandex-wordstat](https://github.com/askads/mcp-yandex-wordstat) — MCP server for Yandex Wordstat: search query volume ☆`11`
 1. [steuerboard/steuerboard-mcp-typescript](https://github.com/steuerboard/steuerboard-mcp-typescript) — MCP Server for the Steuerboard API ☆`1`
 1. [SalyyS1/minecraftkit](https://github.com/SalyyS1/minecraftkit) — Offline Minecraft Paper, Folia and RPG plugin bytecode API catalog ☆`12`
-1. [remuzel/polarsteps-mcp](https://github.com/remuzel/polarsteps-mcp) — An unofficial Polarsteps MCP Server enabling models to interact with the Polarsteps API ☆`2`
+1. [remuzel/polarsteps-mcp](https://github.com/remuzel/polarsteps-mcp) — Reads Polarsteps trips from an assistant ☆`2`
 1. [muchiny/bridge-mcp](https://github.com/muchiny/bridge-mcp) — MCP server for secure SSH, Docker, and Kubernetes management ☆`12`
 1. [luisgf/infrabroker](https://github.com/luisgf/infrabroker) — Infrastructure access broker for AI agents - SSH & Kubernetes ☆`14`
 1. [nobrainer-tech/langflow-mcp](https://github.com/nobrainer-tech/langflow-mcp) — MCP server for Langflow — gives AI assistants full access ☆`11`
