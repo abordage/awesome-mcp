@@ -7292,6 +7292,10 @@ categories:
             description: "100+ agent-payable C-suite expertises in one MCP"
           - url: https://github.com/CSOAI-ORG/councilof-ai
             description: "AI governance measurement MCP: governance/safety/provenance/continuity axes, signed measurement cards"
+          - url: https://github.com/Santiago1971/botvow
+            description: "Create and verify co-signed hash-chained receipts between agents."
+
+
   - name: Social Media
     repos:
       - url: https://github.com/aistudio12/socialmediascraper-mcp-node
