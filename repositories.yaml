@@ -499,6 +499,8 @@ categories:
 
           - url: https://github.com/tidybytetools/md-chunk-lite
             description: "Split Markdown into heading-based chunks"
+          - url: https://github.com/madebyzan/knovum
+            description: "Knowledge base serving local notes, transcripts and OCR to agents"
           - url: https://github.com/Prem5123/BookMCP
             description: "Local PDF book retrieval with page citations for agent system design"
           - url: https://github.com/apecloud/ApeRAG
