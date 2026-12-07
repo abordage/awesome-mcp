@@ -5220,6 +5220,8 @@ categories:
       - url: https://github.com/googleanalytics/google-analytics-mcp
         description: "Official MCP server for Google Analytics"
       - url: https://github.com/dataforseo/mcp-server-typescript
+      - url: https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts
+        description: Track US TikTok Shop competitor price changes
   - name: Media Processing
     subcategories:
       - name: 3D & Animation
