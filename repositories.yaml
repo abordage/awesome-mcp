@@ -7705,6 +7705,8 @@ categories:
         description: "Scrape sites, search and shops into structured results"
       - url: https://github.com/ofershap/mcp-server-scraper
         description: "MCP server for web scraping - extract clean markdown, links, metadata from any URL"
+      - url: https://github.com/stqnbapxao-source/structmint-b2b-automation-kit
+        description: "Whisper, PDF OCR, R2/S3 & CWV MCP tools"
       - url: https://github.com/Evil0ctal/Douyin_TikTok_Download_API
         description: "Self-hosted Douyin and TikTok download API"
   - name: E-Commerce
