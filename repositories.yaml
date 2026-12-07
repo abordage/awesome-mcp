@@ -493,7 +493,7 @@ categories:
           - url: https://github.com/bodepudimuneendra-netizen/braindb-mcp
             description: "Working memory and Neo4j GraphRAG FastMCP gateway"
           - url: https://github.com/cachly-dev/cachly-mcp
-            description: "Shares fixes and decisions between AI coding tools via one team brain"
+            description: "Shares a team's fixes and decisions with every AI coding tool"
       - name: RAG
         repos:
 
