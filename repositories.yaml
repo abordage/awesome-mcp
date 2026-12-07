@@ -492,6 +492,8 @@ categories:
             description: "Liliphant joins your meetings and remembers the work"
           - url: https://github.com/bodepudimuneendra-netizen/braindb-mcp
             description: "Working memory and Neo4j GraphRAG FastMCP gateway"
+          - url: https://github.com/cachly-dev/cachly-mcp
+            description: "Shares a team's fixes and decisions with every AI coding tool"
       - name: RAG
         repos:
 
