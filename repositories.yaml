@@ -1797,6 +1797,8 @@ categories:
             description: "MCP server for Israel Government Data"
           - url: https://github.com/paperandbeyond23-gif/edgrapi-skills
             description: "US government and SEC data: SAM.gov, grants, EDGAR"
+          - url: https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp
+            description: "EU C&I battery grid compliance & sizing API"
       - name: Data Exploration
         repos:
           - url: https://github.com/kdqed/zaturn
