@@ -7637,6 +7637,8 @@ categories:
       - url: https://github.com/apify/mcp-server-rag-web-browser
       - url: https://github.com/CraftCamp1/apify-mcp-servers
         description: Hosted Apify MCP servers for jobs, domains, Shopify, SEO
+      - url: https://github.com/studio001inc/studio001-agent-tools
+        description: 55 zero-browser Apify Actors in one HTTP MCP URL
       - url: https://github.com/chasesaurabh/mcp-page-capture
       - url: https://github.com/jae-jae/fetcher-mcp
         description: Playwright web page content fetching
