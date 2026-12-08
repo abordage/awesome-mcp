@@ -3924,6 +3924,8 @@ categories:
     subcategories:
       - name: Accounting & Budgeting
         repos:
+          - url: https://github.com/IMBAwallet/agent-mcp
+            description: "Keyless docs & Ed25519 spend MCP for cards, eSIM, gift cards"
           - url: https://github.com/akutishevsky/lunchmoney-mcp
             description: MCP server for Lunch Money budgeting app
           - url: https://github.com/iiAtlas/hledger-mcp
