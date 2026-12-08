@@ -3925,7 +3925,7 @@ categories:
       - name: Accounting & Budgeting
         repos:
           - url: https://github.com/IMBAwallet/agent-mcp
-            description: "MIT MCP servers (keyless docs + Ed25519 prepaid spend) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards"
+            description: "Keyless docs & Ed25519 spend MCP for cards, eSIM, gift cards"
           - url: https://github.com/akutishevsky/lunchmoney-mcp
             description: MCP server for Lunch Money budgeting app
           - url: https://github.com/iiAtlas/hledger-mcp
