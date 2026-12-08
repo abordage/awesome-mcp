@@ -5673,6 +5673,8 @@ categories:
         description: MCP server for Langfuse LLM observability
       - url: https://github.com/Necmttn/ax
         description: Local observability for agent sessions, tools, and costs
+      - url: https://github.com/getlake/lake-meter
+        description: "Per-run cost caps and per-step cost estimates for coding agents"
       - url: https://github.com/ntk148v/alertmanager-mcp-server
         description: MCP server for Prometheus Alertmanager integration
       - url: https://github.com/fclairamb/solidping
