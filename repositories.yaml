@@ -4569,6 +4569,8 @@ categories:
         description: "SDK for building user interfaces over MCP"
   - name: Gaming
     repos:
+      - url: https://github.com/BergerBerger/brass-perch-agent
+        description: "Base L2 crypto mining game & P2P market MCP (14 tools)"
       - url: https://github.com/CoderGamester/mcp-unity
         description: MCP server for Unity game engine integration
       - url: https://github.com/Coding-Solo/godot-mcp
