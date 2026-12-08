@@ -4358,6 +4358,8 @@ categories:
             description: "Datasets from Nasdaq Data Link"
           - url: https://github.com/TillaCrypto/tilla
             description: "Stocks, coins, futures, FX, macro and ETF flows on one UTC clock"
+          - url: https://github.com/AllRates-Today/central-bank-mcp
+            description: "Official FX rates from central banks and tax authorities"
       - name: Trading & Exchanges
         repos:
           - url: https://github.com/ariadng/metatrader-mcp-server
