@@ -555,6 +555,8 @@ categories:
     repos:
       - url: https://github.com/atlanhq/agent-toolkit
       - url: https://github.com/isaiahbjork/allyson-mcp
+      - url: https://github.com/iunera/ypipe
+        description: "Local-first neuro-symbolic AI platform and MCP client"
       - url: https://github.com/IBM/wxflows
         description: watsonx.ai Flows AI app tutorials
       - url: https://github.com/ReexpressAI/reexpress_mcp_server
