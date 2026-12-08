@@ -4189,7 +4189,7 @@ categories:
           - url: https://github.com/dcSpark/mcp-server-helius
             description: "an Model Context Protocol (MCP) server that provides Claude with access to Solana blockchain data via the Helius API."
           - url: https://github.com/aifusionone/allai-mcp
-            description: "Hosted MCP: invoice PDFs, SEPA/NACHA files, IBAN/VAT checks, finance calculators"
+            description: "Hosted MCP: invoice PDFs, SEPA/NACHA files, IBAN/VAT checks"
       - name: Payments & Banking
         repos:
           - url: https://github.com/nuanu-ai/agent-payment-node
