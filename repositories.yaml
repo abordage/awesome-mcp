@@ -929,6 +929,8 @@ categories:
             description: "Browser automation that can pause, ask you, then continue"
           - url: https://github.com/ofershap/real-browser-mcp
             description: "Control your real Chrome, with the logins already in it"
+          - url: https://github.com/AlexanderEstrella/leantab
+            description: "Your real, logged-in Chrome as compact text, every iframe included"
           - url: https://github.com/webdriverio/mcp
             description: "Browsers and mobile apps through WebdriverIO"
           - url: https://github.com/2captcha/2captcha-mcp
