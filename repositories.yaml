@@ -7043,6 +7043,8 @@ categories:
             description: "Open-source local MCP runtime that checks AI-agent tool calls"
           - url: https://github.com/cisco-ai-defense/mcp-scanner
             description: "Scans MCP servers for security findings"
+          - url: https://github.com/bradley0710/shipvet
+            description: "Local-first AI security, slopsquatting & SBOM MCP"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
