@@ -7756,6 +7756,8 @@ categories:
         description: "Search Facebook Marketplace, eBay and Depop"
       - url: https://github.com/PCDCK/ozon-mcp
         description: "Seller and ads APIs for an Ozon shop"
+      - url: https://github.com/shaodianzuo-code/zeroai-mcp
+        description: "Read-only MCP for ZeroAi AI membership/CDK catalog"
   - name: Legal
     repos:
       - url: https://github.com/chrisryugj/korean-law-mcp
