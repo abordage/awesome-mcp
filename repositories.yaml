@@ -5874,6 +5874,8 @@ categories:
             description: "Novels and screenplays in Scrivener"
           - url: https://github.com/SecurityRonin/docx-mcp
             description: "Word documents with track changes, comments and footnotes"
+          - url: https://github.com/humanpen/humanpen-mcp
+            description: "Rewrites .docx/.pptx in place (incl. Arabic), formatting intact"
           - url: https://github.com/benjammartin/formsdot-mcp
             description: "Fills official IRS, USCIS and passport PDF forms (hosted)"
           - url: https://github.com/dengls24/annota
