@@ -5238,6 +5238,8 @@ categories:
       - url: https://github.com/dataforseo/mcp-server-typescript
       - url: https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts
         description: Track US TikTok Shop competitor price changes
+      - url: https://github.com/tekliner/improvado-mcp
+        description: "Compare ad spend and conversions over hosted OAuth MCP."
   - name: Media Processing
     subcategories:
       - name: 3D & Animation
