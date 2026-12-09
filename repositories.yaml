@@ -2490,52 +2490,61 @@ categories:
           - url: https://github.com/alexpota/deploy-mcp
           - url: https://github.com/avisangle/jenkins-mcp-server
           - url: https://github.com/bitrise-io/bitrise-mcp
-            description: Bitrise CI/CD app and build management
+            description: "Manages Bitrise apps, builds, and artifacts"
           - url: https://github.com/btafoya/mailsandbox
           - url: https://github.com/buildkite/buildkite-mcp-server
+            description: "Reads Buildkite pipelines, builds, jobs, and tests"
           - url: https://github.com/CircleCI-Public/mcp-server-circleci
             description: MCP server for CircleCI CI/CD pipeline integration
           - url: https://github.com/ckreiling/mcp-server-docker
+            description: "Deploys Compose stacks and inspects containers"
           - url: https://github.com/DefangLabs/defang
-            description: MCP server for Defang cloud deployment
+            description: "Deploys a Compose app to your own cloud"
           - url: https://github.com/QuantGeekDev/docker-mcp
+            description: "Creates Docker containers and deploys Compose stacks"
           - url: https://github.com/TencentEdgeOne/edgeone-pages-mcp
             description: Deploy HTML to EdgeOne Pages with public URL
           - url: https://github.com/utensils/mcp-nixos
+            description: "Searches NixOS packages, options, and Home Manager"
           - url: https://github.com/yangkyeongmo/mcp-server-apache-airflow
-            description: MCP server for Apache Airflow workflows
+            description: "Lists, pauses, and deletes Airflow DAGs"
           - url: https://github.com/harness/mcp-server
+            description: "Manages Harness pipelines, services, and GitOps"
           - url: https://github.com/itcaat/teamcity-mcp
           - url: https://github.com/configcat/mcp-server
+            description: "Creates and edits ConfigCat flags and environments"
           - url: https://github.com/flipt-io/mcp-server-flipt
             description: "Let an AI assistant read and change Flipt feature flags"
           - url: https://github.com/gofireflyio/firefly-mcp
+            description: "Finds cloud resources and turns them into IaC"
           - url: https://github.com/opslevel/opslevel-mcp
           - url: https://github.com/conductor-oss/conductor-mcp
+            description: "Creates and runs Conductor workflows"
           - url: https://github.com/deployhq/deployhq-mcp-server
           - url: https://github.com/launchdarkly/mcp-server
-            description: "Local server for LaunchDarkly feature flags"
+            description: "Serves LaunchDarkly flags for EU and Federal hosts"
           - url: https://github.com/OctopusDeploy/mcp-server
+            description: "Retired; Octopus Server 2026.3 serves MCP itself"
           - url: https://github.com/Cronlytic/cronlytic-mcp-server
           - url: https://github.com/wangkanai/devops-mcp
           - url: https://github.com/ko1ynnky/github-actions-mcp-server
           - url: https://github.com/jasonkylelol/jenkins-mcp-server
           - url: https://github.com/leosepulveda/mcp-n8n
-            description: n8n API plus 100 workflow templates with matching
+            description: "Administers n8n and builds workflows from a node catalog"
           - url: https://github.com/czlonkowski/n8n-mcp
-            description: Build n8n workflows with AI assistants
+            description: "Debugs, edits, and validates n8n workflows"
           - url: https://github.com/leonardsellem/n8n-mcp-server
-            description: Tools for interacting with n8n API
+            description: "Lists, edits, and runs n8n workflows through the API"
           - url: https://github.com/jfrog/mcp-jfrog
             description: JFrog Platform repository management
           - url: https://github.com/call518/MCP-Airflow-API
-            description: Apache Airflow API integration
+            description: "Inspects and triggers DAGs on Airflow 2 and 3"
           - url: https://github.com/allen-munsch/mcp-prefect
           - url: https://github.com/cuongtl1992/unleash-mcp
           - url: https://github.com/zarcherlot/code-relay
             description: "Branch-scoped runbooks and cross-machine verification receipts"
           - url: https://github.com/Daghis/teamcity-mcp
-            description: "Builds, tests, agents and configs in JetBrains TeamCity"
+            description: "Retired TeamCity server; JetBrains ships its own MCP"
           - url: https://github.com/jorgedlcruz/modelcontextprotocol_veeam
             description: "A Repository with a collection of MCP Servers for Veeam"
           - url: https://github.com/francisoliverlee/rocketmq-mcp
@@ -2543,27 +2552,27 @@ categories:
           - url: https://github.com/AutomateLab-tech/n8n-mcp
             description: "Debugging-first MCP server for n8n"
           - url: https://github.com/aliyun/alibabacloud-devops-mcp-server
-            description: MCP server for Alibaba Yunxiao DevOps platform
+            description: "Manages Yunxiao repos, pipelines, and tests"
           - url: https://github.com/kestra-io/mcp-server-python
             description: Python MCP for Kestra AI Agents
           - url: https://github.com/imatza-rh/mcp-zuul
-            description: "Debug Zuul CI failures, logs and pipelines"
+            description: "Debugs Zuul failures, logs, and pipelines"
           - url: https://github.com/aspect-build/rules_ts
-            description: "Bazel rules for the TypeScript compiler."
+            description: "Compiles TypeScript in Bazel with rules for tsc"
           - url: https://github.com/baronfel/mcp-binlog-tool
-            description: "Inspect MSBuild binary logs to explain a build"
+            description: "Explains MSBuild logs: errors, targets, and slow projects"
           - url: https://github.com/aeonfun/aeon
-            description: GitHub Actions agents with OAuth to remote MCP servers
+            description: "Runs scheduled agent skills on your GitHub Actions"
           - url: https://github.com/makafeli/n8n-workflow-builder
-            description: "Create and run n8n workflows in natural language"
+            description: "Creates, manages, and runs n8n workflows"
           - url: https://github.com/salacoste/mcp-n8n-workflow-builder
-            description: "Create and monitor n8n workflows from chat"
+            description: "Builds and monitors n8n workflows from chat"
           - url: https://github.com/abhishekbhakat/airflow-mcp-server
-            description: "MCP Server for Apache Airflow"
+            description: "Controls Airflow 3 DAGs, with a read-only mode"
           - url: https://github.com/stefanoamorelli/codemagic-mcp
-            description: "Codemagic CI/CD MCP Server"
+            description: "Lists Codemagic apps and starts builds"
           - url: https://github.com/TencentEdgeOne/edgeone-makers-mcp
-            description: "Publish HTML to EdgeOne Makers and get a public URL"
+            description: "Deploys projects to EdgeOne Makers"
           - url: https://github.com/danishashko/make-mcp
             description: "Unofficial MCP server for Make.com build, validate & deploy automation scenarios with AI. 200+ modules, auto-healing blueprints, router support. Community project, not affiliated"
       - name: Code Analysis
@@ -2575,7 +2584,7 @@ categories:
           - url: https://github.com/winfunc/asterisk-mcp-server
             description: "Scans code snippets and changes for security issues"
           - url: https://github.com/admica/FileScopeMCP
-            description: Codebase dependency diagrams
+            description: "Ranks files by dependencies and draws their graph"
           - url: https://github.com/ai-1st/deepview-mcp
             description: "Loads a codebase into Gemini and queries it"
           - url: https://github.com/hyperb1iss/lucidity-mcp
@@ -2591,11 +2600,11 @@ categories:
           - url: https://github.com/CodeLogicIncEngineering/codelogic-mcp-server
             description: Codelogic software dependency analysis
           - url: https://github.com/janreges/ai-distiller
-            description: Fast tool for extracting essential public information from code
+            description: "Extracts public signatures and types from a codebase"
           - url: https://github.com/sapientpants/sonarqube-mcp-server
           - url: https://github.com/semgrep/mcp
           - url: https://github.com/SonarSource/sonarqube-mcp-server
-            description: Official SonarQube quality and security for agents
+            description: "Reads SonarQube issues and scans a snippet"
           - url: https://github.com/simonkowallik/irulescan
           - url: https://github.com/azer/react-analyzer-mcp
             description: React code analysis and docs generation
@@ -2603,7 +2612,7 @@ categories:
             description: Aibolit Java static analyzer for AI agents
           - url: https://github.com/j4c0bs/mcp-server-sql-analyzer
           - url: https://github.com/st3v3nmw/sourcerer-mcp
-            description: Semantic code search reducing token waste
+            description: "Searches code by meaning and jumps to the symbol"
           - url: https://github.com/neilberkman/editorconfig_mcp
             description: "Format files with EditorConfig so AI agents match"
           - url: https://github.com/PromptExecution/rust-cargo-docs-rag-mcp
@@ -2613,30 +2622,30 @@ categories:
             description: MCP server for C++ codebase analysis using libclang
           - url: https://github.com/nfergu/memalot
           - url: https://github.com/micl2e2/code-to-tree
-            description: Source code to AST tree conversion
+            description: "Converts source code into an AST, with no runtime"
           - url: https://github.com/vezlo/src-to-kb
           - url: https://github.com/Disentinel/grafema
             description: Semantic code graphs for call chains, data flow, and search
           - url: https://github.com/DeusData/codebase-memory-mcp
-            description: "Persistent graph of code, docs and infrastructure"
+            description: "Indexes code, docs, and infrastructure in one graph"
           - url: https://github.com/kucherenko/jscpd
-            description: "Find copy-pasted code across more than 200 languages"
+            description: "Finds duplicated code across more than 200 languages"
           - url: https://github.com/cocoindex-io/cocoindex-code
-            description: "Lightweight AST search over a codebase"
+            description: "Searches code by its AST from the command line"
           - url: https://github.com/Mibayy/token-savior
-            description: "Structural code navigation and memory that cut active tokens"
+            description: "Navigates code, rewrites shell commands, and stores memory"
           - url: https://github.com/bgauryy/octocode
-            description: "Find and cite code in your repos and on GitHub, in fewer tokens"
+            description: "Finds code locally and on GitHub and cites the lines"
           - url: https://github.com/Muvon/octocode
-            description: "Semantic search and a knowledge graph of code, in one Rust binary"
+            description: "Searches code semantically and traces symbol links"
           - url: https://github.com/ozgurcd/gograph
-            description: "Call graphs, impact and symbol search for Go, locally"
+            description: "Traces Go call graphs and the blast radius of a change"
           - url: https://github.com/nikolai-vysotskyi/trace-mcp
-            description: "Framework-aware code intelligence across many languages"
+            description: "Builds a framework-aware graph and shows change impact"
           - url: https://github.com/ajitpratap0/GoSQLX
-            description: "Pure-Go SQL parser, formatter, linter and scanner, plus LSP"
+            description: "Parses, formats, and lints SQL in pure Go"
           - url: https://github.com/SimplyLiz/ckb
-            description: "Symbol navigation, impact and architecture for a codebase"
+            description: "Maps symbols, impact, and owners across a codebase"
           - url: https://github.com/Luqueee/kivgraph
             description: "Semantic code graph across TypeScript and Go repositories"
           - url: https://github.com/danielbowne/claude-context
@@ -2650,11 +2659,11 @@ categories:
           - url: https://github.com/vetcoders/mcp-server-semgrep
             description: "Run Semgrep static analysis"
           - url: https://github.com/cycodehq/cycode-cli
-            description: SAST, SCA, Secrets, IaC security scanning
+            description: "Scans a repo for secrets, dependencies, IaC, and SAST"
           - url: https://github.com/repowise-dev/repowise
-            description: "Code health, generated docs, dead code and git analytics"
+            description: "Indexes a repo for callers, health, and dead code"
           - url: https://github.com/PhpCodeArcheology/PhpCodeArcheology
-            description: "PHP metrics, dependency graphs and git hotspots"
+            description: "Measures PHP complexity and git hotspots"
           - url: https://github.com/sverklo/sverklo
             description: "Symbol graph, blast radius and review notes for a repository"
           - url: https://github.com/srclight/srclight
@@ -2684,13 +2693,13 @@ categories:
           - url: https://github.com/Synvoya/codeinspectus
             description: "Security scan of an AI-generated app, then a rescan after fixes"
           - url: https://github.com/Shashankss1205/CodeGraphContext
-            description: Code graph indexing for AI context
+            description: "Indexes a repo into a graph an agent can query"
           - url: https://github.com/zilliztech/claude-context
-            description: Code search for Claude Code agents
+            description: "Searches a codebase semantically for coding agents"
           - url: https://github.com/JordyZomer/codeql-mcp
-            description: "Run CodeQL queries from an agent"
+            description: "Runs CodeQL queries and decodes their results"
           - url: https://github.com/MarcelRoozekrans/roslyn-codelens-mcp
-            description: "Navigate, diagnose and refactor .NET code"
+            description: "Navigates .NET callers, diagnostics, and tests"
       - name: Debuggers
         repos:
           - url: https://github.com/cameroncooke/reloaderoo
