@@ -1049,6 +1049,8 @@ categories:
             description: "Runs Playwright MCP tools on CloakBrowser Chromium"
   - name: CLI Tools
     repos:
+      - url: https://github.com/babelcloud/gbox
+        description: "Gives an agent Android environments to develop and test on"
       - url: https://github.com/Coding-Dev-Tools/click-to-mcp
         description: Auto-wrap Click/typer CLIs as MCP servers
       - url: https://github.com/automateyournetwork/pyATS_MCP
@@ -1322,8 +1324,6 @@ categories:
           - url: https://github.com/GoogleCloudPlatform/cloud-run-mcp
             description: "Deploys apps to Cloud Run and reads their logs"
           - url: https://github.com/rohit-kaundal/digitalocean-mcp-server
-          - url: https://github.com/babelcloud/gbox
-            description: "Gives an agent Android environments to develop and test on"
           - url: https://github.com/dkruyt/mcp-hetzner
             description: "Manages Hetzner servers, volumes, firewalls, and SSH keys"
           - url: https://github.com/Cheffromspace/mcp-nextcloud-calendar
