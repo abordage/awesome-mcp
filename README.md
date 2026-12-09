@@ -740,72 +740,68 @@
 - Sends attached mail and searches files to attach [Shy2593666979/mcp-server-email](https://github.com/Shy2593666979/mcp-server-email) ☆`81`
 - Sends and reads mail through the Qubrics SDKs and MCP tools [qubrics/qubrics-sdk](https://github.com/qubrics/qubrics-sdk) ☆`54`
 - Manages Outlook calendar and mail, and drafts messages [desek/outlook-local-mcp](https://github.com/desek/outlook-local-mcp) ☆`47`
-- Outlook mail, calendar and contacts [littlebearapps/outlook-assistant](https://github.com/littlebearapps/outlook-assistant) ☆`42`
-- Fast search of Apple Mail, including verified sends [parasxos/apple-mail-mcp](https://github.com/parasxos/apple-mail-mcp) ☆`39`
-- Gmail without local credentials [baryhuang/mcp-headless-gmail](https://github.com/baryhuang/mcp-headless-gmail) ☆`55`
-- Permissioned email, calendar and files for agents [adecubed/gigamail](https://github.com/adecubed/gigamail) ☆`34`
-- One server for Gmail, Outlook, iCloud and IMAP [marlinjai/email-mcp](https://github.com/marlinjai/email-mcp) ☆`28`
-- Read-only IMAP mail from a local notmuch index [wildsurfer/your-mail-mcp](https://github.com/wildsurfer/your-mail-mcp) ☆`21`
-- Send emails with attachments via SMTP [egyptianego17/email-mcp-server](https://github.com/egyptianego17/email-mcp-server) ☆`28`
-- Read Outlook mail and send local files [Zacccck/Claude-MCP-Read-Email-Attachments](https://github.com/Zacccck/Claude-MCP-Read-Email-Attachments) ☆`21`
+- Manages Outlook mail, calendar, contacts, and rules [littlebearapps/outlook-assistant](https://github.com/littlebearapps/outlook-assistant) ☆`42`
+- Searches Apple Mail's own index, sends mail, and triages by plan [parasxos/apple-mail-mcp](https://github.com/parasxos/apple-mail-mcp) ☆`39`
+- Reads and sends Gmail without storing credentials locally [baryhuang/mcp-headless-gmail](https://github.com/baryhuang/mcp-headless-gmail) ☆`55`
+- Gives an agent approved access to mail, calendar, and files [adecubed/gigamail](https://github.com/adecubed/gigamail) ☆`34`
+- Reads and sends Gmail, Outlook, iCloud, and IMAP from one server [marlinjai/email-mcp](https://github.com/marlinjai/email-mcp) ☆`28`
+- Serves read-only IMAP mail from a local notmuch index [wildsurfer/your-mail-mcp](https://github.com/wildsurfer/your-mail-mcp) ☆`21`
+- Sends plain or HTML email with attachments over SMTP [egyptianego17/email-mcp-server](https://github.com/egyptianego17/email-mcp-server) ☆`28`
+- Parses Outlook attachments, sends local files [Zacccck/Claude-MCP-Read-Email-Attachments](https://github.com/Zacccck/Claude-MCP-Read-Email-Attachments) ☆`21`
 
 <a id="communication--messaging--messengers"></a>
 **Messengers**
 
-- WhatsApp MCP server [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) ☆`7,035`
-- MCP server for Telegram messaging [chigwell/telegram-mcp](https://github.com/chigwell/telegram-mcp) ☆`2,200`
-- LINE Messaging API for AI agents [line/line-bot-mcp-server](https://github.com/line/line-bot-mcp-server) ☆`812`
-- Telegram dialogs, messages, drafts, statuses [chaindead/telegram-mcp](https://github.com/chaindead/telegram-mcp) ☆`356`
-- MCP server to work with Telegram through MTProto [sparfenyuk/mcp-telegram](https://github.com/sparfenyuk/mcp-telegram) ☆`192`
-- Personal Telegram account over MTProto, self-hosted or hosted [mcp-telegram/mcp-telegram](https://github.com/mcp-telegram/mcp-telegram) ☆`77`
-- Telegram for local Claude Code debug [areweai/tsgram-mcp](https://github.com/areweai/tsgram-mcp) ☆`88`
-- Telegram gateway for agents, over HTTP or stdio [leshchenko1979/fast-mcp-telegram](https://github.com/leshchenko1979/fast-mcp-telegram) ☆`50`
-- Matrix server integration and chat [mjknowles/matrix-mcp-server](https://github.com/mjknowles/matrix-mcp-server) ☆`59`
-- PubNub Model Context Protocol Server [pubnub/pubnub-mcp-server](https://github.com/pubnub/pubnub-mcp-server) ☆`33`
-- LINE WORKS messages, calendar, drive, mail and tasks [yjcho9317/nworks](https://github.com/yjcho9317/nworks) ☆`28`
-- Daily or weekly digests of Telegram chats and channels [belaytzev/Telebrief](https://github.com/belaytzev/Telebrief) ☆`27`
-- Signal for AI assistants [googlarz/signal-mcp](https://github.com/googlarz/signal-mcp) ☆`22`
-- Search and read archived Telegram history [GeiserX/telegram-archive-mcp](https://github.com/GeiserX/telegram-archive-mcp) ☆`16`
-- Scrape and analyze Telegram content [DLHellMe/telegram-mcp-server](https://github.com/DLHellMe/telegram-mcp-server) ☆`31`
-- Python mcp LINE [amornpan/py-mcp-line](https://github.com/amornpan/py-mcp-line) ☆`20`
+- Searches and sends personal WhatsApp chats, including media [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) ☆`7,035`
+- Searches, drafts, and sends Telegram chats, media, and contacts [chigwell/telegram-mcp](https://github.com/chigwell/telegram-mcp) ☆`2,200`
+- Sends text and flex messages from a LINE Official Account [line/line-bot-mcp-server](https://github.com/line/line-bot-mcp-server) ☆`812`
+- Lists Telegram dialogs, reads messages, and sends drafts [chaindead/telegram-mcp](https://github.com/chaindead/telegram-mcp) ☆`356`
+- Reads Telegram dialogs and unread messages [sparfenyuk/mcp-telegram](https://github.com/sparfenyuk/mcp-telegram) ☆`192`
+- Runs a personal Telegram account, self-hosted or hosted [mcp-telegram/mcp-telegram](https://github.com/mcp-telegram/mcp-telegram) ☆`77`
+- Lets local Claude Code answer about a repo from Telegram [areweai/tsgram-mcp](https://github.com/areweai/tsgram-mcp) ☆`88`
+- Exposes eight Telegram tools over HTTP or stdio [leshchenko1979/fast-mcp-telegram](https://github.com/leshchenko1979/fast-mcp-telegram) ☆`50`
+- Reads and sends Matrix rooms, messages, and direct chats [mjknowles/matrix-mcp-server](https://github.com/mjknowles/matrix-mcp-server) ☆`59`
+- Summarizes Telegram channels and chats into a daily or weekly digest [belaytzev/Telebrief](https://github.com/belaytzev/Telebrief) ☆`27`
+- Searches a local Signal history and can send, reply, and react [googlarz/signal-mcp](https://github.com/googlarz/signal-mcp) ☆`22`
+- Searches a Telegram-Archive of chats, topics, and photos [GeiserX/telegram-archive-mcp](https://github.com/GeiserX/telegram-archive-mcp) ☆`16`
+- Scrapes Telegram channels through the API or a browser [DLHellMe/telegram-mcp-server](https://github.com/DLHellMe/telegram-mcp-server) ☆`31`
+- Reads LINE bot messages, including text, stickers, and images [amornpan/py-mcp-line](https://github.com/amornpan/py-mcp-line) ☆`20`
 
 <a id="communication--messaging--notifications"></a>
 **Notifications**
 
-- Desktop alerts when an agent needs you [777genius/agent-notifications](https://github.com/777genius/agent-notifications) ☆`842`
-- MCP server for ntfy push notifications [gitmotion/ntfy-me-mcp](https://github.com/gitmotion/ntfy-me-mcp) ☆`79`
-- A MCP implementation for sending notifications via Pushover [AshikNesin/pushover-mcp](https://github.com/AshikNesin/pushover-mcp) ☆`43`
-- Send system notification when Agent task is done. [Cactusinhand/mcp_server_notify](https://github.com/Cactusinhand/mcp_server_notify) ☆`54`
-- MCP server for ntfy push notifications [teddyzxcv/ntfy-mcp](https://github.com/teddyzxcv/ntfy-mcp) ☆`44`
-- Notify to Weixin, Telegram, Bark, Lark, DingTalk [aahl/mcp-notify](https://github.com/aahl/mcp-notify) ☆`29`
-- Notifications on a Mac, also a small MCP server example [turlockmike/apple-notifier-mcp](https://github.com/turlockmike/apple-notifier-mcp) ☆`26`
+- Shows desktop alerts when a coding agent needs attention [777genius/agent-notifications](https://github.com/777genius/agent-notifications) ☆`842`
+- Sends and reads ntfy messages on ntfy.sh or a self-hosted server [gitmotion/ntfy-me-mcp](https://github.com/gitmotion/ntfy-me-mcp) ☆`79`
+- Sends Pushover alerts that can repeat until acknowledged [AshikNesin/pushover-mcp](https://github.com/AshikNesin/pushover-mcp) ☆`43`
+- Shows a desktop alert with sound when an agent task ends [Cactusinhand/mcp_server_notify](https://github.com/Cactusinhand/mcp_server_notify) ☆`54`
+- Sends an ntfy notification when an agent task finishes [teddyzxcv/ntfy-mcp](https://github.com/teddyzxcv/ntfy-mcp) ☆`44`
+- Pushes to WeCom, DingTalk, Lark, Telegram, Bark, ntfy, and Home Assistant [aahl/mcp-notify](https://github.com/aahl/mcp-notify) ☆`29`
+- Sends macOS alerts, prompts, speech, and screenshots [turlockmike/apple-notifier-mcp](https://github.com/turlockmike/apple-notifier-mcp) ☆`26`
 
 <a id="communication--messaging--team-chat"></a>
 **Team Chat**
 
-- MCP server for Slack workspace integration [korotovsky/slack-mcp-server](https://github.com/korotovsky/slack-mcp-server) ☆`1,922`
-- MCP server for Discord integration [SaseQ/discord-mcp](https://github.com/SaseQ/discord-mcp) ☆`645`
-- Make your meetings accessible to AI Agents [joinly-ai/joinly](https://github.com/joinly-ai/joinly) ☆`576`
-- Discord MCP Server for Claude Integration [v-3/discordmcp](https://github.com/v-3/discordmcp) ☆`249`
-- MCP server for discord bot [hanweg/mcp-discord](https://github.com/hanweg/mcp-discord) ☆`169`
-- MCP client for Discourse sites [discourse/discourse-mcp](https://github.com/discourse/discourse-mcp) ☆`81`
-- Slack workspace interaction and messaging [zencoderai/slack-mcp-server](https://github.com/zencoderai/slack-mcp-server) ☆`75`
-- Messages, roles and moderation on Discord [PaSympa/discord-mcp](https://github.com/PaSympa/discord-mcp) ☆`45`
-- Search Slack and read threads without adding a bot [jtalk22/slack-mcp-server](https://github.com/jtalk22/slack-mcp-server) ☆`33`
-- Post messages to a WeCom group robot [gotoolkits/mcp-wecombot-server](https://github.com/gotoolkits/mcp-wecombot-server) ☆`36`
-- Mattermost integration with LangGraph agent [jagan-shanmugam/mattermost-mcp-host](https://github.com/jagan-shanmugam/mattermost-mcp-host) ☆`34`
+- Reads Slack channels and DMs and posts only when enabled [korotovsky/slack-mcp-server](https://github.com/korotovsky/slack-mcp-server) ☆`1,922`
+- Sends Discord messages and manages channels, categories, and webhooks [SaseQ/discord-mcp](https://github.com/SaseQ/discord-mcp) ☆`645`
+- Sends and reads Discord channel messages [v-3/discordmcp](https://github.com/v-3/discordmcp) ☆`249`
+- Sends Discord messages, manages roles, and can time a user out [hanweg/mcp-discord](https://github.com/hanweg/mcp-discord) ☆`169`
+- Searches Discourse topics and posts, and can write when enabled [discourse/discourse-mcp](https://github.com/discourse/discourse-mcp) ☆`81`
+- Reads and posts Slack channels and threads through a bot [zencoderai/slack-mcp-server](https://github.com/zencoderai/slack-mcp-server) ☆`75`
+- Moderates Discord and manages roles, channels, forums, and events [PaSympa/discord-mcp](https://github.com/PaSympa/discord-mcp) ☆`45`
+- Reads Slack from a Chrome session, including files and canvases [jtalk22/slack-mcp-server](https://github.com/jtalk22/slack-mcp-server) ☆`33`
+- Sends text, markdown, and images to a WeCom group robot [gotoolkits/mcp-wecombot-server](https://github.com/gotoolkits/mcp-wecombot-server) ☆`36`
 
 <a id="communication--messaging--voice--telephony"></a>
 **Voice & Telephony**
 
-- Phone a US business and return the transcript and recording [voygr-tech/placecall](https://github.com/voygr-tech/placecall) ☆`123`
-- Ring the user's iPhone so the agent can ask out loud [radres/call-me](https://github.com/radres/call-me) ☆`50`
-- Channels and dialplan on Asterisk or FreeSWITCH [ictinnovations/pbx-mcp](https://github.com/ictinnovations/pbx-mcp) ☆`20`
-- List, upload and send faxes through ICTFax [ictinnovations/ictfax-mcp](https://github.com/ictinnovations/ictfax-mcp) ☆`19`
-- Place phone calls through Telnyx and a live voice model [skeptrunedev/call4me](https://github.com/skeptrunedev/call4me) ☆`21`
-- Agent places a live phone call and can be interrupted [mohitbadwal/ringback](https://github.com/mohitbadwal/ringback) ☆`35`
-- Read extensions, trunks and tenants on ICTPBX [ictinnovations/ictpbx-mcp](https://github.com/ictinnovations/ictpbx-mcp) ☆`16`
-- Asterisk Model Context Protocol (MCP) server. [winfunc/asterisk-mcp-server](https://github.com/winfunc/asterisk-mcp-server) ☆`35`
+- Joins Google Meet, Zoom, or Teams and speaks or chats in the call [joinly-ai/joinly](https://github.com/joinly-ai/joinly) ☆`576`
+- Calls a US business and returns outcome, transcript, and recording [voygr-tech/placecall](https://github.com/voygr-tech/placecall) ☆`123`
+- Rings an iPhone or Android phone and returns the spoken answer [radres/call-me](https://github.com/radres/call-me) ☆`50`
+- Inspects Asterisk or FreeSWITCH and can place calls when enabled [ictinnovations/pbx-mcp](https://github.com/ictinnovations/pbx-mcp) ☆`20`
+- Lists ICTFax status and can send a fax when writes are on [ictinnovations/ictfax-mcp](https://github.com/ictinnovations/ictfax-mcp) ☆`19`
+- Calls via Telnyx and a live voice model and returns a transcript [skeptrunedev/call4me](https://github.com/skeptrunedev/call4me) ☆`21`
+- Places a self-hosted phone call the user can interrupt [mohitbadwal/ringback](https://github.com/mohitbadwal/ringback) ☆`35`
+- Reads ICTPBX extensions, DIDs, trunks, tenants, and statistics [ictinnovations/ictpbx-mcp](https://github.com/ictinnovations/ictpbx-mcp) ☆`16`
 - Callcenter.JS AI Voice Agent VOIP Connector, MCP + CLI [gerkensm/callcenter.js-mcp](https://github.com/gerkensm/callcenter.js-mcp) ☆`25`
 ## Data & Analytics
 
@@ -1128,6 +1124,7 @@
 - Call any REST endpoint and inspect the response [dkmaker/mcp-rest-api](https://github.com/dkmaker/mcp-rest-api) ☆`105`
 - MCP Server for running Postman Collections with Newman [shannonlal/mcp-postman](https://github.com/shannonlal/mcp-postman) ☆`84`
 - Contentful CMS Management API [ivo-toby/contentful-mcp](https://github.com/ivo-toby/contentful-mcp) ☆`62`
+- Reads PubNub SDK docs and manages apps, messages, and presence [pubnub/pubnub-mcp-server](https://github.com/pubnub/pubnub-mcp-server) ☆`33`
 - MCP server for Django REST Framework [zacharypodbela/django-rest-framework-mcp](https://github.com/zacharypodbela/django-rest-framework-mcp) ☆`55`
 - MCP Server for gRPC [adiom-data/grpcmcp](https://github.com/adiom-data/grpcmcp) ☆`29`
 - Create Insomnia collections, requests and environments [anggasct/mcp-insomnia](https://github.com/anggasct/mcp-insomnia) ☆`28`
@@ -1225,6 +1222,7 @@
 - Semantic code graphs for call chains, data flow, and search [Disentinel/grafema](https://github.com/Disentinel/grafema) ☆`35`
 - Semantic code search with a local LanceDB index [danielbowne/claude-context](https://github.com/danielbowne/claude-context) ☆`17`
 - Index a repo once, then ask about symbols and call edges [graphpilot-oss/graphpilot](https://github.com/graphpilot-oss/graphpilot) ☆`17`
+- Scans code snippets and changes for security issues [winfunc/asterisk-mcp-server](https://github.com/winfunc/asterisk-mcp-server) ☆`35`
 - MCP server for SQL static analysis. [j4c0bs/mcp-server-sql-analyzer](https://github.com/j4c0bs/mcp-server-sql-analyzer) ☆`32`
 - Compile on Compiler Explorer and compare assembly [torshepherd/compiler-explorer-mcp](https://github.com/torshepherd/compiler-explorer-mcp) ☆`16`
 
@@ -2144,8 +2142,8 @@
 - Desktop chat app with MCP support [AI-QL/chat-mcp](https://github.com/AI-QL/chat-mcp) ☆`240`
 - On-device MCP client for Mac with a local LLM [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) ☆`199`
 - Desktop app for Claude Code, with background agents [aofp/yume](https://github.com/aofp/yume) ☆`155`
-- Go client that can attach several MCP servers [yincongcyincong/mcp-client-go](https://github.com/yincongcyincong/mcp-client-go) ☆`149`
 - Dify plugin that acts as an MCP client [3dify-project/dify-mcp-client](https://github.com/3dify-project/dify-mcp-client) ☆`172`
+- Go client that can attach several MCP servers [yincongcyincong/mcp-client-go](https://github.com/yincongcyincong/mcp-client-go) ☆`149`
 - Simple Slackbot MCP Client [sooperset/mcp-client-slackbot](https://github.com/sooperset/mcp-client-slackbot) ☆`162`
 - Generic client for trying MCP servers and agents [Flux159/mcp-chat](https://github.com/Flux159/mcp-chat) ☆`139`
 - Desktop APP for Discover and Install MCP Servers [Jeamee/MCPHub-Desktop](https://github.com/Jeamee/MCPHub-Desktop) ☆`148`
@@ -2160,6 +2158,7 @@
 - REST API and CLI client for MCP with LangChain [rakesh-eltropy/mcp-client](https://github.com/rakesh-eltropy/mcp-client) ☆`49`
 - Chat app for LLMs, on the web and in the terminal [gcc3/simple-ai-chat](https://github.com/gcc3/simple-ai-chat) ☆`16`
 - Local-first multi-engine AI agent dashboard - Claude Code [phinn/KinetAios](https://github.com/phinn/KinetAios) ☆`17`
+- Connects Mattermost to MCP servers through LangGraph [jagan-shanmugam/mattermost-mcp-host](https://github.com/jagan-shanmugam/mattermost-mcp-host) ☆`34`
 - LangChain.js client for Model Context Protocol. [isaacwasserman/mcp-langchain-ts-client](https://github.com/isaacwasserman/mcp-langchain-ts-client) ☆`35`
 - Call one MCP client from another to split the context [tanevanwifferen/mcp-inception](https://github.com/tanevanwifferen/mcp-inception) ☆`27`
 - CLI that uses DSPy to interact with MCP servers. [shane-kercheval/mcp-client-agent](https://github.com/shane-kercheval/mcp-client-agent) ☆`24`
@@ -2437,6 +2436,7 @@
 - Org knowledge plus authoring of automations, tests and deploys [tale-project/tale](https://github.com/tale-project/tale) ☆`50`
 - MCP Server for Coda [orellazri/coda-mcp](https://github.com/orellazri/coda-mcp) ☆`62`
 - Host AI-generated pages and documents as versioned links [lexmount/artifact-site](https://github.com/lexmount/artifact-site) ☆`40`
+- Operates LINE WORKS messages, calendar, drive, mail, tasks, and boards [yjcho9317/nworks](https://github.com/yjcho9317/nworks) ☆`28`
 
 <a id="productivity--documents"></a>
 **Documents**
@@ -3294,7 +3294,7 @@
 1. Lets an AI app drive the signed-in Chrome on this computer [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) ☆`7,467`
 1. Streams console, network, and screenshots from Chrome [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) ☆`7,349`
 1. Cursor and Figma communication [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) ☆`7,150`
-1. WhatsApp MCP server [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) ☆`7,035`
+1. Searches and sends personal WhatsApp chats, including media [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) ☆`7,035`
 1. MCP server for Godot game engine [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) ☆`6,965`
 1. Frontend development with AI like Magic [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) ☆`6,915`
 1. Unified observability DB for metrics, logs, traces [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) ☆`6,881`
