@@ -950,65 +950,62 @@
 
 - Connects agents to databases and hosts custom tools [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) ☆`17,173`
 - Serves REST and MCP on an existing Postgres or MySQL [prest/prest](https://github.com/prest/prest) ☆`4,641`
-- Token-efficient multi-database MCP [bytebase/dbhub](https://github.com/bytebase/dbhub) ☆`4,101`
-- Query GitHub, Notion, Airtable, and other tools with SQL [julien040/anyquery](https://github.com/julien040/anyquery) ☆`1,796`
-- Zero-config VS Code database extension [damms005/devdb-vscode](https://github.com/damms005/devdb-vscode) ☆`1,465`
-- Local database and workspace where agents store data and skills [busabase/busabase](https://github.com/busabase/busabase) ☆`942`
-- Universal database MCP for LLMs [centralmind/gateway](https://github.com/centralmind/gateway) ☆`552`
-- MCP server for database operations [FreePeak/db-mcp-server](https://github.com/FreePeak/db-mcp-server) ☆`487`
-- MCP server for SQLAlchemy database operations [runekaagaard/mcp-alchemy](https://github.com/runekaagaard/mcp-alchemy) ☆`422`
-- Connect to SQLite, SQL Server, PostgreSQL [executeautomation/mcp-database-server](https://github.com/executeautomation/mcp-database-server) ☆`410`
-- Natural language database queries [XGenerationLab/xiyan_mcp_server](https://github.com/XGenerationLab/xiyan_mcp_server) ☆`238`
-- ER diagrams, N+1 and migration risk for Django and SQLAlchemy [FROWNINGdev/orm-lens](https://github.com/FROWNINGdev/orm-lens) ☆`116`
-- Multi-database connector for SQLite, MySQL, PostgreSQL [donghao1393/mcp-dbutils](https://github.com/donghao1393/mcp-dbutils) ☆`89`
-- Turn your database into secure, semantically rich MCP tools for agents. [yimindev/dati](https://github.com/yimindev/dati) ☆`78`
+- Runs SQL on Postgres, MySQL, SQL Server, and more [bytebase/dbhub](https://github.com/bytebase/dbhub) ☆`4,101`
+- Queries apps, files, and databases with SQL [julien040/anyquery](https://github.com/julien040/anyquery) ☆`1,796`
+- Stores shared records, docs, and skills for agents [busabase/busabase](https://github.com/busabase/busabase) ☆`942`
+- Exposes a database through MCP or OpenAPI [centralmind/gateway](https://github.com/centralmind/gateway) ☆`552`
+- Queries several databases and can open a transaction [FreePeak/db-mcp-server](https://github.com/FreePeak/db-mcp-server) ☆`487`
+- Lists SQLAlchemy tables and reads their schema [runekaagaard/mcp-alchemy](https://github.com/runekaagaard/mcp-alchemy) ☆`422`
+- Queries SQLite, SQL Server, Postgres, and MySQL [executeautomation/mcp-database-server](https://github.com/executeautomation/mcp-database-server) ☆`410`
+- Turns questions into SQL for a connected database [XGenerationLab/xiyan_mcp_server](https://github.com/XGenerationLab/xiyan_mcp_server) ☆`238`
+- Reads SQLite, MySQL, and Postgres without writes [donghao1393/mcp-dbutils](https://github.com/donghao1393/mcp-dbutils) ☆`89`
+- Publishes databases as access-controlled MCP tools [yimindev/dati](https://github.com/yimindev/dati) ☆`78`
 - Queries several SQL databases through one API [TheRaLabs/legion-mcp](https://github.com/TheRaLabs/legion-mcp) ☆`95`
-- MySQL, MariaDB, PostgreSQL and SQLite, with PII redaction [haymon-ai/dbmcp](https://github.com/haymon-ai/dbmcp) ☆`34`
-- How to use SchemaCrawler AI MCP Server [schemacrawler/SchemaCrawler-AI-MCP-Server-Usage](https://github.com/schemacrawler/SchemaCrawler-AI-MCP-Server-Usage) ☆`30`
-- MCP server for Microsoft Dataverse Web API for devs ! [codeurali/mcp-dataverse](https://github.com/codeurali/mcp-dataverse) ☆`20`
-- JDBC driver for queries across languages, with an optional bridge [jdbcx/jdbcx](https://github.com/jdbcx/jdbcx) ☆`33`
-- Natural language to SQL, parsed from keywords [FocusSearch/focus_mcp_sql](https://github.com/FocusSearch/focus_mcp_sql) ☆`38`
-- Query and replicate data across databases, with CDC [slotix/dbconvert-streams-public](https://github.com/slotix/dbconvert-streams-public) ☆`24`
-- Lists Dameng tables, their structure, and read-only SQL. [wangzhaobo168/dm-mcp-server](https://github.com/wangzhaobo168/dm-mcp-server) ☆`16`
-- Query a Datomic database [theronic/datomic-mcp](https://github.com/theronic/datomic-mcp) ☆`25`
-- Query SQLite, SQL Server and PostgreSQL [cuongtl1992/mcp-dbs](https://github.com/cuongtl1992/mcp-dbs) ☆`21`
-- Java JDBC access for SQL databases [OpenLinkSoftware/mcp-jdbc-server](https://github.com/OpenLinkSoftware/mcp-jdbc-server) ☆`17`
+- Queries MySQL, MariaDB, Postgres, and SQLite with redaction [haymon-ai/dbmcp](https://github.com/haymon-ai/dbmcp) ☆`34`
+- Reads and writes Microsoft Dataverse schema and records [codeurali/mcp-dataverse](https://github.com/codeurali/mcp-dataverse) ☆`20`
+- Extends JDBC with multi-language queries and a remote bridge [jdbcx/jdbcx](https://github.com/jdbcx/jdbcx) ☆`33`
+- Turns a question into SQL after a keyword check [FocusSearch/focus_mcp_sql](https://github.com/FocusSearch/focus_mcp_sql) ☆`38`
+- Queries databases and replicates them with CDC [slotix/dbconvert-streams-public](https://github.com/slotix/dbconvert-streams-public) ☆`24`
+- Lists Dameng tables and runs read-only SQL [wangzhaobo168/dm-mcp-server](https://github.com/wangzhaobo168/dm-mcp-server) ☆`16`
+- Queries Datomic with q, pull, and datoms [theronic/datomic-mcp](https://github.com/theronic/datomic-mcp) ☆`25`
+- Queries SQLite, SQL Server, Postgres, and MongoDB [cuongtl1992/mcp-dbs](https://github.com/cuongtl1992/mcp-dbs) ☆`21`
+- Lists JDBC schemas and describes tables [OpenLinkSoftware/mcp-jdbc-server](https://github.com/OpenLinkSoftware/mcp-jdbc-server) ☆`17`
 
 <a id="databases--nosql--document"></a>
 **NoSQL & Document**
 
-- Connect to MongoDB and Atlas clusters [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) ☆`1,170`
-- A Model Context Protocol Server for MongoDB [kiliczsh/mcp-mongo-server](https://github.com/kiliczsh/mcp-mongo-server) ☆`282`
-- MongoDB Lens: Full Featured MCP Server for MongoDB Databases [furey/mongodb-lens](https://github.com/furey/mongodb-lens) ☆`207`
-- A mongo db server for the model context protocol (MCP) [QuantGeekDev/mongo-mcp](https://github.com/QuantGeekDev/mongo-mcp) ☆`175`
-- MCP server for Alibaba Tablestore NoSQL [aliyun/alibabacloud-tablestore-mcp-server](https://github.com/aliyun/alibabacloud-tablestore-mcp-server) ☆`157`
-- Sample MCP servers on Azure Cosmos DB [AzureCosmosDB/azure-cosmos-mcp-server-samples](https://github.com/AzureCosmosDB/azure-cosmos-mcp-server-samples) ☆`64`
-- An MCP server for Astra DB workloads [datastax/astra-db-mcp](https://github.com/datastax/astra-db-mcp) ☆`43`
-- Couchbase database cluster integration [couchbase/mcp-server-couchbase](https://github.com/couchbase/mcp-server-couchbase) ☆`34`
-- Schema-free store agents can write to and query together [ExpeditedProjects/hutchdb](https://github.com/ExpeditedProjects/hutchdb) ☆`35`
-- Store and load JSON documents from LLM tool use [fireproof-storage/mcp-database-server](https://github.com/fireproof-storage/mcp-database-server) ☆`31`
+- Queries MongoDB and manages Atlas clusters [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) ☆`1,170`
+- Queries and writes MongoDB, with a read-only mode [kiliczsh/mcp-mongo-server](https://github.com/kiliczsh/mcp-mongo-server) ☆`282`
+- Queries MongoDB, runs aggregations, and explains plans [furey/mongodb-lens](https://github.com/furey/mongodb-lens) ☆`207`
+- Queries MongoDB and can insert, update, or delete [QuantGeekDev/mongo-mcp](https://github.com/QuantGeekDev/mongo-mcp) ☆`175`
+- Ships Tablestore samples in Java and Python [aliyun/alibabacloud-tablestore-mcp-server](https://github.com/aliyun/alibabacloud-tablestore-mcp-server) ☆`157`
+- Shows four Cosmos DB sample servers [AzureCosmosDB/azure-cosmos-mcp-server-samples](https://github.com/AzureCosmosDB/azure-cosmos-mcp-server-samples) ☆`64`
+- Manages Astra DB collections, records, and vector search [datastax/astra-db-mcp](https://github.com/datastax/astra-db-mcp) ☆`43`
+- Queries Couchbase and can run in read-only mode [couchbase/mcp-server-couchbase](https://github.com/couchbase/mcp-server-couchbase) ☆`34`
+- Stores shared agent records without a fixed schema [ExpeditedProjects/hutchdb](https://github.com/ExpeditedProjects/hutchdb) ☆`35`
+- Stores and queries JSON documents in Fireproof [fireproof-storage/mcp-database-server](https://github.com/fireproof-storage/mcp-database-server) ☆`31`
 
 <a id="databases--sql-databases"></a>
 **SQL Databases**
 
-- Postgres with read/write access and performance [crystaldba/postgres-mcp](https://github.com/crystaldba/postgres-mcp) ☆`3,527`
-- MCP server for MySQL database operations [benborla/mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) ☆`2,235`
-- Secure MySQL database interaction [designcomputer/mysql_mcp_server](https://github.com/designcomputer/mysql_mcp_server) ☆`1,427`
-- An MCP server to query any Postgres database in natural language. [subnetmarco/pgmcp](https://github.com/subnetmarco/pgmcp) ☆`543`
-- Tools for managing Oracle products [oracle/mcp](https://github.com/oracle/mcp) ☆`489`
-- Query SQL Server through a limited interface [RichardHan/mssql_mcp_server](https://github.com/RichardHan/mssql_mcp_server) ☆`406`
-- Apache Doris MCP Server [apache/doris-mcp-server](https://github.com/apache/doris-mcp-server) ☆`362`
-- MariaDB MCP (Model Context Protocol) server implementation [MariaDB/mcp](https://github.com/MariaDB/mcp) ☆`216`
-- Enhanced MySQL with anomaly analysis [wenb1n-dev/mysql_mcp_server_pro](https://github.com/wenb1n-dev/mysql_mcp_server_pro) ☆`249`
-- StarRocks MCP (Model Context Protocol) Server [StarRocks/mcp-server-starrocks](https://github.com/StarRocks/mcp-server-starrocks) ☆`198`
-- PostgreSQL admin tools folded into a smaller set [HenkDz/postgresql-mcp-server](https://github.com/HenkDz/postgresql-mcp-server) ☆`204`
-- PostgreSQL operations and monitoring [call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) ☆`165`
-- A Model Context Protocol server for MySQL database operations [f4ww4z/mcp-mysql-server](https://github.com/f4ww4z/mcp-mysql-server) ☆`171`
-- Text-to-SQL that only shows tables the caller may read [ashishsinha1602/schemagate](https://github.com/ashishsinha1602/schemagate) ☆`140`
-- High-performance Trino MCP in Go [tuannvm/mcp-trino](https://github.com/tuannvm/mcp-trino) ☆`127`
-- MCP Server for OceanBase database and its tools [oceanbase/awesome-oceanbase-mcp](https://github.com/oceanbase/awesome-oceanbase-mcp) ☆`111`
-- Comprehensive SQLite interaction [jparkerweb/mcp-sqlite](https://github.com/jparkerweb/mcp-sqlite) ☆`130`
-- Read-only SQLite database access [hannesrudolph/sqlite-explorer-fastmcp-mcp-server](https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server) ☆`106`
+- Checks Postgres health, tunes indexes, and runs SQL [crystaldba/postgres-mcp](https://github.com/crystaldba/postgres-mcp) ☆`3,527`
+- Queries MySQL and writes only when that is enabled [benborla/mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) ☆`2,235`
+- Lists MySQL tables and runs SELECT or DML [designcomputer/mysql_mcp_server](https://github.com/designcomputer/mysql_mcp_server) ☆`1,427`
+- Asks a Postgres database in plain language [subnetmarco/pgmcp](https://github.com/subnetmarco/pgmcp) ☆`543`
+- Ships reference MCP servers for Oracle products [oracle/mcp](https://github.com/oracle/mcp) ☆`489`
+- Lists SQL Server tables and runs SQL, writes if enabled [RichardHan/mssql_mcp_server](https://github.com/RichardHan/mssql_mcp_server) ☆`406`
+- Queries Apache Doris and inspects the cluster, read-only [apache/doris-mcp-server](https://github.com/apache/doris-mcp-server) ☆`362`
+- Retired MariaDB server; development moved to ai-plugins [MariaDB/mcp](https://github.com/MariaDB/mcp) ☆`216`
+- Runs MySQL SQL and checks locks, health, and plans [wenb1n-dev/mysql_mcp_server_pro](https://github.com/wenb1n-dev/mysql_mcp_server_pro) ☆`249`
+- Runs StarRocks SQL and can chart the result [StarRocks/mcp-server-starrocks](https://github.com/StarRocks/mcp-server-starrocks) ☆`198`
+- Manages Postgres and starts in read-only mode [HenkDz/postgresql-mcp-server](https://github.com/HenkDz/postgresql-mcp-server) ☆`204`
+- Inspects Postgres locks, bloat, and slow queries [call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) ☆`165`
+- Connects to MySQL and runs SELECT or writes [f4ww4z/mcp-mysql-server](https://github.com/f4ww4z/mcp-mysql-server) ☆`171`
+- Sends text-to-SQL only the tables the caller may read [ashishsinha1602/schemagate](https://github.com/ashishsinha1602/schemagate) ☆`140`
+- Runs Trino SQL and lists catalogs, schemas, and tables [tuannvm/mcp-trino](https://github.com/tuannvm/mcp-trino) ☆`127`
+- Ships OceanBase servers for SQL and cluster ops [oceanbase/awesome-oceanbase-mcp](https://github.com/oceanbase/awesome-oceanbase-mcp) ☆`111`
+- Reads and writes a SQLite database [jparkerweb/mcp-sqlite](https://github.com/jparkerweb/mcp-sqlite) ☆`130`
+- Runs read-only SQL on SQLite [hannesrudolph/sqlite-explorer-fastmcp-mcp-server](https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server) ☆`106`
 - Query MySQL, Postgres, Redis, and other databases over MCP [wenb1n-dev/SmartDB_MCP](https://github.com/wenb1n-dev/SmartDB_MCP) ☆`78`
 - Teradata database integration [Teradata/teradata-mcp-server](https://github.com/Teradata/teradata-mcp-server) ☆`60`
 - MCP server for RDS Services via OPENAPI. [aliyun/alibabacloud-rds-openapi-mcp-server](https://github.com/aliyun/alibabacloud-rds-openapi-mcp-server) ☆`55`
@@ -1188,6 +1185,7 @@
 - Framework-aware code intelligence across many languages [nikolai-vysotskyi/trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) ☆`207`
 - Fast tool for extracting essential public information from code [janreges/ai-distiller](https://github.com/janreges/ai-distiller) ☆`176`
 - Grades a codebase and builds context for agents [paiml/paiml-mcp-agent-toolkit](https://github.com/paiml/paiml-mcp-agent-toolkit) ☆`172`
+- Diagrams Django and SQLAlchemy models and flags N+1 risk [FROWNINGdev/orm-lens](https://github.com/FROWNINGdev/orm-lens) ☆`116`
 - Pure-Go SQL parser, formatter, linter and scanner, plus LSP [ajitpratap0/GoSQLX](https://github.com/ajitpratap0/GoSQLX) ☆`127`
 - Run CodeQL queries from an agent [JordyZomer/codeql-mcp](https://github.com/JordyZomer/codeql-mcp) ☆`148`
 - Symbol navigation, impact and architecture for a codebase [SimplyLiz/ckb](https://github.com/SimplyLiz/ckb) ☆`116`
@@ -1342,6 +1340,7 @@
 
 - The fast, Pythonic way to build MCP servers and clients. [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`28,908`
 - MCP server implementing Language Server Protocol [isaacphi/mcp-language-server](https://github.com/isaacphi/mcp-language-server) ☆`1,629`
+- Browses a project's database in VS Code or Cursor [damms005/devdb-vscode](https://github.com/damms005/devdb-vscode) ☆`1,465`
 - MCP server for JetBrains IDE integration [JetBrains/mcp-jetbrains](https://github.com/JetBrains/mcp-jetbrains) ☆`963`
 - Stata MCP Extension for VS Code, Cursor, and Antigravity IDE [hanlulong/stata-mcp](https://github.com/hanlulong/stata-mcp) ☆`538`
 - JetBrains plugin for MCP index integration [hechtcarmel/jetbrains-index-mcp-plugin](https://github.com/hechtcarmel/jetbrains-index-mcp-plugin) ☆`410`
@@ -2141,8 +2140,8 @@
 - Desktop chat app with MCP support [AI-QL/chat-mcp](https://github.com/AI-QL/chat-mcp) ☆`240`
 - On-device MCP client for Mac with a local LLM [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) ☆`199`
 - Desktop app for Claude Code, with background agents [aofp/yume](https://github.com/aofp/yume) ☆`155`
-- Dify plugin that acts as an MCP client [3dify-project/dify-mcp-client](https://github.com/3dify-project/dify-mcp-client) ☆`172`
 - Go client that can attach several MCP servers [yincongcyincong/mcp-client-go](https://github.com/yincongcyincong/mcp-client-go) ☆`149`
+- Dify plugin that acts as an MCP client [3dify-project/dify-mcp-client](https://github.com/3dify-project/dify-mcp-client) ☆`172`
 - Simple Slackbot MCP Client [sooperset/mcp-client-slackbot](https://github.com/sooperset/mcp-client-slackbot) ☆`162`
 - Generic client for trying MCP servers and agents [Flux159/mcp-chat](https://github.com/Flux159/mcp-chat) ☆`139`
 - Desktop APP for Discover and Install MCP Servers [Jeamee/MCPHub-Desktop](https://github.com/Jeamee/MCPHub-Desktop) ☆`148`
@@ -2154,6 +2153,7 @@
 - Desktop app for parallel agents and multi-step workflows [benord-labs/frink](https://github.com/benord-labs/frink) ☆`61`
 - Zoomable canvas dashboard for talking to MCP servers [n00bvn/CanvasMCPClient](https://github.com/n00bvn/CanvasMCPClient) ☆`79`
 - Desktop assistant that can connect MCP servers [seekrays/seekchat](https://github.com/seekrays/seekchat) ☆`65`
+- Calls the SchemaCrawler AI server [schemacrawler/SchemaCrawler-AI-MCP-Server-Usage](https://github.com/schemacrawler/SchemaCrawler-AI-MCP-Server-Usage) ☆`30`
 - REST API and CLI client for MCP with LangChain [rakesh-eltropy/mcp-client](https://github.com/rakesh-eltropy/mcp-client) ☆`49`
 - Chat app for LLMs, on the web and in the terminal [gcc3/simple-ai-chat](https://github.com/gcc3/simple-ai-chat) ☆`16`
 - Local-first multi-engine AI agent dashboard - Claude Code [phinn/KinetAios](https://github.com/phinn/KinetAios) ☆`17`
