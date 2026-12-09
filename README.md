@@ -383,53 +383,52 @@
 - Proxy in front of AI agents and MCP servers [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ☆`6,711`
 - Gateway and registry in front of MCP, A2A and REST APIs [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) ☆`4,966`
 - Serves MCP tools as an OpenAPI HTTP API [open-webui/mcpo](https://github.com/open-webui/mcpo) ☆`4,441`
-- Run a stdio MCP server over HTTP or SSE [supercorp-ai/supergateway](https://github.com/supercorp-ai/supergateway) ☆`3,027`
+- Runs stdio MCP servers over HTTP, SSE, or WebSockets [supercorp-ai/supergateway](https://github.com/supercorp-ai/supergateway) ☆`3,027`
 - Self-hosted gateway to connect and operate MCP servers [samanhappy/mcphub](https://github.com/samanhappy/mcphub) ☆`2,840`
-- A bridge between Streamable HTTP and stdio MCP transports [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) ☆`2,858`
+- Bridges stdio and Streamable HTTP or SSE, both ways [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) ☆`2,858`
 - Runtime and gateway for deploying MCP servers in containers [stacklok/toolhive](https://github.com/stacklok/toolhive) ☆`2,374`
-- Turn existing APIs and MCP servers into MCP endpoints [AmoyLab/Unla](https://github.com/AmoyLab/Unla) ☆`2,273`
-- Docker mcp CLI plugin / MCP Gateway [docker/mcp-gateway](https://github.com/docker/mcp-gateway) ☆`1,664`
-- Complete AI Governance Platform from Obot AI [obot-platform/obot](https://github.com/obot-platform/obot) ☆`1,260`
-- [Acquired by The Guild] The Grafbase GraphQL Federation Gateway [grafbase/grafbase](https://github.com/grafbase/grafbase) ☆`1,227`
+- Turns existing APIs and MCP servers into MCP endpoints [AmoyLab/Unla](https://github.com/AmoyLab/Unla) ☆`2,273`
+- CLI plugin that runs MCP servers from the Docker catalog [docker/mcp-gateway](https://github.com/docker/mcp-gateway) ☆`1,664`
+- GraphQL federation gateway, in maintenance until May 2026 [grafbase/grafbase](https://github.com/grafbase/grafbase) ☆`1,227`
 - MCP gateway and registry with OAuth [agentic-community/mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) ☆`1,087`
 - Self-hosted gateway from REST, SOAP, GraphQL, and SQL [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp) ☆`856`
-- Aggregate multiple MCP servers via HTTP [tbxark/mcp-proxy](https://github.com/tbxark/mcp-proxy) ☆`752`
-- Lunar.dev: Agent native MCP Gateway for governance and security [TheLunarCompany/lunar](https://github.com/TheLunarCompany/lunar) ☆`509`
-- Supercharge AI Agents, Safely [smart-mcp-proxy/mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go) ☆`446`
+- Aggregates several MCP servers behind one HTTP endpoint [tbxark/mcp-proxy](https://github.com/tbxark/mcp-proxy) ☆`752`
+- Governs outbound API and agent traffic, with live metrics [TheLunarCompany/lunar](https://github.com/TheLunarCompany/lunar) ☆`509`
+- Federates MCP servers and holds new tools until review [smart-mcp-proxy/mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go) ☆`446`
 - Control plane to connect tools, run agents and track spend [decocms/studio](https://github.com/decocms/studio) ☆`421`
-- Govern & Secure your AI [Nexus-Router/nexus](https://github.com/Nexus-Router/nexus) ☆`441`
+- Routes MCP servers and model providers through one endpoint [Nexus-Router/nexus](https://github.com/Nexus-Router/nexus) ☆`441`
 - Plugin gateway that orchestrates other MCP servers [lasso-security/mcp-gateway](https://github.com/lasso-security/mcp-gateway) ☆`403`
 - HTTP and SSE proxy for MCP servers that speak stdio [punkpeye/mcp-proxy](https://github.com/punkpeye/mcp-proxy) ☆`300`
-- Universal MCP server for GraphQL/REST APIs [agoda-com/api-agent](https://github.com/agoda-com/api-agent) ☆`301`
-- One local gateway for MCP servers, with secrets in the keychain [btsouth/toolport](https://github.com/btsouth/toolport) ☆`249`
+- Queries a GraphQL or REST API, then post-processes in SQL [agoda-com/api-agent](https://github.com/agoda-com/api-agent) ☆`301`
+- Checks coding-agent configs and hosts a local MCP gateway [btsouth/toolport](https://github.com/btsouth/toolport) ☆`249`
 - Rust AI gateway with routing, guardrails, cache and limits [api7/aisix](https://github.com/api7/aisix) ☆`251`
 - OAuth bridge from Claude.ai to a self-hosted OpenClaw assistant [freema/openclaw-mcp](https://github.com/freema/openclaw-mcp) ☆`187`
-- Type-safe solution for remote MCP communication [ssut/Remote-MCP](https://github.com/ssut/Remote-MCP) ☆`207`
+- Type-safe remote access to MCP servers [ssut/Remote-MCP](https://github.com/ssut/Remote-MCP) ☆`207`
 - One proxy in front of several MCP resource servers [adamwattis/mcp-proxy-server](https://github.com/adamwattis/mcp-proxy-server) ☆`201`
-- MCP gateway for routing agent tool calls [agiletec-inc/airis-mcp-gateway](https://github.com/agiletec-inc/airis-mcp-gateway) ☆`170`
-- Convert any web server to MCP instantly [sxhxliang/mcp-access-point](https://github.com/sxhxliang/mcp-access-point) ☆`187`
-- MCP server discovery, install, and proxy [nacos-group/nacos-mcp-router](https://github.com/nacos-group/nacos-mcp-router) ☆`182`
+- Local gateway that adds Context7 only when needed [agiletec-inc/airis-mcp-gateway](https://github.com/agiletec-inc/airis-mcp-gateway) ☆`170`
+- Turns an existing HTTP service into an MCP endpoint [sxhxliang/mcp-access-point](https://github.com/sxhxliang/mcp-access-point) ☆`187`
+- Searches, installs, and proxies other MCP servers [nacos-group/nacos-mcp-router](https://github.com/nacos-group/nacos-mcp-router) ☆`182`
 - Proxy that runs agent tool calls under a policy [wanaku-ai/wanaku](https://github.com/wanaku-ai/wanaku) ☆`139`
-- Expose tools based on Agent Persona [toolprint/hypertool-mcp](https://github.com/toolprint/hypertool-mcp) ☆`156`
-- A gateway demo for MCP SSE Server [lightconetech/mcp-gateway](https://github.com/lightconetech/mcp-gateway) ☆`153`
-- Unified MCP proxy managing multiple MCPs [VeriTeknik/pluggedin-mcp-proxy](https://github.com/VeriTeknik/pluggedin-mcp-proxy) ☆`138`
-- Expose STDIO MCP servers over HTTP and a REST API [acehoss/mcp-gateway](https://github.com/acehoss/mcp-gateway) ☆`129`
-- Many MCP servers behind one small, fixed context cost [MikkoParkkola/mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) ☆`92`
+- Exposes a task-sized toolset from many MCP servers [toolprint/hypertool-mcp](https://github.com/toolprint/hypertool-mcp) ☆`156`
+- Bridges Claude Desktop stdio to HTTP or SSE servers [lightconetech/mcp-gateway](https://github.com/lightconetech/mcp-gateway) ☆`153`
+- Aggregates other MCP servers into one plugged.in proxy [VeriTeknik/pluggedin-mcp-proxy](https://github.com/VeriTeknik/pluggedin-mcp-proxy) ☆`138`
+- Exposes stdio MCP servers over HTTP and a REST API [acehoss/mcp-gateway](https://github.com/acehoss/mcp-gateway) ☆`129`
+- Hides the full tool catalog behind a small fixed menu [MikkoParkkola/mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) ☆`92`
 - One server that routes to several backend MCP servers [kfirtoledo/multi-mcp](https://github.com/kfirtoledo/multi-mcp) ☆`111`
 - STDIO-to-HTTP gateway, with an example server and client [boilingdata/mcp-server-and-gw](https://github.com/boilingdata/mcp-server-and-gw) ☆`91`
 - Runs isolated copies of one MCP server side by side [lamemind/mcp-server-multiverse](https://github.com/lamemind/mcp-server-multiverse) ☆`82`
-- Host your own tools and forward others, with a smaller context [Rendeverance/toolfunnel](https://github.com/Rendeverance/toolfunnel) ☆`41`
-- Run MCP servers as Docker containers, with one gateway [phildougherty/mcp-compose](https://github.com/phildougherty/mcp-compose) ☆`58`
-- Universal local router for Agent Skills across AI coding environments [bshea-1/Routed](https://github.com/bshea-1/Routed) ☆`30`
+- Hosts local tools, forwards others, and shrinks the tool list [Rendeverance/toolfunnel](https://github.com/Rendeverance/toolfunnel) ☆`41`
+- Runs MCP servers as containers, with one HTTP gateway [phildougherty/mcp-compose](https://github.com/phildougherty/mcp-compose) ☆`58`
+- Routes a coding prompt to the local skills that fit [bshea-1/Routed](https://github.com/bshea-1/Routed) ☆`30`
 - Self-hosted gateway for model routing, RAG, guardrails and traces [Cognipeer/console](https://github.com/Cognipeer/console) ☆`28`
 - Gateway that reveals MCP tools gradually, to save context [Consiliency/pmcp](https://github.com/Consiliency/pmcp) ☆`24`
-- APISIX gateway for LLM integration [api7/apisix-mcp](https://github.com/api7/apisix-mcp) ☆`38`
-- MCP Gateway for external Authentication and Authorization [oidebrett/mcpauth](https://github.com/oidebrett/mcpauth) ☆`32`
-- Middleware for API applications [universal-mcp/universal-mcp](https://github.com/universal-mcp/universal-mcp) ☆`26`
-- STDIO to Streamable HTTP proxy [pyroprompts/mcp-stdio-to-streamable-http-adapter](https://github.com/pyroprompts/mcp-stdio-to-streamable-http-adapter) ☆`26`
-- Higress API gateway configuration management [higress-group/higress-ops-mcp-server](https://github.com/higress-group/higress-ops-mcp-server) ☆`23`
-- Secure OAuth gateway for MCP authentication [webrix-ai/secure-mcp-gateway](https://github.com/webrix-ai/secure-mcp-gateway) ☆`22`
-- MCP server with WebSocket transport [nick1udwig/ws-mcp](https://github.com/nick1udwig/ws-mcp) ☆`21`
+- Lets an agent view and edit APISIX routes and upstreams [api7/apisix-mcp](https://github.com/api7/apisix-mcp) ☆`38`
+- OAuth gateway that authenticates callers before MCP servers [oidebrett/mcpauth](https://github.com/oidebrett/mcpauth) ☆`32`
+- Stores API credentials and enables those apps as tools [universal-mcp/universal-mcp](https://github.com/universal-mcp/universal-mcp) ☆`26`
+- Stdio bridge to a Streamable HTTP server [pyroprompts/mcp-stdio-to-streamable-http-adapter](https://github.com/pyroprompts/mcp-stdio-to-streamable-http-adapter) ☆`26`
+- Views and edits Higress gateway configuration [higress-group/higress-ops-mcp-server](https://github.com/higress-group/higress-ops-mcp-server) ☆`23`
+- OAuth gateway in front of MCP servers [webrix-ai/secure-mcp-gateway](https://github.com/webrix-ai/secure-mcp-gateway) ☆`22`
+- Wraps a stdio MCP server in a WebSocket [nick1udwig/ws-mcp](https://github.com/nick1udwig/ws-mcp) ☆`21`
 - Local proxy that aggregates several MCP servers [kaichen/mcp-local-router](https://github.com/kaichen/mcp-local-router) ☆`19`
 
 <a id="aggregators--gateways--platforms--registries"></a>
@@ -438,10 +437,11 @@
 - Community registry of MCP servers [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) ☆`7,543`
 - Enterprise AI guardrails, registry, gateway, and orchestrator [archestra-ai/archestra](https://github.com/archestra-ai/archestra) ☆`4,476`
 - Catalog of official Microsoft MCP servers [microsoft/mcp](https://github.com/microsoft/mcp) ☆`3,921`
-- Connect any AI model to 1200+ integrations (MCP, CLI, API) [metorial/metorial](https://github.com/metorial/metorial) ☆`3,385`
+- One MCP URL behind SSO, with per-user OAuth and an audit log [metorial/metorial](https://github.com/metorial/metorial) ☆`3,385`
 - Directory for Awesome MCP Servers [chatmcp/mcpso](https://github.com/chatmcp/mcpso) ☆`2,124`
 - Remote MCP Servers [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) ☆`1,230`
 - Official Docker MCP registry [docker/mcp-registry](https://github.com/docker/mcp-registry) ☆`597`
+- Governs models, MCP servers, and agent access for an org [obot-platform/obot](https://github.com/obot-platform/obot) ☆`1,260`
 - CLI to search, install and configure MCP servers [pathintegral-institute/mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh) ☆`1,030`
 - Start, stop and monitor a set of MCP servers [ravitemer/mcp-hub](https://github.com/ravitemer/mcp-hub) ☆`528`
 - Find and install agent skills and MCP apps for Copilot [VikashLoomba/copilot-mcp](https://github.com/VikashLoomba/copilot-mcp) ☆`507`
