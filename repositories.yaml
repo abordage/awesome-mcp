@@ -627,7 +627,7 @@ categories:
       - name: Aggregators
         repos:
           - url: https://github.com/foredstudio/mcp-pulse
-            description: "Rust MCP security and observability proxy with policy enforcement and audit trails"
+            description: "Rust MCP security & observability proxy with audit trails"
           - url: https://github.com/1mcp-app/agent
             description: Unified MCP server aggregator
           - url: https://github.com/askbudi/roundtable
