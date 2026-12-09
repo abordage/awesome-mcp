@@ -7056,6 +7056,8 @@ categories:
           - url: https://github.com/bitwarden/mcp-server
       - name: MCP Security
         repos:
+          - url: https://github.com/seakee/MaskRail
+            description: "Local-first stdio MCP server for path-only secret & PII redaction"
           - url: https://github.com/CraftCamp1/mcp-config-guard
             description: Zero-dep security linter CLI & Action for MCP configs
           - url: https://github.com/z99wE/soloknuckle
