@@ -784,8 +784,6 @@ categories:
         repos:
           - url: https://github.com/Bevel-Software/Hexis
             description: "Org-wide skills, tools, permissions and identity for agents"
-          - url: https://github.com/juspay/neurolink
-            description: "Routes generate, stream, and decide calls across model providers"
           - url: https://github.com/Markgatcha/universal-mcp-toolkit
             description: "Monorepo of MCP servers and a shared config"
           - url: https://github.com/obot-platform/obot
@@ -888,8 +886,6 @@ categories:
         repos:
           - url: https://github.com/imprvhub/mcp-browser-agent
             description: "Lets Claude Desktop drive a browser and run JavaScript"
-          - url: https://github.com/nottelabs/notte
-            description: "Cloud browsers and a Playwright framework for agents"
           - url: https://github.com/Skyvern-AI/skyvern
             description: "Automates browser workflows with vision, on top of Playwright"
           - url: https://github.com/getrupt/ashra-mcp
@@ -1005,6 +1001,8 @@ categories:
           - url: https://github.com/lightpanda-io/gomcp
           - url: https://github.com/browserstack/mcp-server
           - url: https://github.com/hyperbrowserai/mcp
+          - url: https://github.com/nottelabs/notte
+            description: "Cloud browsers and a Playwright framework for agents"
           - url: https://github.com/onkernel/kernel-mcp-server
             description: Secure cloud-browser automation on Kernel
           - url: https://github.com/browserless/browserless-mcp
@@ -4523,6 +4521,8 @@ categories:
       - url: https://github.com/ECF/MCPToolGroups
       - url: https://github.com/GongRzhe/MCP-Server-Creator
         description: Create MCP servers programmatically
+      - url: https://github.com/juspay/neurolink
+        description: "Routes generate, stream, and decide calls across model providers"
       - url: https://github.com/SerhatUzbas/mcp-server-generator
       - url: https://github.com/quarkiverse/quarkus-mcp-servers
       - url: https://github.com/mcpdotdirect/template-mcp-server
