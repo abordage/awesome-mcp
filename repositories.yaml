@@ -2066,6 +2066,8 @@ categories:
             description: "Builds agent memory and GraphRAG on Memgraph"
       - name: Multi-Database Tools
         repos:
+          - url: https://github.com/wenb1n-dev/SmartDB_MCP
+            description: "Queries SQL, Redis, MongoDB, Milvus, and Kafka"
           - url: https://github.com/bytebase/dbhub
             description: "Runs SQL on Postgres, MySQL, SQL Server, and more"
           - url: https://github.com/Canner/wren-engine
@@ -2206,8 +2208,6 @@ categories:
             description: "Runs Trino SQL and lists catalogs, schemas, and tables"
           - url: https://github.com/wenb1n-dev/mysql_mcp_server_pro
             description: "Runs MySQL SQL and checks locks, health, and plans"
-          - url: https://github.com/wenb1n-dev/SmartDB_MCP
-            description: "Queries SQL, Redis, MongoDB, Milvus, and Kafka"
           - url: https://github.com/Xexr/mcp-libsql
             description: "Reads and writes libSQL, including tables and schema"
           - url: https://github.com/ydb-platform/ydb-mcp
@@ -2243,8 +2243,6 @@ categories:
             description: "Sends text-to-SQL only the tables the caller may read"
           - url: https://github.com/JexinSam/mssql_mcp_server
             description: "Lists SQL Server tables and runs read or write SQL"
-          - url: https://github.com/drhalto/agentmako
-            description: "Indexes a repo and answers from local code facts"
           - url: https://github.com/rahgadda/oracledb_mcp_server
             description: "Turns questions into Oracle SQL and returns rows"
           - url: https://github.com/tyrchen/postgres-mcp
@@ -2551,6 +2549,8 @@ categories:
             description: "Unofficial MCP server for Make.com build, validate & deploy automation scenarios with AI. 200+ modules, auto-healing blueprints, router support. Community project, not affiliated"
       - name: Code Analysis
         repos:
+          - url: https://github.com/drhalto/agentmako
+            description: "Indexes a repo and answers from local code facts"
           - url: https://github.com/FROWNINGdev/orm-lens
             description: "Diagrams Django and SQLAlchemy models and flags N+1 risk"
           - url: https://github.com/winfunc/asterisk-mcp-server
