@@ -3484,7 +3484,7 @@ categories:
           - url: https://github.com/pwh-pwh/cal-mcp
             description: "MCP server that evaluates math expressions"
           - url: https://github.com/TheoBrigitte/mcp-time
-            description: Dates and times with natural language and timezones
+            description: "Parses dates and times in natural language, with timezones"
           - url: https://github.com/var-gg/mcp
           - url: https://github.com/zazencodes/random-number-mcp
             description: "Draws random numbers, shuffles lists, and makes tokens"
@@ -3504,18 +3504,18 @@ categories:
             description: "WildFly MCP server and other tooling"
           - url: https://github.com/jairampatel/currenttimeutc-mcp
           - url: https://github.com/SecretiveShell/MCP-timeserver
-            description: Datetime info for agentic systems
+            description: "Reports the current time in a named timezone"
           - url: https://github.com/dotslug/dotslug
             description: "Check domain availability, 7-registrar renewals, and 30 handles."
           - url: https://github.com/FelixFoster/mcp-enhance-prompt
-            description: AI-powered prompt enhancement and generation
+            description: "Generates and improves prompts for other models"
           - url: https://github.com/TCMPP-Team/tcsas-devtools-mcp-server
           - url: https://github.com/fastnai/mcp-fastn
-            description: Governed, audited access to customer systems of record
+            description: "Routes connected tools through one gateway, with audit"
           - url: https://github.com/Tarusharma1/SystemSage
           - url: https://github.com/avisangle/calculator-server
           - url: https://github.com/abhiphile/fermat-mcp
-            description: SymPy, NumPy, and Matplotlib in one math engine
+            description: "Runs symbolic and numeric math and draws plots"
           - url: https://github.com/tidewave-ai/tidewave_phoenix
             description: "Runs code, reads logs, and queries a Phoenix database"
           - url: https://github.com/vercel/next-devtools-mcp
@@ -3557,77 +3557,77 @@ categories:
           - url: https://github.com/feiyun0112/spec-coding-mcp
             description: "Turns a feature idea into a spec and then into code"
           - url: https://github.com/Ming-jiayou/mcp_demo
-            description: "A simple example of building an MCP client using C#."
+            description: "Shows a cross-platform MCP client written in C#"
           - url: https://github.com/Azure-Samples/remote-mcp-webapp-dotnet
-            description: ".NET MCP server for Azure App Service"
+            description: "Sample .NET MCP server for Azure App Service"
           - url: https://github.com/bingal/FastDomainCheck-MCP-Server
-            description: "Check whether many domain names are registered"
+            description: "Checks whether many domain names are registered"
           - url: https://github.com/Buga-luga/cursor-mcp
-            description: "Bridge Claude to desktop apps through Cursor"
+            description: "Connects Claude to desktop apps through Cursor"
           - url: https://github.com/taiste/harvest-mcp-server
-            description: "MCP Server for Harvest"
+            description: "Manages Harvest time entries, projects, and clients"
           - url: https://github.com/Braffolk/mcp-summarization-functions
-            description: "Shorten tool output so agents spend fewer tokens"
+            description: "Shortens tool output so agents spend fewer tokens"
           - url: https://github.com/ap425q/CutterMCP
-            description: "MCP Server for Cutter"
+            description: "Reverse-engineers binaries through Cutter"
           - url: https://github.com/ourongxing/newsnow-mcp-server
-            description: "Official MCP Server for newnow, 40+ sources available."
+            description: "Reads NewsNow headlines from many sources"
           - url: https://github.com/nguyenvanduocit/dev-kit
-            description: "Everyday developer tools behind one MCP server"
+            description: "Works with Jira, Confluence, and GitLab"
           - url: https://github.com/stefanskiasan/azure-devops-mcp-server
-            description: "MCP Server for Cline to Access Azure devops"
+            description: "Connects Cline to Azure DevOps"
           - url: https://github.com/mytechnotalent/MalwareBazaar_MCP
-            description: "Threat intel and sample metadata from MalwareBazaar"
+            description: "Reads MalwareBazaar threat reports and sample metadata"
           - url: https://github.com/willibrandon/NetContextServer
-            description: "Explore a .NET codebase"
+            description: "Explains a .NET codebase to a coding agent"
           - url: https://github.com/stefanoamorelli/companies-house-mcp
-            description: "UK companies, officers and filings"
+            description: "Reads UK companies, officers, and filings"
           - url: https://github.com/amgadabdelhafez/dbx-mcp-server
-            description: "MCP Server for Dropbox"
+            description: "Lists, uploads, downloads, and searches Dropbox files"
           - url: https://github.com/portone-io/mcp-server
-            description: "PortOne MCP Server for Developers"
+            description: "Answers PortOne integration questions from the official docs"
           - url: https://github.com/syedazharmbnr1/ClaudeMCPServer
             description: "MCP Server implementation for Claude"
           - url: https://github.com/janwilmake/install-this-mcp
-            description: "Reduce installation-friction for your MCP servers"
+            description: "Shortens the steps to install an MCP server"
           - url: https://github.com/NikiforovAll/mcp-template-dotnet
-            description: "Template for an MCP application in .NET"
+            description: "Starter for an MCP application in .NET"
           - url: https://github.com/philipp-eisen/modal-mcp-toolbox
-            description: "A collection of tools for your LLMs that run on Modal"
+            description: "Runs extra tools for an agent on Modal"
           - url: https://github.com/davidvc/code-knowledge-mcptool
-            description: "MCP tool that lets Cline inquire about a code base"
+            description: "Answers questions about a codebase from embeddings"
           - url: https://github.com/ajtazer/ZAP-MCP
-            description: "VIBE CODING lol"
+            description: "Drives OWASP ZAP scans from an agent"
           - url: https://github.com/bmorphism/anti-bullshit-mcp-server
-            description: "Check claims, sources and signs of manipulation"
+            description: "Checks claims, sources, and signs of manipulation"
           - url: https://github.com/CartographAI/mcp-server-codegraph
-            description: "MCP server for graph representation of a codebase"
+            description: "Builds a graph of a codebase and answers queries"
           - url: https://github.com/lobehub/mcp-hello-world
-            description: "A simple Hello World MCP server for CI/CD test"
+            description: "Sample Hello World MCP server for a CI check"
           - url: https://github.com/maple-kit/maple
-            description: "Visual review comments on a preview, with a CI merge gate"
+            description: "Pins review comments on a preview and blocks the merge"
           - url: https://github.com/panbanda/omen
-            description: "Complexity, hotspots and blast radius for a codebase"
+            description: "Reports complexity, hotspots, and blast radius in a codebase"
           - url: https://github.com/yy1588133/code-merge-mcp
-            description: "Extract, merge and analyze code files for a model"
+            description: "Extracts and merges code files for a model"
           - url: https://github.com/cmpxchg16/mcp-ethical-hacking
-            description: "MCP Ethical Hacking Security sample for educational"
+            description: "Shows sample MCP security flaws for teaching"
           - url: https://github.com/patchloom/patchloom
-            description: "Structured edits for JSON, YAML, markdown and code, with a dry run"
+            description: "Edits JSON, YAML, TOML, and code by structure, with a dry run"
           - url: https://github.com/SJTU-Geek/sjtu-mcp-server
-            description: "Campus services MCP for schedules, library bookings"
+            description: "Reads SJTU schedules, grades, and library bookings"
           - url: https://github.com/jonemo/openpyxl-mcp-server
-            description: "Read and write Excel workbooks through openpyxl"
+            description: "Reads Excel workbooks through openpyxl"
           - url: https://github.com/MAG-Cie/mcp-microsoft-todo
-            description: "Lists and tasks in Microsoft To Do"
+            description: "Reads and edits lists and tasks in Microsoft To Do"
           - url: https://github.com/ODAncona/code2prompt-mcp
-            description: "Turn a codebase into a structured summary for a model"
+            description: "Turns a codebase into a prompt a model can read"
           - url: https://github.com/stakpak/mcp
-            description: "Lightweight MCP server to give you access to the Stakpak API."
+            description: "Calls the Stakpak API"
           - url: https://github.com/Cyreslab-AI/crunchbase-mcp-server
-            description: "Companies, funding and investors from Crunchbase"
+            description: "Searches Crunchbase companies, funding, and people"
           - url: https://github.com/7gugu/zip-mcp
-            description: "Compress and decompress local files"
+            description: "Compresses and decompresses ZIP files"
           - url: https://github.com/back1ply/agent-skill-loader
             description: "MCP server to expose Claude Code Skills to AI agents"
           - url: https://github.com/rajvirtual/oura-mcp-server
@@ -3657,7 +3657,7 @@ categories:
           - url: https://github.com/aktsmm/skill-ninja-mcp-server
             description: "MCP Server for Agent Skill Ninja - Search, Install, and Manage Agent Skills"
           - url: https://github.com/open-qr/openqr
-            description: "Free, open-source, watermark-free QR code generator"
+            description: "Generates QR codes in the browser"
           - url: https://github.com/SamurAIGPT/muapi-mcp-server
             description: "Mcp server code to setup muapi to work"
           - url: https://github.com/ark-forge/mcp-eu-ai-act
@@ -3759,7 +3759,7 @@ categories:
           - url: https://github.com/HalidSaglam/saglitzdesign-mcp
             description: "Expert design & marketing knowledge for AI agents"
           - url: https://github.com/igormel81/genealogy-mcp
-            description: "MCP family history toolkit: 171 archives & databases"
+            description: "Looks up family history across archives and databases"
           - url: https://github.com/ilyautov/sbis-mcp-ru
             description: "SBIS API tools for documents and workflow stages"
           - url: https://github.com/mefos-lab/sift
@@ -3809,9 +3809,10 @@ categories:
       - name: Version Control
         repos:
           - url: https://github.com/adhikasp/mcp-git-ingest
-            description: GitHub repository content reading
+            description: "Reads a GitHub repository layout and its key files"
           - url: https://github.com/ddukbg/github-enterprise-mcp
           - url: https://github.com/github/github-mcp-server
+            description: "Manages GitHub repositories, issues, and pull requests"
           - url: https://github.com/hetaoBackend/mcp-github-trending
             description: "Lists trending GitHub repositories and developers"
           - url: https://github.com/kaiyuanxiaobing/atomgit-mcp-server
@@ -3819,12 +3820,14 @@ categories:
             description: MCP server for GitLab merge requests and issues
           - url: https://github.com/QuentinCody/github-graphql-mcp-server
           - url: https://github.com/Tiberriver256/mcp-server-azure-devops
+            description: "Calls Azure DevOps Server and Services"
           - url: https://github.com/kurdin/github-repos-manager-mcp
             description: GitHub Repos Manager MCP Server for MCP clients
           - url: https://github.com/puravparab/Gitingest-MCP
           - url: https://github.com/gitkraken/gk-cli
+            description: "Drives git, GitHub, and Jira from the GitKraken CLI"
           - url: https://github.com/idosal/git-mcp
-            description: Free remote MCP for any GitHub project
+            description: "Serves documentation for any GitHub project"
           - url: https://github.com/oschina/mcp-gitee
             description: MCP server for Gitee repositories
           - url: https://github.com/Ryan0204/github-repo-mcp
@@ -3832,7 +3835,7 @@ categories:
           - url: https://github.com/Mubashwer/git-mob-mcp-server
           - url: https://github.com/0xshariq/github-mcp-server
           - url: https://github.com/cyanheads/git-mcp-server
-            description: "Clone, commit, branch, merge and stash in local git repos"
+            description: "Clones, commits, branches, and merges local git repos"
           - url: https://github.com/raohwork/forgejo-mcp
             description: "Manage Gitea and Forgejo repositories"
           - url: https://github.com/KongFangXun/sofagent
@@ -3848,9 +3851,9 @@ categories:
           - url: https://github.com/nikolay-e/diffctx
             description: "Smart git diff context for LLMs and AI agents"
           - url: https://github.com/microsoft/azure-devops-mcp
-            description: Azure DevOps integration for AI agents
+            description: "Works with Azure DevOps boards, repos, and pipelines"
           - url: https://github.com/MatanYemini/bitbucket-mcp
-            description: "Bitbucket Cloud and Server repositories and pull requests"
+            description: "Reads Bitbucket Cloud and Server repos and pull requests"
           - url: https://github.com/Vortiago/mcp-azure-devops
             description: AI assistants with Azure DevOps
           - url: https://github.com/aashari/mcp-server-atlassian-bitbucket
