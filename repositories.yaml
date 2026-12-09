@@ -2167,63 +2167,70 @@ categories:
           - url: https://github.com/benborla/mcp-server-mysql
             description: "Queries MySQL and writes only when that is enabled"
           - url: https://github.com/c4pt0r/mcp-server-tidb
+            description: "Connects to a TiDB Cloud database"
           - url: https://github.com/crystaldba/postgres-mcp
             description: "Checks Postgres health, tunes indexes, and runs SQL"
           - url: https://github.com/Dataring-engineering/mcp-server-trino
+            description: "Lists Trino tables and runs SQL"
           - url: https://github.com/dave-wind/mysql-mcp-server
+            description: "Runs read-only SQL on MySQL"
           - url: https://github.com/designcomputer/mysql_mcp_server
             description: "Lists MySQL tables and runs SELECT or DML"
           - url: https://github.com/dolthub/dolt-mcp
+            description: "Queries versioned Dolt databases and their branches"
           - url: https://github.com/f4ww4z/mcp-mysql-server
             description: "Connects to MySQL and runs SELECT or writes"
           - url: https://github.com/gigamori/mcp-run-sql-connectorx
           - url: https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server
             description: "Runs read-only SQL on SQLite"
           - url: https://github.com/isdaniel/pgtuner_mcp
+            description: "Finds slow Postgres queries and tests hypothetical indexes"
           - url: https://github.com/jparkerweb/mcp-sqlite
             description: "Reads and writes a SQLite database"
           - url: https://github.com/oceanbase/awesome-oceanbase-mcp
             description: "Ships OceanBase servers for SQL and cluster ops"
           - url: https://github.com/OpenLinkSoftware/mcp-sqlalchemy-server
-            description: ODBC server with FastAPI and SQLAlchemy
+            description: "Lists ODBC schemas and describes tables"
           - url: https://github.com/panasenco/mcp-sqlite
-            description: SQLite with Datasette metadata support
+            description: "Queries SQLite, with Datasette metadata and canned SQL"
           - url: https://github.com/singlestore-labs/mcp-server-singlestore
-            description: SingleStore database management API
+            description: "Manages SingleStore workspaces"
           - url: https://github.com/skysqlinc/skysql-mcp
           - url: https://github.com/StarRocks/mcp-server-starrocks
             description: "Runs StarRocks SQL and can chart the result"
           - url: https://github.com/subnetmarco/pgmcp
             description: "Asks a Postgres database in plain language"
           - url: https://github.com/Teradata/teradata-mcp-server
-            description: Teradata database integration
+            description: "Queries Teradata and can profile, chart, and administer"
           - url: https://github.com/tuannvm/mcp-trino
             description: "Runs Trino SQL and lists catalogs, schemas, and tables"
           - url: https://github.com/wenb1n-dev/mysql_mcp_server_pro
             description: "Runs MySQL SQL and checks locks, health, and plans"
           - url: https://github.com/wenb1n-dev/SmartDB_MCP
-            description: "Query MySQL, Postgres, Redis, and other databases over MCP"
+            description: "Queries SQL, Redis, MongoDB, Milvus, and Kafka"
           - url: https://github.com/Xexr/mcp-libsql
-            description: MCP server for libSQL database
+            description: "Reads and writes libSQL, including tables and schema"
           - url: https://github.com/ydb-platform/ydb-mcp
-            description: MCP server for YDB distributed database
+            description: "Runs YDB SQL and explains the query plan"
           - url: https://github.com/Zhwt/go-mcp-mysql
-            description: Go-based MCP server for MySQL
+            description: "Runs MySQL CRUD in Go, with a read-only mode"
           - url: https://github.com/mariadb/mcp
             description: "Retired MariaDB server; development moved to ai-plugins"
           - url: https://github.com/call518/MCP-PostgreSQL-Ops
             description: "Inspects Postgres locks, bloat, and slow queries"
           - url: https://github.com/aliyun/alibabacloud-rds-openapi-mcp-server
+            description: "Manages Alibaba Cloud RDS instances"
           - url: https://github.com/KWDB/kwdb-mcp-server
           - url: https://github.com/pingcap/pytidb
-            description: TiDB AI SDK for apps and agents
+            description: "Stores and searches TiDB data from Python"
           - url: https://github.com/yugabyte/yugabytedb-mcp-server
           - url: https://github.com/viragtripathi/cockroachdb-mcp-server
           - url: https://github.com/abel9851/mcp-server-mariadb
+            description: "Runs read-only SQL on MariaDB"
           - url: https://github.com/yuanoOo/oceanbase_mcp_server
           - url: https://github.com/OpenLinkSoftware/mcp-pyodbc-server
           - url: https://github.com/ahmedmustahid/postgres-mcp-server
-            description: MCP server for PostgreSQL
+            description: "Runs read-only Postgres SQL over HTTP or stdio"
           - url: https://github.com/arturborycki/mcp-teradata
           - url: https://github.com/nolleh/mcp-vertica
           - url: https://github.com/oracle/mcp
@@ -2235,31 +2242,31 @@ categories:
           - url: https://github.com/ashishsinha1602/schemagate
             description: "Sends text-to-SQL only the tables the caller may read"
           - url: https://github.com/JexinSam/mssql_mcp_server
-            description: "Controlled access to Microsoft SQL Server"
+            description: "Lists SQL Server tables and runs read or write SQL"
           - url: https://github.com/drhalto/agentmako
-            description: "Local context packets, code facts and diagnostics for agents"
+            description: "Indexes a repo and answers from local code facts"
           - url: https://github.com/rahgadda/oracledb_mcp_server
-            description: "MCP server to connect to Oracle Database"
+            description: "Turns questions into Oracle SQL and returns rows"
           - url: https://github.com/tyrchen/postgres-mcp
-            description: "postgres mcp implementation"
+            description: "Runs Postgres SELECT and INSERT across connections"
           - url: https://github.com/NetanelBollag/simple-psql-mcp
-            description: "Beginner MCP server template for PostgreSQL"
+            description: "Offers a Postgres server as an MCP learning template"
           - url: https://github.com/amornpan/py-mcp-mssql
-            description: "py-mcp-mssql"
+            description: "Inspects SQL Server schemas and runs SQL"
           - url: https://github.com/vignesh-codes/ai-agents-mcp-pg
-            description: "Create and edit rows in PostgreSQL"
+            description: "Creates and edits Postgres tables and rows"
           - url: https://github.com/hdcola/mcp-server-oracle
-            description: "Model Context Protocol server to access oracle database"
+            description: "Connects to Oracle through a connection string"
           - url: https://github.com/syahiidkamil/mcp-postgres-full-access
-            description: "Full access postgres mcp server"
+            description: "Runs Postgres SQL, including DML and DDL"
           - url: https://github.com/antonorlov/mcp-postgres-server
-            description: "Query and manage PostgreSQL"
+            description: "Queries Postgres and writes only when that is enabled"
           - url: https://github.com/B0yko/pgwarden
-            description: "Per-person read-only Postgres access, with PII masking"
+            description: "Gives each person read-only Postgres, writes need approval"
           - url: https://github.com/shibayu36/mysql-schema-explorer-mcp
-            description: "MySQL schema for large databases, without the rows"
+            description: "Lists MySQL tables and keys, without the rows"
           - url: https://github.com/ian-cowley/MCPSqlServer
-            description: "Query Microsoft SQL Server"
+            description: "Explores SQL Server schema and runs queries and procedures"
           - url: https://github.com/devopam/MCPg
             description: "Postgres MCP Server"
           - url: https://github.com/rjsalgado/mariadb-mcp-server
@@ -2287,61 +2294,62 @@ categories:
           - url: https://github.com/pilat/mcp-datalink
             description: "MCP server for secure database access (PostgreSQL, MySQL, SQLite)"
           - url: https://github.com/spences10/mcp-turso-cloud
-            description: "Turso databases, with separate platform and database auth"
+            description: "Manages Turso databases and runs read or write SQL"
           - url: https://github.com/daobataotie/mssql-mcp
-            description: "mssql mcp server"
+            description: "Queries several SQL Server databases and can write"
       - name: Search Engines
         repos:
           - url: https://github.com/fredac100/elasticsearch-memory-mcp
           - url: https://github.com/elastic/mcp-server-elasticsearch
-            description: Elasticsearch queries and index management
+            description: "Searches Elasticsearch and runs ES|QL"
           - url: https://github.com/opensearch-project/opensearch-mcp-server-py
-            description: OpenSearch cluster interaction for AI
+            description: "Searches OpenSearch indices and mappings"
           - url: https://github.com/cr7258/elasticsearch-mcp-server
-            description: Elasticsearch and OpenSearch interaction
+            description: "Searches Elasticsearch or OpenSearch indices"
           - url: https://github.com/mjochum64/mcp-solr-search
           - url: https://github.com/suhail-ak-s/mcp-typesense-server
-            description: Typesense search for AI assistants
+            description: "Searches Typesense collections and fetches documents"
           - url: https://github.com/meilisearch/meilisearch-mcp
-            description: Meilisearch interaction via LLM interfaces
+            description: "Retired Meilisearch wrapper; the server is now built in"
           - url: https://github.com/algolia/mcp
           - url: https://github.com/aliyun/alibabacloud-opensearch-mcp-server
           - url: https://github.com/avarant/typesense-mcp-server
             description: "MCP server for Typesense"
           - url: https://github.com/apache/solr-mcp
-            description: "Solr MCP Server"
+            description: "Searches Solr collections and can index documents"
       - name: Spreadsheets & No-Code
         repos:
           - url: https://github.com/baserow/baserow
-            description: No-code database, apps, agents with AI
+            description: "Builds no-code databases, apps, and agents on shared data"
           - url: https://github.com/domdomegg/airtable-mcp-server
-            description: Airtable bases integration for AI systems
+            description: "Reads and writes Airtable schemas and records"
           - url: https://github.com/proompteng/bilig
             description: Headless spreadsheet formulas, edits, and JSON persistence
           - url: https://github.com/edwinbernadus/nocodb-mcp-server
+            description: "Creates, reads, updates, and deletes NocoDB rows"
           - url: https://github.com/freema/mcp-gsheets
-            description: Google Sheets read, write, manipulate
+            description: "Reads and writes Google Sheets"
           - url: https://github.com/henilcalagiya/google-sheets-mcp
           - url: https://github.com/rashidazarang/airtable-mcp
-            description: Airtable integration for AI applications
+            description: "Manages Airtable schema, comments, and webhooks"
           - url: https://github.com/xing5/mcp-google-sheets
-            description: Google Drive and Sheets integration
+            description: "Lists and edits Google Sheets in Drive"
           - url: https://github.com/felores/airtable-mcp
-            description: Manage Airtable bases and records
+            description: "Creates Airtable tables, fields, and records"
           - url: https://github.com/negokaz/excel-mcp-server
-            description: "Read and write Excel workbooks"
+            description: "Reads and writes Excel cells, formulas, and sheets"
           - url: https://github.com/PSU3D0/agent-spreadsheet
-            description: "Analyze and edit spreadsheets with a small tool set"
+            description: "Reads, checks, and edits Excel workbooks"
           - url: https://github.com/kazz187/mcp-google-spreadsheet
             description: "MCP Server for Google Spreadsheet"
           - url: https://github.com/logisky/logisheets-mcp
-            description: "Spreadsheet an agent can calculate in, then export as xlsx"
+            description: "Calculates spreadsheet formulas and exports xlsx"
           - url: https://github.com/VOYAGER-Inc/excel-vision-mcp
             description: "Read images embedded in an Excel file"
           - url: https://github.com/haris-musa/excel-mcp-server
-            description: Excel file manipulation
+            description: "Creates and edits Excel files with no Excel app"
           - url: https://github.com/sbroenne/mcp-server-excel
-            description: Excel MCP Server - 23 tools for AI-powered automation
+            description: "Drives installed Excel, including Power Query and DAX"
           - url: https://github.com/rohans2/mcp-google-sheets
             description: "Read and edit Google Sheets"
       - name: Streaming & Messaging
