@@ -1052,10 +1052,11 @@ categories:
       - url: https://github.com/Coding-Dev-Tools/click-to-mcp
         description: Auto-wrap Click/typer CLIs as MCP servers
       - url: https://github.com/automateyournetwork/pyATS_MCP
+        description: "Runs show commands and guarded config through pyATS"
       - url: https://github.com/aybelatchane/mcp-server-terminal
-        description: TUI and CLI automation via Terminal State Tree
+        description: "Drives terminal apps through a Terminal State Tree"
       - url: https://github.com/blakerouse/ssh-mcp
-        description: Local SSH host groups and remote command execution
+        description: "Stores SSH hosts in groups and runs commands across them"
       - url: https://github.com/ferrislucas/iterm-mcp
         description: "Runs commands in the current iTerm session"
       - url: https://github.com/g0t4/mcp-server-commands
@@ -1064,17 +1065,17 @@ categories:
         description: "Runs an agent on a spare Omarchy desktop"
       - url: https://github.com/misiektoja/kill-process-mcp
       - url: https://github.com/MladenSU/cli-mcp-server
-        description: CLI with secure execution and custom policies
+        description: "Runs allowlisted commands and flags in one directory"
       - url: https://github.com/OthmaneBlial/term_mcp_deepseek
-        description: Approve terminal commands after risk and access checks
+        description: "Runs the command after approval and keeps a signed receipt"
       - url: https://github.com/ooples/mcp-console-automation
-        description: MCP for AI-driven console automation and monitoring
+        description: "Runs local and SSH consoles and checks their output"
       - url: https://github.com/promptexecution/just-mcp
         description: "Runs Justfile recipes without opening the Justfile"
       - url: https://github.com/sandbaseai/cli
         description: "CLI and local server for many clients and model APIs, with rollback"
       - url: https://github.com/sonirico/mcp-shell
-        description: Secure, auditable shell commands for AI
+        description: "Runs file and git tools, with a raw shell only if enabled"
       - url: https://github.com/tufantunc/ssh-mcp
         description: "Runs SSH commands on Linux hosts, with approval"
       - url: https://github.com/tumf/mcp-shell-server
@@ -1082,13 +1083,15 @@ categories:
       - url: https://github.com/wonderwhy-er/DesktopCommanderMCP
         description: "Searches files, edits them, and runs commands"
       - url: https://github.com/nihalxkumar/arch-mcp
+        description: "Searches the Arch Wiki, AUR, and official packages"
       - url: https://github.com/rusiaaman/wcgw
       - url: https://github.com/simon-ami/win-cli-mcp-server
       - url: https://github.com/claude-did-this/MCPControl
       - url: https://github.com/phialsbasement/cmd-mcp-server
-        description: CMD command execution for Claude agents
+        description: "Runs a Windows or Linux shell and commands over SSH"
       - url: https://github.com/gentoro-GT/mcp-nodejs-server
       - url: https://github.com/inercia/MCPShell
+        description: "Turns YAML-defined shell commands into MCP tools"
       - url: https://github.com/reuvenaor/shadcn-registry-manager
       - url: https://github.com/nickgnd/tmux-mcp
         description: "Reads and controls tmux panes, and can run commands there"
@@ -1097,11 +1100,11 @@ categories:
       - url: https://github.com/wong2/mcp-cli
         description: "CLI that lists and calls tools on an MCP server"
       - url: https://github.com/NakaokaRei/swift-mcp-gui
-        description: Keyboard and mouse control on macOS
+        description: "Controls the macOS mouse and keyboard through SwiftAutoGUI"
       - url: https://github.com/JoshuaRileyDev/mac-apps-launcher
-        description: Launch and manage macOS applications
+        description: "Lists and launches macOS apps, and opens files in them"
       - url: https://github.com/InsForge/insforge-mcp
-        description: MCP server for InsForge - full-stack builders for coding agents
+        description: "Lets a coding agent add auth, a database, storage, and functions"
       - url: https://github.com/paracetamol951/P-Link-MCP
       - url: https://github.com/peakmojo/applescript-mcp
         description: "Runs AppleScript to control the Mac"
@@ -1110,12 +1113,13 @@ categories:
       - url: https://github.com/classfang/ssh-mcp-server
         description: "Runs SSH commands and transfers files on a remote host"
       - url: https://github.com/AB498/computer-control-mcp
-        description: Mouse, keyboard, OCR via PyAutoGUI
+        description: "Controls the mouse and keyboard and reads the screen with OCR"
       - url: https://github.com/8itlab/reflex-computer-use
         description: "macOS and Windows desktop control over MCP"
       - url: https://github.com/domdomegg/computer-use-mcp
         description: "Gives a model control of the local desktop"
       - url: https://github.com/erniebrodeur/mcp-grep
+        description: "Searches files with the local grep binary"
       - url: https://github.com/GongRzhe/terminal-controller-mcp
         description: Secure terminal command execution
       - url: https://github.com/rishabkoul/iTerm-MCP-Server
@@ -1134,31 +1138,31 @@ categories:
       - url: https://github.com/AppachiTech/suvadu
         description: "Local shell history that also records what agents ran"
       - url: https://github.com/danmartuszewski/hop
-        description: "SSH connection manager with a terminal UI and an MCP server"
+        description: "Manages SSH hosts from a terminal UI and an MCP server"
       - url: https://github.com/JonathanRReed/Apple-MCPs
-        description: "Mail, Calendar, Reminders, Messages and other Mac apps"
+        description: "Uses Mail, Calendar, Reminders, Messages, and other Mac apps"
       - url: https://github.com/ferodrigop/forge
-        description: "Spawn and watch terminal sessions for coding agents"
+        description: "Spawns persistent terminals and returns only new output"
       - url: https://github.com/munimtechnologies/munim-computer-use
-        description: "Desktop control from accessibility APIs"
+        description: "Clicks and types in the background via accessibility"
       - url: https://github.com/Harusame64/desktop-touch-mcp
-        description: "Drive Windows apps by name, not by pixels"
+        description: "Drives Windows apps by control name, not by pixels"
       - url: https://github.com/faze79/WPFVisualTreeMcp
-        description: "Inspect a WPF visual tree and record the steps as tests"
+        description: "Inspects a running WPF app and records the steps as tests"
       - url: https://github.com/amol21p/mcp-interactive-terminal
-        description: "Interactive terminals: REPLs, SSH and Docker"
+        description: "Opens REPLs, SSH, database clients, and Docker"
       - url: https://github.com/fixed-width/glass
-        description: "Build, see and debug native GUI apps in a loop"
+        description: "Lets a coding agent launch, drive, and debug a native GUI app"
       - url: https://github.com/raychao-oao/pty-mcp
-        description: "Interactive shells, SSH and serial ports"
+        description: "Opens interactive shells, SSH sessions, and serial ports"
       - url: https://github.com/ostapondo/Plonk
-        description: "Mac toolbox for screenshots, OCR, windows and shortcuts"
+        description: "Combines screenshots, OCR, windows, and shortcuts in the menu bar"
       - url: https://github.com/nvms/tui-mcp
         description: "Launch, screenshot and interact with any TUI app."
       - url: https://github.com/sbuysse/gnome-desktop-mcp
         description: "GNOME desktop automation via MCP - screenshots, window management, and input injection for AI agents"
       - url: https://github.com/tinqiao-oss/clawtouch-mcp
-        description: "ClawTouch MCP server - exposes a real USB-HID keyboard/mouse"
+        description: "Sends real mouse and keyboard input through a Pico USB device"
       - url: https://github.com/faizbawa/mcp-remote-ssh
         description: "SSH sessions, SFTP, and port forwarding for agents"
       - url: https://github.com/cygnussystems/cygnus-ssh-mcp
@@ -1174,23 +1178,25 @@ categories:
       - url: https://github.com/LukeLamb/claude-terminal-mcp
         description: "Terminal, filesystem, and background-job tools"
       - url: https://github.com/eirikb/any-cli-mcp-server
-        description: "Turn any CLI into MCP tools from its help text"
+        description: "Turns any CLI into MCP tools from its --help text"
       - url: https://github.com/Touchpoint-Labs/Touchpoint
-        description: "Cross-platform desktop control from the accessibility API"
+        description: "Clicks desktop apps via accessibility and browsers via CDP"
       - url: https://github.com/bulutarkan/mac-mcp
-        description: "Let an assistant use Mac apps, files, the terminal and the browser"
+        description: "Lets an assistant use Mac apps, files, the terminal, and the browser"
       - url: https://github.com/activeing123/mcptoon
         description: "Shares one skill and MCP set across agents, with smaller schemas"
       - url: https://github.com/NON906/omniparser-autogui-mcp
+        description: "Reads the screen with OmniParser and operates the GUI"
       - url: https://github.com/Mtehabsim/ScreenPilot
-        description: AI device control like a human
+        description: "Captures the screen and controls the mouse and keyboard"
       - url: https://github.com/joshrutkowski/applescript-mcp
         description: "Runs AppleScript for calendars, files, and notifications"
       - url: https://github.com/54yyyu/code-mcp
-        description: "Connect Claude to a local terminal and files through MCP"
+        description: "Runs shell, file, and git commands for Claude, locally or over SSH"
       - url: https://github.com/stefanoamorelli/hyprmcp
-        description: "Community MCP server for hyprctl"
+        description: "Controls Hyprland windows, layouts, and inputs through hyprctl"
       - url: https://github.com/ofek/pycli-mcp
+        description: "Wraps a Click, Typer, or argparse program as MCP tools"
       - url: https://github.com/sandeepkumar466/shellway-agent
         description: "Hosted MCP to run commands and edit files on your PCs"
       - url: https://github.com/CursorTouch/Windows-MCP
@@ -1206,30 +1212,32 @@ categories:
         description: "MCP server for the Apache Unomi customer data platform"
       - url: https://github.com/tinybirdco/mcp-tinybird
       - url: https://github.com/hmk/attio-mcp-server
-        description: Attio CRM records and notes management
+        description: "Reads Attio company records and writes company notes"
       - url: https://github.com/ivnvxd/mcp-server-odoo
-        description: MCP server for Odoo ERP integration
+        description: "Reads and edits Odoo records, and can run workflow actions"
       - url: https://github.com/MonadsAG/capsulecrm-mcp
         description: "Talk to Capsule CRM: contacts, pipeline, and tasks"
       - url: https://github.com/augmnt/augments-mcp-server
-        description: MCP server for Augments AI platform
+        description: "Returns docs, types, and examples for any npm package"
       - url: https://github.com/devhub/devhub-cms-mcp
       - url: https://github.com/picahq/mcp
       - url: https://github.com/smn2gnt/MCP-Salesforce
+        description: "Runs SOQL and SOSL queries and edits Salesforce records"
       - url: https://github.com/tsmztech/mcp-server-salesforce
+        description: "Queries and edits Salesforce records, metadata, and Apex"
       - url: https://github.com/knowall-ai/mcp-business-central
         description: "Model Context Protocol (MCP) server"
       - url: https://github.com/encoreshao/bamboohr-mcp
       - url: https://github.com/vignaesh01/DataverseDevToolsMcpServer
       - url: https://github.com/umin-ai/itemit-mcp
       - url: https://github.com/dsvantien/netsuite-mcp-server
-        description: NetSuite ERP records, queries, and operations
+        description: "Runs NetSuite SuiteQL, reports, and saved searches"
       - url: https://github.com/AiondaDotCom/mcp-salesforce
-        description: Salesforce OAuth and CRUD for any object
+        description: "Reads and edits any Salesforce object, and can back it up"
       - url: https://github.com/Packrift/packrift-mcp
         description: Packrift packaging catalog, pricing, inventory, and cart helpers
       - url: https://github.com/mafzaal/d365fo-client
-        description: Client for Microsoft Dynamics 365 F&O
+        description: "Reads and edits Dynamics 365 F&O data, metadata, and reports"
       - url: https://github.com/raoulbia-ai/mcp-server-for-intercom
         description: "MCP server for the Intercom API"
       - url: https://github.com/lciesielski/mcp-salesforce-example
@@ -1237,7 +1245,7 @@ categories:
         description: HubSpot CRM integration for AI assistants
       - url: https://github.com/avisangle/method-crm-mcp
       - url: https://github.com/explorium-ai/vibeprospecting-mcp
-        description: "B2B lead lists and company research"
+        description: "Finds companies and builds B2B lead lists"
       - url: https://github.com/inoyu-dev/inoyu-mcp-unomi-server
         description: "An implementation of Anthropic's Model Context"
       - url: https://github.com/ckalima/pipedrive-mcp-server
@@ -1247,17 +1255,17 @@ categories:
       - url: https://github.com/lionkiii/google-searchconsole-mcp
         description: "MCP server for Google Search Console - query search analytics, inspect URLs, find keyword opportunities, track SEO performance. Works with Claude Desktop, Cursor, Windsurf."
       - url: https://github.com/erpipe-org/mcp-odoo
-        description: "Odoo access for agents, with writes that must be approved"
+        description: "Gives agents access to Odoo, with writes that need approval"
       - url: https://github.com/OurThinkTank/founders-os
-        description: "CRM, tasks, finances and memory for founders"
+        description: "Keeps a founder's CRM, tasks, ledger, feeds, and memory"
       - url: https://github.com/srikanth-paladugula/mcp-dynamics365-server
-        description: "MCP Server for Microsoft Dynamics 365"
+        description: "Reads and edits Dynamics 365 accounts"
       - url: https://github.com/relaticle/relaticle
         description: "CRM for companies, people and deals that an agent can update"
       - url: https://github.com/infaton/MCP35
-        description: "Tools for 1C:Enterprise ERP"
+        description: "Reads and edits records in a 1C:Enterprise database"
       - url: https://github.com/baryhuang/mcp-hubspot
-        description: "Read and update HubSpot CRM records"
+        description: "Creates and reads HubSpot contacts, companies, and activity"
       - url: https://github.com/Eventtia/connect-mcp-server
         description: "Manage events and attendees on Eventtia from any AI"
   - name: Cloud & Infrastructure
