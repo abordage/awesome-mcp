@@ -81,6 +81,8 @@ categories:
             description: "Local desktop coding agent, bring your own key"
           - url: https://github.com/xianyu-sheng/Xenon
             description: "Verifiable AI coding agent harness with an evidence hash-chain"
+          - url: https://github.com/KongFangXun/sofagent
+            description: "Writes business rules to files and audits agent changes"
       - name: Human-in-the-Loop
         repos:
           - url: https://github.com/ttommyth/interactive-mcp
@@ -1093,6 +1095,8 @@ categories:
         description: "Runs show commands and guarded config through pyATS"
       - url: https://github.com/aybelatchane/mcp-server-terminal
         description: "Drives terminal apps through a Terminal State Tree"
+      - url: https://github.com/yiwenlu66/PiloTY
+        description: "Gives an agent a persistent interactive terminal"
       - url: https://github.com/blakerouse/ssh-mcp
         description: "Stores SSH hosts in groups and runs commands across them"
       - url: https://github.com/ferrislucas/iterm-mcp
@@ -2569,6 +2573,8 @@ categories:
             description: "Connects Cline to Azure DevOps"
           - url: https://github.com/microsoft/azure-devops-mcp
             description: "Works with Azure DevOps boards, repos, and pipelines"
+          - url: https://github.com/Vortiago/mcp-azure-devops
+            description: "Unmaintained; Microsoft publishes the replacement"
           - url: https://github.com/Tiberriver256/mcp-server-azure-devops
             description: "Calls Azure DevOps Server and Services"
           - url: https://github.com/reflagcom/javascript
@@ -3814,8 +3820,6 @@ categories:
             description: "Clones, commits, branches, and merges local git repos"
           - url: https://github.com/raohwork/forgejo-mcp
             description: "Manages Gitea and Forgejo repositories"
-          - url: https://github.com/KongFangXun/sofagent
-            description: "Writes business rules to files and audits agent changes"
           - url: https://github.com/jmrplens/gitlab-mcp-server
             description: "Finds and runs GitLab actions, with a read-only mode"
           - url: https://github.com/geropl/git-mcp-go
@@ -3828,8 +3832,6 @@ categories:
             description: "Smart git diff context for LLMs and AI agents"
           - url: https://github.com/MatanYemini/bitbucket-mcp
             description: "Reads Bitbucket Cloud and Server repos and pull requests"
-          - url: https://github.com/Vortiago/mcp-azure-devops
-            description: "Unmaintained; Microsoft publishes the replacement"
           - url: https://github.com/aashari/mcp-server-atlassian-bitbucket
             description: "Reads Bitbucket code, repos, and pull requests"
   - name: Embedded & IoT
@@ -3840,8 +3842,6 @@ categories:
         description: "Reads and writes Modbus registers and coils"
       - url: https://github.com/kukapay/opcua-mcp
         description: "Reads and writes OPC UA nodes on industrial systems"
-      - url: https://github.com/yoelbassin/gr-mcp
-        description: "Surveys a simulated spectrum and writes GNU Radio graphs"
       - url: https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server
       - url: https://github.com/tevonsb/homeassistant-mcp
         description: "Controls and monitors a Home Assistant instance"
@@ -3853,8 +3853,6 @@ categories:
         description: "MCP server for controlling Nanoleaf smart lights through"
       - url: https://github.com/pigmej/python-homey-mcp
       - url: https://github.com/valado/pantheon-mcp
-      - url: https://github.com/yiwenlu66/PiloTY
-        description: "Gives an agent a persistent interactive terminal"
       - url: https://github.com/voska/hass-mcp
         description: "Controls and queries Home Assistant devices"
       - url: https://github.com/aqara/aqara-mcp-server
@@ -3874,8 +3872,6 @@ categories:
         description: "Controls an Android TV over local ADB"
       - url: https://github.com/jeff-nasseri/mikrotik-mcp
         description: "Manages MikroTik RouterOS devices from an agent"
-      - url: https://github.com/LGDiMaggio/predictive-maintenance-mcp
-        description: "Diagnoses machine faults from vibration evidence"
       - url: https://github.com/SpaceyKasey/TcpSocketMCP
       - url: https://github.com/nokia/mcp-redfish
         description: "Queries Redfish servers, systems, and network interfaces"
@@ -3927,8 +3923,6 @@ categories:
         description: "Cross-platform MCP server for OBSBOT Tiny 2 (UVC) camera control"
       - url: https://github.com/oleander/home-assistant-mcp-server
         description: "home-assistant-mcp-server"
-      - url: https://github.com/emirmrkaljevic/iotaudit
-        description: "Audits smart-home devices on the local network"
       - url: https://github.com/AliKarami/MikroMCP
         description: "Operates MikroTik RouterOS routers and SwOS switches"
       - url: https://github.com/espressif/esp-rainmaker-mcp
@@ -6548,6 +6542,10 @@ categories:
         description: "Research methods and an independent review step for agents"
       - url: https://github.com/yusong652/itasca-mcp
         description: "Geotechnical simulations in PFC, FLAC and other ITASCA engines"
+      - url: https://github.com/LGDiMaggio/predictive-maintenance-mcp
+        description: "Diagnoses machine faults from vibration evidence"
+      - url: https://github.com/yoelbassin/gr-mcp
+        description: "Surveys a simulated spectrum and writes GNU Radio graphs"
       - url: https://github.com/pminervini/deep-research-mcp
         description: "Deep research via OpenAI, Gemini, Tavily or self-hosted"
       - url: https://github.com/ProgramComputer/NASA-MCP-server
@@ -7284,6 +7282,8 @@ categories:
         repos:
           - url: https://github.com/renduples/sitepassport-mcp
             description: "Live-checks whether a WordPress site is ready"
+          - url: https://github.com/emirmrkaljevic/iotaudit
+            description: "Audits smart-home devices on the local network"
           - url: https://github.com/ajtazer/ZAP-MCP
             description: "Drives OWASP ZAP scans from an agent"
           - url: https://github.com/mytechnotalent/MalwareBazaar_MCP
