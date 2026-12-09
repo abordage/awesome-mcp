@@ -1936,123 +1936,134 @@ categories:
           - url: https://github.com/jjsantos01/jupyter-notebook-mcp
             description: "Drives Jupyter Notebook 6: insert, run, and read cells"
           - url: https://github.com/phisanti/MCPR
-            description: AI agents in interactive R sessions
+            description: "Runs R code in a stateful session and can show plots"
           - url: https://github.com/UsamaK98/python-notebook-mcp
-            description: "Create and edit Jupyter notebooks"
+            description: "Creates, edits, and reads local Jupyter notebook files"
           - url: https://github.com/ihrpr/mcp-server-jupyter
-            description: "MCP server for Jupyter Notebooks and JupyterLab"
+            description: "Reads, edits, and runs cells in Jupyter or JupyterLab"
           - url: https://github.com/SebastianGilPinzon/colab-mcp
-            description: "Colab notebooks with GPU control, including on Windows"
+            description: "Controls Colab notebooks and can assign a GPU"
       - name: Visualization
         repos:
           - url: https://github.com/isaacwasserman/mcp-vegalite-server
-            description: MCP server for Vega-Lite data visualization
+            description: "Saves a table and draws it with Vega-Lite"
           - url: https://github.com/antvis/mcp-server-chart
-            description: 25+ visual charts using @antvis for data analysis
+            description: "Draws more than 25 chart types with AntV"
           - url: https://github.com/hustcc/mcp-echarts
-            description: ECharts visual charts with AI
+            description: "Draws ECharts locally and exports PNG or SVG"
           - url: https://github.com/GongRzhe/Quickchart-MCP-Server
             description: Generate charts using QuickChart.io
           - url: https://github.com/palewire/datawrapper-mcp
-            description: Create Datawrapper charts with AI
+            description: "Creates, updates, and publishes Datawrapper charts"
           - url: https://github.com/easecloudio/mcp-metabase-server
-            description: "A comprehensive MCP server for Metabase with 70+ tools."
+            description: "Manages Metabase dashboards, cards, and databases"
           - url: https://github.com/KyuRish/mcp-dashboards
-            description: "Turn data into an interactive dashboard inside the chat"
+            description: "Renders interactive charts and dashboards inside the chat"
           - url: https://github.com/clouatre-labs/math-mcp-learning-server
             description: "Educational MCP server with math operations"
           - url: https://github.com/bintocher/mcp-superset
-            description: "Dashboards, charts, datasets and SQL Lab in Apache Superset"
+            description: "Manages Superset dashboards, charts, datasets, and SQL Lab"
           - url: https://github.com/syucream/lightdash-mcp-server
-            description: Access to Lightdash analytics
+            description: "Lists Lightdash projects, charts, dashboards, and metrics"
           - url: https://github.com/kimimgo/viznoir
-            description: "VTK visualization aimed at science and engineering agents"
+            description: "Renders VTK science visualizations with no display"
   - name: Databases
     subcategories:
       - name: Analytics & Warehouses
         repos:
           - url: https://github.com/ClickHouse/mcp-clickhouse
+            description: "Queries ClickHouse and can write when that is enabled"
           - url: https://github.com/ergut/mcp-bigquery-server
-            description: MCP server for Google BigQuery integration
+            description: "Runs read-only SQL on BigQuery"
           - url: https://github.com/hydrolix/mcp-hydrolix
           - url: https://github.com/isaacwasserman/mcp-snowflake-server
-            description: MCP server for Snowflake database queries
+            description: "Runs Snowflake SQL and reads schema context"
           - url: https://github.com/iunera/druid-mcp-server
-            description: Apache Druid cluster tools, resources, and analysis
+            description: "Manages and analyzes an Apache Druid cluster"
           - url: https://github.com/ktanaka101/mcp-server-duckdb
-            description: DuckDB database interaction
+            description: "Queries DuckDB and can create tables"
           - url: https://github.com/LucasHild/mcp-server-bigquery
-            description: Google BigQuery database access
+            description: "Lists BigQuery tables and runs SQL"
           - url: https://github.com/motherduckdb/mcp-server-motherduck
+            description: "Runs SQL on DuckDB files, S3, or MotherDuck"
           - url: https://github.com/pab1it0/adx-mcp-server
-            description: MCP server for Azure Data Explorer
+            description: "Queries Azure Data Explorer and lists databases"
           - url: https://github.com/Snowflake-Labs/mcp
             description: Snowflake Cortex AI and SQL orchestration
           - url: https://github.com/YannBrrd/simple_snowflake_mcp
           - url: https://github.com/aliyun/alibabacloud-adb-mysql-mcp-server
+            description: "Queries AnalyticDB MySQL; writes stay off"
           - url: https://github.com/cloudera/iceberg-mcp-server
           - url: https://github.com/lishenxydlgzs/aws-athena-mcp
+            description: "Runs AWS Athena SQL and returns the results"
           - url: https://github.com/thisisbhanuj/Snowflake-Cortex-MCP-Server
           - url: https://github.com/startreedata/mcp-pinot
+            description: "Runs read-only SQL and reads Pinot metadata"
           - url: https://github.com/vinodismyname/redshift-utils-mcp
             description: "Enable AI assistants (Claude, Cursor) to monitor, diagnose, and query Amazon Redshift using this MCP server and the AWS Data API."
           - url: https://github.com/aliyun/alibabacloud-adbpg-mcp-server
-            description: AnalyticDB PostgreSQL metadata and SQL operations
+            description: "Reads AnalyticDB PostgreSQL metadata and runs SQL"
           - url: https://github.com/aliyun/alibabacloud-hologres-mcp-server
-            description: MCP server for Alibaba Hologres data warehouse
+            description: "Runs SELECT, DML, and DDL on Hologres"
       - name: Cache & Key-Value
         repos:
           - url: https://github.com/redis/mcp-redis
-            description: MCP server for Redis database operations
+            description: "Stores, searches, and caches data in Redis"
           - url: https://github.com/momentohq/mcp-momento
           - url: https://github.com/upstash/mcp-server
+            description: "Retired local server for Upstash Redis and QStash"
           - url: https://github.com/GongRzhe/REDIS-MCP-Server
             description: Redis operations via MCP
           - url: https://github.com/prajwalnayak7/mcp-server-redis
-            description: "Get and set keys in Redis or MemoryDB"
+            description: "Gets and sets keys in Redis or MemoryDB"
           - url: https://github.com/redis/mcp-redis-cloud
-            description: MCP server for Redis Cloud database operations
+            description: "Creates Redis Cloud databases and lists subscriptions"
       - name: Cloud Platforms
         repos:
           - url: https://github.com/Aiven-Open/mcp-aiven
+            description: "Manages Aiven services, including Postgres and Kafka"
           - url: https://github.com/alexander-zuev/supabase-mcp-server
-            description: MCP server for Supabase database and auth
+            description: "Unmaintained Supabase SQL and migration server"
           - url: https://github.com/gannonh/firebase-mcp
+            description: "Manages Firestore, Storage, and Firebase users"
           - url: https://github.com/instantdb/instant
-            description: Modern Firebase with real-time database
+            description: "Provides a realtime database, auth, storage, and presence"
           - url: https://github.com/JoshuaRileyDev/supabase-mcp-server
-            description: MCP server for Supabase database operations
+            description: "Lists Supabase projects through the Management API"
           - url: https://github.com/neondatabase/mcp-server-neon
-            description: Neon Management API and databases
+            description: "Manages Neon Postgres databases through its API"
           - url: https://github.com/niledatabase/nile-mcp-server
-            description: Nile Database tenants, users, auth for LLMs
+            description: "Manages Nile databases, tenants, users, and auth"
           - url: https://github.com/supabase-community/supabase-mcp
           - url: https://github.com/tymonTe/gralio-mcp
           - url: https://github.com/planetscale/cli
-            description: "The CLI for PlanetScale Database"
+            description: "Branches PlanetScale databases and opens deploy requests"
           - url: https://github.com/coleam00/supabase-mcp
-            description: "Supabase MCP server created in Python."
+            description: "Reads and inserts Supabase rows; still a demo"
           - url: https://github.com/appwrite/mcp
-            description: "Appwrite's MCP server. Operating your backend has never been easier."
+            description: "Calls Appwrite databases, users, functions, and storage"
           - url: https://github.com/supabase/mcp
+            description: "Connects assistants to Supabase projects and databases"
       - name: Graph Databases
         repos:
           - url: https://github.com/neo4j-contrib/mcp-neo4j
+            description: "Ships Neo4j servers for Cypher, memory, and Aura"
           - url: https://github.com/FalkorDB/FalkorDB-MCPServer
-            description: Connect LLMs to FalkorDB
+            description: "Queries FalkorDB with OpenCypher and can write"
           - url: https://github.com/kuzudb/kuzu-mcp-server
           - url: https://github.com/stardog-union/stardog-cloud-mcp
           - url: https://github.com/ravenwits/mcp-server-arangodb
-            description: ArangoDB database interaction
+            description: "Reads and writes ArangoDB data and schema"
           - url: https://github.com/PCfVW/mcp-arangodb-async
           - url: https://github.com/da-okazaki/mcp-neo4j-server
+            description: "Runs Cypher on Neo4j and can create nodes"
           - url: https://github.com/neo4j-contrib/gds-agent
-            description: Neo4j Graph Data Science tools
+            description: "Runs Neo4j graph algorithms for data science"
           - url: https://github.com/custom-discoveries/TigerGraph_MCP
           - url: https://github.com/keonchennl/mcp-server-graphdb
-            description: "Read-only SPARQL against an Ontotext GraphDB repository"
+            description: "Runs read-only SPARQL on Ontotext GraphDB"
           - url: https://github.com/memgraph/ai-toolkit
-            description: "Agent memory and GraphRAG on Memgraph"
+            description: "Builds agent memory and GraphRAG on Memgraph"
       - name: Multi-Database Tools
         repos:
           - url: https://github.com/bytebase/dbhub
@@ -2067,7 +2078,7 @@ categories:
           - url: https://github.com/FreePeak/db-mcp-server
             description: MCP server for database operations
           - url: https://github.com/googleapis/genai-toolbox
-            description: Open source database MCP toolbox
+            description: "Connects agents to databases and hosts custom tools"
           - url: https://github.com/OpenLinkSoftware/mcp-jdbc-server
             description: Java JDBC access for SQL databases
           - url: https://github.com/OpenLinkSoftware/mcp-odbc-server
@@ -2126,7 +2137,7 @@ categories:
           - url: https://github.com/busabase/busabase
             description: "Local database and workspace where agents store data and skills"
           - url: https://github.com/prest/prest
-            description: "REST and MCP API for an existing PostgreSQL or MySQL database"
+            description: "Serves REST and MCP on an existing Postgres or MySQL"
       - name: NoSQL & Document
         repos:
           - url: https://github.com/Couchbase-Ecosystem/mcp-server-couchbase
