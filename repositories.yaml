@@ -1455,6 +1455,8 @@ categories:
             description: "Manages Render services, databases, and deploy logs"
           - url: https://github.com/volcengine/mcp-server
             description: "Shares Volcengine MCP servers for its cloud products"
+          - url: https://github.com/noderings/mcp
+            description: "Searches and orders VPS servers and manages DNS on NodeRings"
       - name: Kubernetes
         repos:
           - url: https://github.com/alexei-led/k8s-mcp-server
