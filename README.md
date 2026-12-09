@@ -232,6 +232,7 @@
 - Skill routing and a check before the agent finishes [VoDaiLocz/kilo-kit-mcp](https://github.com/VoDaiLocz/kilo-kit-mcp) ☆`28`
 - Eight tools for reasoning, code, memory, and anti-deception [ejentum/ejentum-mcp](https://github.com/ejentum/ejentum-mcp) ☆`16`
 - Lets an agent prompt itself and wake up later [gwbischof/free-will-mcp](https://github.com/gwbischof/free-will-mcp) ☆`39`
+- Unconventional solutions kept out of the main context [stagsz/Unconventional-thinking](https://github.com/stagsz/Unconventional-thinking) ☆`30`
 - Second-opinion review from a DeepSeek reasoning model [cyanheads/mentor-mcp-server](https://github.com/cyanheads/mentor-mcp-server) ☆`31`
 - Two views of one thought, actor and critic [aquarius-wing/actor-critic-thinking-mcp](https://github.com/aquarius-wing/actor-critic-thinking-mcp) ☆`32`
 - Serves prompt templates with variables and conditionals [vasayxtx/mcp-prompt-engine](https://github.com/vasayxtx/mcp-prompt-engine) ☆`18`
@@ -282,62 +283,55 @@
 - Shared structured memory any MCP client can query [decisionnode/DecisionNode](https://github.com/decisionnode/DecisionNode) ☆`81`
 - Saves and searches chat history on the local machine [ukkit/memcord](https://github.com/ukkit/memcord) ☆`74`
 - Memory that promotes advice that worked and demotes what failed [roampal-ai/roampal-core](https://github.com/roampal-ai/roampal-core) ☆`53`
-- Shared project context for AI coding agents across MCP clients [contextstream/mcp-server](https://github.com/contextstream/mcp-server) ☆`49`
+- Code search, graphs, and saved team decisions [contextstream/mcp-server](https://github.com/contextstream/mcp-server) ☆`49`
 - Searchable local index of coding-agent session history [BetaBots-LLC/callimachus](https://github.com/BetaBots-LLC/callimachus) ☆`49`
-- MCP Memory Server with DuckDB backend [IzumiSy/mcp-duckdb-memory-server](https://github.com/IzumiSy/mcp-duckdb-memory-server) ☆`60`
-- Save and restore project context [peless/claude-thread-continuity](https://github.com/peless/claude-thread-continuity) ☆`65`
-- Start a CrewAI deployment and check its status [crewAIInc/enterprise-mcp-server](https://github.com/crewAIInc/enterprise-mcp-server) ☆`60`
+- Knowledge graph memory stored in DuckDB [IzumiSy/mcp-duckdb-memory-server](https://github.com/IzumiSy/mcp-duckdb-memory-server) ☆`60`
+- Saves and restores a Claude thread at the token limit [peless/claude-thread-continuity](https://github.com/peless/claude-thread-continuity) ☆`65`
 - Local memory for long coding sessions, with an audit trail [majiayu000/remem](https://github.com/majiayu000/remem) ☆`35`
-- Personal intelligence framework in Haskell [hungryrobot1/MCP-PIF](https://github.com/hungryrobot1/MCP-PIF) ☆`57`
-- Searchable docs, in SQLite by default or PostgreSQL [nicholasglazer/gnosis-mcp](https://github.com/nicholasglazer/gnosis-mcp) ☆`33`
-- Enhanced persistent memory management [Yuchen20/Memory-Plus](https://github.com/Yuchen20/Memory-Plus) ☆`56`
+- Local RAG store of notes the agent can edit [Yuchen20/Memory-Plus](https://github.com/Yuchen20/Memory-Plus) ☆`56`
 - Hosted memory that re-ranks recall by reported outcomes [mnemoverse/mcp-memory-server](https://github.com/mnemoverse/mcp-memory-server) ☆`30`
 - Local markdown memory so a coding agent keeps what it learned [jagoff/memo](https://github.com/jagoff/memo) ☆`29`
 - Governed actions, shared memory, audit and rollback [novyxlabs/novyx-mcp](https://github.com/novyxlabs/novyx-mcp) ☆`29`
-- Memory server extended with lessons [T1nker-1220/memories-with-lessons-mcp-server](https://github.com/T1nker-1220/memories-with-lessons-mcp-server) ☆`52`
-- Choose what enters and leaves searchable memory [Mnemosyne-OS/Mnemosyne-Neural-OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) ☆`29`
+- Graph memory plus lessons from past errors [T1nker-1220/memories-with-lessons-mcp-server](https://github.com/T1nker-1220/memories-with-lessons-mcp-server) ☆`52`
+- Local memory of files and chats, with a human gate [Mnemosyne-OS/Mnemosyne-Neural-OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) ☆`29`
 - Searchable long-term memory for agents [get-engram/engram](https://github.com/get-engram/engram) ☆`27`
 - Why a decision was made, what was rejected, and the history [masondelan/selvedge](https://github.com/masondelan/selvedge) ☆`28`
 - Long-term memory and compression without another model [Thanatos9404/llmslim](https://github.com/Thanatos9404/llmslim) ☆`27`
-- Shared memory store and retrieval for multiple LLMs [JamesANZ/memory-mcp](https://github.com/JamesANZ/memory-mcp) ☆`24`
-- Search and analyze an iCloud photo library [Siddhant-K-code/memory-journal-mcp-server](https://github.com/Siddhant-K-code/memory-journal-mcp-server) ☆`25`
+- Knowledge graph and vector memory in embedded KuzuDB [JamesANZ/memory-mcp](https://github.com/JamesANZ/memory-mcp) ☆`24`
 - Local memory in SQLite and markdown, de-duplicated [VonderVuflya/Yggdrasil](https://github.com/VonderVuflya/Yggdrasil) ☆`25`
-- Agent memory for Claude Code, Cursor, Codex [tonydzi/sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) ☆`20`
-- Local profile so an assistant knows who you are [paladini/mcp-me](https://github.com/paladini/mcp-me) ☆`21`
-- Local cognitive infrastructure for AI coding agents [ashlesh-t/cognirepo](https://github.com/ashlesh-t/cognirepo) ☆`16`
+- Follows wikilinks across markdown notes for coding agents [tonydzi/sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) ☆`20`
+- Local profile so an assistant knows the user [paladini/mcp-me](https://github.com/paladini/mcp-me) ☆`21`
+- Symbol lookup and memory that cut tokens on a repo [ashlesh-t/cognirepo](https://github.com/ashlesh-t/cognirepo) ☆`16`
 - Local memory for apps and coding agents, with an audit trail [hjqcan/GoodMemory](https://github.com/hjqcan/GoodMemory) ☆`21`
 - Ledger of decisions, evidence and checkpoints [ihorponom/agentpack](https://github.com/ihorponom/agentpack) ☆`19`
-- Hand the next coding agent a summary built from git facts [remembra-ai/remembra](https://github.com/remembra-ai/remembra) ☆`17`
-- An MCP Server to enable global access to Rememberizer [skydeckai/mcp-server-rememberizer](https://github.com/skydeckai/mcp-server-rememberizer) ☆`36`
+- Hands the next coding agent a summary built from git [remembra-ai/remembra](https://github.com/remembra-ai/remembra) ☆`17`
+- Searches Rememberizer documents and Slack threads [skydeckai/mcp-server-rememberizer](https://github.com/skydeckai/mcp-server-rememberizer) ☆`36`
 - Local cross-agent memory, with a cache of file diffs [michielinksee/linksee-memory](https://github.com/michielinksee/linksee-memory) ☆`16`
-- Memory for AI, modeled on human memory [mlapeter/counterparts](https://github.com/mlapeter/counterparts) ☆`16`
-- Fetch and read Jewish texts through the API of Sefaria.org [Sivan22/mcp-sefaria-server](https://github.com/Sivan22/mcp-sefaria-server) ☆`35`
-- Unconventional solutions kept out of the main context [stagsz/Unconventional-thinking](https://github.com/stagsz/Unconventional-thinking) ☆`30`
-- 3D orb that shows Claude Code reasoning as it happens [TheStack-ai/jarvis-orb](https://github.com/TheStack-ai/jarvis-orb) ☆`28`
+- The agent writes what it learned, and the rest fades [mlapeter/counterparts](https://github.com/mlapeter/counterparts) ☆`16`
+- Remembers decisions and shows reasoning as a 3D orb [TheStack-ai/jarvis-orb](https://github.com/TheStack-ai/jarvis-orb) ☆`28`
 - Shared memory in a git-backed markdown vault [rwnalds/engram](https://github.com/rwnalds/engram) ☆`23`
 - Memory, a journal and an ethics layer for agents [terrizoaguimor/celiums-memory](https://github.com/terrizoaguimor/celiums-memory) ☆`23`
-- Local transcript of Claude Code sessions you can search exactly [grooverLab/fable](https://github.com/grooverLab/fable) ☆`19`
+- Local exact search over Claude Code transcripts [grooverLab/fable](https://github.com/grooverLab/fable) ☆`19`
 - Knowledge graph with semantic search in Qdrant [delorenj/mcp-qdrant-memory](https://github.com/delorenj/mcp-qdrant-memory) ☆`24`
 - Local memory of what a conversation learned [besslframework-stack/project-tessera](https://github.com/besslframework-stack/project-tessera) ☆`18`
 - Cross-session persistent memory for Claude Desktop [ssmirnovpro/extended-memory-mcp](https://github.com/ssmirnovpro/extended-memory-mcp) ☆`18`
-- Large repos into AI-consumable knowledge for agents [hubertciebiada/context-crystallizer](https://github.com/hubertciebiada/context-crystallizer) ☆`17`
 
 <a id="ai-memory--rag--rag"></a>
 **RAG**
 
-- Run agent workflows, inspect each step and keep a person in control [heymrun/heym](https://github.com/heymrun/heym) ☆`2,008`
-- Production GraphRAG with multi-modal [apecloud/ApeRAG](https://github.com/apecloud/ApeRAG) ☆`1,327`
+- GraphRAG with vector, full-text, and multimodal search [apecloud/ApeRAG](https://github.com/apecloud/ApeRAG) ☆`1,327`
 - On-premises conversational RAG with configurable containers [Minima-AI-Inc/minima](https://github.com/Minima-AI-Inc/minima) ☆`1,055`
 - Memory bank MCP with knowledge graph [GreatScottyMac/context-portal](https://github.com/GreatScottyMac/context-portal) ☆`767`
-- MCP server for local RAG operations [shinpr/mcp-local-rag](https://github.com/shinpr/mcp-local-rag) ☆`440`
+- Local semantic and keyword search over private docs [shinpr/mcp-local-rag](https://github.com/shinpr/mcp-local-rag) ☆`440`
 - Self-hosted RAG, browser agents and LoRA training [guaardvark/guaardvark](https://github.com/guaardvark/guaardvark) ☆`395`
-- Model Context Protocol (MCP) Server for Graphlit Platform [graphlit/graphlit-mcp-server](https://github.com/graphlit/graphlit-mcp-server) ☆`376`
+- Ingests Slack, Drive, mail, and tickets into Graphlit [graphlit/graphlit-mcp-server](https://github.com/graphlit/graphlit-mcp-server) ☆`376`
 - Local RAG with hybrid search and reranking, no API key [lyonzin/knowledge-rag](https://github.com/lyonzin/knowledge-rag) ☆`315`
-- MCP server for RAG document retrieval [hannesrudolph/mcp-ragdocs](https://github.com/hannesrudolph/mcp-ragdocs) ☆`263`
+- Retrieves documentation through vector search [hannesrudolph/mcp-ragdocs](https://github.com/hannesrudolph/mcp-ragdocs) ☆`263`
 - Search large PDFs by meaning and by keyword, a file or a folder [jztan/pdf-mcp](https://github.com/jztan/pdf-mcp) ☆`179`
 - Review security documents and questionnaires for gaps [arthurpanhku/DocSentinel](https://github.com/arthurpanhku/DocSentinel) ☆`92`
 - Ragie Model Context Protocol Server [ragieai/ragie-mcp-server](https://github.com/ragieai/ragie-mcp-server) ☆`90`
 - Semantic search over markdown files [tomohiro-owada/devrag](https://github.com/tomohiro-owada/devrag) ☆`64`
+- Searchable docs, in SQLite by default or PostgreSQL [nicholasglazer/gnosis-mcp](https://github.com/nicholasglazer/gnosis-mcp) ☆`33`
 - Ask questions over live business data from the tools you use [CorpusIQ/corpusiq-docs](https://github.com/CorpusIQ/corpusiq-docs) ☆`30`
 - MCP tools for Roaming RAG [jurasofish/mcpunk](https://github.com/jurasofish/mcpunk) ☆`56`
 - Pinecone Assistant MCP server [pinecone-io/assistant-mcp](https://github.com/pinecone-io/assistant-mcp) ☆`45`
@@ -348,16 +342,19 @@
 - Agentset MCP Server - Build RAG with Agentic superpowers [agentset-ai/mcp-server](https://github.com/agentset-ai/mcp-server) ☆`30`
 - Index pages and files, then search by meaning [codingthefuturewithai/rag-retriever](https://github.com/codingthefuturewithai/rag-retriever) ☆`27`
 - Local RAG with Ollama embeddings and ChromaDB [renl/mcp-rag-local](https://github.com/renl/mcp-rag-local) ☆`18`
+- Turns a large repo into knowledge agents can search [hubertciebiada/context-crystallizer](https://github.com/hubertciebiada/context-crystallizer) ☆`17`
 ## AI Platforms
 
 - Pipeline engine for LLM workflows, with a C++ core [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) ☆`19,903`
 - Build AI systems with Evals, RAG, Agents, fine-tuning [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln) ☆`5,331`
+- Self-hosted runtime to run and inspect agent workflows [heymrun/heym](https://github.com/heymrun/heym) ☆`2,008`
 - Pragmatic AI Labs toolkit for deterministic agents [paiml/paiml-mcp-agent-toolkit](https://github.com/paiml/paiml-mcp-agent-toolkit) ☆`172`
 - Manage a Letta server and talk to its agents [oculairmedia/Letta-MCP-server](https://github.com/oculairmedia/Letta-MCP-server) ☆`81`
 - MCP server for Legion AI platform [TheRaLabs/legion-mcp](https://github.com/TheRaLabs/legion-mcp) ☆`95`
 - Atlan AI Agent Toolkit [atlanhq/agent-toolkit](https://github.com/atlanhq/agent-toolkit) ☆`43`
 - Mcp server for just [PromptExecution/just-mcp](https://github.com/PromptExecution/just-mcp) ☆`60`
 - MCP server for DeepView AI analysis [Mitek99/deepview-mcp](https://github.com/Mitek99/deepview-mcp) ☆`66`
+- Starts a CrewAI deployment and checks its status [crewAIInc/enterprise-mcp-server](https://github.com/crewAIInc/enterprise-mcp-server) ☆`60`
 - MCP server for GemSuite tools [PV-Bhat/gemsuite-mcp](https://github.com/PV-Bhat/gemsuite-mcp) ☆`31`
 - MCP (Model Context Protocol) server for Dumpling AI [DumplingAI/mcp-server-dumplingai](https://github.com/DumplingAI/mcp-server-dumplingai) ☆`30`
 - MCP server for Sequa AI platform [sequa-ai/sequa-mcp](https://github.com/sequa-ai/sequa-mcp) ☆`22`
@@ -2319,8 +2316,9 @@
 - Computer vision models as MCP servers [groundlight/mcp-vision](https://github.com/groundlight/mcp-vision) ☆`64`
 - A CLI version of an MCP server for the ScreenshotOne API [screenshotone/mcp](https://github.com/screenshotone/mcp) ☆`38`
 - Edit photos in Photoshop with natural-language instructions [editmamei/editmamei](https://github.com/editmamei/editmamei) ☆`26`
-- The official MCP by TorrentClaw.com [torrentclaw/torrentclaw-mcp](https://github.com/torrentclaw/torrentclaw-mcp) ☆`19`
+- Searches an iCloud Photos library [Siddhant-K-code/memory-journal-mcp-server](https://github.com/Siddhant-K-code/memory-journal-mcp-server) ☆`25`
 - Generate code screenshots [MoussaabBadla/code-screenshot-mcp](https://github.com/MoussaabBadla/code-screenshot-mcp) ☆`43`
+- The official MCP by TorrentClaw.com [torrentclaw/torrentclaw-mcp](https://github.com/torrentclaw/torrentclaw-mcp) ☆`19`
 - MCP server to extract image metadata (EXIF, XMP, etc) [stass/exif-mcp](https://github.com/stass/exif-mcp) ☆`41`
 - High-performance image compression service [InhiblabCore/mcp-image-compression](https://github.com/InhiblabCore/mcp-image-compression) ☆`34`
 - Repository for MCP screenshot functionality [kazuph/mcp-screenshot](https://github.com/kazuph/mcp-screenshot) ☆`23`
@@ -2700,6 +2698,7 @@
 - MCP server connecting AI agents to YADE [yusong652/yade-mcp](https://github.com/yusong652/yade-mcp) ☆`27`
 - Run a Modelica simulation [odeplus/MCP](https://github.com/odeplus/MCP) ☆`23`
 - Hosted deep research and dataset enrichment via Parallel [parallel-web/task-mcp](https://github.com/parallel-web/task-mcp) ☆`16`
+- Reads Jewish texts from the Sefaria API [Sivan22/mcp-sefaria-server](https://github.com/Sivan22/mcp-sefaria-server) ☆`35`
 - Multi-step research assistant over MCP [ameeralns/DeepResearchMCP](https://github.com/ameeralns/DeepResearchMCP) ☆`27`
 - Toolkit to help you get started with Spec-Driven Research [nguyenvanduocit/research-kit](https://github.com/nguyenvanduocit/research-kit) ☆`20`
 - MATLAB pipelines by section and figure inspection [neuromechanist/matlab-mcp-tools](https://github.com/neuromechanist/matlab-mcp-tools) ☆`19`
@@ -2721,6 +2720,7 @@
 - MCP server exposing V8 JavaScript runtime for AI agents [r33drichards/mcp-js](https://github.com/r33drichards/mcp-js) ☆`65`
 - Python code execution sandbox with MCP tool calling [gradion-ai/ipybox](https://github.com/gradion-ai/ipybox) ☆`76`
 - Agents that run next to the data, in a local Docker sandbox [Wolido/OpenAaaS](https://github.com/Wolido/OpenAaaS) ☆`34`
+- Lambda calculus runtime that lets an agent build tools [hungryrobot1/MCP-PIF](https://github.com/hungryrobot1/MCP-PIF) ☆`57`
 - A python repl for MCP [hdresearch/mcp-python](https://github.com/hdresearch/mcp-python) ☆`44`
 - Safe Python executor from smolagents [maxim-saplin/mcp_safe_local_python_executor](https://github.com/maxim-saplin/mcp_safe_local_python_executor) ☆`48`
 - Write and run MATLAB scripts [Tsuchijo/matlab-mcp](https://github.com/Tsuchijo/matlab-mcp) ☆`39`
