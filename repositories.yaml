@@ -1843,6 +1843,8 @@ categories:
             description: "EU C&I battery grid compliance & sizing API"
       - name: Data Exploration
         repos:
+          - url: https://github.com/phisanti/MCPR
+            description: "Runs R code in a stateful session and can show plots"
           - url: https://github.com/kdqed/zaturn
             description: "Queries databases and files with SQL and plots results"
           - url: https://github.com/reading-plus-ai/mcp-server-data-exploration
@@ -1935,8 +1937,6 @@ categories:
             description: "Edits Jupyter notebooks and runs their cells"
           - url: https://github.com/jjsantos01/jupyter-notebook-mcp
             description: "Drives Jupyter Notebook 6: insert, run, and read cells"
-          - url: https://github.com/phisanti/MCPR
-            description: "Runs R code in a stateful session and can show plots"
           - url: https://github.com/UsamaK98/python-notebook-mcp
             description: "Creates, edits, and reads local Jupyter notebook files"
           - url: https://github.com/ihrpr/mcp-server-jupyter
