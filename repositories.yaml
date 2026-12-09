@@ -1049,6 +1049,12 @@ categories:
             description: "Runs Playwright MCP tools on CloakBrowser Chromium"
   - name: CLI Tools
     repos:
+      - url: https://github.com/mattt/iMCP
+        description: "Exposes calendar, mail, messages, files, and other Mac apps"
+      - url: https://github.com/MrGo2/icloud-mcp
+        description: "Uses AppleScript or iCloud for mail, calendar, notes, and messages"
+      - url: https://github.com/colibird-ai/local-mcp-releases
+        description: "Connects local mail, chat, files, and Office for agents"
       - url: https://github.com/babelcloud/gbox
         description: "Gives an agent Android environments to develop and test on"
       - url: https://github.com/Coding-Dev-Tools/click-to-mcp
@@ -1520,8 +1526,6 @@ categories:
             description: "Queries iMessage chats and attachments"
           - url: https://github.com/wyattjoh/imessage-mcp
             description: "Reads the local iMessage database and can search contacts"
-          - url: https://github.com/mattt/iMCP
-            description: "Exposes calendar, mail, messages, files, and other Mac apps"
           - url: https://github.com/marissamarym/imessage-mcp-server
             description: "Sends iMessages and searches contacts via AppleScript"
           - url: https://github.com/virtualsms-io/mcp-server
@@ -1563,8 +1567,6 @@ categories:
             description: "Reads, searches, sends, and files mail over IMAP and SMTP"
           - url: https://github.com/tecnologicachile/mail-mcp
             description: "Reads and sends mail over IMAP, SMTP, EWS, and Graph"
-          - url: https://github.com/MrGo2/icloud-mcp
-            description: "Uses AppleScript or iCloud for mail, calendar, notes, and messages"
           - url: https://github.com/agentmail-to/agentmail-mcp
             description: "Exposes the hosted AgentMail tool catalog"
           - url: https://github.com/qubrics/qubrics-sdk
@@ -1607,8 +1609,6 @@ categories:
             description: Gmail without local credentials
           - url: https://github.com/nylas/cli
             description: "Manages Nylas mail, calendar, and contacts from the CLI or MCP"
-          - url: https://github.com/colibird-ai/local-mcp-releases
-            description: "Connects local mail, chat, files, and Office for agents"
           - url: https://github.com/fbossiere/proton-safe-mcp
             description: "Draft-only Proton Mail MCP server"
           - url: https://github.com/emailens/mcp
