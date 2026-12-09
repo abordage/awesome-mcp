@@ -762,6 +762,7 @@
 - Lets local Claude Code answer about a repo from Telegram [areweai/tsgram-mcp](https://github.com/areweai/tsgram-mcp) ☆`88`
 - Exposes eight Telegram tools over HTTP or stdio [leshchenko1979/fast-mcp-telegram](https://github.com/leshchenko1979/fast-mcp-telegram) ☆`50`
 - Reads and sends Matrix rooms, messages, and direct chats [mjknowles/matrix-mcp-server](https://github.com/mjknowles/matrix-mcp-server) ☆`59`
+- Sends SMS, WhatsApp, and email through Infobip [infobip/mcp](https://github.com/infobip/mcp) ☆`36`
 - Summarizes Telegram channels and chats into a daily or weekly digest [belaytzev/Telebrief](https://github.com/belaytzev/Telebrief) ☆`27`
 - Searches a local Signal history and can send, reply, and react [googlarz/signal-mcp](https://github.com/googlarz/signal-mcp) ☆`22`
 - Searches a Telegram-Archive of chats, topics, and photos [GeiserX/telegram-archive-mcp](https://github.com/GeiserX/telegram-archive-mcp) ☆`16`
@@ -1118,6 +1119,7 @@
 - Creates and edits Postman collections and environments [delano/postman-mcp-server](https://github.com/delano/postman-mcp-server) ☆`158`
 - Calls any REST endpoint and inspects the response [dkmaker/mcp-rest-api](https://github.com/dkmaker/mcp-rest-api) ☆`105`
 - Runs Postman collections with Newman [shannonlal/mcp-postman](https://github.com/shannonlal/mcp-postman) ☆`84`
+- Lists Next.js API routes, methods, and schemas [vertile-ai/next-mcp-server](https://github.com/vertile-ai/next-mcp-server) ☆`99`
 - Manages Contentful content through the Management API [ivo-toby/contentful-mcp](https://github.com/ivo-toby/contentful-mcp) ☆`62`
 - Reads PubNub SDK docs and manages apps, messages, and presence [pubnub/pubnub-mcp-server](https://github.com/pubnub/pubnub-mcp-server) ☆`33`
 - Exposes Django REST Framework APIs as tools [zacharypodbela/django-rest-framework-mcp](https://github.com/zacharypodbela/django-rest-framework-mcp) ☆`55`
@@ -1305,66 +1307,59 @@
 - Checks sites for llms.txt and lists known ones [thedaviddias/mcp-llms-txt-explorer](https://github.com/thedaviddias/mcp-llms-txt-explorer) ☆`78`
 - Serves the current Astro documentation [withastro/docs-mcp](https://github.com/withastro/docs-mcp) ☆`67`
 - Searches official UniFi API docs and schemas [KallistoX/mcp-unifi-applications](https://github.com/KallistoX/mcp-unifi-applications) ☆`42`
-- AI-powered ADR and architecture analysis [tosin2013/mcp-adr-analysis-server](https://github.com/tosin2013/mcp-adr-analysis-server) ☆`36`
-- Web API Baseline status information [yamanoku/baseline-mcp-server](https://github.com/yamanoku/baseline-mcp-server) ☆`37`
-- Infobip Remote MCP Servers Documentation [infobip/mcp](https://github.com/infobip/mcp) ☆`36`
-- Apple docs, Human Interface Guidelines and WWDC sessions [mishafyi/Apple-Docs-2.0-MCP](https://github.com/mishafyi/Apple-Docs-2.0-MCP) ☆`32`
-- Vercel AI SDK documentation search [IvanAmador/vercel-ai-docs-mcp](https://github.com/IvanAmador/vercel-ai-docs-mcp) ☆`49`
-- An MCP to retrieve rust crate documentation for LLM's [0xKoda/mcp-rust-docs](https://github.com/0xKoda/mcp-rust-docs) ☆`48`
-- TypeScript library support for LLMs [yWorks/mcp-typescribe](https://github.com/yWorks/mcp-typescribe) ☆`46`
-- .NET type metadata for AI coding agents [V0v1kkk/DotNetMetadataMcpServer](https://github.com/V0v1kkk/DotNetMetadataMcpServer) ☆`32`
-- Go package docs from pkg.go.dev [yikakia/godoc-mcp-server](https://github.com/yikakia/godoc-mcp-server) ☆`38`
-- EIPs, BIPs and other Web3 protocol documents [dioptx/web3-docs](https://github.com/dioptx/web3-docs) ☆`36`
-- Generate the manual a project is missing [ryanjoachim/mcp-rtfm](https://github.com/ryanjoachim/mcp-rtfm) ☆`34`
-- Clean markdown docs for libraries and frameworks [CartographAI/atlas-docs-mcp](https://github.com/CartographAI/atlas-docs-mcp) ☆`36`
-- Cited answers from embedded-systems documentation [ByteAsk/ByteAsk-Embedded-MCP](https://github.com/ByteAsk/ByteAsk-Embedded-MCP) ☆`26`
-- Search and ask questions against codewiki.google [izzzzzi/codewiki-mcp](https://github.com/izzzzzi/codewiki-mcp) ☆`19`
+- Checks architecture decisions against the code [tosin2013/mcp-adr-analysis-server](https://github.com/tosin2013/mcp-adr-analysis-server) ☆`36`
+- Reports Baseline browser support for a web feature [yamanoku/baseline-mcp-server](https://github.com/yamanoku/baseline-mcp-server) ☆`37`
+- Searches Apple docs, interface guidelines, and WWDC [mishafyi/Apple-Docs-2.0-MCP](https://github.com/mishafyi/Apple-Docs-2.0-MCP) ☆`32`
+- Answers questions from the Vercel AI SDK docs [IvanAmador/vercel-ai-docs-mcp](https://github.com/IvanAmador/vercel-ai-docs-mcp) ☆`49`
+- Fetches Rust crate pages from docs.rs [0xKoda/mcp-rust-docs](https://github.com/0xKoda/mcp-rust-docs) ☆`48`
+- Suspended; yFiles ships the follow-up MCP server [yWorks/mcp-typescribe](https://github.com/yWorks/mcp-typescribe) ☆`46`
+- Lists .NET types from compiled assemblies [V0v1kkk/DotNetMetadataMcpServer](https://github.com/V0v1kkk/DotNetMetadataMcpServer) ☆`32`
+- Searches Go packages and docs on pkg.go.dev [yikakia/godoc-mcp-server](https://github.com/yikakia/godoc-mcp-server) ☆`38`
+- Searches local indexes of EIPs, BIPs, and chain specs [dioptx/web3-docs](https://github.com/dioptx/web3-docs) ☆`36`
+- Writes the missing manual for a project [ryanjoachim/mcp-rtfm](https://github.com/ryanjoachim/mcp-rtfm) ☆`34`
+- Serves library and framework docs as markdown [CartographAI/atlas-docs-mcp](https://github.com/CartographAI/atlas-docs-mcp) ☆`36`
+- Returns page-cited snippets from embedded docs [ByteAsk/ByteAsk-Embedded-MCP](https://github.com/ByteAsk/ByteAsk-Embedded-MCP) ☆`26`
+- Searches codewiki.google and fetches a repo's docs [izzzzzi/codewiki-mcp](https://github.com/izzzzzi/codewiki-mcp) ☆`19`
 - Turns a codebase into docs that stay current [sequa-ai/sequa-mcp](https://github.com/sequa-ai/sequa-mcp) ☆`22`
-- Pull llms.txt documentation into the conversation [SecretiveShell/MCP-llms-txt](https://github.com/SecretiveShell/MCP-llms-txt) ☆`26`
-- Inkeep MCP Server [inkeep/mcp-server-python](https://github.com/inkeep/mcp-server-python) ☆`25`
-- Terragrunt documentation context [Excoriate/mcp-terragrunt-docs](https://github.com/Excoriate/mcp-terragrunt-docs) ☆`20`
-- Fetch Julia docstrings and source [jonathanfischer97/juliadoc-mcp](https://github.com/jonathanfischer97/juliadoc-mcp) ☆`18`
-- Coding guidelines and practices a model can look up [ggerve/coding-standards-mcp](https://github.com/ggerve/coding-standards-mcp) ☆`17`
-- Searches and retrieves man pages on the local machine. [guyru/man-mcp-server](https://github.com/guyru/man-mcp-server) ☆`16`
+- Loads llms.txt pages from its curated list [SecretiveShell/MCP-llms-txt](https://github.com/SecretiveShell/MCP-llms-txt) ☆`26`
+- Answers from docs hosted in your Inkeep project [inkeep/mcp-server-python](https://github.com/inkeep/mcp-server-python) ☆`25`
+- Reads Terragrunt docs and GitHub issues [Excoriate/mcp-terragrunt-docs](https://github.com/Excoriate/mcp-terragrunt-docs) ☆`20`
+- Reads Julia docstrings and the matching source [jonathanfischer97/juliadoc-mcp](https://github.com/jonathanfischer97/juliadoc-mcp) ☆`18`
+- Looks up Java, Python, and React style guides [ggerve/coding-standards-mcp](https://github.com/ggerve/coding-standards-mcp) ☆`17`
+- Searches man pages on the local machine [guyru/man-mcp-server](https://github.com/guyru/man-mcp-server) ☆`16`
 
 <a id="developer-tools--ide--editors"></a>
 **IDE & Editors**
 
-- The fast, Pythonic way to build MCP servers and clients. [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`28,908`
-- MCP server implementing Language Server Protocol [isaacphi/mcp-language-server](https://github.com/isaacphi/mcp-language-server) ☆`1,629`
+- Runs a language server for definitions and renames [isaacphi/mcp-language-server](https://github.com/isaacphi/mcp-language-server) ☆`1,629`
 - Browses a project's database in VS Code or Cursor [damms005/devdb-vscode](https://github.com/damms005/devdb-vscode) ☆`1,465`
-- MCP server for JetBrains IDE integration [JetBrains/mcp-jetbrains](https://github.com/JetBrains/mcp-jetbrains) ☆`963`
-- Stata MCP Extension for VS Code, Cursor, and Antigravity IDE [hanlulong/stata-mcp](https://github.com/hanlulong/stata-mcp) ☆`538`
-- JetBrains plugin for MCP index integration [hechtcarmel/jetbrains-index-mcp-plugin](https://github.com/hechtcarmel/jetbrains-index-mcp-plugin) ☆`410`
-- VS Code editing features for LLM coding [juehang/vscode-mcp-server](https://github.com/juehang/vscode-mcp-server) ☆`397`
-- Xcode project management [r-huijts/xcode-mcp-server](https://github.com/r-huijts/xcode-mcp-server) ☆`386`
-- Control Neovim via MCP [bigcodegen/mcp-neovim-server](https://github.com/bigcodegen/mcp-neovim-server) ☆`325`
-- Phone companion for the Antigravity IDE [cafeTechne/antigravity-link-extension](https://github.com/cafeTechne/antigravity-link-extension) ☆`227`
-- VS Code semantic tools via MCP [biegehydra/BifrostMCP](https://github.com/biegehydra/BifrostMCP) ☆`225`
-- Line-oriented text editing for LLM tools [tumf/mcp-text-editor](https://github.com/tumf/mcp-text-editor) ☆`202`
-- Language servers packaged as tools for coding agents [blackwell-systems/agent-lsp](https://github.com/blackwell-systems/agent-lsp) ☆`193`
-- Simple MCP Server Implementation [lucasmontano/mcp-montano-server](https://github.com/lucasmontano/mcp-montano-server) ☆`133`
-- An MCP server that lets you interact with LSP servers [Tritlo/lsp-mcp](https://github.com/Tritlo/lsp-mcp) ☆`128`
-- Go LSP server via gopls [hloiseau/mcp-gopls](https://github.com/hloiseau/mcp-gopls) ☆`104`
-- MCP server for Neovim integration [linw1995/nvim-mcp](https://github.com/linw1995/nvim-mcp) ☆`78`
-- CodeMirror MCP extension [marimo-team/codemirror-mcp](https://github.com/marimo-team/codemirror-mcp) ☆`79`
-- Help LLMs to understand your Next apps better [vertile-ai/next-mcp-server](https://github.com/vertile-ai/next-mcp-server) ☆`99`
-- Drive a running Neovim instance, with no plugin [paulburgess1357/nvim-mcp](https://github.com/paulburgess1357/nvim-mcp) ☆`69`
-- Xcode iOS build with error feedback [ShenghaiWang/xcodebuild](https://github.com/ShenghaiWang/xcodebuild) ☆`85`
-- Roslyn tools inside Visual Studio [LadislavSopko/mcp-ai-server-visual-studio](https://github.com/LadislavSopko/mcp-ai-server-visual-studio) ☆`57`
-- TypeScript MCP boilerplate with an IP lookup [aashari/boilerplate-mcp-server](https://github.com/aashari/boilerplate-mcp-server) ☆`73`
-- Example Node.js MCP server with a prompt and custom tools [lucianoayres/mcp-server-node](https://github.com/lucianoayres/mcp-server-node) ☆`76`
-- Navigate, search and refactor Java through Eclipse JDT [pzalutski-pixel/javalens-mcp](https://github.com/pzalutski-pixel/javalens-mcp) ☆`51`
-- AI editor on the VS Code core, with an MCP client [LeulAria/volt](https://github.com/LeulAria/volt) ☆`38`
-- Emacs Elisp development tools for LLMs [laurynas-biveinis/elisp-dev-mcp](https://github.com/laurynas-biveinis/elisp-dev-mcp) ☆`50`
-- Template for a local, remote or binary MCP server in Deno [phughesmcr/deno-mcp-template](https://github.com/phughesmcr/deno-mcp-template) ☆`34`
-- Comment on lines and let the agent resolve them [WatermelonBros/reado](https://github.com/WatermelonBros/reado) ☆`33`
+- Retired; JetBrains IDEs since 2025.2 serve MCP [JetBrains/mcp-jetbrains](https://github.com/JetBrains/mcp-jetbrains) ☆`963`
+- Runs Stata from VS Code, Cursor, and Antigravity [hanlulong/stata-mcp](https://github.com/hanlulong/stata-mcp) ☆`538`
+- Serves JetBrains code index to an agent [hechtcarmel/jetbrains-index-mcp-plugin](https://github.com/hechtcarmel/jetbrains-index-mcp-plugin) ☆`410`
+- Edits files in VS Code and can run shell commands [juehang/vscode-mcp-server](https://github.com/juehang/vscode-mcp-server) ☆`397`
+- Manages Xcode projects, builds, and simulators [r-huijts/xcode-mcp-server](https://github.com/r-huijts/xcode-mcp-server) ☆`386`
+- Drives Neovim buffers, commands, and search [bigcodegen/mcp-neovim-server](https://github.com/bigcodegen/mcp-neovim-server) ☆`325`
+- Mirrors an Antigravity session on a phone [cafeTechne/antigravity-link-extension](https://github.com/cafeTechne/antigravity-link-extension) ☆`227`
+- Exposes VS Code find-usages and rename [biegehydra/BifrostMCP](https://github.com/biegehydra/BifrostMCP) ☆`225`
+- Orchestrates language servers into agent workflows [blackwell-systems/agent-lsp](https://github.com/blackwell-systems/agent-lsp) ☆`193`
+- Asks an LSP server for hover and completion [Tritlo/lsp-mcp](https://github.com/Tritlo/lsp-mcp) ☆`128`
+- Navigates Go with gopls and runs its tests [hloiseau/mcp-gopls](https://github.com/hloiseau/mcp-gopls) ☆`104`
+- Connects several Neovim instances and reads diagnostics [linw1995/nvim-mcp](https://github.com/linw1995/nvim-mcp) ☆`78`
+- Adds MCP resource mentions to a CodeMirror editor [marimo-team/codemirror-mcp](https://github.com/marimo-team/codemirror-mcp) ☆`79`
+- Drives a running Neovim instance, with no plugin [paulburgess1357/nvim-mcp](https://github.com/paulburgess1357/nvim-mcp) ☆`69`
+- Builds and tests an Xcode project and returns errors [ShenghaiWang/xcodebuild](https://github.com/ShenghaiWang/xcodebuild) ☆`85`
+- Refactors C# with Roslyn in Visual Studio [LadislavSopko/mcp-ai-server-visual-studio](https://github.com/LadislavSopko/mcp-ai-server-visual-studio) ☆`57`
+- Navigates and refactors Java with Eclipse JDT [pzalutski-pixel/javalens-mcp](https://github.com/pzalutski-pixel/javalens-mcp) ☆`51`
+- Edits with coding agents on the VS Code core [LeulAria/volt](https://github.com/LeulAria/volt) ☆`38`
+- Gives an agent Elisp tools inside Emacs [laurynas-biveinis/elisp-dev-mcp](https://github.com/laurynas-biveinis/elisp-dev-mcp) ☆`50`
+- Anchors review comments for an agent to resolve [WatermelonBros/reado](https://github.com/WatermelonBros/reado) ☆`33`
 - MCP server for accessing VS Code/Cursor's Local History [xxczaki/local-history-mcp](https://github.com/xxczaki/local-history-mcp) ☆`16`
 - Code context and analysis for AI [AB498/code-context-provider-mcp](https://github.com/AB498/code-context-provider-mcp) ☆`20`
 
 <a id="developer-tools--mcp-sdks"></a>
 **MCP SDKs**
 
+- Builds MCP servers, clients, and apps in Python [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`28,908`
 - Official Python SDK for MCP servers and clients [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ☆`25,091`
 - Official TypeScript SDK for MCP [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) ☆`13,887`
 - Expose FastAPI endpoints as MCP tools [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) ☆`12,038`
@@ -1391,15 +1386,19 @@
 - TypeScript framework for MCP tools, services and access rules [agentfront/frontmcp](https://github.com/agentfront/frontmcp) ☆`155`
 - TypeScript SDK for analytics on your MCP server [agentcathq/agentcat-typescript-sdk](https://github.com/agentcathq/agentcat-typescript-sdk) ☆`128`
 - Dart implementation of MCP SDK [leehack/mcp_dart](https://github.com/leehack/mcp_dart) ☆`116`
+- TypeScript server project for an MCP client [lucasmontano/mcp-montano-server](https://github.com/lucasmontano/mcp-montano-server) ☆`133`
 - High-performance MCP framework [Epistates/turbomcp](https://github.com/Epistates/turbomcp) ☆`101`
 - Clojure library for MCP tools, resources and prompts [theronic/modex](https://github.com/theronic/modex) ☆`123`
 - JVM-based MCP server implementation [xzq-xu/jvm-mcp-server](https://github.com/xzq-xu/jvm-mcp-server) ☆`91`
+- TypeScript MCP starter with a working IP lookup [aashari/boilerplate-mcp-server](https://github.com/aashari/boilerplate-mcp-server) ☆`73`
+- Shows a Node MCP server with an add tool [lucianoayres/mcp-server-node](https://github.com/lucianoayres/mcp-server-node) ☆`76`
 - Python SDK for analytics on your MCP server [agentcathq/agentcat-python-sdk](https://github.com/agentcathq/agentcat-python-sdk) ☆`53`
 - Modular skeleton for implementing an MCP server [profullstack/mcp-server](https://github.com/profullstack/mcp-server) ☆`45`
 - Empowering AI agents to dominate DeFAI [edwin-finance/edwin](https://github.com/edwin-finance/edwin) ☆`66`
 - Java/Kotlin MCP runtime with HTTP, Netty, and sessions [tachyonmcp/tachyon](https://github.com/tachyonmcp/tachyon) ☆`40`
 - Cross-platform C SDK for Model Context Protocol (MCP), in modern C23. [micl2e2/mcpc](https://github.com/micl2e2/mcpc) ☆`38`
 - Core PHP implementation for the Model Context Protocol (MCP) Client [php-mcp/client](https://github.com/php-mcp/client) ☆`58`
+- Deno starter for a local, remote, or binary MCP server [phughesmcr/deno-mcp-template](https://github.com/phughesmcr/deno-mcp-template) ☆`34`
 - JS/TS SDKs for Reflag [reflagcom/javascript](https://github.com/reflagcom/javascript) ☆`26`
 - C++ MCP implementation for Oat++ framework [oatpp/oatpp-mcp](https://github.com/oatpp/oatpp-mcp) ☆`51`
 - Perl SDK for Model Context Protocol servers and clients [mojolicious/mojo-mcp](https://github.com/mojolicious/mojo-mcp) ☆`24`
@@ -1710,6 +1709,7 @@
 - Reads and edits project files from one binary [context-hub/generator](https://github.com/context-hub/generator) ☆`345`
 - Manages files and downloads on a Synology NAS [atom2ueki/mcp-server-synology](https://github.com/atom2ueki/mcp-server-synology) ☆`269`
 - Context-aware AI-crafted replacement for tree command [8b-is/smart-tree](https://github.com/8b-is/smart-tree) ☆`274`
+- Edits text files by line and checks for conflicts [tumf/mcp-text-editor](https://github.com/tumf/mcp-text-editor) ☆`202`
 - Fast async filesystem operations [rust-mcp-stack/rust-mcp-filesystem](https://github.com/rust-mcp-stack/rust-mcp-filesystem) ☆`192`
 - Files, git and GitHub inside a project sandbox [MarcusJellinghaus/mcp-workspace](https://github.com/MarcusJellinghaus/mcp-workspace) ☆`49`
 - High-performance MCP server for file operations [efforthye/fast-filesystem-mcp](https://github.com/efforthye/fast-filesystem-mcp) ☆`67`
@@ -3247,7 +3247,7 @@
 1. Semantic code retrieval and editing toolkit [oraios/serena](https://github.com/oraios/serena) ☆`32,074`
 1. Autonomous research agent that can use any LLM provider [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,104`
 1. TypeScript AI agent framework with RAG [mastra-ai/mastra](https://github.com/mastra-ai/mastra) ☆`30,098`
-1. The fast, Pythonic way to build MCP servers and clients. [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`28,908`
+1. Builds MCP servers, clients, and apps in Python [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`28,908`
 1. 3D architecture editor that agents drive over MCP [pascalorg/editor](https://github.com/pascalorg/editor) ☆`26,066`
 1. Official Python SDK for MCP servers and clients [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ☆`25,091`
 1. Automates browser workflows with vision, on top of Playwright [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,632`
