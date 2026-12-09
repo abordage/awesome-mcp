@@ -7346,6 +7346,8 @@ categories:
             description: "AI governance measurement MCP: governance/safety/provenance/continuity axes, signed measurement cards"
           - url: https://github.com/Santiago1971/botvow
             description: "Create and verify co-signed hash-chained receipts between agents."
+          - url: https://github.com/pjrpjr/sovereign-tariff-fleet
+            description: "USITC HTS2026 Z3 tariff, drawback, and CBP/CIT compliance"
   - name: Social Media
     repos:
       - url: https://github.com/aistudio12/socialmediascraper-mcp-node
