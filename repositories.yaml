@@ -489,7 +489,7 @@ categories:
         repos:
 
           - url: https://github.com/hubertciebiada/context-crystallizer
-            description: "Turns a large repo into knowledge an agent can search"
+            description: "Turns a large repo into knowledge agents can search"
           - url: https://github.com/nicholasglazer/gnosis-mcp
             description: "Searchable docs, in SQLite by default or PostgreSQL"
           - url: https://github.com/tidybytetools/md-chunk-lite
