@@ -666,34 +666,36 @@ categories:
           - url: https://github.com/lamemind/mcp-server-multiverse
             description: "Runs isolated copies of one MCP server side by side"
           - url: https://github.com/sxhxliang/mcp-access-point
-            description: Convert any web server to MCP instantly
+            description: "Turns an existing HTTP service into an MCP endpoint"
           - url: https://github.com/tigranbs/mcgravity
             description: Proxy for composing multiple MCP servers into one endpoint
           - url: https://github.com/VeriTeknik/pluggedin-mcp-proxy
-            description: Unified MCP proxy managing multiple MCPs
+            description: "Aggregates other MCP servers into one plugged.in proxy"
           - url: https://github.com/ssut/Remote-MCP
-            description: Type-safe solution for remote MCP communication
+            description: "Type-safe remote access to MCP servers"
           - url: https://github.com/Stacklok/toolhive
             description: Runtime and gateway for deploying MCP servers in containers
           - url: https://github.com/nick1udwig/ws-mcp
-            description: MCP server with WebSocket transport
+            description: "Wraps a stdio MCP server in a WebSocket"
           - url: https://github.com/toolprint/hypertool-mcp
-            description: Expose tools based on Agent Persona
+            description: "Exposes a task-sized toolset from many MCP servers"
           - url: https://github.com/TBXark/mcp-proxy
-            description: Aggregate multiple MCP servers via HTTP
+            description: "Aggregates several MCP servers behind one HTTP endpoint"
           - url: https://github.com/sparfenyuk/mcp-proxy
+            description: "Bridges stdio and Streamable HTTP or SSE, both ways"
           - url: https://github.com/pyroprompts/mcp-stdio-to-streamable-http-adapter
-            description: STDIO to Streamable HTTP proxy
+            description: "Stdio bridge to a Streamable HTTP server"
           - url: https://github.com/mikluko/mcp-proxy
           - url: https://github.com/smart-mcp-proxy/mcpproxy-go
+            description: "Federates MCP servers and holds new tools until review"
           - url: https://github.com/wanaku-ai/wanaku
             description: "Proxy that runs agent tool calls under a policy"
           - url: https://github.com/webrix-ai/secure-mcp-gateway
-            description: Secure OAuth gateway for MCP authentication
+            description: "OAuth gateway in front of MCP servers"
           - url: https://github.com/apache/apisix
             description: "Dynamic API gateway with an AI gateway as well"
           - url: https://github.com/universal-mcp/universal-mcp
-            description: Middleware for API applications
+            description: "Stores API credentials and enables those apps as tools"
           - url: https://github.com/k2so-dev/junctio
             description: "Self-hosted gateway with API key or OAuth downstream auth"
           - url: https://github.com/maximhq/bifrost
@@ -701,47 +703,47 @@ categories:
           - url: https://github.com/IBM/mcp-context-forge
             description: "Gateway and registry in front of MCP, A2A and REST APIs"
           - url: https://github.com/AmoyLab/Unla
-            description: "Turn existing APIs and MCP servers into MCP endpoints"
+            description: "Turns existing APIs and MCP servers into MCP endpoints"
           - url: https://github.com/docker/mcp-gateway
-            description: "docker mcp CLI plugin / MCP Gateway"
+            description: "CLI plugin that runs MCP servers from the Docker catalog"
           - url: https://github.com/obot-platform/obot
-            description: "Complete AI Governance Platform from Obot AI"
+            description: "Governs models, MCP servers, and agent access for an org"
           - url: https://github.com/TheLunarCompany/lunar
-            description: "lunar.dev: Agent native MCP Gateway for governance and security"
+            description: "Governs outbound API and agent traffic, with live metrics"
           - url: https://github.com/Nexus-Router/nexus
-            description: "Govern & Secure your AI"
+            description: "Routes MCP servers and model providers through one endpoint"
           - url: https://github.com/decocms/studio
             description: "Control plane to connect tools, run agents and track spend"
           - url: https://github.com/lasso-security/mcp-gateway
             description: "Plugin gateway that orchestrates other MCP servers"
           - url: https://github.com/agoda-com/api-agent
-            description: "Universal MCP server for GraphQL/REST APIs"
+            description: "Queries a GraphQL or REST API, then post-processes in SQL"
           - url: https://github.com/punkpeye/mcp-proxy
             description: "HTTP and SSE proxy for MCP servers that speak stdio"
           - url: https://github.com/btsouth/toolport
-            description: "One local gateway for MCP servers, with secrets in the keychain"
+            description: "Checks coding-agent configs and hosts a local MCP gateway"
           - url: https://github.com/api7/aisix
             description: "Rust AI gateway with routing, guardrails, cache and limits"
           - url: https://github.com/agiletec-inc/airis-mcp-gateway
-            description: "MCP gateway for routing agent tool calls"
+            description: "Local gateway that adds Context7 only when needed"
           - url: https://github.com/lightconetech/mcp-gateway
-            description: "A gateway demo for MCP SSE Server"
+            description: "Bridges Claude Desktop stdio to HTTP or SSE servers"
           - url: https://github.com/acehoss/mcp-gateway
-            description: "Expose STDIO MCP servers over HTTP and a REST API"
+            description: "Exposes stdio MCP servers over HTTP and a REST API"
           - url: https://github.com/kfirtoledo/multi-mcp
             description: "One server that routes to several backend MCP servers"
           - url: https://github.com/boilingdata/mcp-server-and-gw
             description: "STDIO-to-HTTP gateway, with an example server and client"
           - url: https://github.com/MikkoParkkola/mcp-gateway
-            description: "Many MCP servers behind one small, fixed context cost"
+            description: "Hides the full tool catalog behind a small fixed menu"
           - url: https://github.com/hasmcp/hasmcp-ce
             description: "HasMCP Community Edition"
           - url: https://github.com/phildougherty/mcp-compose
-            description: "Run MCP servers as Docker containers, with one gateway"
+            description: "Runs MCP servers as containers, with one HTTP gateway"
           - url: https://github.com/Rendeverance/toolfunnel
-            description: "Host your own tools and forward others, with a smaller context"
+            description: "Hosts local tools, forwards others, and shrinks the tool list"
           - url: https://github.com/oidebrett/mcpauth
-            description: "MCP Gateway for external Authentication and Authorization"
+            description: "OAuth gateway that authenticates callers before MCP servers"
           - url: https://github.com/Cognipeer/console
             description: "Self-hosted gateway for model routing, RAG, guardrails and traces"
           - url: https://github.com/Consiliency/pmcp
@@ -751,25 +753,25 @@ categories:
           - url: https://github.com/rupinder2/mcp-orchestrator
             description: "MCP Orchestration Gateway - aggregates tools from multiple MCP servers with BM25 search and deferred loading for Claude Desktop"
           - url: https://github.com/grafbase/grafbase
-            description: "[Acquired by The Guild] The Grafbase GraphQL Federation Gateway"
+            description: "GraphQL federation gateway, in maintenance until May 2026"
           - url: https://github.com/api7/apisix-mcp
-            description: APISIX gateway for LLM integration
+            description: "Lets an agent view and edit APISIX routes and upstreams"
           - url: https://github.com/higress-group/higress-ops-mcp-server
-            description: Higress API gateway configuration management
+            description: "Views and edits Higress gateway configuration"
           - url: https://github.com/agentgateway/agentgateway
             description: "Proxy in front of AI agents and MCP servers"
           - url: https://github.com/nacos-group/nacos-mcp-router
-            description: MCP server discovery, install, and proxy
+            description: "Searches, installs, and proxies other MCP servers"
           - url: https://github.com/open-webui/mcpo
             description: "Serves MCP tools as an OpenAPI HTTP API"
           - url: https://github.com/freema/openclaw-mcp
             description: "OAuth bridge from Claude.ai to a self-hosted OpenClaw assistant"
           - url: https://github.com/bshea-1/Routed
-            description: "Universal local router for Agent Skills across AI coding environments"
+            description: "Routes a coding prompt to the local skills that fit"
           - url: https://github.com/agentic-community/mcp-gateway-registry
             description: "MCP gateway and registry with OAuth"
           - url: https://github.com/supercorp-ai/supergateway
-            description: "Run a stdio MCP server over HTTP or SSE"
+            description: "Runs stdio MCP servers over HTTP, SSE, or WebSockets"
           - url: https://github.com/samanhappy/mcphub
             description: "Self-hosted gateway to connect and operate MCP servers"
           - url: https://github.com/adamwattis/mcp-proxy-server
@@ -798,6 +800,7 @@ categories:
           - url: https://github.com/VeyraX/veyrax-mcp
             description: VeyraX unified tool access via single MCP
           - url: https://github.com/metorial/metorial
+            description: "One MCP URL behind SSO, with per-user OAuth and an audit log"
           - url: https://github.com/integromat/make-mcp-server
           - url: https://github.com/archestra-ai/archestra
             description: Enterprise AI guardrails, registry, gateway, and orchestrator
