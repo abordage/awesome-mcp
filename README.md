@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-mcp?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-2,566-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-2,564-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-mcp?color=blue)](https://github.com/abordage/awesome-mcp/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-2,959,647-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-2,959,474-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-mcp)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -410,7 +410,6 @@
 - Searches, installs, and proxies other MCP servers [nacos-group/nacos-mcp-router](https://github.com/nacos-group/nacos-mcp-router) ☆`182`
 - Proxy that runs agent tool calls under a policy [wanaku-ai/wanaku](https://github.com/wanaku-ai/wanaku) ☆`139`
 - Exposes a task-sized toolset from many MCP servers [toolprint/hypertool-mcp](https://github.com/toolprint/hypertool-mcp) ☆`156`
-- Bridges Claude Desktop stdio to HTTP or SSE servers [lightconetech/mcp-gateway](https://github.com/lightconetech/mcp-gateway) ☆`153`
 - Aggregates other MCP servers into one plugged.in proxy [VeriTeknik/pluggedin-mcp-proxy](https://github.com/VeriTeknik/pluggedin-mcp-proxy) ☆`138`
 - Exposes stdio MCP servers over HTTP and a REST API [acehoss/mcp-gateway](https://github.com/acehoss/mcp-gateway) ☆`129`
 - Hides the full tool catalog behind a small fixed menu [MikkoParkkola/mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) ☆`92`
@@ -466,7 +465,6 @@
 - Lets an agent find and install other MCP tools [isaac-levine/forage](https://github.com/isaac-levine/forage) ☆`19`
 - Renamed and moved to Data-Everything/MCP-Platform [Data-Everything/mcp-server-templates](https://github.com/Data-Everything/mcp-server-templates) ☆`22`
 - Collection of agent skills for Claude Code, Manus, and OpenClaw [bytesagain/ai-skills](https://github.com/bytesagain/ai-skills) ☆`16`
-- Collects MCP servers published on the internet [chatmcp/mcp-server-collector](https://github.com/chatmcp/mcp-server-collector) ☆`20`
 ## Browser Automation
 
 
@@ -563,8 +561,8 @@
 - Reads and controls tmux panes, and can run commands there [nickgnd/tmux-mcp](https://github.com/nickgnd/tmux-mcp) ☆`307`
 - Runs a shell command or an argv process on the host [g0t4/mcp-server-commands](https://github.com/g0t4/mcp-server-commands) ☆`238`
 - Runs allowlisted shell commands and writes an audit log [tumf/mcp-shell-server](https://github.com/tumf/mcp-shell-server) ☆`201`
-- CLI and local server for many clients and model APIs, with rollback [sandbaseai/cli](https://github.com/sandbaseai/cli) ☆`184`
 - Controls the mouse and keyboard and reads the screen with OCR [AB498/computer-control-mcp](https://github.com/AB498/computer-control-mcp) ☆`180`
+- CLI and local server for many clients and model APIs, with rollback [sandbaseai/cli](https://github.com/sandbaseai/cli) ☆`184`
 - Gives an agent Android environments to develop and test on [babelcloud/gbox](https://github.com/babelcloud/gbox) ☆`184`
 - Runs allowlisted commands and flags in one directory [MladenSU/cli-mcp-server](https://github.com/MladenSU/cli-mcp-server) ☆`177`
 - Local shell history that also records what agents ran [AppachiTech/suvadu](https://github.com/AppachiTech/suvadu) ☆`136`
@@ -849,8 +847,8 @@
 
 - Interactive CSV data exploration [reading-plus-ai/mcp-server-data-exploration](https://github.com/reading-plus-ai/mcp-server-data-exploration) ☆`544`
 - Data Analysis With Vibes [kdqed/zaturn](https://github.com/kdqed/zaturn) ☆`75`
-- NetworkX graph algorithms for AI conversations [brightlikethelight/networkx-mcp-server](https://github.com/brightlikethelight/networkx-mcp-server) ☆`22`
 - AI-powered CSV data manipulation and analysis [santoshray02/csv-editor](https://github.com/santoshray02/csv-editor) ☆`25`
+- NetworkX graph algorithms for AI conversations [brightlikethelight/networkx-mcp-server](https://github.com/brightlikethelight/networkx-mcp-server) ☆`22`
 - JSON MCP server to filter only relevant data for your LLM [kehvinbehvin/json-mcp-filter](https://github.com/kehvinbehvin/json-mcp-filter) ☆`26`
 
 <a id="data--analytics--data-platforms"></a>
@@ -1812,9 +1810,9 @@
 - Jupiter DEX token swaps on Solana [kukapay/jupiter-mcp](https://github.com/kukapay/jupiter-mcp) ☆`29`
 - Generate Arbitrum Stylus contracts and Orbit chain code [Quantum3-Labs/ARBuilder](https://github.com/Quantum3-Labs/ARBuilder) ☆`24`
 - TON blockchain interaction [devonmojito/ton-blockchain-mcp](https://github.com/devonmojito/ton-blockchain-mcp) ☆`27`
+- An MCP server that detects potential risks in Solana meme tokens. [kukapay/rug-check-mcp](https://github.com/kukapay/rug-check-mcp) ☆`26`
 - Cryptocurrency info via Bitget API [pwh-pwh/coin-mcp-server](https://github.com/pwh-pwh/coin-mcp-server) ☆`26`
 - DEX pairs, tokens and markets from DexScreener [openSVM/dexscreener-mcp-server](https://github.com/openSVM/dexscreener-mcp-server) ☆`25`
-- An MCP server that detects potential risks in Solana meme tokens. [kukapay/rug-check-mcp](https://github.com/kukapay/rug-check-mcp) ☆`26`
 - Solana mcp sever to enable solana rpc methods [aldrin-labs/solana-mcp-server](https://github.com/aldrin-labs/solana-mcp-server) ☆`25`
 - A Model Context Protocol server for the Codex API [Codex-Data/codex-mcp](https://github.com/Codex-Data/codex-mcp) ☆`25`
 - ERC-20 token minting for AI agents [kukapay/token-minter-mcp](https://github.com/kukapay/token-minter-mcp) ☆`22`
@@ -2779,8 +2777,8 @@
 - Movies and TV: discovery, watch plans, and where to stream [Laksh-star/screenward](https://github.com/Laksh-star/screenward) ☆`78`
 - AniList MCP server for accessing anime and manga data [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp) ☆`90`
 - MCP server to check domain availability [imprvhub/mcp-domain-availability](https://github.com/imprvhub/mcp-domain-availability) ☆`62`
-- Quran.com verses, translations, tafsir [djalal/quran-mcp-server](https://github.com/djalal/quran-mcp-server) ☆`73`
 - Rijksmuseum artwork exploration [r-huijts/rijksmuseum-mcp](https://github.com/r-huijts/rijksmuseum-mcp) ☆`73`
+- Quran.com verses, translations, tafsir [djalal/quran-mcp-server](https://github.com/djalal/quran-mcp-server) ☆`73`
 - MCP server for Dappier AI integration [DappierAI/dappier-mcp](https://github.com/DappierAI/dappier-mcp) ☆`45`
 - Met Museum art collection discovery [mikechao/metmuseum-mcp](https://github.com/mikechao/metmuseum-mcp) ☆`36`
 - Wikidata API implementation [zzaebok/mcp-wikidata](https://github.com/zzaebok/mcp-wikidata) ☆`50`
@@ -3042,8 +3040,8 @@
 - Facebook posts, comments, insights automation [HagaiHen/facebook-mcp-server](https://github.com/HagaiHen/facebook-mcp-server) ☆`240`
 - Twitter interaction via MCP [adhikasp/mcp-twikit](https://github.com/adhikasp/mcp-twikit) ☆`237`
 - Publish video to TikTok, Reels, Shorts, X and Facebook [taisly/agent](https://github.com/taisly/agent) ☆`212`
-- Bilibili video search MCP service [34892002/bilibili-mcp-js](https://github.com/34892002/bilibili-mcp-js) ☆`199`
 - Model Context Protocol (MCP) with TikTok integration [Seym0n/tiktok-mcp](https://github.com/Seym0n/tiktok-mcp) ☆`214`
+- Bilibili video search MCP service [34892002/bilibili-mcp-js](https://github.com/34892002/bilibili-mcp-js) ☆`199`
 - Read X profiles, inboxes and posts without an X API key [ihuzaifashoukat/x-use](https://github.com/ihuzaifashoukat/x-use) ☆`190`
 - Instagram Direct messages MCP [trypeggy/instagram_dm_mcp](https://github.com/trypeggy/instagram_dm_mcp) ☆`192`
 - MCP server for Bilibili [XZXZZX-Ai/bilibili-mcp](https://github.com/XZXZZX-Ai/bilibili-mcp) ☆`57`
@@ -3346,9 +3344,12 @@
 1. Read-only GPU rental prices across providers [connormatthewdouglas/agent-work-stack-deals](https://github.com/connormatthewdouglas/agent-work-stack-deals) ☆`3`
 1. Allow AI systems to figure out when services are broken [domdomegg/downdetector-mcp](https://github.com/domdomegg/downdetector-mcp) ☆`3`
 1. Screen in any browser that agents draw on [open-kanvas/kanvas](https://github.com/open-kanvas/kanvas) ☆`4`
+1. Real, logged-in Chrome as compact text, every iframe included [AlexanderEstrella/leantab](https://github.com/AlexanderEstrella/leantab) ☆`0`
+1. Hosted MCP: invoice PDFs, SEPA/NACHA files, IBAN/VAT checks [aifusionone/allai-mcp](https://github.com/aifusionone/allai-mcp) ☆`0`
 1. Query the Drug Gene Interaction Database in plain language [QuentinCody/dgidb-mcp-server](https://github.com/QuentinCody/dgidb-mcp-server) ☆`0`
 1. Query clinical interpretations of cancer variants [QuentinCody/civic-mcp-server](https://github.com/QuentinCody/civic-mcp-server) ☆`0`
 1. Shares a team's fixes and decisions with every AI coding tool [cachly-dev/cachly-mcp](https://github.com/cachly-dev/cachly-mcp) ☆`2`
+1. Production errors with stack traces, logs, and traces for agents [LogBrewCo/mcp](https://github.com/LogBrewCo/mcp) ☆`5`
 1. Pull tables from local text PDFs into CSV files (CLI + [tidybytetools/pdf-table-pull-lite](https://github.com/tidybytetools/pdf-table-pull-lite) ☆`0`
 1. Turn key:value notes, CSV/TSV [tidybytetools/json-shaper-lite](https://github.com/tidybytetools/json-shaper-lite) ☆`0`
 1. Split Markdown into heading-based chunks [tidybytetools/md-chunk-lite](https://github.com/tidybytetools/md-chunk-lite) ☆`0`
@@ -3373,19 +3374,16 @@
 1. Builds and measures tours, tooltips, banners, and surveys. [andreycretsu/cueston-mcp](https://github.com/andreycretsu/cueston-mcp) ☆`3`
 1. Sample MCP Server for Spira by Inflectra (supports SpiraTest [Inflectra/mcp-server-spira](https://github.com/Inflectra/mcp-server-spira) ☆`1`
 1. Git-native memory for context across agent sessions. [Smart-AI-Memory/empathy-framework](https://github.com/Smart-AI-Memory/empathy-framework) ☆`13`
+1. Keyless docs & Ed25519 spend MCP for cards, eSIM, gift cards [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) ☆`0`
 1. Go client for the hosted Recall Kitchen MCP [Recall-Kitchen/rk-mcp](https://github.com/Recall-Kitchen/rk-mcp) ☆`2`
 1. MCP library for SearchUnify [searchunify/su-mcp](https://github.com/searchunify/su-mcp) ☆`6`
 1. Error tracking and uptime your coding agent runs, fixes re-checked live [prodbat/prodbat](https://github.com/prodbat/prodbat) ☆`0`
 1. Logged-in tab tools for agents, approved in page, WebSocket bridge. [hon2be/webmcp-gate](https://github.com/hon2be/webmcp-gate) ☆`1`
+1. Base L2 crypto mining game & P2P market MCP (14 tools) [BergerBerger/brass-perch-agent](https://github.com/BergerBerger/brass-perch-agent) ☆`0`
 1. Kash.click MCP server [Official] [paracetamol951/caisse-enregistreuse-mcp-server](https://github.com/paracetamol951/caisse-enregistreuse-mcp-server) ☆`3`
 1. Claude Code plugin client for Kling hosted image [klingai-tech/claude-plugin](https://github.com/klingai-tech/claude-plugin) ☆`7`
 1. Hosted MCP for AI-moderated voice interviews [nar-vardanyan/frank-mcp](https://github.com/nar-vardanyan/frank-mcp) ☆`0`
 1. Whisper, PDF OCR, R2/S3 & CWV MCP tools [stqnbapxao-source/structmint-b2b-automation-kit](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit) ☆`0`
-1. Search, preview and download free sound effects, music and ambience [soundza/soundza-mcp](https://github.com/soundza/soundza-mcp) ☆`1`
-1. Accountability infrastructure for long-running AI agents [cirwel/unitares](https://github.com/cirwel/unitares) ☆`6`
-1. Self-hostable GPU-aware job broker for your own machines [musharna/jobd](https://github.com/musharna/jobd) ☆`10`
-1. Plant genomics MCP server [musharna/plant-genomics-mcp](https://github.com/musharna/plant-genomics-mcp) ☆`9`
-1. Self-hosted reverse-engineering workspace API [boy-offi9-inc/hexforge-gateway](https://github.com/boy-offi9-inc/hexforge-gateway) ☆`15`
 
 
 
