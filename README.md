@@ -545,6 +545,7 @@
 - Searches files, edits them, and runs commands [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,580`
 - Calls MCP servers from TypeScript or the command line [openclaw/mcporter](https://github.com/openclaw/mcporter) ☆`5,151`
 - Turns an MCP, OpenAPI, or GraphQL server into a CLI [knowsuchagency/mcp2cli](https://github.com/knowsuchagency/mcp2cli) ☆`2,452`
+- Exposes calendar, mail, messages, files, and other Mac apps [mattt/iMCP](https://github.com/mattt/iMCP) ☆`2,076`
 - CLI for calling MCP servers over stdio or HTTP [f/mcptools](https://github.com/f/mcptools) ☆`1,635`
 - Runs SSH commands and transfers files on a remote host [classfang/ssh-mcp-server](https://github.com/classfang/ssh-mcp-server) ☆`1,123`
 - Runs SSH commands on Linux hosts, with approval [tufantunc/ssh-mcp](https://github.com/tufantunc/ssh-mcp) ☆`943`
@@ -569,7 +570,9 @@
 - Local shell history that also records what agents ran [AppachiTech/suvadu](https://github.com/AppachiTech/suvadu) ☆`136`
 - Runs file and git tools, with a raw shell only if enabled [sonirico/mcp-shell](https://github.com/sonirico/mcp-shell) ☆`115`
 - Lets an assistant use Mac apps, files, the terminal, and the browser [bulutarkan/mac-mcp](https://github.com/bulutarkan/mac-mcp) ☆`102`
+- Uses AppleScript or iCloud for mail, calendar, notes, and messages [MrGo2/icloud-mcp](https://github.com/MrGo2/icloud-mcp) ☆`97`
 - Runs show commands and guarded config through pyATS [automateyournetwork/pyATS_MCP](https://github.com/automateyournetwork/pyATS_MCP) ☆`92`
+- Connects local mail, chat, files, and Office for agents [colibird-ai/local-mcp-releases](https://github.com/colibird-ai/local-mcp-releases) ☆`85`
 - Manages SSH hosts from a terminal UI and an MCP server [danmartuszewski/hop](https://github.com/danmartuszewski/hop) ☆`64`
 - Controls the macOS mouse and keyboard through SwiftAutoGUI [NakaokaRei/swift-mcp-gui](https://github.com/NakaokaRei/swift-mcp-gui) ☆`61`
 - Turns YAML-defined shell commands into MCP tools [inercia/MCPShell](https://github.com/inercia/MCPShell) ☆`72`
@@ -678,70 +681,67 @@
 - Lists and edits Kubernetes resources, pods, and logs [strowk/mcp-k8s-go](https://github.com/strowk/mcp-k8s-go) ☆`383`
 - Recommends Kubernetes deploys and remediates issues [vfarcic/dot-ai](https://github.com/vfarcic/dot-ai) ☆`338`
 - Reads and edits Kubernetes resources and pod logs [reza-gholizade/k8s-mcp-server](https://github.com/reza-gholizade/k8s-mcp-server) ☆`191`
-- Multi-cluster Kubernetes dashboard with natural-language MCP [kubestellar/console](https://github.com/kubestellar/console) ☆`158`
-- Kubernetes cluster interaction [silenceper/mcp-k8s](https://github.com/silenceper/mcp-k8s) ☆`152`
-- Kubernetes SDK wrapping kubectl [weibaohui/kom](https://github.com/weibaohui/kom) ☆`150`
-- MKP Kubernetes MCP server [StacklokLabs/mkp](https://github.com/StacklokLabs/mkp) ☆`59`
-- MCP server for Helm package manager [zekker6/mcp-helm](https://github.com/zekker6/mcp-helm) ☆`29`
-- Kubernetes operator that deploys and checks MCP servers [vitorbari/mcp-operator](https://github.com/vitorbari/mcp-operator) ☆`29`
-- Kubernetes diagnosis and management [wenhuwang/mcp-k8s-eye](https://github.com/wenhuwang/mcp-k8s-eye) ☆`29`
-- Cyclops Kubernetes management [cyclops-ui/mcp-cyclops](https://github.com/cyclops-ui/mcp-cyclops) ☆`30`
-- An MCP Server for Kubernetes [basebandit/kai](https://github.com/basebandit/kai) ☆`20`
-- KubeSphere APIs for workspaces, clusters, users, and roles [kubesphere/ks-mcp-server](https://github.com/kubesphere/ks-mcp-server) ☆`17`
-- MCP Server for cert-manager [pibblokto/cert-manager-mcp-server](https://github.com/pibblokto/cert-manager-mcp-server) ☆`23`
-- An MCP (Model Context Protocol) server application [razvanmacovei/k8s-multicluster-mcp](https://github.com/razvanmacovei/k8s-multicluster-mcp) ☆`16`
+- Runs a multi-cluster Kubernetes dashboard [kubestellar/console](https://github.com/kubestellar/console) ☆`158`
+- Reads and edits Kubernetes resources and Helm releases [silenceper/mcp-k8s](https://github.com/silenceper/mcp-k8s) ☆`152`
+- Offers a Go SDK for Kubernetes calls and an MCP server [weibaohui/kom](https://github.com/weibaohui/kom) ☆`150`
+- Lists and applies Kubernetes resources and runs commands in pods [StacklokLabs/mkp](https://github.com/StacklokLabs/mkp) ☆`59`
+- Reads Helm chart files and values without Helm installed [zekker6/mcp-helm](https://github.com/zekker6/mcp-helm) ☆`29`
+- Deploys MCP servers on Kubernetes and checks that they speak MCP [vitorbari/mcp-operator](https://github.com/vitorbari/mcp-operator) ☆`29`
+- Manages Kubernetes resources and diagnoses workloads [wenhuwang/mcp-k8s-eye](https://github.com/wenhuwang/mcp-k8s-eye) ☆`29`
+- Creates and updates Kubernetes apps as Cyclops modules [cyclops-ui/mcp-cyclops](https://github.com/cyclops-ui/mcp-cyclops) ☆`30`
+- Manages Kubernetes workloads, networking, storage, and RBAC [basebandit/kai](https://github.com/basebandit/kai) ☆`20`
+- Reads KubeSphere workspaces, clusters, users, and extensions [kubesphere/ks-mcp-server](https://github.com/kubesphere/ks-mcp-server) ☆`17`
+- Manages and troubleshoots cert-manager certificates [pibblokto/cert-manager-mcp-server](https://github.com/pibblokto/cert-manager-mcp-server) ☆`23`
+- Manages several Kubernetes clusters from one server [razvanmacovei/k8s-multicluster-mcp](https://github.com/razvanmacovei/k8s-multicluster-mcp) ☆`16`
 
 <a id="cloud--infrastructure--virtualization--iac"></a>
 **Virtualization & IaC**
 
-- Terraform ecosystem integration for AI [hashicorp/terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server) ☆`1,564`
-- Terraform AI-assisted infrastructure [nwiizo/tfmcp](https://github.com/nwiizo/tfmcp) ☆`372`
-- Portainer container management [portainer/portainer-mcp](https://github.com/portainer/portainer-mcp) ☆`242`
-- Docker Hub MCP Server [docker/hub-mcp](https://github.com/docker/hub-mcp) ☆`173`
-- MCP server for 1Panel management [1Panel-dev/mcp-1panel](https://github.com/1Panel-dev/mcp-1panel) ☆`172`
-- A nomad MCP Server (modelcontextprotocol) [kocierik/mcp-nomad](https://github.com/kocierik/mcp-nomad) ☆`61`
-- MCP server providing OpenStack project management [call518/MCP-OpenStack-Ops](https://github.com/call518/MCP-OpenStack-Ops) ☆`54`
-- Use mcp to manage containerd [jokemanfire/mcp-containerd](https://github.com/jokemanfire/mcp-containerd) ☆`53`
-- MCP server for VMware ESXi management [bright8192/esxi-mcp-server](https://github.com/bright8192/esxi-mcp-server) ☆`65`
-- MCP server for managing Proxmox VE clusters through AI assistants [felhen-ai/mcp-proxmox](https://github.com/felhen-ai/mcp-proxmox) ☆`19`
-- Deploy a site onto 1Panel [ruibaby/1Panel-mcp](https://github.com/ruibaby/1Panel-mcp) ☆`36`
-- MCP Ansible Server [bsahane/mcp-ansible](https://github.com/bsahane/mcp-ansible) ☆`30`
-- Openstack mcp server [openstack-kr/python-openstackmcp-server](https://github.com/openstack-kr/python-openstackmcp-server) ☆`19`
-- Terraform Cloud API integration [severity1/terraform-cloud-mcp](https://github.com/severity1/terraform-cloud-mcp) ☆`23`
+- Reads Terraform providers, modules, and HCP workspaces [hashicorp/terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server) ☆`1,564`
+- Plans and applies local Terraform and reads registry data [nwiizo/tfmcp](https://github.com/nwiizo/tfmcp) ☆`372`
+- Calls Portainer for environments, GitOps, Docker, and Kubernetes [portainer/portainer-mcp](https://github.com/portainer/portainer-mcp) ☆`242`
+- Searches Docker Hub images and manages repositories [docker/hub-mcp](https://github.com/docker/hub-mcp) ☆`173`
+- Manages 1Panel websites, certificates, apps, and databases [1Panel-dev/mcp-1panel](https://github.com/1Panel-dev/mcp-1panel) ☆`172`
+- Inspects Nomad jobs, nodes, and variables, and can change them [kocierik/mcp-nomad](https://github.com/kocierik/mcp-nomad) ☆`61`
+- Reads one OpenStack project and can change it when enabled [call518/MCP-OpenStack-Ops](https://github.com/call518/MCP-OpenStack-Ops) ☆`54`
+- Manages containerd containers and images through CRI [jokemanfire/mcp-containerd](https://github.com/jokemanfire/mcp-containerd) ☆`53`
+- Manages virtual machines on ESXi and vCenter [bright8192/esxi-mcp-server](https://github.com/bright8192/esxi-mcp-server) ☆`65`
+- Creates Proxmox VMs and containers and manages snapshots [felhen-ai/mcp-proxmox](https://github.com/felhen-ai/mcp-proxmox) ☆`19`
+- Deploys a static website onto 1Panel [ruibaby/1Panel-mcp](https://github.com/ruibaby/1Panel-mcp) ☆`36`
+- Runs Ansible playbooks and roles against an inventory [bsahane/mcp-ansible](https://github.com/bsahane/mcp-ansible) ☆`30`
+- Manages OpenStack servers, images, and networks [openstack-kr/python-openstackmcp-server](https://github.com/openstack-kr/python-openstackmcp-server) ☆`19`
+- Manages Terraform Cloud workspaces, runs, and plans [severity1/terraform-cloud-mcp](https://github.com/severity1/terraform-cloud-mcp) ☆`23`
 ## Communication & Messaging
 
 
 <a id="communication--messaging--apple-messages"></a>
 **Apple Messages**
 
-- Access Messages, Contacts, Reminders on Mac [mattt/iMCP](https://github.com/mattt/iMCP) ☆`2,076`
-- MCP server for secure iMessage database access on macOS [carterlasalle/mac_messages_mcp](https://github.com/carterlasalle/mac_messages_mcp) ☆`346`
-- Safe iMessage database queries [hannesrudolph/imessage-query-fastmcp-mcp-server](https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server) ☆`85`
-- IMessage data reading from macOS [wyattjoh/imessage-mcp](https://github.com/wyattjoh/imessage-mcp) ☆`29`
-- Send iMessages and manage contacts through AppleScript [marissamarym/imessage-mcp-server](https://github.com/marissamarym/imessage-mcp-server) ☆`29`
+- Searches, reads, and sends macOS Messages [carterlasalle/mac_messages_mcp](https://github.com/carterlasalle/mac_messages_mcp) ☆`346`
+- Queries iMessage chats and attachments [hannesrudolph/imessage-query-fastmcp-mcp-server](https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server) ☆`85`
+- Reads the local iMessage database and can search contacts [wyattjoh/imessage-mcp](https://github.com/wyattjoh/imessage-mcp) ☆`29`
+- Sends iMessages and searches contacts via AppleScript [marissamarym/imessage-mcp-server](https://github.com/marissamarym/imessage-mcp-server) ☆`29`
 
 <a id="communication--messaging--email"></a>
 **Email**
 
-- AI email assistant for inbox zero [elie222/inbox-zero](https://github.com/elie222/inbox-zero) ☆`13,270`
-- Agents read, send and react to email on their own [Atomic-Mail/atomic-mail-agentic](https://github.com/Atomic-Mail/atomic-mail-agentic) ☆`258`
-- Read, search, send and file mail over IMAP and SMTP [codefuturist/email-mcp](https://github.com/codefuturist/email-mcp) ☆`176`
-- Mail on a JMAP server [wyattjoh/jmap-mcp](https://github.com/wyattjoh/jmap-mcp) ☆`181`
-- Access to Fastmail API for AI assistants [MadLlama25/fastmail-mcp](https://github.com/MadLlama25/fastmail-mcp) ☆`131`
-- IMAP, SMTP and Microsoft 365 mail for several accounts [tecnologicachile/mail-mcp](https://github.com/tecnologicachile/mail-mcp) ☆`128`
-- Search, draft and send Proton Mail [googlarz/proton-mail-bridge-client](https://github.com/googlarz/proton-mail-bridge-client) ☆`103`
-- Mail, calendar, contacts and notes through AppleScript or iCloud [MrGo2/icloud-mcp](https://github.com/MrGo2/icloud-mcp) ☆`97`
-- Email management via natural language [ZilongXue/claude-post](https://github.com/ZilongXue/claude-post) ☆`114`
-- Reach Mail, chat, files and Office on your Mac or PC [colibird-ai/local-mcp-releases](https://github.com/colibird-ai/local-mcp-releases) ☆`85`
-- Full-text search of Apple Mail, including large mailboxes [imdinu/apple-mail-mcp](https://github.com/imdinu/apple-mail-mcp) ☆`78`
-- Nylas email, calendar and contacts from the command line [nylas/cli](https://github.com/nylas/cli) ☆`84`
-- Create inboxes so agents can send and receive email [agentmail-to/agentmail-mcp](https://github.com/agentmail-to/agentmail-mcp) ☆`73`
-- Mailgun API integration [mailgun/mailgun-mcp-server](https://github.com/mailgun/mailgun-mcp-server) ☆`66`
-- Send and test email through Mailtrap, including sandboxes [mailtrap/mailtrap-mcp](https://github.com/mailtrap/mailtrap-mcp) ☆`66`
-- Self-hosted mail and approvals between agents [openagentemail/openagentemail](https://github.com/openagentemail/openagentemail) ☆`59`
-- Email with attachments for Gmail, Outlook, QQ [Shy2593666979/mcp-server-email](https://github.com/Shy2593666979/mcp-server-email) ☆`81`
-- SDKs, a CLI and MCP servers for Sendmux email [qubrics/qubrics-sdk](https://github.com/qubrics/qubrics-sdk) ☆`54`
-- Outlook mail and calendar through Microsoft Graph [desek/outlook-local-mcp](https://github.com/desek/outlook-local-mcp) ☆`47`
+- Organizes a Gmail or Outlook inbox and drafts replies [elie222/inbox-zero](https://github.com/elie222/inbox-zero) ☆`13,270`
+- Gives an agent an inbox it can read and send from [Atomic-Mail/atomic-mail-agentic](https://github.com/Atomic-Mail/atomic-mail-agentic) ☆`258`
+- Reads, searches, sends, and files mail over IMAP and SMTP [codefuturist/email-mcp](https://github.com/codefuturist/email-mcp) ☆`176`
+- Searches, moves, and sends mail on a JMAP server [wyattjoh/jmap-mcp](https://github.com/wyattjoh/jmap-mcp) ☆`181`
+- Reads and sends Fastmail mail, contacts, and calendar [MadLlama25/fastmail-mcp](https://github.com/MadLlama25/fastmail-mcp) ☆`131`
+- Reads and sends mail over IMAP, SMTP, EWS, and Graph [tecnologicachile/mail-mcp](https://github.com/tecnologicachile/mail-mcp) ☆`128`
+- Searches, drafts, and sends Proton Mail via Bridge [googlarz/proton-mail-bridge-client](https://github.com/googlarz/proton-mail-bridge-client) ☆`103`
+- Searches, reads, and sends mail [ZilongXue/claude-post](https://github.com/ZilongXue/claude-post) ☆`114`
+- Searches the full text of Apple Mail, including large mailboxes [imdinu/apple-mail-mcp](https://github.com/imdinu/apple-mail-mcp) ☆`78`
+- Manages Nylas mail, calendar, and contacts from the CLI or MCP [nylas/cli](https://github.com/nylas/cli) ☆`84`
+- Exposes the hosted AgentMail tool catalog [agentmail-to/agentmail-mcp](https://github.com/agentmail-to/agentmail-mcp) ☆`73`
+- Sends Mailgun mail and manages domains, routes, and templates [mailgun/mailgun-mcp-server](https://github.com/mailgun/mailgun-mcp-server) ☆`66`
+- Sends and tests mail through Mailtrap, including sandboxes [mailtrap/mailtrap-mcp](https://github.com/mailtrap/mailtrap-mcp) ☆`66`
+- Self-hosts agent mail and records task handoffs [openagentemail/openagentemail](https://github.com/openagentemail/openagentemail) ☆`59`
+- Sends attached mail and searches files to attach [Shy2593666979/mcp-server-email](https://github.com/Shy2593666979/mcp-server-email) ☆`81`
+- Sends and reads mail through the Qubrics SDKs and MCP tools [qubrics/qubrics-sdk](https://github.com/qubrics/qubrics-sdk) ☆`54`
+- Manages Outlook calendar and mail, and drafts messages [desek/outlook-local-mcp](https://github.com/desek/outlook-local-mcp) ☆`47`
 - Outlook mail, calendar and contacts [littlebearapps/outlook-assistant](https://github.com/littlebearapps/outlook-assistant) ☆`42`
 - Fast search of Apple Mail, including verified sends [parasxos/apple-mail-mcp](https://github.com/parasxos/apple-mail-mcp) ☆`39`
 - Gmail without local credentials [baryhuang/mcp-headless-gmail](https://github.com/baryhuang/mcp-headless-gmail) ☆`55`
@@ -3267,7 +3267,7 @@
 1. Gives an agent a local pentest tool set [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) ☆`14,271`
 1. Official TypeScript SDK for MCP [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) ☆`13,887`
 1. IDA Pro reverse engineering with AI [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) ☆`13,725`
-1. AI email assistant for inbox zero [elie222/inbox-zero](https://github.com/elie222/inbox-zero) ☆`13,270`
+1. Organizes a Gmail or Outlook inbox and drafts replies [elie222/inbox-zero](https://github.com/elie222/inbox-zero) ☆`13,270`
 1. Code search for Claude Code agents [zilliztech/claude-context](https://github.com/zilliztech/claude-context) ☆`12,767`
 1. Lets an agent use the Windows desktop, files, and apps [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ☆`12,597`
 1. Chrome extension that gives an agent the open browser [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) ☆`12,576`
