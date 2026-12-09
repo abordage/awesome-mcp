@@ -4463,6 +4463,8 @@ categories:
             description: "Stocks, coins, futures, FX, macro and ETF flows on one UTC clock"
           - url: https://github.com/AllRates-Today/central-bank-mcp
             description: "Official FX rates from central banks and tax authorities"
+          - url: https://github.com/lijiumixin/unhidea-research-mcp
+            description: "Hosted MCP: Wall Street equity research & targets"
       - name: Trading & Exchanges
         repos:
           - url: https://github.com/ariadng/metatrader-mcp-server
