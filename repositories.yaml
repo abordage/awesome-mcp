@@ -102,6 +102,8 @@ categories:
         repos:
           - url: https://github.com/rinadelph/Agent-MCP
             description: "Coordinates several agents on one software task"
+          - url: https://github.com/roboticforce/sugar
+            description: "Local board of agent tasks, cost, and history"
           - url: https://github.com/the-basilisk-ai/squad-mcp
             description: "Remote Model Context Protocol (MCP) server for Squad AI"
           - url: https://github.com/GongRzhe/A2A-MCP-Server
@@ -270,14 +272,10 @@ categories:
             description: "Local memory control plane for agents and teams"
           - url: https://github.com/alibaizhanov/mengram
             description: "Semantic, episodic and procedural memory"
-          - url: https://github.com/sandbaseai/cli
-            description: "CLI and local server for many clients and model APIs, with rollback"
           - url: https://github.com/dnotitia/akb
             description: "Org memory of docs, tables and files, addressed by URI"
           - url: https://github.com/Patdolitse/piia-engram
             description: "Local memory that can be read, edited, and overridden"
-          - url: https://github.com/Bevel-Software/Hexis
-            description: "Org-wide skills, tools, permissions and identity for agents"
           - url: https://github.com/IvenKooLab/loci
             description: "Shared memory with hybrid search and cited answers"
           - url: https://github.com/kunwar-shah/claudex
@@ -480,8 +478,6 @@ categories:
             description: "Remote MCP server: cross-AI continuity with a verifiable receipt"
           - url: https://github.com/elvismdev/mem0-mcp-selfhosted
             description: "Self-hosted mem0 memory using Qdrant, Neo4j and Ollama"
-          - url: https://github.com/roboticforce/sugar
-            description: "Local board of agent tasks, cost, and history"
           - url: https://github.com/Thanatos9404/llmslim
             description: "Long-term memory and compression without another model"
           - url: https://github.com/cyberchitta/llm-context.py
@@ -490,8 +486,6 @@ categories:
             description: "Shared memory in a git-backed markdown vault"
           - url: https://github.com/tonydzi/sqlite-graph-memory
             description: "Agent memory for Claude Code, Cursor, Codex"
-          - url: https://github.com/lamemind/mcp-server-multiverse
-            description: "Runs isolated copies of one MCP server side by side"
           - url: https://github.com/contextstream/mcp-server
             description: Shared project context for AI coding agents across MCP clients
           - url: https://github.com/delorenj/mcp-qdrant-memory
@@ -684,6 +678,8 @@ categories:
         repos:
           - url: https://github.com/HelpCode-ai/anythingmcp
             description: Self-hosted gateway from REST, SOAP, GraphQL, and SQL
+          - url: https://github.com/lamemind/mcp-server-multiverse
+            description: "Runs isolated copies of one MCP server side by side"
           - url: https://github.com/sxhxliang/mcp-access-point
             description: Convert any web server to MCP instantly
           - url: https://github.com/tigranbs/mcgravity
@@ -798,6 +794,8 @@ categories:
             description: "API gateway for REST, GraphQL, gRPC, and MCP"
       - name: Platforms & Registries
         repos:
+          - url: https://github.com/Bevel-Software/Hexis
+            description: "Org-wide skills, tools, permissions and identity for agents"
           - url: https://github.com/juspay/neurolink
             description: Universal AI platform with MCP and multi-provider support
           - url: https://github.com/wegotdocs/open-mcp
@@ -1073,6 +1071,8 @@ categories:
         description: Approve terminal commands after risk and access checks
       - url: https://github.com/ooples/mcp-console-automation
         description: MCP for AI-driven console automation and monitoring
+      - url: https://github.com/sandbaseai/cli
+        description: "CLI and local server for many clients and model APIs, with rollback"
       - url: https://github.com/sonirico/mcp-shell
         description: Secure, auditable shell commands for AI
       - url: https://github.com/tufantunc/ssh-mcp
