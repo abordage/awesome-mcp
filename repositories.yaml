@@ -2067,49 +2067,49 @@ categories:
       - name: Multi-Database Tools
         repos:
           - url: https://github.com/bytebase/dbhub
-            description: Token-efficient multi-database MCP
+            description: "Runs SQL on Postgres, MySQL, SQL Server, and more"
           - url: https://github.com/Canner/wren-engine
             description: Semantic engine for MCP clients and AI
           - url: https://github.com/centralmind/gateway
-            description: Universal database MCP for LLMs
+            description: "Exposes a database through MCP or OpenAPI"
           - url: https://github.com/dreamfactorysoftware/df-mcp
             description: "DreamFactory is a self-hosted platform providing governed"
           - url: https://github.com/ferrants/memvid-mcp-server
           - url: https://github.com/FreePeak/db-mcp-server
-            description: MCP server for database operations
+            description: "Queries several databases and can open a transaction"
           - url: https://github.com/googleapis/genai-toolbox
             description: "Connects agents to databases and hosts custom tools"
           - url: https://github.com/OpenLinkSoftware/mcp-jdbc-server
-            description: Java JDBC access for SQL databases
+            description: "Lists JDBC schemas and describes tables"
           - url: https://github.com/OpenLinkSoftware/mcp-odbc-server
           - url: https://github.com/prisma/mcp
             description: Prisma database workflows
           - url: https://github.com/runekaagaard/mcp-alchemy
-            description: MCP server for SQLAlchemy database operations
+            description: "Lists SQLAlchemy tables and reads their schema"
           - url: https://github.com/schemacrawler/SchemaCrawler-AI-MCP-Server-Usage
-            description: How to use SchemaCrawler AI MCP Server
+            description: "Calls the SchemaCrawler AI server"
           - url: https://github.com/TheRaLabs/legion-mcp
             description: "Queries several SQL databases through one API"
           - url: https://github.com/XGenerationLab/xiyan_mcp_server
-            description: Natural language database queries
+            description: "Turns questions into SQL for a connected database"
           - url: https://github.com/damms005/devdb-vscode
-            description: Zero-config VS Code database extension
+            description: "Browses a project's database in VS Code or Cursor"
           - url: https://github.com/executeautomation/mcp-database-server
-            description: Connect to SQLite, SQL Server, PostgreSQL
+            description: "Queries SQLite, SQL Server, Postgres, and MySQL"
           - url: https://github.com/GibsonAI/mcp
           - url: https://github.com/HarperFast/mcp-server
           - url: https://github.com/FROWNINGdev/orm-lens
-            description: "ER diagrams, N+1 and migration risk for Django and SQLAlchemy"
+            description: "Diagrams Django and SQLAlchemy models and flags N+1 risk"
           - url: https://github.com/yimindev/dati
-            description: "Turn your database into secure, semantically rich MCP tools for agents."
+            description: "Publishes databases as access-controlled MCP tools"
           - url: https://github.com/FocusSearch/focus_mcp_sql
-            description: "Natural language to SQL, parsed from keywords"
+            description: "Turns a question into SQL after a keyword check"
           - url: https://github.com/theronic/datomic-mcp
-            description: "Query a Datomic database"
+            description: "Queries Datomic with q, pull, and datoms"
           - url: https://github.com/codeurali/mcp-dataverse
-            description: "MCP server for Microsoft Dataverse Web API for devs !"
+            description: "Reads and writes Microsoft Dataverse schema and records"
           - url: https://github.com/wangzhaobo168/dm-mcp-server
-            description: "Lists Dameng tables, their structure, and read-only SQL."
+            description: "Lists Dameng tables and runs read-only SQL"
           - url: https://github.com/SidneyBissoli/ibge-br-mcp
             description: "MCP Server for IBGE APIs - Brazilian geographic"
           - url: https://github.com/caretdev/mcp-server-iris
@@ -2123,65 +2123,73 @@ categories:
           - url: https://github.com/astandrik/local-ydb-toolkit
             description: "Codex skill and MCP server for operating Docker-based local"
           - url: https://github.com/jdbcx/jdbcx
-            description: "JDBC driver for queries across languages, with an optional bridge"
+            description: "Extends JDBC with multi-language queries and a remote bridge"
           - url: https://github.com/julien040/anyquery
-            description: "Query GitHub, Notion, Airtable, and other tools with SQL"
+            description: "Queries apps, files, and databases with SQL"
           - url: https://github.com/donghao1393/mcp-dbutils
-            description: Multi-database connector for SQLite, MySQL, PostgreSQL
+            description: "Reads SQLite, MySQL, and Postgres without writes"
           - url: https://github.com/haymon-ai/dbmcp
-            description: "MySQL, MariaDB, PostgreSQL and SQLite, with PII redaction"
+            description: "Queries MySQL, MariaDB, Postgres, and SQLite with redaction"
           - url: https://github.com/slotix/dbconvert-streams-public
-            description: "Query and replicate data across databases, with CDC"
+            description: "Queries databases and replicates them with CDC"
           - url: https://github.com/cuongtl1992/mcp-dbs
-            description: "Query SQLite, SQL Server and PostgreSQL"
+            description: "Queries SQLite, SQL Server, Postgres, and MongoDB"
           - url: https://github.com/busabase/busabase
-            description: "Local database and workspace where agents store data and skills"
+            description: "Stores shared records, docs, and skills for agents"
           - url: https://github.com/prest/prest
             description: "Serves REST and MCP on an existing Postgres or MySQL"
       - name: NoSQL & Document
         repos:
           - url: https://github.com/Couchbase-Ecosystem/mcp-server-couchbase
-            description: Couchbase database cluster integration
+            description: "Queries Couchbase and can run in read-only mode"
           - url: https://github.com/furey/mongodb-lens
+            description: "Queries MongoDB, runs aggregations, and explains plans"
           - url: https://github.com/kiliczsh/mcp-mongo-server
+            description: "Queries and writes MongoDB, with a read-only mode"
           - url: https://github.com/montumodi/mongodb-atlas-mcp-server
           - url: https://github.com/QuantGeekDev/mongo-mcp
+            description: "Queries MongoDB and can insert, update, or delete"
           - url: https://github.com/mongodb-js/mongodb-mcp-server
-            description: Connect to MongoDB and Atlas clusters
+            description: "Queries MongoDB and manages Atlas clusters"
           - url: https://github.com/datastax/astra-db-mcp
+            description: "Manages Astra DB collections, records, and vector search"
           - url: https://github.com/kurrent-io/mcp-server
           - url: https://github.com/nabid-pf/mongo-mongoose-mcp
           - url: https://github.com/Aniket310101/MCP-Server-Couchbase
             description: "A Model Context Protocol (MCP) server that enables LLMs to interact directly with Couchbase databases. Query buckets, execute N1QL queries, and manage data seamlessly through"
           - url: https://github.com/aliyun/alibabacloud-tablestore-mcp-server
-            description: MCP server for Alibaba Tablestore NoSQL
+            description: "Ships Tablestore samples in Java and Python"
           - url: https://github.com/fireproof-storage/mcp-database-server
+            description: "Stores and queries JSON documents in Fireproof"
           - url: https://github.com/ExpeditedProjects/hutchdb
-            description: "Schema-free store agents can write to and query together"
+            description: "Stores shared agent records without a fixed schema"
           - url: https://github.com/AzureCosmosDB/azure-cosmos-mcp-server-samples
-            description: "Sample MCP servers on Azure Cosmos DB"
+            description: "Shows four Cosmos DB sample servers"
       - name: SQL Databases
         repos:
           - url: https://github.com/amineelkouhen/mcp-cockroachdb
           - url: https://github.com/apache/doris-mcp-server
+            description: "Queries Apache Doris and inspects the cluster, read-only"
           - url: https://github.com/benborla/mcp-server-mysql
-            description: MCP server for MySQL database operations
+            description: "Queries MySQL and writes only when that is enabled"
           - url: https://github.com/c4pt0r/mcp-server-tidb
           - url: https://github.com/crystaldba/postgres-mcp
-            description: Postgres with read/write access and performance
+            description: "Checks Postgres health, tunes indexes, and runs SQL"
           - url: https://github.com/Dataring-engineering/mcp-server-trino
           - url: https://github.com/dave-wind/mysql-mcp-server
           - url: https://github.com/designcomputer/mysql_mcp_server
-            description: Secure MySQL database interaction
+            description: "Lists MySQL tables and runs SELECT or DML"
           - url: https://github.com/dolthub/dolt-mcp
           - url: https://github.com/f4ww4z/mcp-mysql-server
+            description: "Connects to MySQL and runs SELECT or writes"
           - url: https://github.com/gigamori/mcp-run-sql-connectorx
           - url: https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server
-            description: Read-only SQLite database access
+            description: "Runs read-only SQL on SQLite"
           - url: https://github.com/isdaniel/pgtuner_mcp
           - url: https://github.com/jparkerweb/mcp-sqlite
-            description: Comprehensive SQLite interaction
+            description: "Reads and writes a SQLite database"
           - url: https://github.com/oceanbase/awesome-oceanbase-mcp
+            description: "Ships OceanBase servers for SQL and cluster ops"
           - url: https://github.com/OpenLinkSoftware/mcp-sqlalchemy-server
             description: ODBC server with FastAPI and SQLAlchemy
           - url: https://github.com/panasenco/mcp-sqlite
@@ -2190,13 +2198,15 @@ categories:
             description: SingleStore database management API
           - url: https://github.com/skysqlinc/skysql-mcp
           - url: https://github.com/StarRocks/mcp-server-starrocks
+            description: "Runs StarRocks SQL and can chart the result"
           - url: https://github.com/subnetmarco/pgmcp
+            description: "Asks a Postgres database in plain language"
           - url: https://github.com/Teradata/teradata-mcp-server
             description: Teradata database integration
           - url: https://github.com/tuannvm/mcp-trino
-            description: High-performance Trino MCP in Go
+            description: "Runs Trino SQL and lists catalogs, schemas, and tables"
           - url: https://github.com/wenb1n-dev/mysql_mcp_server_pro
-            description: Enhanced MySQL with anomaly analysis
+            description: "Runs MySQL SQL and checks locks, health, and plans"
           - url: https://github.com/wenb1n-dev/SmartDB_MCP
             description: "Query MySQL, Postgres, Redis, and other databases over MCP"
           - url: https://github.com/Xexr/mcp-libsql
@@ -2206,8 +2216,9 @@ categories:
           - url: https://github.com/Zhwt/go-mcp-mysql
             description: Go-based MCP server for MySQL
           - url: https://github.com/mariadb/mcp
+            description: "Retired MariaDB server; development moved to ai-plugins"
           - url: https://github.com/call518/MCP-PostgreSQL-Ops
-            description: PostgreSQL operations and monitoring
+            description: "Inspects Postgres locks, bloat, and slow queries"
           - url: https://github.com/aliyun/alibabacloud-rds-openapi-mcp-server
           - url: https://github.com/KWDB/kwdb-mcp-server
           - url: https://github.com/pingcap/pytidb
@@ -2222,13 +2233,13 @@ categories:
           - url: https://github.com/arturborycki/mcp-teradata
           - url: https://github.com/nolleh/mcp-vertica
           - url: https://github.com/oracle/mcp
-            description: "Tools for managing Oracle products"
+            description: "Ships reference MCP servers for Oracle products"
           - url: https://github.com/RichardHan/mssql_mcp_server
-            description: "Query SQL Server through a limited interface"
+            description: "Lists SQL Server tables and runs SQL, writes if enabled"
           - url: https://github.com/HenkDz/postgresql-mcp-server
-            description: "PostgreSQL admin tools folded into a smaller set"
+            description: "Manages Postgres and starts in read-only mode"
           - url: https://github.com/ashishsinha1602/schemagate
-            description: "Text-to-SQL that only shows tables the caller may read"
+            description: "Sends text-to-SQL only the tables the caller may read"
           - url: https://github.com/JexinSam/mssql_mcp_server
             description: "Controlled access to Microsoft SQL Server"
           - url: https://github.com/drhalto/agentmako
