@@ -7499,6 +7499,8 @@ categories:
       - url: https://github.com/nicklaunches/youtube-advanced-suite
         description: "Read-only YouTube channel analytics (unofficial)"
       - url: https://github.com/xpzouying/xiaohongshu-mcp
+      - url: https://github.com/ScrapeAtlas/social-media-agent-skills
+        description: "Agent skills and MCP config for public social media data across 60 platforms"
     subcategories:
       - name: LinkedIn
         repos:
