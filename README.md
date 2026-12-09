@@ -486,6 +486,7 @@
 - Sends a pointed-at DOM element to the coding agent [etsd-tech/mcp-pointer](https://github.com/etsd-tech/mcp-pointer) ☆`598`
 - Drives a new browser or an existing Chrome window [merajmehrabi/puppeteer-mcp-server](https://github.com/merajmehrabi/puppeteer-mcp-server) ☆`493`
 - Drives a browser through Selenium WebDriver [angiejones/mcp-selenium](https://github.com/angiejones/mcp-selenium) ☆`432`
+- Opens tabs and reads page text through a Firefox extension [eyalzh/browser-control-mcp](https://github.com/eyalzh/browser-control-mcp) ☆`364`
 - Drives the signed-in Chrome from the DOM, for an agent [fullselfbrowsing/FSB](https://github.com/fullselfbrowsing/FSB) ☆`206`
 - Hosts a Chrome session an agent can hand back to a person [julianosig/easi.run](https://github.com/julianosig/easi.run) ☆`199`
 - Connects an agent to the Perplexity Comet browser [hanzili/comet-mcp](https://github.com/hanzili/comet-mcp) ☆`183`
@@ -499,71 +500,68 @@
 - Drives browsers and mobile apps through WebdriverIO [webdriverio/mcp](https://github.com/webdriverio/mcp) ☆`46`
 - Solves CAPTCHAs and collects web data for an agent [2captcha/2captcha-mcp](https://github.com/2captcha/2captcha-mcp) ☆`45`
 - Fetches a login-protected page after the person approves [ymw0407/auth-fetch-mcp](https://github.com/ymw0407/auth-fetch-mcp) ☆`36`
-- Manage GoLogin browser profiles, proxies, and fingerprints [gologinapp/gologin-mcp](https://github.com/gologinapp/gologin-mcp) ☆`24`
-- Ghostfox - the browser that can SEE: Gecko-native agent browser [autokeren/ghostfox](https://github.com/autokeren/ghostfox) ☆`25`
-- Local markdown extraction, site crawls and keyless search [illien-dev/svipall](https://github.com/illien-dev/svipall) ☆`24`
-- Rust-based browser automation MCP server [BB-fat/browser-use-rs](https://github.com/BB-fat/browser-use-rs) ☆`44`
-- Record a logged-in browser task once and replay it without a model [LeonTing1010/tap](https://github.com/LeonTing1010/tap) ☆`19`
+- Self-hosted stealth browser an agent can see and drive [autokeren/ghostfox](https://github.com/autokeren/ghostfox) ☆`25`
+- Manages GoLogin browser profiles, proxies, and fingerprints [gologinapp/gologin-mcp](https://github.com/gologinapp/gologin-mcp) ☆`24`
+- Drives Chrome over CDP from a Rust library [BB-fat/browser-use-rs](https://github.com/BB-fat/browser-use-rs) ☆`44`
 - Browser automation that uses semantic snapshots, not raw HTML [drisplabs/browser-mcp](https://github.com/drisplabs/browser-mcp) ☆`19`
-- Computer use for your agents across the Omarchy machines you own [MayberryDT/ibara](https://github.com/MayberryDT/ibara) ☆`16`
-- Control Zen Browser over a WebSocket, without Selenium [sh6drack/zen-mcp](https://github.com/sh6drack/zen-mcp) ☆`31`
-- Lightweight browser for agents, with a path to a full browser [protostatis/unbrowser](https://github.com/protostatis/unbrowser) ☆`19`
-- Hover labels on any web page, with no browser extension [mcpware/ui-annotator-mcp](https://github.com/mcpware/ui-annotator-mcp) ☆`21`
+- Records a logged-in browser task and replays it without a model [LeonTing1010/tap](https://github.com/LeonTing1010/tap) ☆`19`
+- Drives Zen Browser over a WebSocket, without Selenium [sh6drack/zen-mcp](https://github.com/sh6drack/zen-mcp) ☆`31`
+- Browses without Chrome, and can hand off to a real browser [protostatis/unbrowser](https://github.com/protostatis/unbrowser) ☆`19`
+- Puts hover labels on page elements, with no extension [mcpware/ui-annotator-mcp](https://github.com/mcpware/ui-annotator-mcp) ☆`21`
 
 <a id="browser-automation--cloud-services"></a>
 **Cloud Services**
 
 - Cloud browsers and a Playwright framework for agents [nottelabs/notte](https://github.com/nottelabs/notte) ☆`2,102`
-- A MCP server implementation for hyperbrowser [hyperbrowserai/mcp](https://github.com/hyperbrowserai/mcp) ☆`793`
-- BrowserStack's Official MCP Server [browserstack/mcp-server](https://github.com/browserstack/mcp-server) ☆`155`
-- Secure cloud-browser automation on Kernel [kernel/kernel-mcp-server](https://github.com/kernel/kernel-mcp-server) ☆`40`
-- Official MCP server for the Browserless.io [browserless/browserless-mcp](https://github.com/browserless/browserless-mcp) ☆`19`
+- Scrapes pages and runs browser agents in Hyperbrowser [hyperbrowserai/mcp](https://github.com/hyperbrowserai/mcp) ☆`793`
+- Runs and debugs BrowserStack tests from the editor [browserstack/mcp-server](https://github.com/browserstack/mcp-server) ☆`155`
+- Runs cloud browsers on Kernel [kernel/kernel-mcp-server](https://github.com/kernel/kernel-mcp-server) ☆`40`
+- Exposes the Browserless scraper API to an agent [browserless/browserless-mcp](https://github.com/browserless/browserless-mcp) ☆`19`
 
 <a id="browser-automation--devtools"></a>
 **DevTools**
 
-- Chrome DevTools for coding agents [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`62,334`
-- Shows browser logs in Cursor and other MCP IDEs [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) ☆`7,349`
-- MCP server for Firefox DevTools integration [mozilla/firefox-mcp](https://github.com/mozilla/firefox-mcp) ☆`657`
-- Browser control via extension for AI agents [eyalzh/browser-control-mcp](https://github.com/eyalzh/browser-control-mcp) ☆`364`
-- Automate Safari through AppleScript while keeping logins [achiya-automation/safari-mcp](https://github.com/achiya-automation/safari-mcp) ☆`254`
-- An MCP server to allow you to debug webpages using LLMs [robertheadley/chrome-debug-mcp](https://github.com/robertheadley/chrome-debug-mcp) ☆`45`
+- Lets a coding agent inspect and drive live Chrome [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`62,334`
+- Streams console, network, and screenshots from Chrome [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) ☆`7,349`
+- Lets an agent browse and debug pages in Firefox [mozilla/firefox-mcp](https://github.com/mozilla/firefox-mcp) ☆`657`
+- Drives the signed-in Safari through AppleScript [achiya-automation/safari-mcp](https://github.com/achiya-automation/safari-mcp) ☆`254`
 
 <a id="browser-automation--playwright"></a>
 **Playwright**
 
-- Playwright MCP server [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`40,714`
-- MCP server for Playwright browser testing [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) ☆`5,686`
-- MCP server for browser automation using Playwright [VikashLoomba/MCP-Server-Playwright](https://github.com/VikashLoomba/MCP-Server-Playwright) ☆`297`
-- Playwright MCP on CloakBrowser Chromium [swimmwatch/cloakbrowser-mcp](https://github.com/swimmwatch/cloakbrowser-mcp) ☆`188`
-- Enhanced Playwright browser automation [blackwhite084/playwright-plus-python-mcp](https://github.com/blackwhite084/playwright-plus-python-mcp) ☆`187`
-- Record a browser page as a GIF or video [mcpware/pagecast](https://github.com/mcpware/pagecast) ☆`57`
-- Azure OpenAI with Playwright browser control [kimtth/mcp-aoai-web-browsing](https://github.com/kimtth/mcp-aoai-web-browsing) ☆`35`
-- Headless browsing with Playwright [random-robbie/mcp-web-browser](https://github.com/random-robbie/mcp-web-browser) ☆`27`
-- Browser automation with Playwright in Python [twolven/mcp-server-puppeteer-py](https://github.com/twolven/mcp-server-puppeteer-py) ☆`19`
+- Lets an agent drive pages through accessibility snapshots [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`40,714`
+- Drives pages with Playwright and can emit test code [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) ☆`5,686`
+- Drives pages, takes screenshots, and runs JavaScript [VikashLoomba/MCP-Server-Playwright](https://github.com/VikashLoomba/MCP-Server-Playwright) ☆`297`
+- Runs Playwright MCP tools on CloakBrowser Chromium [swimmwatch/cloakbrowser-mcp](https://github.com/swimmwatch/cloakbrowser-mcp) ☆`188`
+- Clicks, fills, and screenshots a page [blackwhite084/playwright-plus-python-mcp](https://github.com/blackwhite084/playwright-plus-python-mcp) ☆`187`
+- Records a browser page as a GIF or video [mcpware/pagecast](https://github.com/mcpware/pagecast) ☆`57`
+- Sample of Azure OpenAI browsing through Playwright [kimtth/mcp-aoai-web-browsing](https://github.com/kimtth/mcp-aoai-web-browsing) ☆`35`
+- Browses headless with Playwright and returns the page [random-robbie/mcp-web-browser](https://github.com/random-robbie/mcp-web-browser) ☆`27`
+- Drives a page with Playwright and Greasemonkey scripts [robertheadley/chrome-debug-mcp](https://github.com/robertheadley/chrome-debug-mcp) ☆`45`
+- Drives pages with Playwright from Python [twolven/mcp-server-puppeteer-py](https://github.com/twolven/mcp-server-puppeteer-py) ☆`19`
 ## CLI Tools
 
-- MCP Server for Computer Use in Windows [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ☆`12,597`
-- Terminal control, file search, diff editing [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,580`
+- Lets an agent use the Windows desktop, files, and apps [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ☆`12,597`
+- Searches files, edits them, and runs commands [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,580`
 - Calls MCP servers from TypeScript or the command line [openclaw/mcporter](https://github.com/openclaw/mcporter) ☆`5,151`
 - Turns an MCP, OpenAPI, or GraphQL server into a CLI [knowsuchagency/mcp2cli](https://github.com/knowsuchagency/mcp2cli) ☆`2,452`
 - CLI for calling MCP servers over stdio or HTTP [f/mcptools](https://github.com/f/mcptools) ☆`1,635`
-- SSH MCP server included in official repo [classfang/ssh-mcp-server](https://github.com/classfang/ssh-mcp-server) ☆`1,123`
-- SSH control for Linux servers [tufantunc/ssh-mcp](https://github.com/tufantunc/ssh-mcp) ☆`943`
-- Run Linux-style commands on Windows by translating bash to PowerShell [20000419/fauxnix](https://github.com/20000419/fauxnix) ☆`900`
-- SSH commands and file copy, with approval [bvisible/mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager) ☆`566`
-- ITerm command execution for REPL/CLI [ferrislucas/iterm-mcp](https://github.com/ferrislucas/iterm-mcp) ☆`574`
-- AI agent for full Mac control [baryhuang/mcp-remote-macos-use](https://github.com/baryhuang/mcp-remote-macos-use) ☆`493`
-- Execute AppleScript for Mac control [peakmojo/applescript-mcp](https://github.com/peakmojo/applescript-mcp) ☆`467`
-- CLI that compresses MCP tool schemas and discovers servers [activeing123/mcptoon](https://github.com/activeing123/mcptoon) ☆`448`
-- A CLI inspector for the Model Context Protocol [wong2/mcp-cli](https://github.com/wong2/mcp-cli) ☆`446`
-- Full computer control for AI models [domdomegg/computer-use-mcp](https://github.com/domdomegg/computer-use-mcp) ☆`412`
+- Runs SSH commands and transfers files on a remote host [classfang/ssh-mcp-server](https://github.com/classfang/ssh-mcp-server) ☆`1,123`
+- Runs SSH commands on Linux hosts, with approval [tufantunc/ssh-mcp](https://github.com/tufantunc/ssh-mcp) ☆`943`
+- Translates bash to PowerShell and runs it on Windows [20000419/fauxnix](https://github.com/20000419/fauxnix) ☆`900`
+- Runs SSH commands and copies files, with approval [bvisible/mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager) ☆`566`
+- Runs commands in the current iTerm session [ferrislucas/iterm-mcp](https://github.com/ferrislucas/iterm-mcp) ☆`574`
+- Controls a local or remote Mac desktop [baryhuang/mcp-remote-macos-use](https://github.com/baryhuang/mcp-remote-macos-use) ☆`493`
+- Runs AppleScript to control the Mac [peakmojo/applescript-mcp](https://github.com/peakmojo/applescript-mcp) ☆`467`
+- Shares one skill and MCP set across agents, with smaller schemas [activeing123/mcptoon](https://github.com/activeing123/mcptoon) ☆`448`
+- CLI that lists and calls tools on an MCP server [wong2/mcp-cli](https://github.com/wong2/mcp-cli) ☆`446`
+- Gives a model control of the local desktop [domdomegg/computer-use-mcp](https://github.com/domdomegg/computer-use-mcp) ☆`412`
 - Desktop control from screen text and accessibility names [AmrDab/clawdcursor](https://github.com/AmrDab/clawdcursor) ☆`408`
-- A macOS AppleScript MCP server [joshrutkowski/applescript-mcp](https://github.com/joshrutkowski/applescript-mcp) ☆`397`
+- Runs AppleScript for calendars, files, and notifications [joshrutkowski/applescript-mcp](https://github.com/joshrutkowski/applescript-mcp) ☆`397`
 - Typed Linux admin actions with an audit log and rollback [lacs-project/sysknife](https://github.com/lacs-project/sysknife) ☆`376`
-- A MCP server for our beloved terminal multiplexer tmux. [nickgnd/tmux-mcp](https://github.com/nickgnd/tmux-mcp) ☆`307`
-- MCP server to run commands (runProcess tool) [g0t4/mcp-server-commands](https://github.com/g0t4/mcp-server-commands) ☆`238`
-- Shell execution with whitelisted commands [tumf/mcp-shell-server](https://github.com/tumf/mcp-shell-server) ☆`201`
+- Reads and controls tmux panes, and can run commands there [nickgnd/tmux-mcp](https://github.com/nickgnd/tmux-mcp) ☆`307`
+- Runs a shell command or an argv process on the host [g0t4/mcp-server-commands](https://github.com/g0t4/mcp-server-commands) ☆`238`
+- Runs allowlisted shell commands and writes an audit log [tumf/mcp-shell-server](https://github.com/tumf/mcp-shell-server) ☆`201`
 - CLI and local server for many clients and model APIs, with rollback [sandbaseai/cli](https://github.com/sandbaseai/cli) ☆`184`
 - Mouse, keyboard, OCR via PyAutoGUI [AB498/computer-control-mcp](https://github.com/AB498/computer-control-mcp) ☆`180`
 - CLI with secure execution and custom policies [MladenSU/cli-mcp-server](https://github.com/MladenSU/cli-mcp-server) ☆`177`
@@ -590,6 +588,7 @@
 - Approve terminal commands after risk and access checks [OthmaneBlial/term_mcp_deepseek](https://github.com/OthmaneBlial/term_mcp_deepseek) ☆`17`
 - Mac toolbox for screenshots, OCR, windows and shortcuts [ostapondo/Plonk](https://github.com/ostapondo/Plonk) ☆`17`
 - ClawTouch MCP server - exposes a real USB-HID keyboard/mouse [tinqiao-oss/clawtouch-mcp](https://github.com/tinqiao-oss/clawtouch-mcp) ☆`16`
+- Runs an agent on a spare Omarchy desktop [MayberryDT/ibara](https://github.com/MayberryDT/ibara) ☆`16`
 - Connect Claude to a local terminal and files through MCP [54yyyu/code-mcp](https://github.com/54yyyu/code-mcp) ☆`38`
 - Community MCP server for hyprctl [stefanoamorelli/hyprmcp](https://github.com/stefanoamorelli/hyprmcp) ☆`34`
 - Spawn and watch terminal sessions for coding agents [ferodrigop/forge](https://github.com/ferodrigop/forge) ☆`29`
@@ -3162,6 +3161,7 @@
 - Web scraping with AI-driven interaction handling [djannot/puppeteer-vision-mcp](https://github.com/djannot/puppeteer-vision-mcp) ☆`49`
 - Live web scrape, crawl, batch extract, and search [olostep/olostep-mcp-server](https://github.com/olostep/olostep-mcp-server) ☆`25`
 - Self-hosted scrape, crawl, search and monitor, with no API key [SanggonBoy/PyreCrawl](https://github.com/SanggonBoy/PyreCrawl) ☆`26`
+- Reads pages and search results locally, past anti-bot checks [illien-dev/svipall](https://github.com/illien-dev/svipall) ☆`24`
 - Jina Reader MCP Server [wong2/mcp-jina-reader](https://github.com/wong2/mcp-jina-reader) ☆`47`
 - Acrawl - LLM-powered web crawler [Mingye-Lu/AgenticCrawler](https://github.com/Mingye-Lu/AgenticCrawler) ☆`22`
 - Fetch a URL as clean markdown, using real browser cookies [MikkoParkkola/nab](https://github.com/MikkoParkkola/nab) ☆`20`
@@ -3233,12 +3233,12 @@
 1. Hire, schedule and report on a team of agents [lobehub/lobehub](https://github.com/lobehub/lobehub) ☆`86,514`
 1. Up-to-date code docs for LLMs [upstash/context7](https://github.com/upstash/context7) ☆`66,074`
 1. Memory that learns, rather than only storing chats [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ☆`65,416`
-1. Chrome DevTools for coding agents [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`62,334`
+1. Lets a coding agent inspect and drive live Chrome [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`62,334`
 1. Agent that installs, edits, runs and tests code with any LLM [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,421`
 1. Your AI workspace for models, agents, and productivity. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,229`
 1. Persistent graph of code, docs and infrastructure [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ☆`49,785`
 1. Chat app with agents, MCP and many model providers [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`47,954`
-1. Playwright MCP server [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`40,714`
+1. Lets an agent drive pages through accessibility snapshots [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`40,714`
 1. Query Engine for AI Analytics - self-reasoning agents on live data [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,913`
 1. "Vibe-Trading: Your Personal Trading Agent" [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`39,799`
 1. Draw and edit draw.io diagrams by chatting [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,436`
@@ -3269,7 +3269,7 @@
 1. IDA Pro reverse engineering with AI [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) ☆`13,725`
 1. AI email assistant for inbox zero [elie222/inbox-zero](https://github.com/elie222/inbox-zero) ☆`13,270`
 1. Code search for Claude Code agents [zilliztech/claude-context](https://github.com/zilliztech/claude-context) ☆`12,767`
-1. MCP Server for Computer Use in Windows [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ☆`12,597`
+1. Lets an agent use the Windows desktop, files, and apps [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ☆`12,597`
 1. Chrome extension that gives an agent the open browser [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) ☆`12,576`
 1. MCP Server for Ghidra [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ☆`12,209`
 1. Expose FastAPI endpoints as MCP tools [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) ☆`12,038`
@@ -3279,7 +3279,7 @@
 1. Framework for MCP apps and servers [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) ☆`11,057`
 1. API gateway for REST, GraphQL, gRPC, and MCP [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) ☆`10,910`
 1. Modern Firebase with real-time database [instantdb/instant](https://github.com/instantdb/instant) ☆`10,590`
-1. Terminal control, file search, diff editing [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,580`
+1. Searches files, edits them, and runs commands [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,580`
 1. Gateway for models, MCP, and agents, with failover [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,309`
 1. AWS MCP servers for AI assistants [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,009`
 1. Specification and documentation for MCP [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,872`
@@ -3294,7 +3294,7 @@
 1. Red-team scans of agents, MCP servers and jailbreaks [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) ☆`7,905`
 1. Community registry of MCP servers [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) ☆`7,543`
 1. Lets an AI app drive the signed-in Chrome on this computer [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) ☆`7,467`
-1. Shows browser logs in Cursor and other MCP IDEs [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) ☆`7,349`
+1. Streams console, network, and screenshots from Chrome [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) ☆`7,349`
 1. Cursor and Figma communication [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) ☆`7,150`
 1. WhatsApp MCP server [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) ☆`7,035`
 1. MCP server for Godot game engine [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) ☆`6,965`
@@ -3308,7 +3308,7 @@
 1. Desktop assistant that connects models to personal tools [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,437`
 1. Asks until the goal is a spec, then checks the agent's work [Q00/ouroboros](https://github.com/Q00/ouroboros) ☆`6,420`
 1. MCP server for Atlassian tools (Confluence, Jira) [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,196`
-1. MCP server for Playwright browser testing [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) ☆`5,686`
+1. Drives pages with Playwright and can emit test code [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) ☆`5,686`
 1. Control phones, browsers, TVs and desktop apps on devices [callstack/agent-device](https://github.com/callstack/agent-device) ☆`5,662`
 1. MacOS screenshot and window capture MCP server [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) ☆`5,584`
 1. Local web search, fetch and crawl, with no API key [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) ☆`5,579`
