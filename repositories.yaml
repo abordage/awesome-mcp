@@ -2731,11 +2731,11 @@ categories:
           - url: https://github.com/21st-dev/magic-mcp
             description: "Retired Magic server; the client is now 21st MCP"
           - url: https://github.com/freema/mcp-design-system-extractor
-            description: MCP server for extracting design system components
+            description: "Extracts Storybook component HTML and styles"
           - url: https://github.com/GLips/Figma-Context-MCP
             description: "Sends a simplified Figma layout to the coding agent"
           - url: https://github.com/heilgar/shadcn-ui-mcp-server
-            description: MCP server for shadcn/ui component library
+            description: "Lists and installs shadcn/ui components and blocks"
           - url: https://github.com/Jpisnice/shadcn-ui-mcp-server
             description: "Reads shadcn/ui source, demos, and blocks"
           - url: https://github.com/public-ui/kolibri
@@ -2743,8 +2743,9 @@ categories:
           - url: https://github.com/storybookjs/mcp
             description: MCP server for Storybook UI component library
           - url: https://github.com/themeselection/flyonui-mcp
+            description: "Builds UI blocks and pages from FlyonUI"
           - url: https://github.com/themesberg/flowbite-mcp
-            description: Figma to code with Flowbite
+            description: "Serves Flowbite components, themes, and Figma-to-code"
           - url: https://github.com/2niuhe/mcp_plantuml
           - url: https://github.com/2niuhe/qrcode_mcp
           - url: https://github.com/gauravsaini/gluestack-ui-mcp-server
@@ -2761,10 +2762,11 @@ categories:
           - url: https://github.com/modao-dev/modao-proto-mcp
             description: Connect Modao Proto to AI clients
           - url: https://github.com/NonicaTeam/AI-Connector-for-Revit
-            description: Issue tracker for the NonicaTab Revit AI Connector
+            description: "Inspects and edits elements in a Revit model"
           - url: https://github.com/starwind-ui/starwind-ui-mcp
-            description: Starwind UI for Cursor and Windsurf
+            description: "Guides Starwind UI v3 in Astro, React, Vue, and Svelte"
           - url: https://github.com/kapilduraphe/webflow-mcp-server
+            description: "Lists Webflow sites and reads one site"
           - url: https://github.com/gaganmanku96/talk-with-figma-claude
           - url: https://github.com/awdr74100/figwright
             description: "Turns Figma frames into code and writes the canvas back"
@@ -2775,13 +2777,13 @@ categories:
           - url: https://github.com/TimHolden/figma-mcp-server
             description: "Reads Figma files, with writes still disabled"
           - url: https://github.com/thirdstrandstudio/mcp-figma
-            description: "Figma MCP Server with full API functionality"
+            description: "Calls the Figma REST API, from files to webhooks"
           - url: https://github.com/Brandcode-Studio/brandsystem-mcp
-            description: "Use existing brand guidelines with AI"
+            description: "Turns brand files into tokens an agent can check"
           - url: https://github.com/as9978/designfit
             description: "Validate AI-built front-ends against their Figma design"
           - url: https://github.com/uxkin/agent
-            description: "Real UI references for AI coding agents: 500,000+ screens"
+            description: "Searches real product screens and website design systems"
           - url: https://github.com/a1-gallery/a1-mcp
             description: "Real website references with measured fonts, colours and spacing"
           - url: https://github.com/kenneives/design-token-bridge-mcp
@@ -2791,57 +2793,61 @@ categories:
           - url: https://github.com/bourhaouta/vscode-tailwindshades
             description: "Builds a Tailwind palette from any color"
           - url: https://github.com/spencerhhubert/illustrator-mcp-server
-            description: "mcp server to run scripts on adobe illustrator"
+            description: "Runs scripts inside Adobe Illustrator"
           - url: https://github.com/ethbak/icon-composer-mcp
             description: "Builds .icon bundles and renders Liquid Glass"
           - url: https://github.com/LeulAria/Aria-Icons
             description: "Searches SVG icons and writes one into the repo"
           - url: https://github.com/decriptor/DilettoLabs.AvaloniaUI.MCP
-            description: "MCP server for AvaloniaUI"
+            description: "Validates XAML and scaffolds Avalonia projects"
           - url: https://github.com/kitedotnew/kite-agent-plugins
             description: "Kite (kite.new): agent-first design tool on HTML/CSS"
       - name: Diagrams
         repos:
           - url: https://github.com/Narasimhaponnada/mermaid-mcp
-            description: MCP server for Mermaid diagram generation
+            description: "Draws Mermaid diagrams from built-in templates"
           - url: https://github.com/veelenga/claude-mermaid
+            description: "Previews Mermaid diagrams with live reload"
           - url: https://github.com/humanjesse/textarttools-mcp
           - url: https://github.com/trycon/ticket-generator-mcp
           - url: https://github.com/apeyroux/mcp-xmind
-            description: Analyze and query XMind mind maps
+            description: "Creates and reads XMind mind maps"
           - url: https://github.com/jinzcdev/markmap-mcp-server
-            description: Markdown to interactive mind maps
+            description: "Turns Markdown into an interactive mind map"
           - url: https://github.com/DayuanJiang/next-ai-draw-io
-            description: "Draw and edit draw.io diagrams by chatting"
+            description: "Draws and edits draw.io diagrams from chat"
           - url: https://github.com/dushyant30suthar/endiagram-mcp
             description: "MCP server for EN Diagram - structural analysis for any system. Install: npx @endiagram/mcp"
           - url: https://github.com/evalstate/mcp-miro
-            description: MCP server for Miro whiteboard manipulation and sticky creation
+            description: "Reads a Miro board and creates stickies and shapes"
           - url: https://github.com/k-jarzyna/mcp-miro
+            description: "Creates Miro boards, cards, stickies, and connectors"
           - url: https://github.com/hustcc/mcp-mermaid
+            description: "Draws a Mermaid diagram and exports the picture"
           - url: https://github.com/smartzan63/lucid-mcp-server
-            description: Search, export, and create Lucid charts and diagrams
+            description: "Searches Lucid documents and creates diagrams"
           - url: https://github.com/Hackeatutiempo/mapache
             description: "Open-source mind maps and whiteboard on your computer"
           - url: https://github.com/andrewmoshu/diagram-mcp-server
-            description: "Diagrams for AWS, Azure, GCP and Kubernetes"
+            description: "Draws diagrams for AWS, Azure, GCP, and Kubernetes"
           - url: https://github.com/YuChenSSR/mindmap-mcp-server
+            description: "Turns Markdown into a markmap HTML page"
           - url: https://github.com/patrickchugh/terravision
-            description: "Diagrams to and from Terraform"
+            description: "Draws cloud diagrams from a prompt or from Terraform"
           - url: https://github.com/cisco-open/network-sketcher
-            description: "Design a network and export PowerPoint and Excel"
+            description: "Designs a network and exports SVG and PowerPoint"
           - url: https://github.com/open-kanvas/kanvas
             description: "Screen in any browser that agents draw on"
           - url: https://github.com/peng-shawn/mermaid-mcp-server
-            description: "Render a Mermaid diagram to PNG"
+            description: "Renders a Mermaid diagram to PNG or SVG"
           - url: https://github.com/GittyBurstein/mermaid-mcp-server
             description: "MCP server for generating Mermaid diagrams from projects (local/GitHub) and rendering via Kroki."
           - url: https://github.com/BV-Venky/excalidraw-architect-mcp
-            description: "Architecture graph drawn as an Excalidraw diagram"
+            description: "Lays out architecture diagrams in Excalidraw"
           - url: https://github.com/erajasekar/ai-diagram-maker-mcp
             description: "AI Diagram Maker: generate flowcharts, sequence diagrams, ERDs, architecture, UML and mind maps from text, code, ASCII, images or Mermaid, rendered inline."
           - url: https://github.com/yctimlin/mcp_excalidraw
-            description: "Creates and edits Excalidraw diagrams from an agent"
+            description: "Draws on a live Excalidraw canvas and exports it"
       - name: Documentation
         repos:
           - url: https://github.com/augmnt/augments-mcp-server
@@ -2849,10 +2855,10 @@ categories:
           - url: https://github.com/sequa-ai/sequa-mcp
             description: "Turns a codebase into docs that stay current"
           - url: https://github.com/upstash/context7
-            description: Up-to-date code docs for LLMs
+            description: "Fetches current library docs and code examples"
           - url: https://github.com/inkeep/mcp-server-python
           - url: https://github.com/mrjoshuak/godoc-mcp
-            description: Structured Go docs to avoid dumping source into context
+            description: "Serves Go package docs without reading the source"
           - url: https://github.com/yikakia/godoc-mcp-server
             description: Go package docs from pkg.go.dev
           - url: https://github.com/V0v1kkk/DotNetMetadataMcpServer
@@ -2865,14 +2871,15 @@ categories:
             description: TypeScript library support for LLMs
           - url: https://github.com/ztuskes/garmin-documentation-mcp-server
           - url: https://github.com/khromov/svelte-llm-mcp
+            description: "Serves Svelte 5 and SvelteKit documentation"
           - url: https://github.com/microsoftdocs/mcp
-            description: Microsoft Learn MCP for LLMs
+            description: "Serves Microsoft Learn docs and code samples"
           - url: https://github.com/kimsungwhee/apple-docs-mcp
-            description: Apple Developer Documentation search
+            description: "Searches Apple developer docs and WWDC videos"
           - url: https://github.com/mishafyi/Apple-Docs-2.0-MCP
             description: "Apple docs, Human Interface Guidelines and WWDC sessions"
           - url: https://github.com/andrea9293/mcp-documentation-server
-            description: Document management with Gemini
+            description: "Indexes local documents and searches them"
           - url: https://github.com/clix-so/clix-mcp-server
           - url: https://github.com/cortexapps/cortex-mcp
           - url: https://github.com/notifly-tech/notifly-mcp-server
@@ -2890,29 +2897,29 @@ categories:
           - url: https://github.com/Yorick-Ryu/md2doc-mcp
           - url: https://github.com/da1z/docsmcp
           - url: https://github.com/Govcraft/rust-docs-mcp-server
-            description: Rust documentation lookup
+            description: "Answers questions from one Rust crate's docs"
           - url: https://github.com/TechDocsStudio/biel-mcp
             description: "Connect AI tools like Cursor, VS Code"
           - url: https://github.com/microsoft/mcp-for-beginners
-            description: "Cross-language curriculum for learning MCP"
+            description: "Teaches MCP through samples in six languages"
           - url: https://github.com/modelcontextprotocol/modelcontextprotocol
-            description: "Specification and documentation for MCP"
+            description: "Holds the MCP specification and schema"
           - url: https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide
-            description: "Chinese getting-started guide"
+            description: "Teaches MCP servers in Chinese"
           - url: https://github.com/arabold/docs-mcp-server
-            description: "Serve library documentation so model answers stay grounded"
+            description: "Indexes library docs by the version you use"
           - url: https://github.com/modelcontextprotocol/quickstart-resources
-            description: "Servers and clients from the MCP tutorials"
+            description: "Ships MCP tutorial servers and clients"
           - url: https://github.com/context-hub/generator
-            description: "Collect project context so a model sees the right files"
+            description: "Reads and edits project files from one binary"
           - url: https://github.com/Kapeli/dash-mcp-server
-            description: "MCP server for Dash, the macOS API documentation browser"
+            description: "Searches docsets installed in Dash"
           - url: https://github.com/spences10/mcp-svelte-docs
-            description: "Search the Svelte documentation"
+            description: "Looks up Svelte 5 and SvelteKit definitions"
           - url: https://github.com/0xKoda/mcp-rust-docs
             description: "An MCP to retrieve rust crate documentation for LLM's"
           - url: https://github.com/KallistoX/mcp-unifi-applications
-            description: "Search the official UniFi API docs and schemas"
+            description: "Searches official UniFi API docs and schemas"
           - url: https://github.com/jonathanfischer97/juliadoc-mcp
             description: "Fetch Julia docstrings and source"
           - url: https://github.com/AviOfLagos/MCP-coding-assistant
@@ -2936,24 +2943,24 @@ categories:
           - url: https://github.com/IvanAmador/vercel-ai-docs-mcp
             description: Vercel AI SDK documentation search
           - url: https://github.com/taskade/taskade
-            description: "Public docs and starter kits for the Taskade workspace"
+            description: "Publishes Taskade docs, guides, and app kits"
           - url: https://github.com/cometchat/docs-mcp
-            description: "CometChat docs and bundles for adding chat, voice and video"
+            description: "Reads CometChat docs and writes chat, voice, and video"
           - url: https://github.com/infobip/mcp
           - url: https://github.com/ByteAsk/ByteAsk-Embedded-MCP
             description: "Cited answers from embedded-systems documentation"
           - url: https://github.com/dodopayments/context-mcp
-            description: "Self-hosted MCP server for your documentation"
+            description: "Indexes your docs into Pinecone and serves search"
           - url: https://github.com/A11yance/aria-query
-            description: "Programmatic access to the ARIA specification"
+            description: "Looks up WAI-ARIA 1.2 roles from code"
           - url: https://github.com/dioptx/web3-docs
             description: "EIPs, BIPs and other Web3 protocol documents"
           - url: https://github.com/yamanoku/baseline-mcp-server
             description: Web API Baseline status information
           - url: https://github.com/thedaviddias/mcp-llms-txt-explorer
-            description: "MCP to explore websites with llms.txt files"
+            description: "Checks sites for llms.txt and lists known ones"
           - url: https://github.com/withastro/docs-mcp
-            description: "Astro Docs MCP Server"
+            description: "Serves the current Astro documentation"
           - url: https://github.com/CartographAI/atlas-docs-mcp
             description: "Clean markdown docs for libraries and frameworks"
           - url: https://github.com/izzzzzi/codewiki-mcp
