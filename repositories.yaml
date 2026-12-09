@@ -2430,6 +2430,8 @@ categories:
             description: "Turns a question into a GraphQL query"
           - url: https://github.com/blurrah/mcp-graphql
             description: "Introspects a GraphQL API and runs queries"
+          - url: https://github.com/SonAIengine/graph-tool-call
+            description: "Finds a tool and the steps that supply its inputs"
           - url: https://github.com/delano/postman-mcp-server
             description: "Creates and edits Postman collections and environments"
           - url: https://github.com/hijaz/postmancer
@@ -2718,6 +2720,8 @@ categories:
             description: "Controls LLDB breakpoints, memory, and execution"
           - url: https://github.com/jasonjmcghee/claude-debugs-for-you
             description: "Debugs a program through the VS Code debugger"
+          - url: https://github.com/nnemirovsky/iwdp-mcp
+            description: "Debugs Safari on a real iPhone through the WebKit inspector"
           - url: https://github.com/Continuum-AI-Corp/OrcaReplay
             description: "Records an agent run and replays it offline"
           - url: https://github.com/magna-nz/aspnetcore-debugger-mcp
@@ -2756,6 +2760,8 @@ categories:
             description: "Builds UI blocks and pages from FlyonUI"
           - url: https://github.com/themesberg/flowbite-mcp
             description: "Serves Flowbite components, themes, and Figma-to-code"
+          - url: https://github.com/VikrantSingh01/adaptive-cards-mcp
+            description: "Builds and validates Adaptive Cards for Teams"
           - url: https://github.com/2niuhe/mcp_plantuml
           - url: https://github.com/2niuhe/qrcode_mcp
           - url: https://github.com/gauravsaini/gluestack-ui-mcp-server
@@ -3225,8 +3231,6 @@ categories:
             description: "Drives Android over ADB, with a vision model"
           - url: https://github.com/wolfcoming/adb_mcp_server
             description: "Controls a connected Android phone: screen, apps, and files"
-          - url: https://github.com/nnemirovsky/iwdp-mcp
-            description: "Debugs Safari on a real iPhone through the WebKit inspector"
           - url: https://github.com/ghost-in-the-droid/android-agent
             description: "Drives a real Android phone or iPhone, or a farm"
           - url: https://github.com/axonixtools/PocketMCP
@@ -3264,8 +3268,6 @@ categories:
             description: "Builds a .NET MCP server from OpenAPI or Discovery specs"
           - url: https://github.com/MonadWorks/agentify
             description: "Writes MCP servers, skills, and agent docs from OpenAPI"
-          - url: https://github.com/SonAIengine/graph-tool-call
-            description: "Finds a tool and the steps that supply its inputs"
           - url: https://github.com/zhangpanda/gomcp
             description: "The fast, idiomatic way to build MCP servers in Go"
           - url: https://github.com/cocaxcode/api-testing-mcp
@@ -3303,10 +3305,6 @@ categories:
           - url: https://github.com/GdMacmillan/apt-mcp-server
           - url: https://github.com/subelsky/bundler_mcp
             description: "Lists gems in a project's Gemfile and reads their source"
-          - url: https://github.com/rafsilva85/credit-optimizer-v5
-            description: "Routes Manus tasks so they spend fewer credits"
-          - url: https://github.com/VikrantSingh01/adaptive-cards-mcp
-            description: "Builds and validates Adaptive Cards for Teams"
           - url: https://github.com/meanands/npm-package-docs-mcp
             description: "A Model Context Protocol (MCP) tool that provides up-to-date documentation for npm packages directly in your IDE. This tool fetches the latest README documentation from either"
           - url: https://github.com/Prathamesh0901/zoom-mcp-server
@@ -3409,6 +3407,8 @@ categories:
         repos:
           - url: https://github.com/knewstimek/agent-tool
             description: "Edits files without breaking their encoding"
+          - url: https://github.com/rafsilva85/credit-optimizer-v5
+            description: "Routes Manus tasks so they spend fewer credits"
           - url: https://github.com/tidybytetools/link-check-lite
             description: "Check a list of links for status codes, broken links"
           - url: https://github.com/tidybytetools/json-shaper-lite
