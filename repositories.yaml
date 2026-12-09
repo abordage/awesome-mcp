@@ -3789,35 +3789,37 @@ categories:
           - url: https://github.com/adhikasp/mcp-git-ingest
             description: "Reads a GitHub repository layout and its key files"
           - url: https://github.com/ddukbg/github-enterprise-mcp
+            description: "Reads GitHub Enterprise repos, issues, and pull requests"
           - url: https://github.com/github/github-mcp-server
             description: "Manages GitHub repositories, issues, and pull requests"
           - url: https://github.com/hetaoBackend/mcp-github-trending
             description: "Lists trending GitHub repositories and developers"
           - url: https://github.com/kaiyuanxiaobing/atomgit-mcp-server
           - url: https://github.com/kopfrechner/gitlab-mr-mcp
-            description: MCP server for GitLab merge requests and issues
+            description: "Reads and comments on GitLab merge requests and issues"
           - url: https://github.com/QuentinCody/github-graphql-mcp-server
           - url: https://github.com/kurdin/github-repos-manager-mcp
-            description: GitHub Repos Manager MCP Server for MCP clients
+            description: "Manages GitHub repos with a personal access token"
           - url: https://github.com/puravparab/Gitingest-MCP
+            description: "Reads a GitHub repository summary, tree, and files"
           - url: https://github.com/gitkraken/gk-cli
             description: "Drives git, GitHub, and Jira from the GitKraken CLI"
           - url: https://github.com/oschina/mcp-gitee
-            description: MCP server for Gitee repositories
+            description: "Manages Gitee repositories, issues, and pull requests"
           - url: https://github.com/Ryan0204/github-repo-mcp
-            description: GitHub repository reading
+            description: "Browses a public GitHub repository and reads its files"
           - url: https://github.com/Mubashwer/git-mob-mcp-server
           - url: https://github.com/0xshariq/github-mcp-server
           - url: https://github.com/cyanheads/git-mcp-server
             description: "Clones, commits, branches, and merges local git repos"
           - url: https://github.com/raohwork/forgejo-mcp
-            description: "Manage Gitea and Forgejo repositories"
+            description: "Manages Gitea and Forgejo repositories"
           - url: https://github.com/KongFangXun/sofagent
-            description: "Write business rules into files, then audit what the agent did"
+            description: "Writes business rules to files and audits agent changes"
           - url: https://github.com/jmrplens/gitlab-mcp-server
-            description: "Find and run GitLab actions, with a read-only mode"
+            description: "Finds and runs GitLab actions, with a read-only mode"
           - url: https://github.com/geropl/git-mcp-go
-            description: "Git MCP based on mcp-go"
+            description: "Reads, stages, and commits in local Git repositories"
           - url: https://github.com/adrianczuczka/mason
             description: "A context engineer MCP for your AI agents"
           - url: https://github.com/pasichDev/docket
@@ -3827,21 +3829,24 @@ categories:
           - url: https://github.com/MatanYemini/bitbucket-mcp
             description: "Reads Bitbucket Cloud and Server repos and pull requests"
           - url: https://github.com/Vortiago/mcp-azure-devops
-            description: AI assistants with Azure DevOps
+            description: "Unmaintained; Microsoft publishes the replacement"
           - url: https://github.com/aashari/mcp-server-atlassian-bitbucket
-            description: Atlassian Bitbucket repositories and PRs
+            description: "Reads Bitbucket code, repos, and pull requests"
   - name: Embedded & IoT
     repos:
       - url: https://github.com/horw/esp-mcp
-        description: ESP32 commands and getting started
+        description: "Runs ESP-IDF install, build, flash, and tests"
       - url: https://github.com/kukapay/modbus-mcp
-        description: Industrial Modbus data for AI
+        description: "Reads and writes Modbus registers and coils"
       - url: https://github.com/kukapay/opcua-mcp
+        description: "Reads and writes OPC UA nodes on industrial systems"
       - url: https://github.com/yoelbassin/gr-mcp
+        description: "Surveys a simulated spectrum and writes GNU Radio graphs"
       - url: https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server
       - url: https://github.com/tevonsb/homeassistant-mcp
+        description: "Controls and monitors a Home Assistant instance"
       - url: https://github.com/thingsboard/thingsboard-mcp
-        description: MCP server for ThingsBoard IoT platform interaction
+        description: "Queries ThingsBoard devices, entities, and telemetry"
       - url: https://github.com/allenporter/mcp-server-home-assistant
       - url: https://github.com/Tommertom/plugwise-mcp
       - url: https://github.com/srnetadmin/nanoleaf-mcp-server
@@ -3849,48 +3854,51 @@ categories:
       - url: https://github.com/pigmej/python-homey-mcp
       - url: https://github.com/valado/pantheon-mcp
       - url: https://github.com/yiwenlu66/PiloTY
-        description: AI pilot for PTY operations - control terminals via MCP
+        description: "Gives an agent a persistent interactive terminal"
       - url: https://github.com/voska/hass-mcp
-        description: Home Assistant control and queries from LLMs
+        description: "Controls and queries Home Assistant devices"
       - url: https://github.com/aqara/aqara-mcp-server
+        description: "Connects an agent to Aqara homes and devices"
       - url: https://github.com/thinq-connect/thinqconnect-mcp
+        description: "Reads and controls LG ThinQ devices"
       - url: https://github.com/Yeelight/yeelight-iot-mcp
       - url: https://github.com/diegobit/aranet4-mcp-server
         description: "SImple MCP server to manage your aranet4 device and local db"
       - url: https://github.com/Hypijump31/bluetooth-mcp-server
+        description: "Scans nearby Bluetooth devices and reads their details"
       - url: https://github.com/chrisgleissner/c64bridge
-        description: Commodore 64 Ultimate, Ultimate II, and VICE control
+        description: "Drives a C64 in VICE or on Ultimate hardware"
       - url: https://github.com/coding-sailor/mcp-server-hc3
       - url: https://github.com/subspace-lab/heatpump-mcp-server
       - url: https://github.com/MiddlePoint-Solutions/mcp-on-android-tv
-        description: MCP server on Android TV with ADB
+        description: "Controls an Android TV over local ADB"
       - url: https://github.com/jeff-nasseri/mikrotik-mcp
-        description: "Lets an assistant manage a MikroTik router"
+        description: "Manages MikroTik RouterOS devices from an agent"
       - url: https://github.com/LGDiMaggio/predictive-maintenance-mcp
-        description: Predictive maintenance and fault diagnosis
+        description: "Diagnoses machine faults from vibration evidence"
       - url: https://github.com/SpaceyKasey/TcpSocketMCP
       - url: https://github.com/nokia/mcp-redfish
-        description: Query DMTF Redfish servers, systems, and network interfaces
+        description: "Queries Redfish servers, systems, and network interfaces"
       - url: https://github.com/recursechat/mcp-server-apple-shortcuts
-        description: Apple Shortcuts automation on macOS
+        description: "Lists and runs Apple Shortcuts on macOS"
       - url: https://github.com/Adancurusul/serial-mcp-server
-        description: "Talk to serial and UART devices with timed JSON macros"
+        description: "Talks to serial devices through timed JSON macros"
       - url: https://github.com/handsomejustin/mijia-control
-        description: "Bridge between Xiaomi Mijia devices, MCP and HomeKit"
+        description: "Controls Xiaomi Mijia devices over MCP and HomeKit"
       - url: https://github.com/jango-blockchained/advanced-homeassistant-mcp
-        description: "Control Home Assistant devices"
+        description: "Controls Home Assistant devices"
       - url: https://github.com/Hybirdss/smartest-tv
-        description: "Control LG, Samsung, Roku and Android TVs"
+        description: "Controls LG, Samsung, Roku, and Android TVs"
       - url: https://github.com/hekmon8/Homeassistant-server-mcp
-        description: "Control and monitor Home Assistant devices"
+        description: "Controls and monitors Home Assistant devices"
       - url: https://github.com/alexpfau/zigbee2mqtt-mcp
-        description: "Health, OTA, pairing and bindings for a Zigbee2MQTT network"
+        description: "Checks Zigbee2MQTT mesh health, pairing, and OTA"
       - url: https://github.com/NickoScope/nickol-knx-mcp
-        description: "Validate and repair a KNX project in ETS"
+        description: "Designs and checks a KNX project without the live bus"
       - url: https://github.com/kambriso/fritzbox-mcp-server
-        description: "Control a FRITZ!Box from an assistant"
+        description: "Controls a FRITZ!Box router from an agent"
       - url: https://github.com/hpohlmann/home-assistant-mcp
-        description: "Find and control Home Assistant devices from Cursor"
+        description: "Finds and controls Home Assistant lights and devices"
       - url: https://github.com/octoco-ltd/sheetsdata-mcp
         description: "sheetsdata-mcp"
       - url: https://github.com/catallo/misterclaw
@@ -3920,31 +3928,32 @@ categories:
       - url: https://github.com/oleander/home-assistant-mcp-server
         description: "home-assistant-mcp-server"
       - url: https://github.com/emirmrkaljevic/iotaudit
-        description: "Audits smart home devices on your own network."
+        description: "Audits smart-home devices on the local network"
       - url: https://github.com/AliKarami/MikroMCP
-        description: "Automate MikroTik RouterOS routers and SwOS switches"
+        description: "Operates MikroTik RouterOS routers and SwOS switches"
       - url: https://github.com/espressif/esp-rainmaker-mcp
       - url: https://github.com/dvcrn/mcp-server-siri-shortcuts
+        description: "Lists, opens, and runs Siri Shortcuts on macOS"
       - url: https://github.com/cobanov/teslamate-mcp
-        description: MCP server for TeslaMate vehicle data and analytics
+        description: "Reads TeslaMate drives, charging, and battery data"
       - url: https://github.com/golioth/tinymcp
-        description: "Let LLMs control embedded devices via the Model Context Protocol."
+        description: "Controls embedded devices through the Golioth API"
       - url: https://github.com/shieldyguy/stm32-mcp
-        description: "build, flash, debug stm32 projects"
+        description: "Builds, flashes, and talks to STM32 boards"
       - url: https://github.com/ykhli/mcp-light-control
-        description: "Philips Hue lights, including Morse code"
+        description: "Controls Philips Hue lights and sends Morse code"
       - url: https://github.com/mcp2everything/mcp2mqtt
-        description: "Bridge from MCP to MQTT for smart home devices and hardware"
+        description: "Bridges MCP to MQTT so an agent can control devices"
       - url: https://github.com/mcp2everything/mcp2serial
-        description: "Control hardware such as a Raspberry Pi Pico over serial"
+        description: "Controls hardware devices over a serial connection"
       - url: https://github.com/ThingsPanel/thingspanel-mcp
-        description: "Devices and data on the ThingsPanel IoT platform"
+        description: "Reads and controls devices on the ThingsPanel platform"
       - url: https://github.com/SWITCHSCIENCE/mcp-micropython-bridge
         description: "MCP bridge server for MicroPython (ESP32, RP2040, etc.) via USB serial"
       - url: https://github.com/homeassistant-ai/ha-mcp
-        description: "Configures and runs Home Assistant automations"
+        description: "Manages a Home Assistant instance from an agent"
       - url: https://github.com/78/xiaozhi-esp32
-        description: "Voice chatbot firmware for ESP32, spoken over MCP"
+        description: "Runs a voice chatbot on ESP32 and controls devices over MCP"
   - name: File Systems & Storage
     repos:
 
