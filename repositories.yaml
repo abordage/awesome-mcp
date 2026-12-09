@@ -5,6 +5,8 @@ categories:
     subcategories:
       - name: Code Assistants
         repos:
+          - url: https://github.com/mindsdb/mindsdb
+            description: "Runs an agent workspace for research, writing, and coding"
           - url: https://github.com/ezyang/codemcp
             description: "Obsolete pair programmer for Claude Desktop"
           - url: https://github.com/gabrielmaialva33/winx-code-agent
@@ -1779,8 +1781,6 @@ categories:
             description: "MCP server for Langflow — gives AI assistants full access"
           - url: https://github.com/0xshellming/mcp-summarizer
             description: "Summarizes text, pages, PDFs, and EPUB books with Gemini"
-          - url: https://github.com/zhuyansen/new-term-radar
-            description: "Reports new AI model and product names before keyword tools"
           - url: https://github.com/huggingface/hf-mcp-server
             description: "Searches the Hugging Face Hub and calls Gradio apps"
           - url: https://github.com/gotoolkits/mcp-difyworkflow-server
@@ -1925,8 +1925,6 @@ categories:
             description: "Manages DataWorks resources via the Open API"
           - url: https://github.com/Alation/alation-ai-agent-sdk
             description: "Searches an Alation catalog and can write SQL against it"
-          - url: https://github.com/mindsdb/mindsdb
-            description: "Runs an agent workspace for research, writing, and coding"
           - url: https://github.com/microsoft/powerbi-modeling-mcp
             description: "Edits Power BI semantic models from an agent"
           - url: https://github.com/tableau/tableau-mcp
@@ -6767,6 +6765,8 @@ categories:
             description: "One MCP search across open-access museum collections (The Met"
       - name: News & Content
         repos:
+          - url: https://github.com/zhuyansen/new-term-radar
+            description: "Reports new AI model and product names before keyword tools"
           - url: https://github.com/KKKKhazix/AIHOT
             description: "Free, open-source MCP server for Chinese-language AI news"
           - url: https://github.com/erithwik/mcp-hn
