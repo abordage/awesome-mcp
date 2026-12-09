@@ -1621,6 +1621,8 @@ categories:
             description: "Let coding agents check an inbox over MCP"
       - name: Messengers
         repos:
+          - url: https://github.com/infobip/mcp
+            description: "Sends SMS, WhatsApp, and email through Infobip"
           - url: https://github.com/areweai/tsgram-mcp
             description: "Lets local Claude Code answer about a repo from Telegram"
           - url: https://github.com/chaindead/telegram-mcp
@@ -2418,6 +2420,8 @@ categories:
     subcategories:
       - name: API Tools
         repos:
+          - url: https://github.com/vertile-ai/next-mcp-server
+            description: "Lists Next.js API routes, methods, and schemas"
           - url: https://github.com/pubnub/pubnub-mcp-server
             description: "Reads PubNub SDK docs and manages apps, messages, and presence"
           - url: https://github.com/Arize-ai/text-to-graphql-mcp
@@ -2943,8 +2947,6 @@ categories:
             description: "Publishes Taskade docs, guides, and app kits"
           - url: https://github.com/cometchat/docs-mcp
             description: "Reads CometChat docs and writes chat, voice, and video"
-          - url: https://github.com/infobip/mcp
-            description: "Sends SMS, WhatsApp, and email through Infobip"
           - url: https://github.com/ByteAsk/ByteAsk-Embedded-MCP
             description: "Returns page-cited snippets from embedded docs"
           - url: https://github.com/dodopayments/context-mcp
@@ -2986,8 +2988,6 @@ categories:
             description: "Manages Xcode projects, builds, and simulators"
           - url: https://github.com/ShenghaiWang/xcodebuild
             description: "Builds and tests an Xcode project and returns errors"
-          - url: https://github.com/tumf/mcp-text-editor
-            description: "Edits text files by line and checks for conflicts"
           - url: https://github.com/laurynas-biveinis/elisp-dev-mcp
             description: "Gives an agent Elisp tools inside Emacs"
           - url: https://github.com/marimo-team/codemirror-mcp
@@ -3008,26 +3008,14 @@ categories:
           - url: https://github.com/thisis-romar/vscode-ai-model-detector
           - url: https://github.com/juehang/vscode-mcp-server
             description: "Edits files in VS Code and can run shell commands"
-          - url: https://github.com/PrefectHQ/fastmcp
-            description: "Builds MCP servers, clients, and apps in Python"
           - url: https://github.com/maquina-app/rails-mcp-server
             description: "Archived; agents now read Rails projects themselves"
           - url: https://github.com/hanlulong/stata-mcp
             description: "Runs Stata from VS Code, Cursor, and Antigravity"
-          - url: https://github.com/lucasmontano/mcp-montano-server
-            description: "TypeScript server project for an MCP client"
-          - url: https://github.com/vertile-ai/next-mcp-server
-            description: "Lists Next.js API routes, methods, and schemas"
           - url: https://github.com/AllAboutAI-YT/mcp-servers
             description: "All About AI MCP Servers"
-          - url: https://github.com/lucianoayres/mcp-server-node
-            description: "Shows a Node MCP server with an add tool"
-          - url: https://github.com/aashari/boilerplate-mcp-server
-            description: "TypeScript MCP starter with a working IP lookup"
           - url: https://github.com/paulburgess1357/nvim-mcp
             description: "Drives a running Neovim instance, with no plugin"
-          - url: https://github.com/phughesmcr/deno-mcp-template
-            description: "Deno starter for a local, remote, or binary MCP server"
           - url: https://github.com/WatermelonBros/reado
             description: "Anchors review comments for an agent to resolve"
           - url: https://github.com/dalisys/i18n-mcp
@@ -3053,10 +3041,18 @@ categories:
             description: "Navigates and refactors Java with Eclipse JDT"
       - name: MCP SDKs
         repos:
+          - url: https://github.com/PrefectHQ/fastmcp
+            description: "Builds MCP servers, clients, and apps in Python"
+          - url: https://github.com/aashari/boilerplate-mcp-server
+            description: "TypeScript MCP starter with a working IP lookup"
+          - url: https://github.com/lucianoayres/mcp-server-node
+            description: "Shows a Node MCP server with an add tool"
+          - url: https://github.com/phughesmcr/deno-mcp-template
+            description: "Deno starter for a local, remote, or binary MCP server"
+          - url: https://github.com/lucasmontano/mcp-montano-server
+            description: "TypeScript server project for an MCP client"
           - url: https://github.com/Epistates/turbomcp
             description: High-performance MCP framework
-          - url: https://github.com/jlowin/fastmcp
-            description: Python framework for building MCP servers and clients
           - url: https://github.com/mark3labs/mcp-go
             description: Go implementation of MCP
           - url: https://github.com/oatpp/oatpp-mcp
@@ -3993,6 +3989,8 @@ categories:
   - name: File Systems & Storage
     repos:
 
+      - url: https://github.com/tumf/mcp-text-editor
+        description: "Edits text files by line and checks for conflicts"
       - url: https://github.com/context-hub/generator
         description: "Reads and edits project files from one binary"
       - url: https://github.com/tidybytetools/pdf-table-pull-lite
