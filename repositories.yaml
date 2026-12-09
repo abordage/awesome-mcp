@@ -156,6 +156,8 @@ categories:
             description: "Maintenance-only mentor check for over-engineering"
           - url: https://github.com/r-huijts/ethics-check-mcp
             description: "Second opinion on an AI chat for sycophancy"
+          - url: https://github.com/stagsz/Unconventional-thinking
+            description: "Unconventional solutions kept out of the main context"
           - url: https://github.com/vasayxtx/mcp-prompt-engine
             description: "Serves prompt templates with variables and conditionals"
           - url: https://github.com/JamesANZ/system-prompts-mcp-server
@@ -224,8 +226,6 @@ categories:
             description: "Saves and restores a Claude thread at the token limit"
           - url: https://github.com/doobidoo/MCP-Context-Provider
             description: Persistent tool context for AI models
-          - url: https://github.com/hungryrobot1/MCP-PIF
-            description: "Lambda calculus runtime that lets an agent build tools"
           - url: https://github.com/skydeckai/mcp-server-rememberizer
             description: "Searches Rememberizer documents and Slack threads"
           - url: https://github.com/vectorize-io/hindsight
@@ -236,8 +236,6 @@ categories:
             description: Shared memory and rules for Claude, synced via Git.
           - url: https://github.com/mattjoyce/mcp-persona-sessions
           - url: https://github.com/MWG-Logan/Central-Memory-MCP
-          - url: https://github.com/hubertciebiada/context-crystallizer
-            description: "Turns a large repo into knowledge an agent can search"
           - url: https://github.com/mschultheiss83/context-processor
           - url: https://github.com/ginylil/context-templates
             description: "Public agent skills for Codex, Cursor, and Claude Code"
@@ -295,8 +293,6 @@ categories:
             description: "Local cross-editor memory, with semantic search in LanceDB"
           - url: https://github.com/ZengLiangYi/ChatCrystal
             description: "Imports coding chats, distills notes, and searches them"
-          - url: https://github.com/crewAIInc/enterprise-mcp-server
-            description: "Starts a CrewAI deployment and checks its status"
           - url: https://github.com/IzumiSy/mcp-duckdb-memory-server
             description: "Knowledge graph memory stored in DuckDB"
           - url: https://github.com/roampal-ai/roampal-core
@@ -307,22 +303,14 @@ categories:
             description: "Searchable local index of coding-agent session history"
           - url: https://github.com/Abhigyan-Shekhar/Waggle-mcp
             description: "Project memory of decisions and their reasons"
-          - url: https://github.com/Sivan22/mcp-sefaria-server
-            description: "Reads Jewish texts from the Sefaria API"
           - url: https://github.com/majiayu000/remem
             description: "Local memory for long coding sessions, with an audit trail"
-          - url: https://github.com/nicholasglazer/gnosis-mcp
-            description: "Searchable docs, in SQLite by default or PostgreSQL"
-          - url: https://github.com/stagsz/Unconventional-thinking
-            description: "Unconventional solutions kept out of the main context"
           - url: https://github.com/novyxlabs/novyx-mcp
             description: "Governed actions, shared memory, audit and rollback"
           - url: https://github.com/jagoff/memo
             description: "Local markdown memory so a coding agent keeps what it learned"
           - url: https://github.com/masondelan/selvedge
             description: "Why a decision was made, what was rejected, and the history"
-          - url: https://github.com/Siddhant-K-code/memory-journal-mcp-server
-            description: "Searches an iCloud Photos library"
           - url: https://github.com/TheStack-ai/jarvis-orb
             description: "Remembers decisions and shows reasoning as a 3D orb"
           - url: https://github.com/terrizoaguimor/celiums-memory
@@ -500,6 +488,10 @@ categories:
       - name: RAG
         repos:
 
+          - url: https://github.com/hubertciebiada/context-crystallizer
+            description: "Turns a large repo into knowledge an agent can search"
+          - url: https://github.com/nicholasglazer/gnosis-mcp
+            description: "Searchable docs, in SQLite by default or PostgreSQL"
           - url: https://github.com/tidybytetools/md-chunk-lite
             description: "Split Markdown into heading-based chunks"
           - url: https://github.com/Prem5123/BookMCP
@@ -527,8 +519,6 @@ categories:
           - url: https://github.com/GongRzhe/Langflow-DOC-QA-SERVER
           - url: https://github.com/dmayboroda/minima
           - url: https://github.com/Lspace-io/lspace-server
-          - url: https://github.com/heymrun/heym
-            description: "Self-hosted runtime to run and inspect agent workflows"
           - url: https://github.com/lyonzin/knowledge-rag
             description: "Local RAG with hybrid search and reranking, no API key"
           - url: https://github.com/jztan/pdf-mcp
@@ -558,6 +548,10 @@ categories:
   - name: AI Platforms
     repos:
       - url: https://github.com/atlanhq/agent-toolkit
+      - url: https://github.com/crewAIInc/enterprise-mcp-server
+        description: "Starts a CrewAI deployment and checks its status"
+      - url: https://github.com/heymrun/heym
+        description: "Self-hosted runtime to run and inspect agent workflows"
       - url: https://github.com/isaiahbjork/allyson-mcp
       - url: https://github.com/iunera/ypipe
         description: "Local-first neuro-symbolic AI platform and MCP client"
@@ -5454,6 +5448,8 @@ categories:
             description: "Runs a local ComfyUI instance from an AI agent"
       - name: Image Processing
         repos:
+          - url: https://github.com/Siddhant-K-code/memory-journal-mcp-server
+            description: "Searches an iCloud Photos library"
           - url: https://github.com/stass/exif-mcp
           - url: https://github.com/sunriseapps/imagesorcery-mcp
             description: Image processing operations
@@ -6361,6 +6357,8 @@ categories:
     repos:
       - url: https://github.com/haoming-luo/agentfem-mcp
         description: "Local finite-element project creation, validation"
+      - url: https://github.com/Sivan22/mcp-sefaria-server
+        description: "Reads Jewish texts from the Sefaria API"
       - url: https://github.com/thinkchainai/agentinterviews_mcp
       - url: https://github.com/Pantheon-Security/notebooklm-mcp-secure
         description: Secure NotebookLM MCP with 14 security layers
@@ -6456,6 +6454,8 @@ categories:
         description: MCP server for Node.js code sandbox execution
       - url: https://github.com/hileamlakB/Python-Runtime-Interpreter-MCP-Server
         description: Safe Python runtime interpreter
+      - url: https://github.com/hungryrobot1/MCP-PIF
+        description: "Lambda calculus runtime that lets an agent build tools"
       - url: https://github.com/r33drichards/mcp-js
         description: MCP server exposing V8 JavaScript runtime for AI agents
       - url: https://github.com/dagger/container-use
