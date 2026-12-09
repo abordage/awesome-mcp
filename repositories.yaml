@@ -1416,7 +1416,7 @@ categories:
           - url: https://github.com/alexei-led/k8s-mcp-server
             description: Kubernetes cluster management
           - url: https://github.com/cyclops-ui/mcp-cyclops
-            description: Cyclops Kubernetes management
+            description: "Creates and updates Kubernetes apps as Cyclops modules"
           - url: https://github.com/Flux159/mcp-server-kubernetes
             description: "Manages Kubernetes resources from a kubeconfig"
           - url: https://github.com/containers/kubernetes-mcp-server
@@ -1426,27 +1426,27 @@ categories:
           - url: https://github.com/rohitg00/kubectl-mcp-server
             description: "Manages Kubernetes workloads and Helm through chat"
           - url: https://github.com/silenceper/mcp-k8s
-            description: Kubernetes cluster interaction
+            description: "Reads and edits Kubernetes resources and Helm releases"
           - url: https://github.com/StacklokLabs/mkp
-            description: MKP Kubernetes MCP server
+            description: "Lists and applies Kubernetes resources and runs commands in pods"
           - url: https://github.com/strowk/mcp-k8s-go
             description: "Lists and edits Kubernetes resources, pods, and logs"
           - url: https://github.com/weibaohui/k8m
             description: "Runs a multi-cluster Kubernetes dashboard with built-in MCP"
           - url: https://github.com/weibaohui/kom
-            description: Kubernetes SDK wrapping kubectl
+            description: "Offers a Go SDK for Kubernetes calls and an MCP server"
           - url: https://github.com/wenhuwang/mcp-k8s-eye
-            description: Kubernetes diagnosis and management
+            description: "Manages Kubernetes resources and diagnoses workloads"
           - url: https://github.com/jeff-nasseri/helm-chart-cli-mcp
           - url: https://github.com/razvanmacovei/k8s-multicluster-mcp
-            description: "An MCP (Model Context Protocol) server application"
+            description: "Manages several Kubernetes clusters from one server"
           - url: https://github.com/yanmxa/multicluster-mcp-server
           - url: https://github.com/vfarcic/dot-ai
             description: "Recommends Kubernetes deploys and remediates issues"
           - url: https://github.com/kubesphere/ks-mcp-server
-            description: KubeSphere APIs for workspaces, clusters, users, and roles
+            description: "Reads KubeSphere workspaces, clusters, users, and extensions"
           - url: https://github.com/kubestellar/console
-            description: Multi-cluster Kubernetes dashboard with natural-language MCP
+            description: "Runs a multi-cluster Kubernetes dashboard"
           - url: https://github.com/skyhook-io/radar
             description: "Shows Kubernetes issues and topology, and serves them over MCP"
           - url: https://github.com/microsoft/mcp-gateway
@@ -1454,11 +1454,11 @@ categories:
           - url: https://github.com/argoproj-labs/mcp-for-argocd
             description: "Manages Argo CD applications"
           - url: https://github.com/vitorbari/mcp-operator
-            description: "Kubernetes operator that deploys and checks MCP servers"
+            description: "Deploys MCP servers on Kubernetes and checks that they speak MCP"
           - url: https://github.com/zekker6/mcp-helm
-            description: "MCP server for Helm package manager"
+            description: "Reads Helm chart files and values without Helm installed"
           - url: https://github.com/basebandit/kai
-            description: "An MCP Server for Kubernetes"
+            description: "Manages Kubernetes workloads, networking, storage, and RBAC"
           - url: https://github.com/luisgf/infrabroker
             description: "Infrastructure access broker for AI agents - SSH & Kubernetes"
           - url: https://github.com/mrostamii/rancher-mcp-server
@@ -1472,73 +1472,78 @@ categories:
           - url: https://github.com/vmware-skills/VMware-VKS
             description: "MCP Skill + CLI for vSphere with Tanzu (VKS) - Supervisor"
           - url: https://github.com/pibblokto/cert-manager-mcp-server
+            description: "Manages and troubleshoots cert-manager certificates"
       - name: Virtualization & IaC
         repos:
           - url: https://github.com/bright8192/esxi-mcp-server
-            description: MCP server for VMware ESXi management
+            description: "Manages virtual machines on ESXi and vCenter"
           - url: https://github.com/nwiizo/tfmcp
-            description: Terraform AI-assisted infrastructure
+            description: "Plans and applies local Terraform and reads registry data"
           - url: https://github.com/openstack-kr/python-openstackmcp-server
+            description: "Manages OpenStack servers, images, and networks"
           - url: https://github.com/hashicorp/terraform-mcp-server
-            description: Terraform ecosystem integration for AI
+            description: "Reads Terraform providers, modules, and HCP workspaces"
           - url: https://github.com/1Panel-dev/mcp-1panel
-            description: MCP server for 1Panel management
+            description: "Manages 1Panel websites, certificates, apps, and databases"
           - url: https://github.com/nanovms/ops-mcp
           - url: https://github.com/0xshariq/docker-mcp-server
           - url: https://github.com/MatiasVara/libvirt-mcp
           - url: https://github.com/jokemanfire/mcp-containerd
+            description: "Manages containerd containers and images through CRI"
           - url: https://github.com/kocierik/mcp-nomad
+            description: "Inspects Nomad jobs, nodes, and variables, and can change them"
           - url: https://github.com/severity1/terraform-cloud-mcp
-            description: Terraform Cloud API integration
+            description: "Manages Terraform Cloud workspaces, runs, and plans"
           - url: https://github.com/yeahdongcn/vmware-fusion-mcp-server
           - url: https://github.com/dogukanakkaya/pulumi-mcp-server
           - url: https://github.com/bsahane/mcp-ansible
-            description: "MCP Ansible Server"
+            description: "Runs Ansible playbooks and roles against an inventory"
           - url: https://github.com/felhen-ai/mcp-proxmox
-            description: "MCP server for managing Proxmox VE clusters through AI assistants"
+            description: "Creates Proxmox VMs and containers and manages snapshots"
           - url: https://github.com/vmware-skills/VMware-NSX
             description: "VMware NSX networking management: segments, gateways, NAT"
           - url: https://github.com/call518/MCP-OpenStack-Ops
-            description: MCP server providing OpenStack project management
+            description: "Reads one OpenStack project and can change it when enabled"
           - url: https://github.com/docker/hub-mcp
+            description: "Searches Docker Hub images and manages repositories"
           - url: https://github.com/ruibaby/1Panel-mcp
-            description: "Deploy a site onto 1Panel"
+            description: "Deploys a static website onto 1Panel"
           - url: https://github.com/portainer/portainer-mcp
-            description: Portainer container management
+            description: "Calls Portainer for environments, GitOps, Docker, and Kubernetes"
   - name: Communication & Messaging
     subcategories:
       - name: Apple Messages
         repos:
           - url: https://github.com/carterlasalle/mac_messages_mcp
-            description: MCP server for secure iMessage database access on macOS
+            description: "Searches, reads, and sends macOS Messages"
           - url: https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server
-            description: Safe iMessage database queries
+            description: "Queries iMessage chats and attachments"
           - url: https://github.com/wyattjoh/imessage-mcp
-            description: iMessage data reading from macOS
+            description: "Reads the local iMessage database and can search contacts"
           - url: https://github.com/mattt/iMCP
-            description: Access Messages, Contacts, Reminders on Mac
+            description: "Exposes calendar, mail, messages, files, and other Mac apps"
           - url: https://github.com/marissamarym/imessage-mcp-server
-            description: "Send iMessages and manage contacts through AppleScript"
+            description: "Sends iMessages and searches contacts via AppleScript"
           - url: https://github.com/virtualsms-io/mcp-server
             description: "MCP server for account verification: SMS verification"
       - name: Email
         repos:
           - url: https://github.com/elie222/inbox-zero
-            description: AI email assistant for inbox zero
+            description: "Organizes a Gmail or Outlook inbox and drafts replies"
           - url: https://github.com/mailtrap/mailtrap-mcp
-            description: "Send and test email through Mailtrap, including sandboxes"
+            description: "Sends and tests mail through Mailtrap, including sandboxes"
           - url: https://github.com/Shy2593666979/mcp-server-email
-            description: Email with attachments for Gmail, Outlook, QQ
+            description: "Sends attached mail and searches files to attach"
           - url: https://github.com/mailgun/mailgun-mcp-server
-            description: Mailgun API integration
+            description: "Sends Mailgun mail and manages domains, routes, and templates"
           - url: https://github.com/mailveri/mailveri-mcp
             description: "Email verification for AI agents via the MailVeri API: SMTP, catch-all, disposable and role detection"
           - url: https://github.com/egyptianego17/email-mcp-server
             description: Send emails with attachments via SMTP
           - url: https://github.com/MadLlama25/fastmail-mcp
-            description: Access to Fastmail API for AI assistants
+            description: "Reads and sends Fastmail mail, contacts, and calendar"
           - url: https://github.com/ZilongXue/claude-post
-            description: Email management via natural language
+            description: "Searches, reads, and sends mail"
           - url: https://github.com/trycourier/courier-mcp
           - url: https://github.com/YUHAI0/email-send-mcp
           - url: https://github.com/ClickSend/clicksend-mcp-server
@@ -1551,23 +1556,23 @@ categories:
           - url: https://github.com/dominik1001/imap-mcp
             description: "Expose IMAP mail operations as tools for an AI assistant"
           - url: https://github.com/Atomic-Mail/atomic-mail-agentic
-            description: "Agents read, send and react to email on their own"
+            description: "Gives an agent an inbox it can read and send from"
           - url: https://github.com/wyattjoh/jmap-mcp
-            description: "Mail on a JMAP server"
+            description: "Searches, moves, and sends mail on a JMAP server"
           - url: https://github.com/codefuturist/email-mcp
-            description: "Read, search, send and file mail over IMAP and SMTP"
+            description: "Reads, searches, sends, and files mail over IMAP and SMTP"
           - url: https://github.com/tecnologicachile/mail-mcp
-            description: "IMAP, SMTP and Microsoft 365 mail for several accounts"
+            description: "Reads and sends mail over IMAP, SMTP, EWS, and Graph"
           - url: https://github.com/MrGo2/icloud-mcp
-            description: "Mail, calendar, contacts and notes through AppleScript or iCloud"
+            description: "Uses AppleScript or iCloud for mail, calendar, notes, and messages"
           - url: https://github.com/agentmail-to/agentmail-mcp
-            description: "Create inboxes so agents can send and receive email"
+            description: "Exposes the hosted AgentMail tool catalog"
           - url: https://github.com/qubrics/qubrics-sdk
-            description: "SDKs, a CLI and MCP servers for Sendmux email"
+            description: "Sends and reads mail through the Qubrics SDKs and MCP tools"
           - url: https://github.com/openagentemail/openagentemail
-            description: "Self-hosted mail and approvals between agents"
+            description: "Self-hosts agent mail and records task handoffs"
           - url: https://github.com/desek/outlook-local-mcp
-            description: "Outlook mail and calendar through Microsoft Graph"
+            description: "Manages Outlook calendar and mail, and drafts messages"
           - url: https://github.com/littlebearapps/outlook-assistant
             description: "Outlook mail, calendar and contacts"
           - url: https://github.com/marlinjai/email-mcp
@@ -1593,17 +1598,17 @@ categories:
           - url: https://github.com/mehdis34/fezola-mcp
             description: "Hosted, closed-source server for Gmail"
           - url: https://github.com/googlarz/proton-mail-bridge-client
-            description: "Search, draft and send Proton Mail"
+            description: "Searches, drafts, and sends Proton Mail via Bridge"
           - url: https://github.com/imdinu/apple-mail-mcp
-            description: "Full-text search of Apple Mail, including large mailboxes"
+            description: "Searches the full text of Apple Mail, including large mailboxes"
           - url: https://github.com/parasxos/apple-mail-mcp
             description: "Fast search of Apple Mail, including verified sends"
           - url: https://github.com/baryhuang/mcp-headless-gmail
             description: Gmail without local credentials
           - url: https://github.com/nylas/cli
-            description: "Nylas email, calendar and contacts from the command line"
+            description: "Manages Nylas mail, calendar, and contacts from the CLI or MCP"
           - url: https://github.com/colibird-ai/local-mcp-releases
-            description: "Reach Mail, chat, files and Office on your Mac or PC"
+            description: "Connects local mail, chat, files, and Office for agents"
           - url: https://github.com/fbossiere/proton-safe-mcp
             description: "Draft-only Proton Mail MCP server"
           - url: https://github.com/emailens/mcp
