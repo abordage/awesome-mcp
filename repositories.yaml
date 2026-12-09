@@ -3320,30 +3320,33 @@ categories:
           - url: https://github.com/akramIOT/MCP_AI_SOC_Sher
           - url: https://github.com/gorosun/unified-diff-mcp
           - url: https://github.com/lpigeon/unitree-go2-mcp-server
-            description: MCP server for Unitree Go2 robot control
+            description: "Controls a Unitree Go2 robot through ROS 2"
           - url: https://github.com/robotmcp/ros-mcp-server
-            description: ROS robot control with Claude and GPT
+            description: "Controls a ROS robot over rosbridge and reads its state"
           - url: https://github.com/trycua/cua
-            description: MCP server for CUA platform
+            description: "Gives agents desktop drivers, sandboxes, and computer-use benchmarks"
           - url: https://github.com/wise-vision/ros2_mcp
-            description: ROS 2 robotics AI bridge
+            description: "Publishes and calls ROS 2 topics, services, and actions via rclpy"
           - url: https://github.com/Yutarop/ros-mcp
+            description: "Controls ROS robots through topics, services, and actions"
           - url: https://github.com/omni-mcp/isaac-sim-mcp
+            description: "Drives robots and scenes in NVIDIA Isaac Sim"
           - url: https://github.com/abrinsmead/mindpilot-mcp
-            description: Visualize code and architect new systems
+            description: "Renders Mermaid diagrams of code and architecture"
           - url: https://github.com/Superfast-Robotics/robot-skill-hub
             description: Read-only MCP discovery of pinned robotics code and preparation recipes
           - url: https://github.com/Extelligence-ai/bagel
-            description: Chat with robotics, drone, IoT data
+            description: "Queries robotics, drone, and IoT logs in plain language"
           - url: https://github.com/vishalmysore/choturobo
-            description: Arduino robotics with AI integration
+            description: "Drives motors and servos on an Arduino or ESP32 robot"
           - url: https://github.com/stack-chan/stack-chan
+            description: "Ships JavaScript firmware and mods for an M5Stack robot"
           - url: https://github.com/johannesPettersson80/codesys-mcp-toolkit
-            description: CODESYS industrial automation platform
+            description: "Edits and compiles Structured Text in CODESYS"
       - name: Task Management
         repos:
           - url: https://github.com/cjo4m06/mcp-shrimp-task-manager
-            description: Task manager with chain-of-thought and reflection
+            description: "Breaks a project into tasks with dependencies"
           - url: https://github.com/EchoingVesper/mcp-task-orchestrator
           - url: https://github.com/Inflectra/mcp-server-spira
             description: "Sample MCP Server for Spira by Inflectra (supports SpiraTest"
@@ -3356,47 +3359,53 @@ categories:
           - url: https://github.com/faze79/WPFVisualTreeMcp
             description: "Inspects a running WPF app and records the steps as tests"
           - url: https://github.com/hungthai1401/bruno-mcp
+            description: "Runs Bruno collections and returns the test results"
           - url: https://github.com/Hypersequent/qasphere-mcp
           - url: https://github.com/QAInsights/jmeter-mcp-server
-            description: JMeter AI workflow integration
+            description: "Runs JMeter tests and summarizes the result files"
           - url: https://github.com/QAInsights/k6-mcp-server
+            description: "Runs k6 load tests with a duration and virtual users"
           - url: https://github.com/currents-dev/currents-mcp
+            description: "Reads Currents CI runs, flakes, and failures"
           - url: https://github.com/LinuxSuRen/atest-mcp-server
           - url: https://github.com/QAInsights/locust-mcp-server
           - url: https://github.com/litmusautomation/litmus-mcp-server
             description: "Official MCP server for configuring Litmus instances"
           - url: https://github.com/reportportal/reportportal-mcp-server
+            description: "Reads ReportPortal runs, cases, and plans"
           - url: https://github.com/SmartBear/smartbear-mcp
+            description: "Opens BugSnag, Swagger, Zephyr, PactFlow, and Reflect"
           - url: https://github.com/steadybit/mcp
           - url: https://github.com/simplypixi/bugbug-mcp-server
           - url: https://github.com/oguzc/playwright-wizard-mcp
           - url: https://github.com/gremlin/mcp
             description: "MCP server for Gremlin reliability tests and reports"
           - url: https://github.com/debugg-ai/debugg-ai-mcp
-            description: AI-managed end-to-end testing
+            description: "Browses an app and returns pass or fail with screenshots"
           - url: https://github.com/refreshdotdev/web-eval-agent
             description: Autonomous web application evaluation
           - url: https://github.com/modelcontextprotocol/inspector
-            description: "Deterministic testing tools for MCP servers"
+            description: "Inspects MCP servers in a browser, CLI, or TUI"
           - url: https://github.com/MCPJam/inspector
-            description: "Chat with, inspect and debug MCP servers and apps"
+            description: "Tests MCP servers across clients and runs evals"
           - url: https://github.com/vostride/agent-qa
-            description: "Natural-language web and mobile tests that adapt"
+            description: "Writes adapting web and mobile tests in natural language"
           - url: https://github.com/AishwaryShrivastav/vibe-testing
-            description: "Code-aware browser tests with regression memory"
+            description: "Runs code-aware browser tests with regression memory"
           - url: https://github.com/desplega-ai/qa-use
+            description: "Runs browser end-to-end tests from YAML, with an MCP server"
           - url: https://github.com/kao273183/mk-qa-master
-            description: "MCP server that drives pytest, Jest, Cypress, Go and Maestro"
+            description: "Runs pytest, Jest, Cypress, Go, and Maestro tests"
           - url: https://github.com/getmockd/mockd
-            description: "Mock HTTP, gRPC, MQTT, and GraphQL from one binary"
+            description: "Mocks HTTP, gRPC, MQTT, GraphQL, and WebSocket in one binary"
           - url: https://github.com/mclenhard/mcp-evals
-            description: "Score MCP tools with a model, including a GitHub Action"
+            description: "Scores MCP tools with a model and offers a GitHub Action"
           - url: https://github.com/ai-dashboad/flutter-skill
-            description: "End-to-end tests for Flutter, native, web and desktop apps"
+            description: "Drives end-to-end checks across ten app platforms"
           - url: https://github.com/ronantakizawa/a11ymcp
-            description: "Test a page for web accessibility issues"
+            description: "Audits a page with axe-core and checks color contrast"
           - url: https://github.com/priyankark/a11y-mcp
-            description: "Accessibility audits of a page with axe-core"
+            description: "Audits a page with axe-core and can filter by WCAG tag"
           - url: https://github.com/r-huijts/mcp-server-tester
             description: "Automated testing tool for Model Context Protocol (MCP) servers - WORK IN PROGRESS"
           - url: https://github.com/QAmcp/qamcp-cli
@@ -3459,35 +3468,35 @@ categories:
           - url: https://github.com/abhiphile/fermat-mcp
             description: SymPy, NumPy, and Matplotlib in one math engine
           - url: https://github.com/johnhuang316/code-index-mcp
-            description: "Index a repo so a model can search it cheaply"
+            description: "Indexes a repository so a model can search the code"
           - url: https://github.com/jina-ai/MCP
-            description: "Official Jina AI Remote MCP Server"
+            description: "Reads pages, searches, embeds, and reranks through Jina"
           - url: https://github.com/tidewave-ai/tidewave_phoenix
-            description: "Runtime tools for developing a Phoenix app"
+            description: "Runs code, reads logs, and queries a Phoenix database"
           - url: https://github.com/vercel/next-devtools-mcp
-            description: "Next.js Development for Coding Agent"
+            description: "Connects an agent to a running Next.js dev server"
           - url: https://github.com/slowmist/MCP-Security-Checklist
-            description: "Security checklist for tools built on MCP"
+            description: "Lists security checks for MCP servers and clients"
           - url: https://github.com/Kentucky-ai/opentakeoff
-            description: "Measure rooms on a construction PDF for a quantity takeoff"
+            description: "Measures rooms on a construction PDF and builds the bid"
           - url: https://github.com/tedeh/jayson
-            description: "JSON-RPC 2.0 client and server for Node.js"
+            description: "Implements a JSON-RPC 2.0 client and server for Node.js"
           - url: https://github.com/spences10/mcp-sequentialthinking-tools
-            description: "Suggest which MCP tool to use at each step"
+            description: "Records a reasoning scratchpad with history"
           - url: https://github.com/Miasyster/QuantGPT
-            description: "Design, backtest and submit factors to WorldQuant BRAIN"
+            description: "Designs, backtests, and submits factors to WorldQuant BRAIN"
           - url: https://github.com/tidewave-ai/tidewave_rails
-            description: "MCP server with runtime-level tools for Rails development"
+            description: "Runs code, reads logs, and queries a Rails database"
           - url: https://github.com/microsoft/mcsmcp
-            description: "Lab for an MCP server used from Microsoft Copilot Studio"
+            description: "Moved; the Copilot Studio MCP lab is no longer in this repo"
           - url: https://github.com/kleneway/awesome-cursor-mpc-server
-            description: "Example MCP server with tools for Cursor"
+            description: "Demo MCP server for plans, screenshots, and review"
           - url: https://github.com/MCP-Defender/MCP-Defender
-            description: "Desktop app that scans and blocks malicious MCP traffic"
+            description: "Scans and blocks MCP traffic in desktop coding apps"
           - url: https://github.com/aipotheosis-labs/aci-mcp
-            description: "MCP server(s) for Aipolabs ACI.dev"
+            description: "Searches and runs ACI.dev tools, or serves one app"
           - url: https://github.com/jhacksman/OpenSCAD-MCP-Server
-            description: "Turn a prompt into an OpenSCAD preview and a 3D file"
+            description: "Compiles OpenSCAD into STL files and PNG previews"
           - url: https://github.com/invariantlabs-ai/mcp-injection-experiments
             description: "Snippets that reproduce MCP tool poisoning"
           - url: https://github.com/Azure-Samples/mcp-agent-langchainjs
@@ -3505,7 +3514,7 @@ categories:
           - url: https://github.com/makalin/SecureMCP
             description: "Audit MCP apps for vulnerabilities and bad configuration"
           - url: https://github.com/pzfreo/build123d-mcp
-            description: "Build 3D models with build123d"
+            description: "Builds build123d models, checks them, and exports STEP or STL"
           - url: https://github.com/Azure-Samples/remote-mcp-functions-dotnet
             description: "Azure Functions template for a remote MCP"
           - url: https://github.com/stefanoamorelli/fred-mcp-server
@@ -3833,7 +3842,7 @@ categories:
           - url: https://github.com/321zz321/computefirst-skill
             description: "Setup kit (Agent Skill, Claude Code plugin, .mcp.json)"
           - url: https://github.com/netboxlabs/netbox-mcp-server
-            description: "Reads NetBox inventory from an agent"
+            description: "Reads NetBox inventory for an agent"
       - name: Version Control
         repos:
           - url: https://github.com/adhikasp/mcp-git-ingest
