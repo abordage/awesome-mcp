@@ -1136,62 +1136,61 @@
 <a id="developer-tools--cicd--devops"></a>
 **CI/CD & DevOps**
 
-- Build n8n workflows with AI assistants [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ☆`23,361`
-- Tools for interacting with n8n API [leonardsellem/n8n-mcp-server](https://github.com/leonardsellem/n8n-mcp-server) ☆`1,629`
-- MCP-NixOS - Model Context Protocol Server for NixOS resources [utensils/mcp-nixos](https://github.com/utensils/mcp-nixos) ☆`899`
-- GitHub Actions agents with OAuth to remote MCP servers [aeonfun/aeon](https://github.com/aeonfun/aeon) ☆`804`
-- MCP server for Docker [ckreiling/mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) ☆`762`
-- Create and run n8n workflows in natural language [makafeli/n8n-workflow-builder](https://github.com/makafeli/n8n-workflow-builder) ☆`549`
-- A docker MCP Server (modelcontextprotocol) [QuantGeekDev/docker-mcp](https://github.com/QuantGeekDev/docker-mcp) ☆`506`
-- Publish HTML to EdgeOne Makers and get a public URL [TencentEdgeOne/edgeone-makers-mcp](https://github.com/TencentEdgeOne/edgeone-makers-mcp) ☆`440`
-- Create and monitor n8n workflows from chat [salacoste/mcp-n8n-workflow-builder](https://github.com/salacoste/mcp-n8n-workflow-builder) ☆`242`
-- MCP server for Alibaba Yunxiao DevOps platform [aliyun/alibabacloud-devops-mcp-server](https://github.com/aliyun/alibabacloud-devops-mcp-server) ☆`193`
-- MCP server for Apache Airflow workflows [yangkyeongmo/mcp-server-apache-airflow](https://github.com/yangkyeongmo/mcp-server-apache-airflow) ☆`183`
-- MCP server for Defang cloud deployment [DefangLabs/defang](https://github.com/DefangLabs/defang) ☆`170`
-- Bazel rules for the TypeScript compiler. [aspect-build/rules_ts](https://github.com/aspect-build/rules_ts) ☆`140`
-- Harness’ official MCP Server [harness/mcp-server](https://github.com/harness/mcp-server) ☆`120`
-- Octopus Deploy Official MCP Server [OctopusDeploy/mcp-server](https://github.com/OctopusDeploy/mcp-server) ☆`103`
-- Official MCP Server for Buildkite. [buildkite/buildkite-mcp-server](https://github.com/buildkite/buildkite-mcp-server) ☆`57`
-- Apache Airflow API integration [call518/MCP-Airflow-API](https://github.com/call518/MCP-Airflow-API) ☆`53`
-- Bitrise CI/CD app and build management [bitrise-io/bitrise-mcp](https://github.com/bitrise-io/bitrise-mcp) ☆`44`
-- Builds, tests, agents and configs in JetBrains TeamCity [Daghis/teamcity-mcp](https://github.com/Daghis/teamcity-mcp) ☆`32`
-- Local server for LaunchDarkly feature flags [launchdarkly/mcp-server](https://github.com/launchdarkly/mcp-server) ☆`27`
-- Debug Zuul CI failures, logs and pipelines [imatza-rh/mcp-zuul](https://github.com/imatza-rh/mcp-zuul) ☆`22`
-- N8n API plus 100 workflow templates with matching [leonardosepulvedat/mcp-n8n](https://github.com/leonardosepulvedat/mcp-n8n) ☆`22`
-- Firefly MCP [gofireflyio/firefly-mcp](https://github.com/gofireflyio/firefly-mcp) ☆`16`
-- Official ConfigCat Model Context Protocol (MCP) Server [configcat/mcp-server](https://github.com/configcat/mcp-server) ☆`17`
-- MCP Server for Apache Airflow [abhishekbhakat/airflow-mcp-server](https://github.com/abhishekbhakat/airflow-mcp-server) ☆`33`
-- Inspect MSBuild binary logs to explain a build [baronfel/mcp-binlog-tool](https://github.com/baronfel/mcp-binlog-tool) ☆`23`
-- Model Context Protocol server for Orkes Conductor [conductor-oss/conductor-mcp](https://github.com/conductor-oss/conductor-mcp) ☆`16`
-- Codemagic CI/CD MCP Server [stefanoamorelli/codemagic-mcp](https://github.com/stefanoamorelli/codemagic-mcp) ☆`16`
+- Debugs, edits, and validates n8n workflows [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ☆`23,361`
+- Lists, edits, and runs n8n workflows through the API [leonardsellem/n8n-mcp-server](https://github.com/leonardsellem/n8n-mcp-server) ☆`1,629`
+- Runs scheduled agent skills on your GitHub Actions [aeonfun/aeon](https://github.com/aeonfun/aeon) ☆`804`
+- Deploys Compose stacks and inspects containers [ckreiling/mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) ☆`762`
+- Creates, manages, and runs n8n workflows [makafeli/n8n-workflow-builder](https://github.com/makafeli/n8n-workflow-builder) ☆`549`
+- Creates Docker containers and deploys Compose stacks [QuantGeekDev/docker-mcp](https://github.com/QuantGeekDev/docker-mcp) ☆`506`
+- Deploys projects to EdgeOne Makers [TencentEdgeOne/edgeone-makers-mcp](https://github.com/TencentEdgeOne/edgeone-makers-mcp) ☆`440`
+- Builds and monitors n8n workflows from chat [salacoste/mcp-n8n-workflow-builder](https://github.com/salacoste/mcp-n8n-workflow-builder) ☆`242`
+- Manages Yunxiao repos, pipelines, and tests [aliyun/alibabacloud-devops-mcp-server](https://github.com/aliyun/alibabacloud-devops-mcp-server) ☆`193`
+- Lists, pauses, and deletes Airflow DAGs [yangkyeongmo/mcp-server-apache-airflow](https://github.com/yangkyeongmo/mcp-server-apache-airflow) ☆`183`
+- Deploys a Compose app to your own cloud [DefangLabs/defang](https://github.com/DefangLabs/defang) ☆`170`
+- Compiles TypeScript in Bazel with rules for tsc [aspect-build/rules_ts](https://github.com/aspect-build/rules_ts) ☆`140`
+- Manages Harness pipelines, services, and GitOps [harness/mcp-server](https://github.com/harness/mcp-server) ☆`120`
+- Retired; Octopus Server 2026.3 serves MCP itself [OctopusDeploy/mcp-server](https://github.com/OctopusDeploy/mcp-server) ☆`103`
+- Reads Buildkite pipelines, builds, jobs, and tests [buildkite/buildkite-mcp-server](https://github.com/buildkite/buildkite-mcp-server) ☆`57`
+- Inspects and triggers DAGs on Airflow 2 and 3 [call518/MCP-Airflow-API](https://github.com/call518/MCP-Airflow-API) ☆`53`
+- Manages Bitrise apps, builds, and artifacts [bitrise-io/bitrise-mcp](https://github.com/bitrise-io/bitrise-mcp) ☆`44`
+- Retired TeamCity server; JetBrains ships its own MCP [Daghis/teamcity-mcp](https://github.com/Daghis/teamcity-mcp) ☆`32`
+- Serves LaunchDarkly flags for EU and Federal hosts [launchdarkly/mcp-server](https://github.com/launchdarkly/mcp-server) ☆`27`
+- Debugs Zuul failures, logs, and pipelines [imatza-rh/mcp-zuul](https://github.com/imatza-rh/mcp-zuul) ☆`22`
+- Administers n8n and builds workflows from a node catalog [leonardosepulvedat/mcp-n8n](https://github.com/leonardosepulvedat/mcp-n8n) ☆`22`
+- Finds cloud resources and turns them into IaC [gofireflyio/firefly-mcp](https://github.com/gofireflyio/firefly-mcp) ☆`16`
+- Creates and edits ConfigCat flags and environments [configcat/mcp-server](https://github.com/configcat/mcp-server) ☆`17`
+- Controls Airflow 3 DAGs, with a read-only mode [abhishekbhakat/airflow-mcp-server](https://github.com/abhishekbhakat/airflow-mcp-server) ☆`33`
+- Explains MSBuild logs: errors, targets, and slow projects [baronfel/mcp-binlog-tool](https://github.com/baronfel/mcp-binlog-tool) ☆`23`
+- Creates and runs Conductor workflows [conductor-oss/conductor-mcp](https://github.com/conductor-oss/conductor-mcp) ☆`16`
+- Lists Codemagic apps and starts builds [stefanoamorelli/codemagic-mcp](https://github.com/stefanoamorelli/codemagic-mcp) ☆`16`
 
 <a id="developer-tools--code-analysis"></a>
 **Code Analysis**
 
-- Persistent graph of code, docs and infrastructure [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ☆`49,785`
-- Code search for Claude Code agents [zilliztech/claude-context](https://github.com/zilliztech/claude-context) ☆`12,767`
-- Code health, generated docs, dead code and git analytics [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ☆`8,551`
-- Find copy-pasted code across more than 200 languages [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ☆`6,668`
-- Code graph indexing for AI context [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) ☆`4,476`
-- Lightweight AST search over a codebase [cocoindex-io/cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) ☆`3,007`
-- Structural code navigation and memory that cut active tokens [Mibayy/token-savior](https://github.com/Mibayy/token-savior) ☆`1,236`
-- Find and cite code in your repos and on GitHub, in fewer tokens [bgauryy/octocode](https://github.com/bgauryy/octocode) ☆`980`
-- Official SonarQube quality and security for agents [SonarSource/sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) ☆`698`
-- Semantic search and a knowledge graph of code, in one Rust binary [Muvon/octocode](https://github.com/Muvon/octocode) ☆`532`
-- Codebase dependency diagrams [admica/FileScopeMCP](https://github.com/admica/FileScopeMCP) ☆`300`
-- Call graphs, impact and symbol search for Go, locally [ozgurcd/gograph](https://github.com/ozgurcd/gograph) ☆`234`
-- Framework-aware code intelligence across many languages [nikolai-vysotskyi/trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) ☆`207`
-- Fast tool for extracting essential public information from code [janreges/ai-distiller](https://github.com/janreges/ai-distiller) ☆`176`
+- Indexes code, docs, and infrastructure in one graph [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ☆`49,785`
+- Searches a codebase semantically for coding agents [zilliztech/claude-context](https://github.com/zilliztech/claude-context) ☆`12,767`
+- Indexes a repo for callers, health, and dead code [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ☆`8,551`
+- Finds duplicated code across more than 200 languages [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ☆`6,668`
+- Indexes a repo into a graph an agent can query [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) ☆`4,476`
+- Searches code by its AST from the command line [cocoindex-io/cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) ☆`3,007`
+- Navigates code, rewrites shell commands, and stores memory [Mibayy/token-savior](https://github.com/Mibayy/token-savior) ☆`1,236`
+- Finds code locally and on GitHub and cites the lines [bgauryy/octocode](https://github.com/bgauryy/octocode) ☆`980`
+- Reads SonarQube issues and scans a snippet [SonarSource/sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) ☆`698`
+- Searches code semantically and traces symbol links [Muvon/octocode](https://github.com/Muvon/octocode) ☆`532`
+- Ranks files by dependencies and draws their graph [admica/FileScopeMCP](https://github.com/admica/FileScopeMCP) ☆`300`
+- Traces Go call graphs and the blast radius of a change [ozgurcd/gograph](https://github.com/ozgurcd/gograph) ☆`234`
+- Builds a framework-aware graph and shows change impact [nikolai-vysotskyi/trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) ☆`207`
+- Extracts public signatures and types from a codebase [janreges/ai-distiller](https://github.com/janreges/ai-distiller) ☆`176`
 - Grades a codebase and builds context for agents [paiml/paiml-mcp-agent-toolkit](https://github.com/paiml/paiml-mcp-agent-toolkit) ☆`172`
 - Diagrams Django and SQLAlchemy models and flags N+1 risk [FROWNINGdev/orm-lens](https://github.com/FROWNINGdev/orm-lens) ☆`116`
-- Pure-Go SQL parser, formatter, linter and scanner, plus LSP [ajitpratap0/GoSQLX](https://github.com/ajitpratap0/GoSQLX) ☆`127`
-- Run CodeQL queries from an agent [JordyZomer/codeql-mcp](https://github.com/JordyZomer/codeql-mcp) ☆`148`
-- Symbol navigation, impact and architecture for a codebase [SimplyLiz/ckb](https://github.com/SimplyLiz/ckb) ☆`116`
-- SAST, SCA, Secrets, IaC security scanning [cycodehq/cycode-cli](https://github.com/cycodehq/cycode-cli) ☆`101`
-- Semantic code search reducing token waste [st3v3nmw/sourcerer-mcp](https://github.com/st3v3nmw/sourcerer-mcp) ☆`121`
-- PHP metrics, dependency graphs and git hotspots [PhpCodeArcheology/PhpCodeArcheology](https://github.com/PhpCodeArcheology/PhpCodeArcheology) ☆`95`
-- Navigate, diagnose and refactor .NET code [MarcelRoozekrans/roslyn-codelens-mcp](https://github.com/MarcelRoozekrans/roslyn-codelens-mcp) ☆`78`
-- Source code to AST tree conversion [micl2e2/code-to-tree](https://github.com/micl2e2/code-to-tree) ☆`90`
+- Parses, formats, and lints SQL in pure Go [ajitpratap0/GoSQLX](https://github.com/ajitpratap0/GoSQLX) ☆`127`
+- Runs CodeQL queries and decodes their results [JordyZomer/codeql-mcp](https://github.com/JordyZomer/codeql-mcp) ☆`148`
+- Maps symbols, impact, and owners across a codebase [SimplyLiz/ckb](https://github.com/SimplyLiz/ckb) ☆`116`
+- Scans a repo for secrets, dependencies, IaC, and SAST [cycodehq/cycode-cli](https://github.com/cycodehq/cycode-cli) ☆`101`
+- Searches code by meaning and jumps to the symbol [st3v3nmw/sourcerer-mcp](https://github.com/st3v3nmw/sourcerer-mcp) ☆`121`
+- Measures PHP complexity and git hotspots [PhpCodeArcheology/PhpCodeArcheology](https://github.com/PhpCodeArcheology/PhpCodeArcheology) ☆`95`
+- Navigates .NET callers, diagnostics, and tests [MarcelRoozekrans/roslyn-codelens-mcp](https://github.com/MarcelRoozekrans/roslyn-codelens-mcp) ☆`78`
+- Converts source code into an AST, with no runtime [micl2e2/code-to-tree](https://github.com/micl2e2/code-to-tree) ☆`90`
 - Symbol graph, blast radius and review notes for a repository [sverklo/sverklo](https://github.com/sverklo/sverklo) ☆`83`
 - Reviews a git diff for complexity and security [hyperb1iss/lucidity-mcp](https://github.com/hyperb1iss/lucidity-mcp) ☆`90`
 - Snyk checks on AI-written code and existing vulnerabilities [snyk/studio-mcp](https://github.com/snyk/studio-mcp) ☆`61`
@@ -1474,6 +1473,7 @@
 <a id="developer-tools--package-managers"></a>
 **Package Managers**
 
+- Searches NixOS packages, options, and Home Manager [utensils/mcp-nixos](https://github.com/utensils/mcp-nixos) ☆`899`
 - Maven Central dependency intelligence for JVM build tools [arvindand/maven-tools-mcp](https://github.com/arvindand/maven-tools-mcp) ☆`38`
 - Look up Maven dependencies and how they are used [kirich1409/maven-mcp](https://github.com/kirich1409/maven-mcp) ☆`38`
 - Cut Manus AI credit use, with a free MCP server [rafsilva85/credit-optimizer-v5](https://github.com/rafsilva85/credit-optimizer-v5) ☆`55`
@@ -3234,7 +3234,7 @@
 1. Lets a coding agent inspect and drive live Chrome [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`62,334`
 1. Agent that installs, edits, runs and tests code with any LLM [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,421`
 1. Your AI workspace for models, agents, and productivity. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,229`
-1. Persistent graph of code, docs and infrastructure [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ☆`49,785`
+1. Indexes code, docs, and infrastructure in one graph [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ☆`49,785`
 1. Chat app with agents, MCP and many model providers [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`47,954`
 1. Lets an agent drive pages through accessibility snapshots [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`40,803`
 1. Runs an agent workspace for research, writing, and coding [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,913`
@@ -3251,7 +3251,7 @@
 1. 3D architecture editor that agents drive over MCP [pascalorg/editor](https://github.com/pascalorg/editor) ☆`26,066`
 1. Official Python SDK for MCP servers and clients [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ☆`25,091`
 1. Automates browser workflows with vision, on top of Playwright [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,632`
-1. Build n8n workflows with AI assistants [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ☆`23,361`
+1. Debugs, edits, and validates n8n workflows [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ☆`23,361`
 1. Search text and audio captured from the screen [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) ☆`22,715`
 1. Self-hosted Douyin and TikTok download API [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) ☆`21,806`
 1. MCP server for Apify web scraping and data extraction [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) ☆`19,934`
@@ -3266,7 +3266,7 @@
 1. Official TypeScript SDK for MCP [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) ☆`13,887`
 1. IDA Pro reverse engineering with AI [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) ☆`13,725`
 1. Organizes a Gmail or Outlook inbox and drafts replies [elie222/inbox-zero](https://github.com/elie222/inbox-zero) ☆`13,270`
-1. Code search for Claude Code agents [zilliztech/claude-context](https://github.com/zilliztech/claude-context) ☆`12,767`
+1. Searches a codebase semantically for coding agents [zilliztech/claude-context](https://github.com/zilliztech/claude-context) ☆`12,767`
 1. Lets an agent use the Windows desktop, files, and apps [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ☆`12,597`
 1. Chrome extension that gives an agent the open browser [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) ☆`12,576`
 1. MCP Server for Ghidra [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ☆`12,209`
@@ -3284,7 +3284,7 @@
 1. Local microVM runtime and library [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,352`
 1. Go implementation of MCP [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) ☆`9,287`
 1. Build agents with MCP and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,602`
-1. Code health, generated docs, dead code and git analytics [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ☆`8,551`
+1. Indexes a repo for callers, health, and dead code [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ☆`8,551`
 1. Free remote MCP for any GitHub project [idosal/git-mcp](https://github.com/idosal/git-mcp) ☆`8,543`
 1. Configures and runs Home Assistant automations [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
 1. Web scraping and search for LLM clients [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) ☆`8,025`
@@ -3300,7 +3300,7 @@
 1. Stores metrics, logs, and traces in one engine [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) ☆`6,881`
 1. AI app framework for JavaScript and Go [genkit-ai/genkit](https://github.com/genkit-ai/genkit) ☆`6,715`
 1. Proxy in front of AI agents and MCP servers [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ☆`6,711`
-1. Find copy-pasted code across more than 200 languages [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ☆`6,668`
+1. Finds duplicated code across more than 200 languages [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ☆`6,668`
 1. Builds and inspects iOS and macOS apps from an agent [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) ☆`6,631`
 1. Builds no-code databases, apps, and agents on shared data [baserow/baserow](https://github.com/baserow/baserow) ☆`6,462`
 1. Desktop assistant that connects models to personal tools [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,437`
