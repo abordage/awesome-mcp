@@ -3402,6 +3402,8 @@ categories:
             description: Datetime info for agentic systems
           - url: https://github.com/newtype-01/prompthouse-mcp
             description: Personal prompt library manager
+          - url: https://github.com/dotslug/dotslug
+            description: "Check domain availability, 7-registrar renewals, and 30 handles."
           - url: https://github.com/FelixFoster/mcp-enhance-prompt
             description: AI-powered prompt enhancement and generation
           - url: https://github.com/TCMPP-Team/tcsas-devtools-mcp-server
