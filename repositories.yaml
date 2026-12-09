@@ -2504,8 +2504,6 @@ categories:
             description: "Creates Docker containers and deploys Compose stacks"
           - url: https://github.com/TencentEdgeOne/edgeone-pages-mcp
             description: Deploy HTML to EdgeOne Pages with public URL
-          - url: https://github.com/utensils/mcp-nixos
-            description: "Searches NixOS packages, options, and Home Manager"
           - url: https://github.com/yangkyeongmo/mcp-server-apache-airflow
             description: "Lists, pauses, and deletes Airflow DAGs"
           - url: https://github.com/harness/mcp-server
@@ -3273,6 +3271,8 @@ categories:
           - url: https://github.com/automation-ai-labs/mcp-link
       - name: Package Managers
         repos:
+          - url: https://github.com/utensils/mcp-nixos
+            description: "Searches NixOS packages, options, and Home Manager"
           - url: https://github.com/artmann/package-registry-mcp
             description: NPM, Cargo, PyPi, NuGet package search
           - url: https://github.com/Bigsy/maven-mcp-server
