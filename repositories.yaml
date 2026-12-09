@@ -1268,47 +1268,51 @@ categories:
           - url: https://github.com/alexei-led/aws-mcp-server
             description: AWS CLI in containerized environment
           - url: https://github.com/awslabs/mcp
-            description: AWS MCP servers for AI assistants
+            description: "Collects specialized MCP servers for AWS services"
           - url: https://github.com/localstack/localstack-mcp-server
-            description: LocalStack AWS emulation
+            description: "Lets an agent start LocalStack and deploy into it"
           - url: https://github.com/trilogy-group/aws-pricing-mcp
             description: AWS EC2 pricing search by CPU, RAM, network
           - url: https://github.com/aws-powertools/powertools-mcp
           - url: https://github.com/rishikavikondala/mcp-server-aws
-            description: MCP server for AWS resource operations
+            description: "Runs S3 and DynamoDB operations and logs them"
           - url: https://github.com/aarora79/aws-cost-explorer-mcp-server
+            description: "Reads AWS Cost Explorer spend and Bedrock usage"
           - url: https://github.com/baryhuang/mcp-server-aws-resources-python
-            description: Run boto3 code to manage AWS resources
+            description: "Runs boto3 code against AWS resources"
           - url: https://github.com/runjivu/use_aws_mcp
           - url: https://github.com/aws-samples/sample-mcp-server-s3
-            description: Retrieve PDFs and data from AWS S3
+            description: "Lists S3 buckets and reads objects, including PDFs"
           - url: https://github.com/towardsthecloud/cloudburn
-            description: "Block wasteful AWS spend before it ships"
+            description: "Blocks wasteful AWS spend in IaC and in a live account"
           - url: https://github.com/groovyBugify/aws-security-mcp
-            description: "Inspect AWS security services and the resources they see"
+            description: "Reads GuardDuty, Security Hub, and CloudTrail findings"
           - url: https://github.com/Sidd27/infrawise
-            description: "AWS resources and drift across databases, queues and functions"
+            description: "Inspects AWS databases, queues, functions, and IaC drift"
       - name: Cloud Platforms
         repos:
           - url: https://github.com/InsForge/insforge-mcp
             description: "Lets a coding agent add auth, a database, storage, and functions"
           - url: https://github.com/4everland/4everland-hosting-mcp
           - url: https://github.com/alexbakers/mcp-ipfs
+            description: "Manages storacha.network spaces and uploads through w3"
           - url: https://github.com/aliyun/alibaba-cloud-ops-mcp-server
+            description: "Manages ECS, RDS, OSS, and VPC on Alibaba Cloud"
           - url: https://github.com/cloudflare/mcp-server-cloudflare
-            description: Cloudflare services management
+            description: "Exposes separate MCP servers for Cloudflare products"
           - url: https://github.com/cohesivity-org/cohesivity-plugin
             description: "cohesivity.ai offers free agent native backend services"
           - url: https://github.com/erikhoward/adls-mcp-server
           - url: https://github.com/hardik-id/azure-resource-graph-mcp-server
-            description: Azure Resource Graph query interface
+            description: "Runs Azure Resource Graph queries"
           - url: https://github.com/johnneerdael/ns-private-access-mcp
           - url: https://github.com/liveblocks/liveblocks-mcp-server
+            description: "Manages Liveblocks rooms, comments, and storage"
           - url: https://github.com/Nebula-Block-Data/nebulablock-mcp-server
           - url: https://github.com/pythonanywhere/pythonanywhere-mcp-server
-            description: Manage PythonAnywhere files, apps, and tasks
+            description: "Manages PythonAnywhere files, apps, and tasks"
           - url: https://github.com/qiniu/qiniu-mcp-server
-            description: Qiniu Cloud storage, CDN, and media processing
+            description: "Manages Qiniu storage, CDN, images, and live streams"
           - url: https://github.com/rrmistry/tilt-mcp
           - url: https://github.com/StacklokLabs/ocireg-mcp
             description: "An MCP (Model Context Protocol) server that provides tools"
@@ -1316,36 +1320,39 @@ categories:
           - url: https://github.com/VmLia/books-mcp-server
           - url: https://github.com/elevy99927/devops-mcp-webui
           - url: https://github.com/GoogleCloudPlatform/cloud-run-mcp
+            description: "Deploys apps to Cloud Run and reads their logs"
           - url: https://github.com/rohit-kaundal/digitalocean-mcp-server
           - url: https://github.com/babelcloud/gbox
-            description: AI control for Android, browser, desktop
+            description: "Gives an agent Android environments to develop and test on"
           - url: https://github.com/dkruyt/mcp-hetzner
-            description: Hetzner Cloud management
+            description: "Manages Hetzner servers, volumes, firewalls, and SSH keys"
           - url: https://github.com/Cheffromspace/mcp-nextcloud-calendar
           - url: https://github.com/Azure/azure-mcp
           - url: https://github.com/G-Core/gcore-mcp-server
             description: G-Core Labs CDN and edge services
           - url: https://github.com/heroku/heroku-mcp-server
+            description: "Manages Heroku apps through the Heroku CLI"
           - url: https://github.com/vantage-sh/vantage-mcp-server
-            description: Fetch costs and usage from Vantage
+            description: "Queries cloud costs, tags, and usage in Vantage"
           - url: https://github.com/Azure-Samples/mcp
-            description: Samples and resources for Azure MCP
+            description: "Collects Azure samples for hosting and calling MCP servers"
           - url: https://github.com/wangsqly0407/openstack-mcp-server
           - url: https://github.com/TencentCloudBase/CloudBase-AI-ToolKit
-            description: Connect CloudBase to AI agents
+            description: "Runs CloudBase databases, functions, and storage"
           - url: https://github.com/dinghuazhou/sample-mcp-server-tos
           - url: https://github.com/kocierik/consul-mcp-server
+            description: "Manages Consul services, health checks, and the KV store"
           - url: https://github.com/edgee-cloud/mcp-server-edgee
           - url: https://github.com/kleaphq/cli
             description: Build, edit, publish and host real websites and web apps from AI agents
           - url: https://github.com/google/mcp
-            description: "Google MCP"
+            description: "Lists Google's official MCP servers and Cloud examples"
           - url: https://github.com/rosenvladimirov/odoo-claude-mcp
             description: "Self-hosted tools for Odoo 15 through 19"
           - url: https://github.com/backblaze-labs/b2-mcp
-            description: "Manage Backblaze B2 buckets and objects"
+            description: "Manages Backblaze B2 buckets, objects, and keys"
           - url: https://github.com/oborseth/Porkbun-MCP
-            description: "Domains, DNS and the rest of the Porkbun v3 API"
+            description: "Manages Porkbun domains, DNS, and the rest of the v3 API"
           - url: https://github.com/BartWaardenburg/spaceship-mcp
             description: "MCP server for the Spaceship API - manage domains, DNS"
           - url: https://github.com/joachimBrindeau/domain-mcp
@@ -1353,7 +1360,7 @@ categories:
           - url: https://github.com/ionos-cloud/ionoscloud-mcp
             description: "This project implements an MCP server to interact"
           - url: https://github.com/L337-org/docker-mcp
-            description: "Docker-MCP-Server - An MCP server covering the full management"
+            description: "Manages local and remote Docker daemons with typed tools"
           - url: https://github.com/sevalla/mcp
             description: "Official remote MCP server for the Sevalla public API."
           - url: https://github.com/johnneerdael/privateaccess-mcp
@@ -1381,26 +1388,29 @@ categories:
           - url: https://github.com/walkover-mcp/embarko
             description: "Shared workspace to publish, use and improve anything built with AI"
           - url: https://github.com/hostinger/api-mcp-server
-            description: MCP server for Hostinger API integration
+            description: "Calls the Hostinger API, hosted or from this package"
           - url: https://github.com/googleapis/gcloud-mcp
-            description: "gcloud MCP server"
+            description: "Lets an agent run gcloud commands"
           - url: https://github.com/getnable/finopsmcp
-            description: "Cloud and AI cost checks an agent can query before it spends"
+            description: "Prices a planned cloud command before the agent runs it"
           - url: https://github.com/OptimNow/cloud-finops-skills
-            description: "Cloud and AI cost knowledge for agents"
+            description: "Answers cloud cost questions from FinOps playbooks"
           - url: https://github.com/superfly/flymcp
-            description: "MCP server for Fly.io CLI integration with Claude Desktop"
+            description: "Runs flyctl commands for Fly.io apps"
           - url: https://github.com/Tencent/cos-mcp
-            description: Tencent Cloud COS storage integration
+            description: "Uploads, lists, and processes files in Tencent COS"
           - url: https://github.com/zb-ss/servonaut
-            description: "One terminal UI for AWS, Hetzner, OVH and your own servers"
+            description: "Manages AWS, Hetzner, OVH, and SSH hosts from one terminal"
           - url: https://github.com/cloudflare/workers-mcp
-            description: "Talk to a Cloudflare Worker from Claude Desktop!"
+            description: "Exposes Cloudflare Worker methods as MCP tools"
           - url: https://github.com/eniayomi/gcp-mcp
-            description: "Query a Google Cloud project in natural language"
+            description: "Queries and edits Google Cloud resources"
           - url: https://github.com/cloudflare/mcp
+            description: "Calls the Cloudflare API from a small code-mode tool set"
           - url: https://github.com/render-oss/render-mcp-server
+            description: "Manages Render services, databases, and deploy logs"
           - url: https://github.com/volcengine/mcp-server
+            description: "Shares Volcengine MCP servers for its cloud products"
       - name: Kubernetes
         repos:
           - url: https://github.com/alexei-led/k8s-mcp-server
@@ -1408,20 +1418,21 @@ categories:
           - url: https://github.com/cyclops-ui/mcp-cyclops
             description: Cyclops Kubernetes management
           - url: https://github.com/Flux159/mcp-server-kubernetes
+            description: "Manages Kubernetes resources from a kubeconfig"
           - url: https://github.com/containers/kubernetes-mcp-server
-            description: Kubernetes and OpenShift management
+            description: "Manages Kubernetes and OpenShift resources and Helm"
           - url: https://github.com/reza-gholizade/k8s-mcp-server
-            description: Kubernetes cluster management
+            description: "Reads and edits Kubernetes resources and pod logs"
           - url: https://github.com/rohitg00/kubectl-mcp-server
-            description: Kubernetes cluster chat with Claude/Cursor
+            description: "Manages Kubernetes workloads and Helm through chat"
           - url: https://github.com/silenceper/mcp-k8s
             description: Kubernetes cluster interaction
           - url: https://github.com/StacklokLabs/mkp
             description: MKP Kubernetes MCP server
           - url: https://github.com/strowk/mcp-k8s-go
-            description: Go-based Kubernetes connection
+            description: "Lists and edits Kubernetes resources, pods, and logs"
           - url: https://github.com/weibaohui/k8m
-            description: Mini Kubernetes AI Dashboard
+            description: "Runs a multi-cluster Kubernetes dashboard with built-in MCP"
           - url: https://github.com/weibaohui/kom
             description: Kubernetes SDK wrapping kubectl
           - url: https://github.com/wenhuwang/mcp-k8s-eye
@@ -1431,17 +1442,17 @@ categories:
             description: "An MCP (Model Context Protocol) server application"
           - url: https://github.com/yanmxa/multicluster-mcp-server
           - url: https://github.com/vfarcic/dot-ai
-            description: Deploy apps to any Kubernetes cluster
+            description: "Recommends Kubernetes deploys and remediates issues"
           - url: https://github.com/kubesphere/ks-mcp-server
             description: KubeSphere APIs for workspaces, clusters, users, and roles
           - url: https://github.com/kubestellar/console
             description: Multi-cluster Kubernetes dashboard with natural-language MCP
           - url: https://github.com/skyhook-io/radar
-            description: "Kubernetes UI with issues, topology and a built-in MCP server"
+            description: "Shows Kubernetes issues and topology, and serves them over MCP"
           - url: https://github.com/microsoft/mcp-gateway
-            description: "Proxy and lifecycle manager for MCP on Kubernetes"
+            description: "Routes and manages MCP servers running on Kubernetes"
           - url: https://github.com/argoproj-labs/mcp-for-argocd
-            description: "Manage Argo CD applications"
+            description: "Manages Argo CD applications"
           - url: https://github.com/vitorbari/mcp-operator
             description: "Kubernetes operator that deploys and checks MCP servers"
           - url: https://github.com/zekker6/mcp-helm
