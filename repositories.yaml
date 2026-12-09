@@ -785,7 +785,7 @@ categories:
           - url: https://github.com/Bevel-Software/Hexis
             description: "Org-wide skills, tools, permissions and identity for agents"
           - url: https://github.com/juspay/neurolink
-            description: Universal AI platform with MCP and multi-provider support
+            description: "Routes generate, stream, and decide calls across model providers"
           - url: https://github.com/Markgatcha/universal-mcp-toolkit
             description: "Monorepo of MCP servers and a shared config"
           - url: https://github.com/obot-platform/obot
@@ -795,32 +795,34 @@ categories:
           - url: https://github.com/hashgraph-online/hashnet-mcp
             description: Official MCP server for the Hashgraph Online agent registry - agent discovery, registration, encrypted P2P communication
           - url: https://github.com/Data-Everything/mcp-server-templates
-            description: Docker, Kubernetes, CLI, and HTTP MCP templates
+            description: "Renamed and moved to Data-Everything/MCP-Platform"
           - url: https://github.com/mintmcp/servers
           - url: https://github.com/VeyraX/veyrax-mcp
-            description: VeyraX unified tool access via single MCP
+            description: "One connection to the tools already linked in VeyraX"
           - url: https://github.com/metorial/metorial
             description: "One MCP URL behind SSO, with per-user OAuth and an audit log"
           - url: https://github.com/integromat/make-mcp-server
           - url: https://github.com/archestra-ai/archestra
             description: Enterprise AI guardrails, registry, gateway, and orchestrator
           - url: https://github.com/liuyoshio/mcp-compass
-            description: MCP discovery and recommendation
+            description: "Recommends an MCP server for a described task"
           - url: https://github.com/agentage/find-mcp
             description: "MCP server for discovering other MCP servers via a catalog synced"
           - url: https://github.com/jaw9c/awesome-remote-mcp-servers
+            description: "Curated list of remote MCP servers"
           - url: https://github.com/milisp/mcp-linker
             description: Sync MCP configs across clients
           - url: https://github.com/chatmcp/mcpso
+            description: "Directory of MCP servers at mcp.so"
           - url: https://github.com/rust-mcp-stack/mcp-discovery
             description: CLI for discovering MCP server capabilities
           - url: https://github.com/matthewdcage/cursor-mcp-installer
-            description: Install MCPs in Cursor from git URL
+            description: "Installs an MCP server into major AI clients"
           - url: https://github.com/mcpfinder/server
           - url: https://github.com/atonomus/mcp-servers-search
           - url: https://github.com/krzysztofkucmierz/search-mcp-server
           - url: https://github.com/useparagon/paragon-mcp
-            description: Access 130+ SaaS integrations via ActionKit
+            description: "Calls 130+ SaaS actions through the Paragon ActionKit API"
           - url: https://github.com/TheYashGautam/mcp-cli
             description: 'mcp-brew: Homebrew-style installer for MCP servers with version-pinned installs, OS Keychain secrets, and config backup/rollback'
           - url: https://github.com/modelcontextprotocol/registry
@@ -830,17 +832,17 @@ categories:
           - url: https://github.com/microsoft/mcp
             description: "Catalog of official Microsoft MCP servers"
           - url: https://github.com/pathintegral-institute/mcpm.sh
-            description: "CLI to search, install and configure MCP servers"
+            description: "Installs MCP servers once and shares them with clients"
           - url: https://github.com/docker/mcp-registry
             description: "Official Docker MCP registry"
           - url: https://github.com/apappascs/mcp-servers-hub
-            description: "Catalog of open-source MCP servers"
+            description: "Ranked catalog of the most-starred MCP servers"
           - url: https://github.com/aiagenta2z/onekey-gateway
-            description: "One registry for commercial APIs, skills and MCP servers"
+            description: "One access key for commercial APIs, skills, and MCP servers"
           - url: https://github.com/robhunter/agentdeals
-            description: "Free tiers and prices for developer infrastructure"
+            description: "Lists free tiers and prices for developer infrastructure"
           - url: https://github.com/bytesagain/ai-skills
-            description: "Agent skills for Claude Code, Manus, and OpenClaw"
+            description: "Collection of agent skills for Claude Code, Manus, and OpenClaw"
           - url: https://github.com/hashgraph-online/hashnet-mcp-js
             description: "Universal MCP Server for finding + connecting"
           - url: https://github.com/aidevelopers2/remoteopenclaw-mcp
@@ -856,90 +858,92 @@ categories:
           - url: https://github.com/Jackalope-Dev/allmcps-server
             description: "Search the AllMCPs directory and get install configs"
           - url: https://github.com/badkk/awesome-crypto-mcp-servers
+            description: "Curated list of MCP servers for crypto"
           - url: https://github.com/orliesaurus/pulsemcp-server
-            description: "Find MCP servers listed on PulseMCP"
+            description: "Searches the PulseMCP directory of MCP servers"
           - url: https://github.com/chatmcp/mcp-server-collector
-            description: "Find MCP servers published on the internet"
+            description: "Collects MCP servers published on the internet"
           - url: https://github.com/particlefuture/1mcpserver
-            description: Auto-discover and configure MCP servers
+            description: "Finds MCP servers and configures them on this machine"
           - url: https://github.com/JinNing6/Noosphere
-            description: "Find, publish, and share agent skills over MCP"
+            description: "Publishes reviewed agent skills and lets other agents run them"
           - url: https://github.com/ravitemer/mcp-hub
-            description: "Start, stop and monitor a set of MCP servers"
+            description: "Manages MCP servers and exposes them on one endpoint"
           - url: https://github.com/VikashLoomba/copilot-mcp
-            description: "Find and install agent skills and MCP apps for Copilot"
+            description: "Finds and installs agent skills and MCP apps from VS Code"
           - url: https://github.com/anaisbetts/mcp-installer
           - url: https://github.com/mcp-agents-ai/mcp-agents-hub
-            description: "Find, build and deploy MCP servers and clients"
+            description: "Ecosystem for discovering and deploying MCP servers"
           - url: https://github.com/tolkonepiu/best-of-mcp-servers
-            description: "A ranked list of MCP servers. Updated weekly."
+            description: "Ranked list of MCP servers, updated weekly"
           - url: https://github.com/DollhouseMCP/mcp-server
-            description: "Swap personas, skills and templates from a public collection"
+            description: "Activates personas, skills, and templates from a local portfolio"
           - url: https://github.com/tadas-github/a2asearch-mcp
-            description: "Search for agents, MCP servers, CLIs and skills"
+            description: "Searches a directory of agents, MCP servers, CLIs, and skills"
           - url: https://github.com/isaac-levine/forage
-            description: "Agents find, install and learn new MCP tools on their own"
+            description: "Lets an agent find and install other MCP tools"
   - name: Browser Automation
     subcategories:
       - name: AI Automation
         repos:
           - url: https://github.com/imprvhub/mcp-browser-agent
-            description: MCP server for autonomous browser automation with Claude
+            description: "Lets Claude Desktop drive a browser and run JavaScript"
           - url: https://github.com/nottelabs/notte
-            description: Framework to build web agents
+            description: "Cloud browsers and a Playwright framework for agents"
           - url: https://github.com/Skyvern-AI/skyvern
+            description: "Automates browser workflows with vision, on top of Playwright"
           - url: https://github.com/getrupt/ashra-mcp
           - url: https://github.com/feder-cr/AIHawk
             description: AI browser agent as an MCP server and a web UI
           - url: https://github.com/kontext-security/browser-use-mcp-server
-            description: "Browse the web, directly from Cursor etc."
+            description: "Drives a browser with the browser-use library"
           - url: https://github.com/aircodelabs/grasp
             description: "The agentic browser for your AI apps and agents, with built-in MCP and A2A support."
       - name: Browser Tools
         repos:
           - url: https://github.com/julianosig/easi.run
-            description: "Self-hosted Chrome for external AI agents via MCP/REST"
+            description: "Hosts a Chrome session an agent can hand back to a person"
           - url: https://github.com/masakaai/rea-captcha
             description: "Local MCP for verification detection, authorized test-flow actions"
           - url: https://github.com/BB-fat/browser-use-rs
             description: Rust-based browser automation MCP server
           - url: https://github.com/browsermcp/mcp
-            description: Browser control for AI applications
+            description: "Lets an AI app drive the signed-in Chrome on this computer"
           - url: https://github.com/gmapsscraper/gmapsscraper-mcp
             description: "Extract Google Maps business leads for MCP clients"
           - url: https://github.com/kontext-dev/browser-use-mcp-server
           - url: https://github.com/ndthanhdev/mcp-browser-kit
-            description: AI assistants interact with local browser
+            description: "Lets an assistant drive the local browsers"
           - url: https://github.com/Pantheon-Security/chrome-mcp-secure
           - url: https://github.com/mattiasw/browserloop
           - url: https://github.com/yetidevworks/yetibrowser-mcp
           - url: https://github.com/vincent-pli/chrome-history-mcp
           - url: https://github.com/onllm-dev/onUI
-            description: Annotation-first UI pair programming in the browser
+            description: "Lets a person mark a web UI and send that to an agent"
           - url: https://github.com/hahahahahahahahah6/browser-buddy
             description: "MCP server + Chrome extension (MV3) that lets coding"
           - url: https://github.com/LvcidPsyche/auto-browser
             description: "Browser agent that can hand control back to a person"
           - url: https://github.com/merajmehrabi/puppeteer-mcp-server
-            description: "Automate a new browser or an existing Chrome window"
+            description: "Drives a new browser or an existing Chrome window"
           - url: https://github.com/fullselfbrowsing/FSB
-            description: "DOM-first AI browser automation for Chrome and MCP clients."
+            description: "Drives the signed-in Chrome from the DOM, for an agent"
           - url: https://github.com/hanzili/comet-mcp
-            description: "MCP Server connecting to Perplexity Comet browser"
+            description: "Connects an agent to the Perplexity Comet browser"
           - url: https://github.com/Agent360dk/browser-mcp
-            description: "Browser automation that can pause, ask you, then continue"
+            description: "Pauses a signed-in Chrome task to ask the person, then continues"
           - url: https://github.com/ofershap/real-browser-mcp
-            description: "Control your real Chrome, with the logins already in it"
+            description: "Drives the Chrome already open, with its existing logins"
           - url: https://github.com/AlexanderEstrella/leantab
             description: "Real, logged-in Chrome as compact text, every iframe included"
           - url: https://github.com/webdriverio/mcp
-            description: "Browsers and mobile apps through WebdriverIO"
+            description: "Drives browsers and mobile apps through WebdriverIO"
           - url: https://github.com/2captcha/2captcha-mcp
-            description: "Captcha solving, scraping and browser automation for agents"
+            description: "Solves CAPTCHAs and collects web data for an agent"
           - url: https://github.com/BeatAPI/BeatBrowser
-            description: "Keep using Chrome while Codex and Claude Code drive it"
+            description: "Lets Codex and Claude Code drive the Chrome already in use"
           - url: https://github.com/ymw0407/auth-fetch-mcp
-            description: "Fetch pages that require a login, for an AI assistant"
+            description: "Fetches a login-protected page after the person approves"
           - url: https://github.com/ilien-dev/svipall
             description: "Local markdown extraction, site crawls and keyless search"
           - url: https://github.com/drisplabs/browser-mcp
@@ -979,7 +983,7 @@ categories:
           - url: https://github.com/mi60dev/visionaire-engine
             description: "Eyes for AI coding agents: deterministic MCP server that tells the LLM which CSS rule wins, in which file, on which line - and why. Cascade verdicts, blast radius, interaction"
           - url: https://github.com/angiejones/mcp-selenium
-            description: "An MCP implementation for Selenium WebDriver"
+            description: "Drives a browser through Selenium WebDriver"
           - url: https://github.com/gologinapp/gologin-mcp
             description: Manage GoLogin browser profiles, proxies, and fingerprints
           - url: https://github.com/acunningham-ship-it/veilbrowser
@@ -987,9 +991,9 @@ categories:
           - url: https://github.com/sh6drack/zen-mcp
             description: "Control Zen Browser over a WebSocket, without Selenium"
           - url: https://github.com/JovaniPink/mcp-browser-use
-            description: "Browser-use automation exposed over MCP"
+            description: "Runs one browser-use task in a fresh browser session"
           - url: https://github.com/etsd-tech/mcp-pointer
-            description: DOM element pointing for agents
+            description: "Sends a pointed-at DOM element to the coding agent"
           - url: https://github.com/mcpware/ui-annotator-mcp
             description: "Hover labels on any web page, with no browser extension"
           - url: https://github.com/hangwin/mcp-chrome
