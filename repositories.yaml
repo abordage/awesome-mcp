@@ -2596,7 +2596,7 @@ categories:
             description: MCP server for semantic code search and context generation
           - url: https://github.com/Bigsy/clj-kondo-MCP
           - url: https://github.com/CodeLogicIncEngineering/codelogic-mcp-server
-            description: Codelogic software dependency analysis
+            description: "Shows method and database impact from Lineai"
           - url: https://github.com/janreges/ai-distiller
             description: "Extracts public signatures and types from a codebase"
           - url: https://github.com/sapientpants/sonarqube-mcp-server
@@ -2605,10 +2605,11 @@ categories:
             description: "Reads SonarQube issues and scans a snippet"
           - url: https://github.com/simonkowallik/irulescan
           - url: https://github.com/azer/react-analyzer-mcp
-            description: React code analysis and docs generation
+            description: "Reads React components and writes their docs"
           - url: https://github.com/cqfn/aibolit-mcp-server
-            description: Aibolit Java static analyzer for AI agents
+            description: "Finds the most serious Java design issue to refactor"
           - url: https://github.com/j4c0bs/mcp-server-sql-analyzer
+            description: "Lints SQL and converts it between dialects"
           - url: https://github.com/st3v3nmw/sourcerer-mcp
             description: "Searches code by meaning and jumps to the symbol"
           - url: https://github.com/neilberkman/editorconfig_mcp
@@ -2616,14 +2617,16 @@ categories:
           - url: https://github.com/PromptExecution/rust-cargo-docs-rag-mcp
           - url: https://github.com/brianveltman/sonatype-mcp
           - url: https://github.com/codacy/codacy-mcp-server
+            description: "Reads Codacy quality, coverage, and security"
           - url: https://github.com/kandrwmrtn/cplusplus_mcp
-            description: MCP server for C++ codebase analysis using libclang
+            description: "Finds C++ classes, functions, and inheritance"
           - url: https://github.com/nfergu/memalot
           - url: https://github.com/micl2e2/code-to-tree
             description: "Converts source code into an AST, with no runtime"
           - url: https://github.com/vezlo/src-to-kb
+            description: "Turns a repo into a searchable knowledge base"
           - url: https://github.com/Disentinel/grafema
-            description: Semantic code graphs for call chains, data flow, and search
+            description: "Builds one graph of code, infrastructure, and decisions"
           - url: https://github.com/DeusData/codebase-memory-mcp
             description: "Indexes code, docs, and infrastructure in one graph"
           - url: https://github.com/kucherenko/jscpd
@@ -2645,9 +2648,9 @@ categories:
           - url: https://github.com/SimplyLiz/ckb
             description: "Maps symbols, impact, and owners across a codebase"
           - url: https://github.com/Luqueee/kivgraph
-            description: "Semantic code graph across TypeScript and Go repositories"
+            description: "Maps TypeScript and Go symbols across repositories"
           - url: https://github.com/danielbowne/claude-context
-            description: "Semantic code search with a local LanceDB index"
+            description: "Searches a codebase with a local LanceDB index"
           - url: https://github.com/lorenzo-cambiaghi/LynxMCP
             description: "LynxMCP: local MCP server for the code questions grep can't"
           - url: https://github.com/WilliamSmithEdward/xlide_mcp
@@ -2655,7 +2658,7 @@ categories:
           - url: https://github.com/theserverlessdev/wsc
             description: "Prose linter + AI-slop detector: weasel words, passive voice"
           - url: https://github.com/vetcoders/mcp-server-semgrep
-            description: "Run Semgrep static analysis"
+            description: "Runs Semgrep rules across a project"
           - url: https://github.com/cycodehq/cycode-cli
             description: "Scans a repo for secrets, dependencies, IaC, and SAST"
           - url: https://github.com/repowise-dev/repowise
@@ -2663,33 +2666,34 @@ categories:
           - url: https://github.com/PhpCodeArcheology/PhpCodeArcheology
             description: "Measures PHP complexity and git hotspots"
           - url: https://github.com/sverklo/sverklo
-            description: "Symbol graph, blast radius and review notes for a repository"
+            description: "Gives an agent symbols, callers, and blast radius"
           - url: https://github.com/srclight/srclight
-            description: "Hybrid code search, call graphs and git hotspots"
+            description: "Searches code, call graphs, and git hotspots"
           - url: https://github.com/cq27-dev/rag-rat
-            description: "Semantic search, symbols and impact across a local repo"
+            description: "Searches a local repo and shows impact with provenance"
           - url: https://github.com/MykytaStel/repopilot
-            description: "Review a git diff for weakened tests, security and blast radius"
+            description: "Reviews a diff for security boundaries and blast radius"
           - url: https://github.com/James-Chahwan/repo-graph
-            description: "Graph of a codebase for navigation"
+            description: "Maps a codebase so the agent opens fewer files"
           - url: https://github.com/graphpilot-oss/graphpilot
-            description: "Index a repo once, then ask about symbols and call edges"
+            description: "Indexes a repo once and answers symbol and call queries"
           - url: https://github.com/2015xli/clangd-graph-rag
-            description: "Graph RAG over C and C++ source, built on clangd"
+            description: "Builds a C and C++ graph from clangd for questions"
           - url: https://github.com/raye-deng/open-code-review
-            description: "Flag hallucinated packages and stale APIs"
+            description: "Flags hallucinated imports and stale APIs"
           - url: https://github.com/mobb-dev/bugsy
           - url: https://github.com/StacklokLabs/osv-mcp
+            description: "Looks up package vulnerabilities in OSV"
           - url: https://github.com/GitGuardian/ggmcp
-            description: Scan and remediate hardcoded secrets
+            description: "Triages leaked-secret incidents and assigns the fix"
           - url: https://github.com/torshepherd/compiler-explorer-mcp
-            description: "Compile on Compiler Explorer and compare assembly"
+            description: "Runs Compiler Explorer and compares the assembly"
           - url: https://github.com/huanglizhuo/OctoCounts
-            description: "Count lines of code in a public GitHub repo without cloning it"
+            description: "Counts lines in a public GitHub repo without cloning"
           - url: https://github.com/snyk/studio-mcp
-            description: "Snyk checks on AI-written code and existing vulnerabilities"
+            description: "Scans code, dependencies, and config with Snyk"
           - url: https://github.com/Synvoya/codeinspectus
-            description: "Security scan of an AI-generated app, then a rescan after fixes"
+            description: "Scans generated code locally, then rescans after fixes"
           - url: https://github.com/Shashankss1205/CodeGraphContext
             description: "Indexes a repo into a graph an agent can query"
           - url: https://github.com/zilliztech/claude-context
@@ -2701,16 +2705,19 @@ categories:
       - name: Debuggers
         repos:
           - url: https://github.com/cameroncooke/reloaderoo
+            description: "Inspects an MCP server and hot-reloads it"
           - url: https://github.com/pansila/mcp_server_gdb
+            description: "Controls GDB sessions, breakpoints, and stepping"
           - url: https://github.com/stass/lldb-mcp
+            description: "Controls LLDB breakpoints, memory, and execution"
           - url: https://github.com/jasonjmcghee/claude-debugs-for-you
-            description: Interactive debugging via MCP and VS Code
+            description: "Debugs a program through the VS Code debugger"
           - url: https://github.com/Continuum-AI-Corp/OrcaReplay
-            description: Record, replay and fork coding-agent runs
+            description: "Records an agent run and replays it offline"
           - url: https://github.com/knewstimek/agent-tool
-            description: "Encoding-aware files, binary analysis, a debugger and SSH"
+            description: "Edits files without breaking their encoding"
           - url: https://github.com/magna-nz/aspnetcore-debugger-mcp
-            description: "MCP server that lets AI agents (Claude, Cursor) debug"
+            description: "Debugs a .NET app with a bundled debugger"
           - url: https://github.com/testdino-hq/testdino-mcp
             description: "Read TestDino results and failures from an AI agent"
           - url: https://github.com/hoainho/podium-mcp
@@ -2720,26 +2727,27 @@ categories:
           - url: https://github.com/Tokenectomy-Labs/Tokenectomy
             description: "Autonomous M2M MCP server that scrubs framework noise"
           - url: https://github.com/JeanExtreme002/PyMemoryEditor
-            description: "Inspect and edit another process's memory"
+            description: "Reads and edits the memory of a running process"
           - url: https://github.com/Adancurusul/embedded-debugger-mcp
-            description: "Debug ARM, RISC-V and ESP32 via probe-rs or OpenOCD"
+            description: "Debugs ARM, RISC-V, and ESP32 through a probe"
           - url: https://github.com/muppet-dev/kit
-            description: "Debugging and Testing tool for MCP servers"
+            description: "Inspects, tests, and scans MCP servers"
           - url: https://github.com/hechtcarmel/jetbrains-debugger-mcp-plugin
-            description: JetBrains debugger control via MCP
+            description: "Drives the debugger inside JetBrains IDEs"
       - name: Design & UI
         repos:
           - url: https://github.com/21st-dev/magic-mcp
-            description: Frontend development with AI like Magic
+            description: "Retired Magic server; the client is now 21st MCP"
           - url: https://github.com/freema/mcp-design-system-extractor
             description: MCP server for extracting design system components
           - url: https://github.com/GLips/Figma-Context-MCP
-            description: Figma layout info for AI coding agents
+            description: "Sends a simplified Figma layout to the coding agent"
           - url: https://github.com/heilgar/shadcn-ui-mcp-server
             description: MCP server for shadcn/ui component library
           - url: https://github.com/Jpisnice/shadcn-ui-mcp-server
-            description: MCP server for shadcn/ui component library
+            description: "Reads shadcn/ui source, demos, and blocks"
           - url: https://github.com/public-ui/kolibri
+            description: "Adds accessible web components on top of HTML"
           - url: https://github.com/storybookjs/mcp
             description: MCP server for Storybook UI component library
           - url: https://github.com/themeselection/flyonui-mcp
@@ -2754,9 +2762,9 @@ categories:
           - url: https://github.com/chunkydotdev/bldbl-mcp
           - url: https://github.com/Webvizio/mcp
           - url: https://github.com/mastergo-design/mastergo-magic-mcp
-            description: Connect MasterGo to AI assistants
+            description: "Reads MasterGo files as DSL for an agent"
           - url: https://github.com/grab/cursor-talk-to-figma-mcp
-            description: Cursor and Figma communication
+            description: "Reads and edits a Figma file through its plugin"
           - url: https://github.com/paulvandermeijs/figma-mcp
           - url: https://github.com/modao-dev/modao-proto-mcp
             description: Connect Modao Proto to AI clients
@@ -2767,13 +2775,13 @@ categories:
           - url: https://github.com/kapilduraphe/webflow-mcp-server
           - url: https://github.com/gaganmanku96/talk-with-figma-claude
           - url: https://github.com/awdr74100/figwright
-            description: "Two-way Figma: design to code, and code back to the canvas"
+            description: "Turns Figma frames into code and writes the canvas back"
           - url: https://github.com/gethopp/figma-mcp-bridge
-            description: "Figma Plugin & MCP server to bypass API limits"
+            description: "Reads Figma through the desktop app to avoid API caps"
           - url: https://github.com/MatthewDailey/figma-mcp
-            description: "ModelContextProtocol for Figma's REST API"
+            description: "Reads a Figma file and posts comments"
           - url: https://github.com/TimHolden/figma-mcp-server
-            description: "Model Context Protocol server implementation for Figma API"
+            description: "Reads Figma files, with writes still disabled"
           - url: https://github.com/thirdstrandstudio/mcp-figma
             description: "Figma MCP Server with full API functionality"
           - url: https://github.com/Brandcode-Studio/brandsystem-mcp
@@ -2787,15 +2795,15 @@ categories:
           - url: https://github.com/kenneives/design-token-bridge-mcp
             description: "MCP server that translates design tokens between platforms - Tailwind, Figma, CSS to Material 3, SwiftUI, and CSS Variables. Built for the v0 → Figma → Claude Code pipeline."
           - url: https://github.com/marvkr/better-design
-            description: "Design system and shadcn/ui registry for MCP clients"
+            description: "Supplies design systems, tokens, and UI reviews"
           - url: https://github.com/bourhaouta/vscode-tailwindshades
-            description: "Tailwind palettes from any color"
+            description: "Builds a Tailwind palette from any color"
           - url: https://github.com/spencerhhubert/illustrator-mcp-server
             description: "mcp server to run scripts on adobe illustrator"
           - url: https://github.com/ethbak/icon-composer-mcp
-            description: "Build and edit Apple .icon bundles, including Liquid Glass"
+            description: "Builds .icon bundles and renders Liquid Glass"
           - url: https://github.com/LeulAria/Aria-Icons
-            description: "MCP server for 1M+ SVG icons"
+            description: "Searches SVG icons and writes one into the repo"
           - url: https://github.com/decriptor/DilettoLabs.AvaloniaUI.MCP
             description: "MCP server for AvaloniaUI"
           - url: https://github.com/kitedotnew/kite-agent-plugins
