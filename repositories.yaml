@@ -2324,7 +2324,7 @@ categories:
           - url: https://github.com/domdomegg/airtable-mcp-server
             description: "Reads and writes Airtable schemas and records"
           - url: https://github.com/proompteng/bilig
-            description: Headless spreadsheet formulas, edits, and JSON persistence
+            description: "Recalculates workbook formulas in Node and saves JSON"
           - url: https://github.com/edwinbernadus/nocodb-mcp-server
             description: "Creates, reads, updates, and deletes NocoDB rows"
           - url: https://github.com/freema/mcp-gsheets
@@ -2341,67 +2341,77 @@ categories:
           - url: https://github.com/PSU3D0/agent-spreadsheet
             description: "Reads, checks, and edits Excel workbooks"
           - url: https://github.com/kazz187/mcp-google-spreadsheet
-            description: "MCP Server for Google Spreadsheet"
+            description: "Lists, copies, and reads Google Sheets and Drive files"
           - url: https://github.com/logisky/logisheets-mcp
             description: "Calculates spreadsheet formulas and exports xlsx"
           - url: https://github.com/VOYAGER-Inc/excel-vision-mcp
-            description: "Read images embedded in an Excel file"
+            description: "Reads Excel cells and the images embedded in them"
           - url: https://github.com/haris-musa/excel-mcp-server
             description: "Creates and edits Excel files with no Excel app"
           - url: https://github.com/sbroenne/mcp-server-excel
             description: "Drives installed Excel, including Power Query and DAX"
           - url: https://github.com/rohans2/mcp-google-sheets
-            description: "Read and edit Google Sheets"
+            description: "Creates Google Sheets and edits their tabs"
       - name: Streaming & Messaging
         repos:
           - url: https://github.com/confluentinc/mcp-confluent
-            description: MCP server for Confluent Kafka platform
+            description: "Manages Confluent Kafka, Flink SQL, and schemas"
           - url: https://github.com/tuannvm/kafka-mcp-server
-            description: Apache Kafka server in Go
+            description: "Produces and consumes Kafka messages and manages topics"
           - url: https://github.com/shivamxtech/kafka-mcp
           - url: https://github.com/kenliao94/mcp-server-rabbitmq
+            description: "Retired; use amazon-mq/mcp-server-rabbitmq"
           - url: https://github.com/kanapuli/mcp-kafka
-            description: "A Model Context Protocol Server to perform Kafka client operations"
+            description: "Creates Kafka topics and produces or consumes messages"
           - url: https://github.com/amazon-mq/mcp-server-rabbitmq
-            description: "MCP server for RabbitMQ"
+            description: "Manages RabbitMQ queues and exchanges, writes stay off"
           - url: https://github.com/wklee610/kafka-mcp
             description: "MCP Server for Apache Kafka"
           - url: https://github.com/aywengo/kafka-schema-reg-mcp
-            description: Kafka Schema Registry management
+            description: "Manages Kafka Schema Registry schemas across registries"
           - url: https://github.com/s2-streamstore/s2-sdk-typescript
+            description: "TypeScript SDK that appends and reads S2 streams"
       - name: Time-Series & Metrics
         repos:
           - url: https://github.com/GreptimeTeam/greptimedb-mcp-server
+            description: "Queries GreptimeDB with SQL and PromQL-style TQL"
           - url: https://github.com/idoru/influxdb-mcp-server
+            description: "Queries and writes an InfluxDB v2 instance"
           - url: https://github.com/influxdata/influxdb3_mcp_server
+            description: "Connects to InfluxDB 3 Core, Enterprise, and Cloud"
           - url: https://github.com/pab1it0/prometheus-mcp-server
-            description: MCP server for Prometheus metrics
+            description: "Runs PromQL instant and range queries"
           - url: https://github.com/timeplus-io/mcp-timeplus
           - url: https://github.com/tradercjz/dolphindb-mcp-server
           - url: https://github.com/yincongcyincong/VictoriaMetrics-mcp-server
           - url: https://github.com/apache/iotdb-mcp-server
+            description: "Runs IoTDB SQL in tree or table mode"
           - url: https://github.com/GreptimeTeam/greptimedb
-            description: Unified observability DB for metrics, logs, traces
+            description: "Stores metrics, logs, and traces in one engine"
       - name: Vector Databases
         repos:
           - url: https://github.com/chroma-core/chroma-mcp
-            description: Chroma vector database capabilities
+            description: "Creates Chroma collections and searches their documents"
           - url: https://github.com/KashiwaByte/vikingdb-mcp-server
           - url: https://github.com/qdrant/mcp-server-qdrant
-            description: Official Qdrant vector database MCP
+            description: "Stores and finds memories in Qdrant"
           - url: https://github.com/sirmews/mcp-pinecone
           - url: https://github.com/weaviate/mcp-server-weaviate
+            description: "Retired; Weaviate now serves MCP itself"
           - url: https://github.com/zilliztech/mcp-server-milvus
+            description: "Searches Milvus with vectors or full text"
           - url: https://github.com/pinecone-io/pinecone-mcp
-            description: Connect Pinecone to AI assistants
+            description: "Creates Pinecone indexes and searches their records"
           - url: https://github.com/privetin/chroma
+            description: "Searches and manages documents in Chroma"
           - url: https://github.com/mhalder/qdrant-mcp-server
-            description: "Semantic search in a local Qdrant database"
+            description: "Searches code and git history in a local Qdrant"
           - url: https://github.com/p-funk/fegis
-            description: "Define tools in YAML and store each call in Qdrant"
+            description: "Defines tools in YAML and stores each call in Qdrant"
           - url: https://github.com/vectorize-io/vectorize-mcp-server
+            description: "Retrieves vectors and extracts text in Vectorize"
           - url: https://github.com/Knuckles-Team/vector-mcp
-            description: "Vector search on Chroma, Qdrant, MongoDB or pgvector"
+            description: "Searches Chroma, Qdrant, MongoDB, Couchbase, or pgvector"
   - name: Developer Tools
     subcategories:
       - name: API Tools
@@ -2409,40 +2419,47 @@ categories:
           - url: https://github.com/pubnub/pubnub-mcp-server
             description: "Reads PubNub SDK docs and manages apps, messages, and presence"
           - url: https://github.com/Arize-ai/text-to-graphql-mcp
-            description: MCP server for text-to-GraphQL conversion
+            description: "Turns a question into a GraphQL query"
           - url: https://github.com/blurrah/mcp-graphql
+            description: "Introspects a GraphQL API and runs queries"
           - url: https://github.com/delano/postman-mcp-server
+            description: "Creates and edits Postman collections and environments"
           - url: https://github.com/hijaz/postmancer
-            description: REST client replacing Postman/Insomnia
+            description: "Calls REST endpoints from a local client"
           - url: https://github.com/postmanlabs/postman-mcp-server
-            description: Postman collections, OpenAPI specs, and environments
+            description: "Reads Postman collections, specs, and environments"
           - url: https://github.com/UnitVectorY-Labs/mcp-graphql-forge
             description: "A lightweight, configuration-driven MCP server"
           - url: https://github.com/zcaceres/fetch-mcp
+            description: "Fetches pages as Markdown, text, or a YouTube transcript"
           - url: https://github.com/fotoetienne/gqai
+            description: "Turns GraphQL operations into MCP tools"
           - url: https://github.com/shanejonas/openrpc-mcp-server
-            description: JSON-RPC via OpenRPC
+            description: "Calls JSON-RPC methods described by OpenRPC"
           - url: https://github.com/webflow/mcp-server
           - url: https://github.com/apimatic/apimatic-validator-mcp
           - url: https://github.com/Jktfe/serveMyAPI
-            description: MCP server for custom API serving
+            description: "Stores API keys in the local keychain or an encrypted file"
           - url: https://github.com/alimo7amed93/webhook-tester-mcp
           - url: https://github.com/JordanDalton/RestCsvMcpServer
           - url: https://github.com/zazencodes/public-apis-mcp
           - url: https://github.com/apollographql/apollo-mcp-server
+            description: "Exposes chosen GraphQL operations as MCP tools"
           - url: https://github.com/WordPress/mcp-adapter
-            description: Bridge Abilities API to MCP
+            description: "Exposes WordPress abilities as MCP tools"
           - url: https://github.com/diffusiondata/diffusion-mcp-server
           - url: https://github.com/kalendis-dev/kalendis-mcp
           - url: https://github.com/simplifier-ag/simplifier-mcp
             description: "An MCP server for integrating AI agents"
           - url: https://github.com/atototo/api-lab-mcp
           - url: https://github.com/Omedia/mcp-server-drupal
-            description: Drupal MCP module companion
+            description: "Connects over stdio to the Drupal MCP module"
           - url: https://github.com/MFYDev/ghost-mcp
-            description: Interact with Ghost CMS via LLM
+            description: "Manages Ghost posts, members, offers, and newsletters"
           - url: https://github.com/hannesj/mcp-graphql-schema
+            description: "Explores a GraphQL schema file without calling the API"
           - url: https://github.com/shannonlal/mcp-postman
+            description: "Runs Postman collections with Newman"
           - url: https://github.com/Tamsi/redbee-mcp
           - url: https://github.com/TBosak/specbridge
           - url: https://github.com/Kong/mcp-konnect
@@ -2453,21 +2470,21 @@ categories:
           - url: https://github.com/drestrepom/mcp_graphql
             description: Interact with GraphQL APIs via MCP tools
           - url: https://github.com/ivo-toby/contentful-mcp
-            description: Contentful CMS Management API
+            description: "Manages Contentful content through the Management API"
           - url: https://github.com/xxxbrian/mcp-rquest
-            description: Browser-like HTTP with TLS fingerprinting
+            description: "Sends HTTP with a browser TLS fingerprint and converts HTML or PDF"
           - url: https://github.com/anggasct/mcp-insomnia
-            description: "Create Insomnia collections, requests and environments"
+            description: "Creates Insomnia collections, requests, and environments"
           - url: https://github.com/dkmaker/mcp-rest-api
-            description: "Call any REST endpoint and inspect the response"
+            description: "Calls any REST endpoint and inspects the response"
           - url: https://github.com/adiom-data/grpcmcp
-            description: "MCP Server for gRPC"
+            description: "Proxies a gRPC service through descriptors or reflection"
           - url: https://github.com/zacharypodbela/django-rest-framework-mcp
-            description: MCP server for Django REST Framework
+            description: "Exposes Django REST Framework APIs as tools"
           - url: https://github.com/addozhang/spring-rest-to-mcp
-            description: "Convert Spring REST API to MCP Server with OpenRewrite"
+            description: "Rewrites Spring REST controllers into MCP tools"
           - url: https://github.com/cromwellian/hippycampus
-            description: REST endpoint to MCP conversion
+            description: "Turns REST endpoints into MCP resources"
       - name: CI/CD & DevOps
         repos:
           - url: https://github.com/alexpota/deploy-mcp
