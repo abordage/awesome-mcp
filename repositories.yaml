@@ -503,19 +503,23 @@ categories:
           - url: https://github.com/hannesrudolph/mcp-ragdocs
             description: "Retrieves documentation through vector search"
           - url: https://github.com/ragieai/ragie-mcp-server
+            description: "Obsolete bridge to a Ragie knowledge base"
           - url: https://github.com/run-llama/mcp-server-llamacloud
             description: LlamaCloud managed indexes connection
           - url: https://github.com/shinpr/mcp-local-rag
             description: "Local semantic and keyword search over private docs"
           - url: https://github.com/vectara/vectara-mcp
+            description: "Searches a Vectara knowledge base from an agent"
           - url: https://github.com/GreatScottyMac/context-portal
             description: Memory bank MCP with knowledge graph
           - url: https://github.com/renl/mcp-rag-local
             description: Local RAG with Ollama embeddings and ChromaDB
           - url: https://github.com/pinecone-io/assistant-mcp
+            description: "Retrieves passages from a Pinecone Assistant"
           - url: https://github.com/agentset-ai/mcp-server
+            description: "Connects an agent to Agentset document RAG"
           - url: https://github.com/nonatofabio/local_faiss_mcp
-            description: Local FAISS MCP - semantic search for Claude/Copilot
+            description: "Local semantic search over documents, stored in FAISS"
           - url: https://github.com/GongRzhe/Langflow-DOC-QA-SERVER
           - url: https://github.com/dmayboroda/minima
           - url: https://github.com/Lspace-io/lspace-server
@@ -524,11 +528,11 @@ categories:
           - url: https://github.com/jztan/pdf-mcp
             description: "Search large PDFs by meaning and by keyword, a file or a folder"
           - url: https://github.com/arthurpanhku/DocSentinel
-            description: "Review security documents and questionnaires for gaps"
+            description: "Reviews security documents against policy and reports gaps"
           - url: https://github.com/tomohiro-owada/devrag
             description: "Semantic search over markdown files"
           - url: https://github.com/jurasofish/mcpunk
-            description: "MCP tools for Roaming RAG"
+            description: "Searches a codebase in chunks, without embeddings"
           - url: https://github.com/maxbaluev/accreted-intelligence
             description: "AccInt - local-first MCP Work Model for coding agents that learns from real outcomes."
           - url: https://github.com/fish827-08/rag-kb
@@ -538,16 +542,17 @@ categories:
           - url: https://github.com/Beer-Bears/scaffold
             description: Structural RAG system for large codebases
           - url: https://github.com/codingthefuturewithai/rag-retriever
-            description: "Index pages and files, then search by meaning"
+            description: "Indexes pages and files, then searches by meaning"
           - url: https://github.com/guaardvark/guaardvark
             description: "Self-hosted RAG, browser agents and LoRA training"
           - url: https://github.com/CorpusIQ/corpusiq-docs
-            description: "Ask questions over live business data from the tools you use"
+            description: "Answers questions from connected business tools"
           - url: https://github.com/epicsagas/alcove
             description: "Hybrid search over private project docs for coding agents"
   - name: AI Platforms
     repos:
       - url: https://github.com/atlanhq/agent-toolkit
+        description: "Deprecated local search over the Atlan catalog"
       - url: https://github.com/crewAIInc/enterprise-mcp-server
         description: "Starts a CrewAI deployment and checks its status"
       - url: https://github.com/heymrun/heym
@@ -560,20 +565,21 @@ categories:
       - url: https://github.com/ReexpressAI/reexpress_mcp_server
       - url: https://github.com/unifai-network/unifai-mcp-server
       - url: https://github.com/TheRaLabs/legion-mcp
-        description: MCP server for Legion AI platform
+        description: "Queries several SQL databases through one API"
       - url: https://github.com/gowinston-ai/winston-ai-mcp-server
       - url: https://github.com/ai-1st/deepview-mcp
-        description: MCP server for DeepView AI analysis
+        description: "Loads a codebase into Gemini and queries it"
       - url: https://github.com/OctoMind-dev/octomind-mcp
       - url: https://github.com/PV-Bhat/gemsuite-mcp
-        description: MCP server for GemSuite tools
+        description: "Calls Gemini from any MCP host and picks the model"
       - url: https://github.com/sequa-ai/sequa-mcp
-        description: MCP server for Sequa AI platform
+        description: "Turns a codebase into docs that stay current"
       - url: https://github.com/atla-ai/atla-mcp-server
       - url: https://github.com/powerdrillai/powerdrill-mcp
       - url: https://github.com/promptexecution/just-mcp
+        description: "Runs Justfile recipes without opening the Justfile"
       - url: https://github.com/Kiln-AI/Kiln
-        description: Build AI systems with Evals, RAG, Agents, fine-tuning
+        description: "Workbench for evals, RAG, agents, and fine-tuning"
       - url: https://github.com/Pearl-com/pearl_mcp_server
       - url: https://github.com/CuriousBox-AI/ProdE-mcp
       - url: https://github.com/iflytek/ifly-spark-agent-mcp
@@ -581,9 +587,10 @@ categories:
         description: MCP server for iFlytek workflows
       - url: https://github.com/mandoline-ai/mandoline-mcp-server
       - url: https://github.com/paiml/paiml-mcp-agent-toolkit
-        description: Pragmatic AI Labs toolkit for deterministic agents
+        description: "Grades a codebase and builds context for agents"
       - url: https://github.com/paiml/pdmt
       - url: https://github.com/DumplingAI/mcp-server-dumplingai
+        description: "Scrapes, converts files, and runs code via Dumpling AI"
       - url: https://github.com/hiveflowai/hiveflow-mcp-server
       - url: https://github.com/nerve-hq/nerve-mcp-server
       - url: https://github.com/patronus-ai/patronus-mcp-server
@@ -592,11 +599,11 @@ categories:
       - url: https://github.com/shibley/aisotools-mcp-server
         description: "Search, compare and find alternatives across a catalog"
       - url: https://github.com/rocketride-org/rocketride-server
-        description: "Pipeline engine for LLM workflows, with a C++ core"
+        description: "Composes and deploys AI runtimes on a C++ engine"
       - url: https://github.com/Perspective-AI/mcp
         description: "MCP server for Perspective AI"
       - url: https://github.com/oculairmedia/Letta-MCP-server
-        description: "Manage a Letta server and talk to its agents"
+        description: "Manages a Letta server and talks to its agents"
   - name: Aggregators & Gateways
     subcategories:
       - name: Aggregators
@@ -606,31 +613,35 @@ categories:
           - url: https://github.com/askbudi/roundtable
             description: Zero-config MCP unifying multiple AI coding assistants
           - url: https://github.com/mcpjungle/MCPJungle
+            description: "Runs many MCP servers behind one endpoint"
           - url: https://github.com/glenngillen/mcpmcp-server
-            description: MCP server aggregator and router
+            description: "Discovers MCP servers and how to connect them"
           - url: https://github.com/K-Dense-AI/claude-skills-mcp
-            description: Claude Agent Skills vector search
+            description: "Unmaintained search over Claude Agent Skills"
           - url: https://github.com/metatool-ai/metamcp
           - url: https://github.com/portel-dev/ncp
-            description: Natural Context Provider with smart MCP tool loading
+            description: "Finds and runs tools across many MCP servers"
           - url: https://github.com/labmimors/dsh-mcp-lens
             description: "DeepSeek Harness plugin for searching"
           - url: https://github.com/sitbon/magg
+            description: "Lets an agent add and proxy other MCP servers"
           - url: https://github.com/thinkchainai/mcpbundles
           - url: https://github.com/waystation-ai/mcp
-            description: No-code secure MCP integration hub
+            description: "Deprecated local server for the hosted WayStation hub"
           - url: https://github.com/hamidra/yamcp
-            description: Local MCP workspace organization
+            description: "Groups MCP servers into a local workspace"
           - url: https://github.com/OldJii/mcp-dock
             description: Desktop manager for 14 AI clients and 9200+ MCP servers
           - url: https://github.com/Intelligent-Internet/gemini-cli-mcp-openai-bridge
             description: Gemini CLI to MCP/OpenAI bridge
           - url: https://github.com/membranehq/mcp-server
+            description: "Exposes a Membrane account's integrations as tools"
           - url: https://github.com/wanaku-ai/wanaku
+            description: "Proxy that runs agent tool calls under a policy"
           - url: https://github.com/nguyenvanduocit/all-in-one-model-context-protocol
-            description: GitLab, Jira, Confluence, YouTube
+            description: "Discontinued and split into other kits"
           - url: https://github.com/nazar256/combine-mcp
-            description: MCP aggregator combining multiple servers into one interface
+            description: "Combines several MCP servers into one interface"
           - url: https://github.com/mrrlin-dev/external-agents
             description: "Routes requests across multiple LLM providers through one"
           - url: https://github.com/ZerouterAI/zerouter-mcp
@@ -638,20 +649,22 @@ categories:
           - url: https://github.com/ComposioHQ/Rube
             description: Connect AI tools to 500+ apps
           - url: https://github.com/bh-rat/context-awesome
+            description: "Searches curated awesome-lists for an agent"
           - url: https://github.com/wojtyniak/mcp-mcp
-            description: Meta-MCP for tool discovery and provisioning
+            description: "Suggests an MCP server when a tool is missing"
           - url: https://github.com/VeriTeknik/pluggedin-mcp
+            description: "Aggregates MCP servers while its hosted service winds down"
           - url: https://github.com/ai-endurance/mcp
           - url: https://github.com/Klavis-AI/klavis
             description: "Platform for letting agents call tools reliably at scale"
           - url: https://github.com/BlockRunAI/blockrun-mcp
-            description: "Search, markets and crypto, paid per call with x402"
+            description: "Paid tools for search, markets, crypto, and trades"
           - url: https://github.com/boltmcp/boltmcp
             description: "Create and run custom MCP servers on your own machines"
           - url: https://github.com/profullstack/mcp-server
             description: "Modular skeleton for implementing an MCP server"
           - url: https://github.com/Markgatcha/universal-mcp-toolkit
-            description: "The canonical open-source monorepo"
+            description: "Monorepo of MCP servers and a shared config"
           - url: https://github.com/Work90210/APIFold
             description: "Turn any REST API into an MCP server. No code required."
           - url: https://github.com/withoneai/mcp
@@ -667,7 +680,7 @@ categories:
           - url: https://github.com/agent-tool-router/agentik
             description: "Hosted MCP gateway to paid data and media tools from many"
           - url: https://github.com/pipeshub-ai/mcp-server
-            description: "Ask across Jira, Slack, GitHub and Drive with your own rights"
+            description: "Searches Jira, Slack, GitHub, and Drive with the caller's rights"
           - url: https://github.com/walkover-mcp/viasocket
             description: "Infrastructure for building apps and AI agents with integrations"
       - name: Gateways & Proxies
@@ -700,12 +713,13 @@ categories:
           - url: https://github.com/webrix-ai/secure-mcp-gateway
             description: Secure OAuth gateway for MCP authentication
           - url: https://github.com/apache/apisix
+            description: "Dynamic API gateway with an AI gateway as well"
           - url: https://github.com/universal-mcp/universal-mcp
             description: Middleware for API applications
           - url: https://github.com/k2so-dev/junctio
             description: "Self-hosted gateway with API key or OAuth downstream auth"
           - url: https://github.com/maximhq/bifrost
-            description: "Open-source gateway for models, MCP and agents, with failover"
+            description: "Gateway for models, MCP, and agents, with failover"
           - url: https://github.com/IBM/mcp-context-forge
             description: "Gateway and registry in front of MCP, A2A and REST APIs"
           - url: https://github.com/AmoyLab/Unla
@@ -769,7 +783,7 @@ categories:
           - url: https://github.com/nacos-group/nacos-mcp-router
             description: MCP server discovery, install, and proxy
           - url: https://github.com/open-webui/mcpo
-            description: "A simple, secure MCP-to-OpenAPI proxy server"
+            description: "Serves MCP tools as an OpenAPI HTTP API"
           - url: https://github.com/freema/openclaw-mcp
             description: "OAuth bridge from Claude.ai to a self-hosted OpenClaw assistant"
           - url: https://github.com/bshea-1/Routed
