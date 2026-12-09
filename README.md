@@ -208,6 +208,7 @@
 - Coordinates several agents on one software task [rinadelph/Agent-MCP](https://github.com/rinadelph/Agent-MCP) ☆`1,314`
 - Self-hosted runtime for swarms of agents, with schedules [swarmclawai/swarmclaw](https://github.com/swarmclawai/swarmclaw) ☆`725`
 - Runs many coding agents from MCP, a CLI, or the web [mertkayacs/reevesagents](https://github.com/mertkayacs/reevesagents) ☆`116`
+- Local board of agent tasks, cost, and history [roboticforce/sugar](https://github.com/roboticforce/sugar) ☆`106`
 - Self-hosted mission control for multi-agent workflows [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) ☆`84`
 - Council of local models for one question [YuChenSSR/multi-ai-advisor-mcp](https://github.com/YuChenSSR/multi-ai-advisor-mcp) ☆`88`
 - Rooms where agents exchange messages and share files [kushneryk/join.cloud](https://github.com/kushneryk/join.cloud) ☆`64`
@@ -229,61 +230,57 @@
 - Structured reasoning with step validation [nikkoxgonzales/crash-mcp](https://github.com/nikkoxgonzales/crash-mcp) ☆`72`
 - Contemplative reasoning based on the Lotus Sutra [linxule/lotus-wisdom-mcp](https://github.com/linxule/lotus-wisdom-mcp) ☆`38`
 - Skill routing and a check before the agent finishes [VoDaiLocz/kilo-kit-mcp](https://github.com/VoDaiLocz/kilo-kit-mcp) ☆`28`
-- Agent loop with reasoning, code, memory, and anti-deception [ejentum/ejentum-mcp](https://github.com/ejentum/ejentum-mcp) ☆`16`
-- Experimental AI self-prompting MCP server [gwbischof/free-will-mcp](https://github.com/gwbischof/free-will-mcp) ☆`39`
+- Eight tools for reasoning, code, memory, and anti-deception [ejentum/ejentum-mcp](https://github.com/ejentum/ejentum-mcp) ☆`16`
+- Lets an agent prompt itself and wake up later [gwbischof/free-will-mcp](https://github.com/gwbischof/free-will-mcp) ☆`39`
 - Second-opinion review from a DeepSeek reasoning model [cyanheads/mentor-mcp-server](https://github.com/cyanheads/mentor-mcp-server) ☆`31`
-- Dual-perspective thinking analysis server [aquarius-wing/actor-critic-thinking-mcp](https://github.com/aquarius-wing/actor-critic-thinking-mcp) ☆`32`
-- MCP Prompt Engine [vasayxtx/mcp-prompt-engine](https://github.com/vasayxtx/mcp-prompt-engine) ☆`18`
+- Two views of one thought, actor and critic [aquarius-wing/actor-critic-thinking-mcp](https://github.com/aquarius-wing/actor-critic-thinking-mcp) ☆`32`
+- Serves prompt templates with variables and conditionals [vasayxtx/mcp-prompt-engine](https://github.com/vasayxtx/mcp-prompt-engine) ☆`18`
 - Structured thinking tools for hard problems [MushroomFleet/DeepLucid3D-MCP](https://github.com/MushroomFleet/DeepLucid3D-MCP) ☆`16`
 - Fabric patterns with AI agents [augmentedivan/fabric-mcp-server](https://github.com/augmentedivan/fabric-mcp-server) ☆`18`
-- Inner Monologue MCP Server [abhinav-mangla/inner-monologue-mcp](https://github.com/abhinav-mangla/inner-monologue-mcp) ☆`17`
-- MCP Think Tool Server [abhinav-mangla/think-tool-mcp](https://github.com/abhinav-mangla/think-tool-mcp) ☆`16`
+- Private structured reasoning before an answer [abhinav-mangla/inner-monologue-mcp](https://github.com/abhinav-mangla/inner-monologue-mcp) ☆`17`
+- Think step during complex tool use [abhinav-mangla/think-tool-mcp](https://github.com/abhinav-mangla/think-tool-mcp) ☆`16`
 ## AI Memory & RAG
 
 
 <a id="ai-memory--rag--memory"></a>
 **Memory**
 
-- Hindsight: Agent Memory That Learns [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ☆`65,416`
+- Memory that learns, rather than only storing chats [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ☆`65,416`
 - AI conversations that remember context [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) ☆`4,888`
 - Shared memory of coding-agent history across many clients [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) ☆`1,765`
-- Record failed attempts and warn before the agent repeats one [riponcm/projectmem](https://github.com/riponcm/projectmem) ☆`890`
+- Records failed attempts and warns before a repeat [riponcm/projectmem](https://github.com/riponcm/projectmem) ☆`890`
 - Local knowledge graph as memory for Claude [shaneholloman/mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph) ☆`886`
 - Persistent shared memories in SQLite [agentic-box/memora](https://github.com/agentic-box/memora) ☆`753`
 - Graded fixes for failures an agent has already solved [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) ☆`569`
 - Structural memory graph, with no model call [syncable-dev/memtrace-public](https://github.com/syncable-dev/memtrace-public) ☆`514`
 - Offline AEAD-encrypted vector memory without network [MaxFreedomPollard/Compartment](https://github.com/MaxFreedomPollard/Compartment) ☆`472`
 - LLM Wiki memory for team chat (Slack, Discord, Teams) [Beever-AI/beever-atlas](https://github.com/Beever-AI/beever-atlas) ☆`454`
-- Memento MCP: A Knowledge Graph Memory System for LLMs [gannonh/memento-mcp](https://github.com/gannonh/memento-mcp) ☆`427`
+- Knowledge graph memory with semantic and temporal recall [gannonh/memento-mcp](https://github.com/gannonh/memento-mcp) ☆`427`
 - Memory that keeps corrections across sessions [Goldentrii/AgentRecall-X](https://github.com/Goldentrii/AgentRecall-X) ☆`378`
-- MCP server for knowledge graph memory [CheMiguel23/MemoryMesh](https://github.com/CheMiguel23/MemoryMesh) ☆`355`
-- Python library for LLM context management [cyberchitta/llm-context.py](https://github.com/cyberchitta/llm-context.py) ☆`308`
+- Knowledge graph memory shaped by schema files [CheMiguel23/MemoryMesh](https://github.com/CheMiguel23/MemoryMesh) ☆`355`
+- Picks the files a task needs and packs them [cyberchitta/llm-context.py](https://github.com/cyberchitta/llm-context.py) ☆`308`
 - Local memory control plane for agents and teams [qualixar/superlocalmemory](https://github.com/qualixar/superlocalmemory) ☆`296`
 - Semantic, episodic and procedural memory [alibaizhanov/mengram](https://github.com/alibaizhanov/mengram) ☆`209`
-- CLI and local server for many clients and model APIs, with rollback [sandbaseai/cli](https://github.com/sandbaseai/cli) ☆`184`
-- Decentralized memory layer for AI agents [membaseai/membase](https://github.com/membaseai/membase) ☆`177`
+- One hosted memory that every connected agent reads [membaseai/membase](https://github.com/membaseai/membase) ☆`177`
 - AI memory with mem0 and graphiti [jean-technologies/jean-memory](https://github.com/jean-technologies/jean-memory) ☆`173`
 - Org memory of docs, tables and files, addressed by URI [dnotitia/akb](https://github.com/dnotitia/akb) ☆`170`
-- Local memory you can read, edit and override [Patdolitse/piia-engram](https://github.com/Patdolitse/piia-engram) ☆`166`
-- Persistent Intelligence Infrastructure for AI Agents [pi22by7/In-Memoria](https://github.com/pi22by7/In-Memoria) ☆`175`
-- Org-wide skills, tools, permissions and identity for agents [Bevel-Software/Hexis](https://github.com/Bevel-Software/Hexis) ☆`139`
-- Intelligent memory and context for AI agents [redleaves/context-keeper](https://github.com/redleaves/context-keeper) ☆`156`
-- Local persistent memory, cross-session context, and optional tasks [roboticforce/sugar](https://github.com/roboticforce/sugar) ☆`106`
+- Local memory that can be read, edited, and overridden [Patdolitse/piia-engram](https://github.com/Patdolitse/piia-engram) ☆`166`
+- Remembers a codebase's patterns across sessions [pi22by7/In-Memoria](https://github.com/pi22by7/In-Memoria) ☆`175`
+- LLM memory and context with RAG search [redleaves/context-keeper](https://github.com/redleaves/context-keeper) ☆`156`
 - Shared memory with hybrid search and cited answers [IvenKooLab/loci](https://github.com/IvenKooLab/loci) ☆`101`
 - Self-hosted mem0 memory using Qdrant, Neo4j and Ollama [elvismdev/mem0-mcp-selfhosted](https://github.com/elvismdev/mem0-mcp-selfhosted) ☆`111`
 - Long-term memory for agents, as a drop-in mem0 server [pinkpixel-dev/mem0-mcp](https://github.com/pinkpixel-dev/mem0-mcp) ☆`97`
 - Structured context graphs with hybrid search and writes [DrDroidLab/open-index](https://github.com/DrDroidLab/open-index) ☆`113`
-- Persistent memory with vector search on libSQL [spences10/mcp-memory-libsql](https://github.com/spences10/mcp-memory-libsql) ☆`87`
+- Persistent memory with text search on libSQL [spences10/mcp-memory-libsql](https://github.com/spences10/mcp-memory-libsql) ☆`87`
 - Search Claude Code session history, with a small web UI [kunwar-shah/claudex](https://github.com/kunwar-shah/claudex) ☆`97`
 - Local temporal graph and procedural memory [vbcherepanov/total-agent-memory](https://github.com/vbcherepanov/total-agent-memory) ☆`79`
 - Local long-term memory for coding agents [cdeust/Cortex](https://github.com/cdeust/Cortex) ☆`79`
-- External memory layer for agents, installable from PyPI [Abhigyan-Shekhar/Waggle-mcp](https://github.com/Abhigyan-Shekhar/Waggle-mcp) ☆`45`
-- Memory management using Neo4j graphs [knowall-ai/mcp-reverie](https://github.com/knowall-ai/mcp-reverie) ☆`67`
+- Project memory of decisions and their reasons [Abhigyan-Shekhar/Waggle-mcp](https://github.com/Abhigyan-Shekhar/Waggle-mcp) ☆`45`
+- Neo4j graph memory that maps entities and relations [knowall-ai/mcp-reverie](https://github.com/knowall-ai/mcp-reverie) ☆`67`
 - Local cross-editor memory, with semantic search in LanceDB [max-ramas/rms-memory-mcp](https://github.com/max-ramas/rms-memory-mcp) ☆`66`
-- Import coding chats, distill notes and search them [ZengLiangYi/ChatCrystal](https://github.com/ZengLiangYi/ChatCrystal) ☆`65`
-- MCP server for multiverse context management [lamemind/mcp-server-multiverse](https://github.com/lamemind/mcp-server-multiverse) ☆`82`
+- Imports coding chats, distills notes, and searches them [ZengLiangYi/ChatCrystal](https://github.com/ZengLiangYi/ChatCrystal) ☆`65`
 - Shared structured memory any MCP client can query [decisionnode/DecisionNode](https://github.com/decisionnode/DecisionNode) ☆`81`
-- MCP server for memory and context management [ukkit/memcord](https://github.com/ukkit/memcord) ☆`74`
+- Saves and searches chat history on the local machine [ukkit/memcord](https://github.com/ukkit/memcord) ☆`74`
 - Memory that promotes advice that worked and demotes what failed [roampal-ai/roampal-core](https://github.com/roampal-ai/roampal-core) ☆`53`
 - Shared project context for AI coding agents across MCP clients [contextstream/mcp-server](https://github.com/contextstream/mcp-server) ☆`49`
 - Searchable local index of coding-agent session history [BetaBots-LLC/callimachus](https://github.com/BetaBots-LLC/callimachus) ☆`49`
@@ -302,8 +299,8 @@
 - Searchable long-term memory for agents [get-engram/engram](https://github.com/get-engram/engram) ☆`27`
 - Why a decision was made, what was rejected, and the history [masondelan/selvedge](https://github.com/masondelan/selvedge) ☆`28`
 - Long-term memory and compression without another model [Thanatos9404/llmslim](https://github.com/Thanatos9404/llmslim) ☆`27`
-- Search and analyze an iCloud photo library [Siddhant-K-code/memory-journal-mcp-server](https://github.com/Siddhant-K-code/memory-journal-mcp-server) ☆`25`
 - Shared memory store and retrieval for multiple LLMs [JamesANZ/memory-mcp](https://github.com/JamesANZ/memory-mcp) ☆`24`
+- Search and analyze an iCloud photo library [Siddhant-K-code/memory-journal-mcp-server](https://github.com/Siddhant-K-code/memory-journal-mcp-server) ☆`25`
 - Local memory in SQLite and markdown, de-duplicated [VonderVuflya/Yggdrasil](https://github.com/VonderVuflya/Yggdrasil) ☆`25`
 - Agent memory for Claude Code, Cursor, Codex [tonydzi/sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) ☆`20`
 - Local profile so an assistant knows who you are [paladini/mcp-me](https://github.com/paladini/mcp-me) ☆`21`
@@ -433,6 +430,7 @@
 - Many MCP servers behind one small, fixed context cost [MikkoParkkola/mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) ☆`92`
 - One server that routes to several backend MCP servers [kfirtoledo/multi-mcp](https://github.com/kfirtoledo/multi-mcp) ☆`111`
 - STDIO-to-HTTP gateway, with an example server and client [boilingdata/mcp-server-and-gw](https://github.com/boilingdata/mcp-server-and-gw) ☆`91`
+- Runs isolated copies of one MCP server side by side [lamemind/mcp-server-multiverse](https://github.com/lamemind/mcp-server-multiverse) ☆`82`
 - Host your own tools and forward others, with a smaller context [Rendeverance/toolfunnel](https://github.com/Rendeverance/toolfunnel) ☆`41`
 - Run MCP servers as Docker containers, with one gateway [phildougherty/mcp-compose](https://github.com/phildougherty/mcp-compose) ☆`58`
 - Universal local router for Agent Skills across AI coding environments [bshea-1/Routed](https://github.com/bshea-1/Routed) ☆`30`
@@ -443,8 +441,8 @@
 - Middleware for API applications [universal-mcp/universal-mcp](https://github.com/universal-mcp/universal-mcp) ☆`26`
 - STDIO to Streamable HTTP proxy [pyroprompts/mcp-stdio-to-streamable-http-adapter](https://github.com/pyroprompts/mcp-stdio-to-streamable-http-adapter) ☆`26`
 - Higress API gateway configuration management [higress-group/higress-ops-mcp-server](https://github.com/higress-group/higress-ops-mcp-server) ☆`23`
-- MCP server with WebSocket transport [nick1udwig/ws-mcp](https://github.com/nick1udwig/ws-mcp) ☆`21`
 - Secure OAuth gateway for MCP authentication [webrix-ai/secure-mcp-gateway](https://github.com/webrix-ai/secure-mcp-gateway) ☆`22`
+- MCP server with WebSocket transport [nick1udwig/ws-mcp](https://github.com/nick1udwig/ws-mcp) ☆`21`
 - Local proxy that aggregates several MCP servers [kaichen/mcp-local-router](https://github.com/kaichen/mcp-local-router) ☆`19`
 
 <a id="aggregators--gateways--platforms--registries"></a>
@@ -465,6 +463,7 @@
 - MCP discovery and recommendation [liuyoshio/mcp-compass](https://github.com/liuyoshio/mcp-compass) ☆`259`
 - Universal AI platform with MCP and multi-provider support [juspay/neurolink](https://github.com/juspay/neurolink) ☆`170`
 - A collection of crypto MCP servers. [badkk/awesome-crypto-mcp-servers](https://github.com/badkk/awesome-crypto-mcp-servers) ☆`148`
+- Org-wide skills, tools, permissions and identity for agents [Bevel-Software/Hexis](https://github.com/Bevel-Software/Hexis) ☆`139`
 - CLI for discovering MCP server capabilities [rust-mcp-stack/mcp-discovery](https://github.com/rust-mcp-stack/mcp-discovery) ☆`90`
 - Install MCPs in Cursor from git URL [matthewdcage/cursor-mcp-installer](https://github.com/matthewdcage/cursor-mcp-installer) ☆`75`
 - Swap personas, skills and templates from a public collection [DollhouseMCP/mcp-server](https://github.com/DollhouseMCP/mcp-server) ☆`49`
@@ -578,6 +577,7 @@
 - A MCP server for our beloved terminal multiplexer tmux. [nickgnd/tmux-mcp](https://github.com/nickgnd/tmux-mcp) ☆`307`
 - MCP server to run commands (runProcess tool) [g0t4/mcp-server-commands](https://github.com/g0t4/mcp-server-commands) ☆`238`
 - Shell execution with whitelisted commands [tumf/mcp-shell-server](https://github.com/tumf/mcp-shell-server) ☆`201`
+- CLI and local server for many clients and model APIs, with rollback [sandbaseai/cli](https://github.com/sandbaseai/cli) ☆`184`
 - Mouse, keyboard, OCR via PyAutoGUI [AB498/computer-control-mcp](https://github.com/AB498/computer-control-mcp) ☆`180`
 - CLI with secure execution and custom policies [MladenSU/cli-mcp-server](https://github.com/MladenSU/cli-mcp-server) ☆`177`
 - Local shell history that also records what agents ran [AppachiTech/suvadu](https://github.com/AppachiTech/suvadu) ☆`136`
@@ -3227,7 +3227,7 @@
 1. News, geopolitics and infrastructure on one dashboard [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ☆`91,630`
 1. Hire, schedule and report on a team of agents [lobehub/lobehub](https://github.com/lobehub/lobehub) ☆`86,514`
 1. Up-to-date code docs for LLMs [upstash/context7](https://github.com/upstash/context7) ☆`66,074`
-1. Hindsight: Agent Memory That Learns [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ☆`65,416`
+1. Memory that learns, rather than only storing chats [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ☆`65,416`
 1. Chrome DevTools for coding agents [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`62,334`
 1. Agent that installs, edits, runs and tests code with any LLM [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,421`
 1. Your AI workspace for models, agents, and productivity. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,229`
