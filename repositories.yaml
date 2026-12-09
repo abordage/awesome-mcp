@@ -2684,8 +2684,6 @@ categories:
           - url: https://github.com/mobb-dev/bugsy
           - url: https://github.com/StacklokLabs/osv-mcp
             description: "Looks up package vulnerabilities in OSV"
-          - url: https://github.com/GitGuardian/ggmcp
-            description: "Triages leaked-secret incidents and assigns the fix"
           - url: https://github.com/torshepherd/compiler-explorer-mcp
             description: "Runs Compiler Explorer and compares the assembly"
           - url: https://github.com/huanglizhuo/OctoCounts
@@ -2704,8 +2702,6 @@ categories:
             description: "Navigates .NET callers, diagnostics, and tests"
       - name: Debuggers
         repos:
-          - url: https://github.com/cameroncooke/reloaderoo
-            description: "Inspects an MCP server and hot-reloads it"
           - url: https://github.com/pansila/mcp_server_gdb
             description: "Controls GDB sessions, breakpoints, and stepping"
           - url: https://github.com/stass/lldb-mcp
@@ -2714,8 +2710,6 @@ categories:
             description: "Debugs a program through the VS Code debugger"
           - url: https://github.com/Continuum-AI-Corp/OrcaReplay
             description: "Records an agent run and replays it offline"
-          - url: https://github.com/knewstimek/agent-tool
-            description: "Edits files without breaking their encoding"
           - url: https://github.com/magna-nz/aspnetcore-debugger-mcp
             description: "Debugs a .NET app with a bundled debugger"
           - url: https://github.com/testdino-hq/testdino-mcp
@@ -2730,8 +2724,6 @@ categories:
             description: "Reads and edits the memory of a running process"
           - url: https://github.com/Adancurusul/embedded-debugger-mcp
             description: "Debugs ARM, RISC-V, and ESP32 through a probe"
-          - url: https://github.com/muppet-dev/kit
-            description: "Inspects, tests, and scans MCP servers"
           - url: https://github.com/hechtcarmel/jetbrains-debugger-mcp-plugin
             description: "Drives the debugger inside JetBrains IDEs"
       - name: Design & UI
@@ -3347,6 +3339,10 @@ categories:
             description: "Sample MCP Server for Spira by Inflectra (supports SpiraTest"
       - name: Testing & QA
         repos:
+          - url: https://github.com/cameroncooke/reloaderoo
+            description: "Inspects an MCP server and hot-reloads it"
+          - url: https://github.com/muppet-dev/kit
+            description: "Inspects, tests, and scans MCP servers"
           - url: https://github.com/faze79/WPFVisualTreeMcp
             description: "Inspects a running WPF app and records the steps as tests"
           - url: https://github.com/hungthai1401/bruno-mcp
@@ -3399,7 +3395,8 @@ categories:
             description: "Apache JMeter sampler plugin for load testing Model Context Protocol (MCP) servers over stdio, HTTP, and HTTP+SSE."
       - name: Utilities
         repos:
-
+          - url: https://github.com/knewstimek/agent-tool
+            description: "Edits files without breaking their encoding"
           - url: https://github.com/tidybytetools/link-check-lite
             description: "Check a list of links for status codes, broken links"
           - url: https://github.com/tidybytetools/json-shaper-lite
@@ -7428,6 +7425,8 @@ categories:
             description: "MCP stdio server for frida"
       - name: SIEM & SecOps
         repos:
+          - url: https://github.com/GitGuardian/ggmcp
+            description: "Triages leaked-secret incidents and assigns the fix"
           - url: https://github.com/mariocandela/beelzebub
             description: Low-code honeypot with AI virtualization
           - url: https://github.com/fr0gger/MCP_Security
