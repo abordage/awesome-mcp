@@ -4814,6 +4814,8 @@ categories:
         description: "2D and 3D game assets from text, using Hugging Face models"
       - url: https://github.com/CoplayDev/unity-mcp
         description: "Controls the Unity Editor from an AI assistant"
+      - url: https://github.com/ViraXVespa/GameRight
+        description: "Agent coding harness for game development: a design-doc system and toolsets for lookup, proof and documentation, served over CLI and MCP (Godot 4 toolsets optional)"
   - name: Healthcare & Bioinformatics
     repos:
       - url: https://github.com/helena-bioinformatics/folklore-mcp
