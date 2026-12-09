@@ -843,6 +843,7 @@
 
 - Loads a CSV and runs Python on it [reading-plus-ai/mcp-server-data-exploration](https://github.com/reading-plus-ai/mcp-server-data-exploration) ☆`544`
 - Queries databases and files with SQL and plots results [kdqed/zaturn](https://github.com/kdqed/zaturn) ☆`75`
+- Runs R code in a stateful session and can show plots [phisanti/MCPR](https://github.com/phisanti/MCPR) ☆`26`
 - Edits CSV, Excel, Parquet, and JSON files, with undo [santoshray02/csv-editor](https://github.com/santoshray02/csv-editor) ☆`25`
 - Builds graphs and runs NetworkX algorithms [brightlikethelight/networkx-mcp-server](https://github.com/brightlikethelight/networkx-mcp-server) ☆`22`
 - Filters JSON from files or URLs and builds a schema [kehvinbehvin/json-mcp-filter](https://github.com/kehvinbehvin/json-mcp-filter) ☆`26`
@@ -875,81 +876,80 @@
 
 - Edits Jupyter notebooks and runs their cells [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) ☆`1,339`
 - Drives Jupyter Notebook 6: insert, run, and read cells [jjsantos01/jupyter-notebook-mcp](https://github.com/jjsantos01/jupyter-notebook-mcp) ☆`128`
-- Create and edit Jupyter notebooks [UsamaK98/python-notebook-mcp](https://github.com/UsamaK98/python-notebook-mcp) ☆`46`
-- AI agents in interactive R sessions [phisanti/MCPR](https://github.com/phisanti/MCPR) ☆`26`
-- Colab notebooks with GPU control, including on Windows [SebastianGilPinzon/colab-mcp](https://github.com/SebastianGilPinzon/colab-mcp) ☆`25`
-- MCP server for Jupyter Notebooks and JupyterLab [ihrpr/mcp-server-jupyter](https://github.com/ihrpr/mcp-server-jupyter) ☆`34`
+- Creates, edits, and reads local Jupyter notebook files [UsamaK98/python-notebook-mcp](https://github.com/UsamaK98/python-notebook-mcp) ☆`46`
+- Controls Colab notebooks and can assign a GPU [SebastianGilPinzon/colab-mcp](https://github.com/SebastianGilPinzon/colab-mcp) ☆`25`
+- Reads, edits, and runs cells in Jupyter or JupyterLab [ihrpr/mcp-server-jupyter](https://github.com/ihrpr/mcp-server-jupyter) ☆`34`
 
 <a id="data--analytics--visualization"></a>
 **Visualization**
 
-- 25+ visual charts using @antvis for data analysis [antvis/mcp-server-chart](https://github.com/antvis/mcp-server-chart) ☆`4,434`
-- ECharts visual charts with AI [hustcc/mcp-echarts](https://github.com/hustcc/mcp-echarts) ☆`272`
-- A comprehensive MCP server for Metabase with 70+ tools. [easecloudio/mcp-metabase-server](https://github.com/easecloudio/mcp-metabase-server) ☆`83`
-- MCP server for Vega-Lite data visualization [isaacwasserman/mcp-vegalite-server](https://github.com/isaacwasserman/mcp-vegalite-server) ☆`100`
-- Dashboards, charts, datasets and SQL Lab in Apache Superset [bintocher/mcp-superset](https://github.com/bintocher/mcp-superset) ☆`66`
-- Create Datawrapper charts with AI [palewire/datawrapper-mcp](https://github.com/palewire/datawrapper-mcp) ☆`64`
-- Turn data into an interactive dashboard inside the chat [KyuRish/mcp-dashboards](https://github.com/KyuRish/mcp-dashboards) ☆`54`
-- VTK visualization aimed at science and engineering agents [kimimgo/viznoir](https://github.com/kimimgo/viznoir) ☆`20`
-- Access to Lightdash analytics [syucream/lightdash-mcp-server](https://github.com/syucream/lightdash-mcp-server) ☆`27`
+- Draws more than 25 chart types with AntV [antvis/mcp-server-chart](https://github.com/antvis/mcp-server-chart) ☆`4,434`
+- Draws ECharts locally and exports PNG or SVG [hustcc/mcp-echarts](https://github.com/hustcc/mcp-echarts) ☆`272`
+- Manages Metabase dashboards, cards, and databases [easecloudio/mcp-metabase-server](https://github.com/easecloudio/mcp-metabase-server) ☆`83`
+- Saves a table and draws it with Vega-Lite [isaacwasserman/mcp-vegalite-server](https://github.com/isaacwasserman/mcp-vegalite-server) ☆`100`
+- Manages Superset dashboards, charts, datasets, and SQL Lab [bintocher/mcp-superset](https://github.com/bintocher/mcp-superset) ☆`66`
+- Creates, updates, and publishes Datawrapper charts [palewire/datawrapper-mcp](https://github.com/palewire/datawrapper-mcp) ☆`64`
+- Renders interactive charts and dashboards inside the chat [KyuRish/mcp-dashboards](https://github.com/KyuRish/mcp-dashboards) ☆`54`
+- Renders VTK science visualizations with no display [kimimgo/viznoir](https://github.com/kimimgo/viznoir) ☆`20`
+- Lists Lightdash projects, charts, dashboards, and metrics [syucream/lightdash-mcp-server](https://github.com/syucream/lightdash-mcp-server) ☆`27`
 ## Databases
 
 
 <a id="databases--analytics--warehouses"></a>
 **Analytics & Warehouses**
 
-- Connect ClickHouse to your AI assistants. [ClickHouse/mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse) ☆`923`
-- Local MCP server for DuckDB and MotherDuck [motherduckdb/mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) ☆`547`
-- MCP server for Snowflake database queries [isaacwasserman/mcp-snowflake-server](https://github.com/isaacwasserman/mcp-snowflake-server) ☆`185`
-- DuckDB database interaction [ktanaka101/mcp-server-duckdb](https://github.com/ktanaka101/mcp-server-duckdb) ☆`178`
-- Google BigQuery database access [LucasHild/mcp-server-bigquery](https://github.com/LucasHild/mcp-server-bigquery) ☆`129`
-- MCP server for Google BigQuery integration [ergut/mcp-bigquery-server](https://github.com/ergut/mcp-bigquery-server) ☆`148`
-- MCP server for Azure Data Explorer [pab1it0/adx-mcp-server](https://github.com/pab1it0/adx-mcp-server) ☆`59`
-- MCP server to run AWS Athena queries [lishenxydlgzs/aws-athena-mcp](https://github.com/lishenxydlgzs/aws-athena-mcp) ☆`42`
-- MCP server for Alibaba Hologres data warehouse [aliyun/alibabacloud-hologres-mcp-server](https://github.com/aliyun/alibabacloud-hologres-mcp-server) ☆`37`
-- AnalyticDB for MySQL MCP Server [aliyun/alibabacloud-adb-mysql-mcp-server](https://github.com/aliyun/alibabacloud-adb-mysql-mcp-server) ☆`32`
-- MCP Server for Apache Pinot [startreedata/mcp-pinot](https://github.com/startreedata/mcp-pinot) ☆`18`
-- Apache Druid cluster tools, resources, and analysis [iunera/druid-mcp-server](https://github.com/iunera/druid-mcp-server) ☆`19`
-- AnalyticDB PostgreSQL metadata and SQL operations [aliyun/alibabacloud-adbpg-mcp-server](https://github.com/aliyun/alibabacloud-adbpg-mcp-server) ☆`16`
+- Queries ClickHouse and can write when that is enabled [ClickHouse/mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse) ☆`923`
+- Runs SQL on DuckDB files, S3, or MotherDuck [motherduckdb/mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) ☆`547`
+- Runs Snowflake SQL and reads schema context [isaacwasserman/mcp-snowflake-server](https://github.com/isaacwasserman/mcp-snowflake-server) ☆`185`
+- Queries DuckDB and can create tables [ktanaka101/mcp-server-duckdb](https://github.com/ktanaka101/mcp-server-duckdb) ☆`178`
+- Lists BigQuery tables and runs SQL [LucasHild/mcp-server-bigquery](https://github.com/LucasHild/mcp-server-bigquery) ☆`129`
+- Runs read-only SQL on BigQuery [ergut/mcp-bigquery-server](https://github.com/ergut/mcp-bigquery-server) ☆`148`
+- Queries Azure Data Explorer and lists databases [pab1it0/adx-mcp-server](https://github.com/pab1it0/adx-mcp-server) ☆`59`
+- Runs AWS Athena SQL and returns the results [lishenxydlgzs/aws-athena-mcp](https://github.com/lishenxydlgzs/aws-athena-mcp) ☆`42`
+- Runs SELECT, DML, and DDL on Hologres [aliyun/alibabacloud-hologres-mcp-server](https://github.com/aliyun/alibabacloud-hologres-mcp-server) ☆`37`
+- Queries AnalyticDB MySQL; writes stay off [aliyun/alibabacloud-adb-mysql-mcp-server](https://github.com/aliyun/alibabacloud-adb-mysql-mcp-server) ☆`32`
+- Runs read-only SQL and reads Pinot metadata [startreedata/mcp-pinot](https://github.com/startreedata/mcp-pinot) ☆`18`
+- Manages and analyzes an Apache Druid cluster [iunera/druid-mcp-server](https://github.com/iunera/druid-mcp-server) ☆`19`
+- Reads AnalyticDB PostgreSQL metadata and runs SQL [aliyun/alibabacloud-adbpg-mcp-server](https://github.com/aliyun/alibabacloud-adbpg-mcp-server) ☆`16`
 
 <a id="databases--cache--key-value"></a>
 **Cache & Key-Value**
 
-- MCP server for Redis database operations [redis/mcp-redis](https://github.com/redis/mcp-redis) ☆`646`
-- Upstash Model Context Server [upstash/mcp-server](https://github.com/upstash/mcp-server) ☆`61`
-- MCP server for Redis Cloud database operations [redis/mcp-redis-cloud](https://github.com/redis/mcp-redis-cloud) ☆`43`
-- Get and set keys in Redis or MemoryDB [prajwalnayak7/mcp-server-redis](https://github.com/prajwalnayak7/mcp-server-redis) ☆`25`
+- Stores, searches, and caches data in Redis [redis/mcp-redis](https://github.com/redis/mcp-redis) ☆`646`
+- Retired local server for Upstash Redis and QStash [upstash/mcp-server](https://github.com/upstash/mcp-server) ☆`61`
+- Creates Redis Cloud databases and lists subscriptions [redis/mcp-redis-cloud](https://github.com/redis/mcp-redis-cloud) ☆`43`
+- Gets and sets keys in Redis or MemoryDB [prajwalnayak7/mcp-server-redis](https://github.com/prajwalnayak7/mcp-server-redis) ☆`25`
 
 <a id="databases--cloud-platforms"></a>
 **Cloud Platforms**
 
-- Modern Firebase with real-time database [instantdb/instant](https://github.com/instantdb/instant) ☆`10,589`
-- Connect Supabase to your AI assistants [supabase/mcp](https://github.com/supabase/mcp) ☆`3,044`
-- MCP server for Supabase database and auth [alexander-zuev/supabase-mcp-server](https://github.com/alexander-zuev/supabase-mcp-server) ☆`837`
-- Neon Management API and databases [neondatabase/mcp-server-neon](https://github.com/neondatabase/mcp-server-neon) ☆`671`
-- The CLI for PlanetScale Database [planetscale/cli](https://github.com/planetscale/cli) ☆`676`
-- Model Context Protocol (MCP) server for Firebase. [gannonh/firebase-mcp](https://github.com/gannonh/firebase-mcp) ☆`247`
-- Supabase MCP server created in Python. [coleam00/supabase-mcp](https://github.com/coleam00/supabase-mcp) ☆`196`
-- Appwrite's MCP server. Operating your backend has never been easier. [appwrite/mcp](https://github.com/appwrite/mcp) ☆`73`
-- Model Context Protocol server for Aiven [Aiven-Open/mcp-aiven](https://github.com/Aiven-Open/mcp-aiven) ☆`28`
-- Nile Database tenants, users, auth for LLMs [niledatabase/nile-mcp-server](https://github.com/niledatabase/nile-mcp-server) ☆`19`
+- Provides a realtime database, auth, storage, and presence [instantdb/instant](https://github.com/instantdb/instant) ☆`10,589`
+- Connects assistants to Supabase projects and databases [supabase/mcp](https://github.com/supabase/mcp) ☆`3,044`
+- Unmaintained Supabase SQL and migration server [alexander-zuev/supabase-mcp-server](https://github.com/alexander-zuev/supabase-mcp-server) ☆`837`
+- Manages Neon Postgres databases through its API [neondatabase/mcp-server-neon](https://github.com/neondatabase/mcp-server-neon) ☆`671`
+- Branches PlanetScale databases and opens deploy requests [planetscale/cli](https://github.com/planetscale/cli) ☆`676`
+- Manages Firestore, Storage, and Firebase users [gannonh/firebase-mcp](https://github.com/gannonh/firebase-mcp) ☆`247`
+- Reads and inserts Supabase rows; still a demo [coleam00/supabase-mcp](https://github.com/coleam00/supabase-mcp) ☆`196`
+- Calls Appwrite databases, users, functions, and storage [appwrite/mcp](https://github.com/appwrite/mcp) ☆`73`
+- Manages Aiven services, including Postgres and Kafka [Aiven-Open/mcp-aiven](https://github.com/Aiven-Open/mcp-aiven) ☆`28`
+- Manages Nile databases, tenants, users, and auth [niledatabase/nile-mcp-server](https://github.com/niledatabase/nile-mcp-server) ☆`19`
 
 <a id="databases--graph-databases"></a>
 **Graph Databases**
 
-- Neo4j Labs Model Context Protocol servers [neo4j-contrib/mcp-neo4j](https://github.com/neo4j-contrib/mcp-neo4j) ☆`997`
-- Agent memory and GraphRAG on Memgraph [memgraph/ai-toolkit](https://github.com/memgraph/ai-toolkit) ☆`121`
-- Neo4j Graph Data Science tools [neo4j-contrib/gds-agent](https://github.com/neo4j-contrib/gds-agent) ☆`102`
-- Connect LLMs to FalkorDB [FalkorDB/FalkorDB-MCPServer](https://github.com/FalkorDB/FalkorDB-MCPServer) ☆`42`
-- Mcp-neo4j-server [da-okazaki/mcp-neo4j-server](https://github.com/da-okazaki/mcp-neo4j-server) ☆`59`
-- ArangoDB database interaction [ravenwits/mcp-server-arangodb](https://github.com/ravenwits/mcp-server-arangodb) ☆`46`
-- Read-only SPARQL against an Ontotext GraphDB repository [keonchennl/mcp-server-graphdb](https://github.com/keonchennl/mcp-server-graphdb) ☆`17`
+- Ships Neo4j servers for Cypher, memory, and Aura [neo4j-contrib/mcp-neo4j](https://github.com/neo4j-contrib/mcp-neo4j) ☆`997`
+- Builds agent memory and GraphRAG on Memgraph [memgraph/ai-toolkit](https://github.com/memgraph/ai-toolkit) ☆`121`
+- Runs Neo4j graph algorithms for data science [neo4j-contrib/gds-agent](https://github.com/neo4j-contrib/gds-agent) ☆`102`
+- Queries FalkorDB with OpenCypher and can write [FalkorDB/FalkorDB-MCPServer](https://github.com/FalkorDB/FalkorDB-MCPServer) ☆`42`
+- Runs Cypher on Neo4j and can create nodes [da-okazaki/mcp-neo4j-server](https://github.com/da-okazaki/mcp-neo4j-server) ☆`59`
+- Reads and writes ArangoDB data and schema [ravenwits/mcp-server-arangodb](https://github.com/ravenwits/mcp-server-arangodb) ☆`46`
+- Runs read-only SPARQL on Ontotext GraphDB [keonchennl/mcp-server-graphdb](https://github.com/keonchennl/mcp-server-graphdb) ☆`17`
 
 <a id="databases--multi-database-tools"></a>
 **Multi-Database Tools**
 
-- Open source database MCP toolbox [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) ☆`17,173`
-- REST and MCP API for an existing PostgreSQL or MySQL database [prest/prest](https://github.com/prest/prest) ☆`4,641`
+- Connects agents to databases and hosts custom tools [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) ☆`17,173`
+- Serves REST and MCP on an existing Postgres or MySQL [prest/prest](https://github.com/prest/prest) ☆`4,641`
 - Token-efficient multi-database MCP [bytebase/dbhub](https://github.com/bytebase/dbhub) ☆`4,101`
 - Query GitHub, Notion, Airtable, and other tools with SQL [julien040/anyquery](https://github.com/julien040/anyquery) ☆`1,796`
 - Zero-config VS Code database extension [damms005/devdb-vscode](https://github.com/damms005/devdb-vscode) ☆`1,465`
@@ -3259,7 +3259,7 @@
 1. Cross-language curriculum for learning MCP [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) ☆`17,819`
 1. MCP for xiaohongshu.com [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) ☆`17,574`
 1. Dynamic API gateway with an AI gateway as well [apache/apisix](https://github.com/apache/apisix) ☆`17,412`
-1. Open source database MCP toolbox [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) ☆`17,173`
+1. Connects agents to databases and hosts custom tools [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) ☆`17,173`
 1. Controls the Unity Editor from an AI assistant [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) ☆`16,514`
 1. Figma layout info for AI coding agents [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) ☆`16,415`
 1. Gives an agent a local pentest tool set [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) ☆`14,271`
@@ -3276,7 +3276,7 @@
 1. Mobile automation for iOS, Android, emulators [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) ☆`11,221`
 1. Framework for MCP apps and servers [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) ☆`11,057`
 1. API gateway for REST, GraphQL, gRPC, and MCP [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) ☆`10,910`
-1. Modern Firebase with real-time database [instantdb/instant](https://github.com/instantdb/instant) ☆`10,589`
+1. Provides a realtime database, auth, storage, and presence [instantdb/instant](https://github.com/instantdb/instant) ☆`10,589`
 1. Searches files, edits them, and runs commands [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,580`
 1. Gateway for models, MCP, and agents, with failover [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,309`
 1. Collects specialized MCP servers for AWS services [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,009`
@@ -3325,7 +3325,7 @@
 1. Official Notion MCP Server [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) ☆`4,744`
 1. Official C# SDK for MCP servers and clients [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) ☆`4,679`
 1. MCP server integration for DaVinci Resolve Studio [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,668`
-1. REST and MCP API for an existing PostgreSQL or MySQL database [prest/prest](https://github.com/prest/prest) ☆`4,641`
+1. Serves REST and MCP on an existing Postgres or MySQL [prest/prest](https://github.com/prest/prest) ☆`4,641`
 
 
 ---
