@@ -1064,75 +1064,74 @@
 - Creates, reads, updates, and deletes NocoDB rows [edwinbernadus/nocodb-mcp-server](https://github.com/edwinbernadus/nocodb-mcp-server) ☆`76`
 - Creates Airtable tables, fields, and records [felores/airtable-mcp](https://github.com/felores/airtable-mcp) ☆`75`
 - Calculates spreadsheet formulas and exports xlsx [logisky/logisheets-mcp](https://github.com/logisky/logisheets-mcp) ☆`41`
-- Headless spreadsheet formulas, edits, and JSON persistence [proompteng/bilig](https://github.com/proompteng/bilig) ☆`35`
-- MCP Server for Google Spreadsheet [kazz187/mcp-google-spreadsheet](https://github.com/kazz187/mcp-google-spreadsheet) ☆`51`
-- Read images embedded in an Excel file [VOYAGER-Inc/excel-vision-mcp](https://github.com/VOYAGER-Inc/excel-vision-mcp) ☆`20`
-- Read and edit Google Sheets [rohans2/mcp-google-sheets](https://github.com/rohans2/mcp-google-sheets) ☆`18`
+- Recalculates workbook formulas in Node and saves JSON [proompteng/bilig](https://github.com/proompteng/bilig) ☆`35`
+- Lists, copies, and reads Google Sheets and Drive files [kazz187/mcp-google-spreadsheet](https://github.com/kazz187/mcp-google-spreadsheet) ☆`51`
+- Reads Excel cells and the images embedded in them [VOYAGER-Inc/excel-vision-mcp](https://github.com/VOYAGER-Inc/excel-vision-mcp) ☆`20`
+- Creates Google Sheets and edits their tabs [rohans2/mcp-google-sheets](https://github.com/rohans2/mcp-google-sheets) ☆`18`
 
 <a id="databases--streaming--messaging"></a>
 **Streaming & Messaging**
 
-- MCP server for Confluent Kafka platform [confluentinc/mcp-confluent](https://github.com/confluentinc/mcp-confluent) ☆`172`
-- A Model Context Protocol Server to perform Kafka client operations [kanapuli/mcp-kafka](https://github.com/kanapuli/mcp-kafka) ☆`82`
-- MCP server for RabbitMQ [amazon-mq/mcp-server-rabbitmq](https://github.com/amazon-mq/mcp-server-rabbitmq) ☆`43`
-- Apache Kafka server in Go [tuannvm/kafka-mcp-server](https://github.com/tuannvm/kafka-mcp-server) ☆`59`
-- TypeScript SDK for S2, the durable streams API [s2-streamstore/s2-sdk-typescript](https://github.com/s2-streamstore/s2-sdk-typescript) ☆`37`
-- Kafka Schema Registry management [aywengo/kafka-schema-reg-mcp](https://github.com/aywengo/kafka-schema-reg-mcp) ☆`33`
-- MCP server for interacting with RabbitMQ [kenliao94/mcp-server-rabbitmq](https://github.com/kenliao94/mcp-server-rabbitmq) ☆`38`
+- Manages Confluent Kafka, Flink SQL, and schemas [confluentinc/mcp-confluent](https://github.com/confluentinc/mcp-confluent) ☆`172`
+- Creates Kafka topics and produces or consumes messages [kanapuli/mcp-kafka](https://github.com/kanapuli/mcp-kafka) ☆`82`
+- Manages RabbitMQ queues and exchanges, writes stay off [amazon-mq/mcp-server-rabbitmq](https://github.com/amazon-mq/mcp-server-rabbitmq) ☆`43`
+- Produces and consumes Kafka messages and manages topics [tuannvm/kafka-mcp-server](https://github.com/tuannvm/kafka-mcp-server) ☆`59`
+- TypeScript SDK that appends and reads S2 streams [s2-streamstore/s2-sdk-typescript](https://github.com/s2-streamstore/s2-sdk-typescript) ☆`37`
+- Manages Kafka Schema Registry schemas across registries [aywengo/kafka-schema-reg-mcp](https://github.com/aywengo/kafka-schema-reg-mcp) ☆`33`
+- Retired; use amazon-mq/mcp-server-rabbitmq [kenliao94/mcp-server-rabbitmq](https://github.com/kenliao94/mcp-server-rabbitmq) ☆`38`
 
 <a id="databases--time-series--metrics"></a>
 **Time-Series & Metrics**
 
-- Unified observability DB for metrics, logs, traces [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) ☆`6,881`
-- MCP server for Prometheus metrics [pab1it0/prometheus-mcp-server](https://github.com/pab1it0/prometheus-mcp-server) ☆`528`
-- An MCP Server for querying InfluxDB [idoru/influxdb-mcp-server](https://github.com/idoru/influxdb-mcp-server) ☆`50`
-- Apache IoTDB MCP Server [apache/iotdb-mcp-server](https://github.com/apache/iotdb-mcp-server) ☆`40`
-- MCP Server for InfluxDB 3 [influxdata/influxdb3_mcp_server](https://github.com/influxdata/influxdb3_mcp_server) ☆`39`
-- A Model Context Protocol (MCP) server for GreptimeDB [GreptimeTeam/greptimedb-mcp-server](https://github.com/GreptimeTeam/greptimedb-mcp-server) ☆`29`
+- Stores metrics, logs, and traces in one engine [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) ☆`6,881`
+- Runs PromQL instant and range queries [pab1it0/prometheus-mcp-server](https://github.com/pab1it0/prometheus-mcp-server) ☆`528`
+- Queries and writes an InfluxDB v2 instance [idoru/influxdb-mcp-server](https://github.com/idoru/influxdb-mcp-server) ☆`50`
+- Runs IoTDB SQL in tree or table mode [apache/iotdb-mcp-server](https://github.com/apache/iotdb-mcp-server) ☆`40`
+- Connects to InfluxDB 3 Core, Enterprise, and Cloud [influxdata/influxdb3_mcp_server](https://github.com/influxdata/influxdb3_mcp_server) ☆`39`
+- Queries GreptimeDB with SQL and PromQL-style TQL [GreptimeTeam/greptimedb-mcp-server](https://github.com/GreptimeTeam/greptimedb-mcp-server) ☆`29`
 
 <a id="databases--vector-databases"></a>
 **Vector Databases**
 
-- Official Qdrant vector database MCP [qdrant/mcp-server-qdrant](https://github.com/qdrant/mcp-server-qdrant) ☆`1,586`
-- Chroma vector database capabilities [chroma-core/chroma-mcp](https://github.com/chroma-core/chroma-mcp) ☆`605`
-- Model Context Protocol Servers for Milvus [zilliztech/mcp-server-milvus](https://github.com/zilliztech/mcp-server-milvus) ☆`245`
-- MCP (Model Context Protocol) server for Weaviate [weaviate/mcp-server-weaviate](https://github.com/weaviate/mcp-server-weaviate) ☆`162`
-- Official Vectorize MCP Server [vectorize-io/vectorize-mcp-server](https://github.com/vectorize-io/vectorize-mcp-server) ☆`116`
-- Connect Pinecone to AI assistants [pinecone-io/pinecone-mcp](https://github.com/pinecone-io/pinecone-mcp) ☆`72`
-- Semantic search in a local Qdrant database [mhalder/qdrant-mcp-server](https://github.com/mhalder/qdrant-mcp-server) ☆`37`
-- MCP server for Chroma [privetin/chroma](https://github.com/privetin/chroma) ☆`41`
-- Vector search on Chroma, Qdrant, MongoDB or pgvector [Knuckles-Team/vector-mcp](https://github.com/Knuckles-Team/vector-mcp) ☆`16`
-- Define tools in YAML and store each call in Qdrant [p-funk/fegis](https://github.com/p-funk/fegis) ☆`24`
+- Stores and finds memories in Qdrant [qdrant/mcp-server-qdrant](https://github.com/qdrant/mcp-server-qdrant) ☆`1,586`
+- Creates Chroma collections and searches their documents [chroma-core/chroma-mcp](https://github.com/chroma-core/chroma-mcp) ☆`605`
+- Searches Milvus with vectors or full text [zilliztech/mcp-server-milvus](https://github.com/zilliztech/mcp-server-milvus) ☆`245`
+- Retired; Weaviate now serves MCP itself [weaviate/mcp-server-weaviate](https://github.com/weaviate/mcp-server-weaviate) ☆`162`
+- Retrieves vectors and extracts text in Vectorize [vectorize-io/vectorize-mcp-server](https://github.com/vectorize-io/vectorize-mcp-server) ☆`116`
+- Creates Pinecone indexes and searches their records [pinecone-io/pinecone-mcp](https://github.com/pinecone-io/pinecone-mcp) ☆`72`
+- Searches code and git history in a local Qdrant [mhalder/qdrant-mcp-server](https://github.com/mhalder/qdrant-mcp-server) ☆`37`
+- Searches and manages documents in Chroma [privetin/chroma](https://github.com/privetin/chroma) ☆`41`
+- Searches Chroma, Qdrant, MongoDB, Couchbase, or pgvector [Knuckles-Team/vector-mcp](https://github.com/Knuckles-Team/vector-mcp) ☆`16`
+- Defines tools in YAML and stores each call in Qdrant [p-funk/fegis](https://github.com/p-funk/fegis) ☆`24`
 ## Developer Tools
 
 
 <a id="developer-tools--api-tools"></a>
 **API Tools**
 
-- Bridge Abilities API to MCP [WordPress/mcp-adapter](https://github.com/WordPress/mcp-adapter) ☆`1,962`
-- A flexible HTTP fetching Model Context Protocol server. [zcaceres/fetch-mcp](https://github.com/zcaceres/fetch-mcp) ☆`836`
-- Model Context Protocol server for GraphQL [blurrah/mcp-graphql](https://github.com/blurrah/mcp-graphql) ☆`408`
-- Postman collections, OpenAPI specs, and environments [postmanlabs/postman-mcp-server](https://github.com/postmanlabs/postman-mcp-server) ☆`337`
-- Apollo MCP Server [apollographql/apollo-mcp-server](https://github.com/apollographql/apollo-mcp-server) ☆`323`
-- Interact with Ghost CMS via LLM [MFYDev/ghost-mcp](https://github.com/MFYDev/ghost-mcp) ☆`250`
-- An MCP server that provides access to Postman. [delano/postman-mcp-server](https://github.com/delano/postman-mcp-server) ☆`158`
-- Call any REST endpoint and inspect the response [dkmaker/mcp-rest-api](https://github.com/dkmaker/mcp-rest-api) ☆`105`
-- MCP Server for running Postman Collections with Newman [shannonlal/mcp-postman](https://github.com/shannonlal/mcp-postman) ☆`84`
-- Contentful CMS Management API [ivo-toby/contentful-mcp](https://github.com/ivo-toby/contentful-mcp) ☆`62`
+- Exposes WordPress abilities as MCP tools [WordPress/mcp-adapter](https://github.com/WordPress/mcp-adapter) ☆`1,962`
+- Fetches pages as Markdown, text, or a YouTube transcript [zcaceres/fetch-mcp](https://github.com/zcaceres/fetch-mcp) ☆`836`
+- Introspects a GraphQL API and runs queries [blurrah/mcp-graphql](https://github.com/blurrah/mcp-graphql) ☆`408`
+- Reads Postman collections, specs, and environments [postmanlabs/postman-mcp-server](https://github.com/postmanlabs/postman-mcp-server) ☆`337`
+- Exposes chosen GraphQL operations as MCP tools [apollographql/apollo-mcp-server](https://github.com/apollographql/apollo-mcp-server) ☆`323`
+- Manages Ghost posts, members, offers, and newsletters [MFYDev/ghost-mcp](https://github.com/MFYDev/ghost-mcp) ☆`250`
+- Creates and edits Postman collections and environments [delano/postman-mcp-server](https://github.com/delano/postman-mcp-server) ☆`158`
+- Calls any REST endpoint and inspects the response [dkmaker/mcp-rest-api](https://github.com/dkmaker/mcp-rest-api) ☆`105`
+- Runs Postman collections with Newman [shannonlal/mcp-postman](https://github.com/shannonlal/mcp-postman) ☆`84`
+- Manages Contentful content through the Management API [ivo-toby/contentful-mcp](https://github.com/ivo-toby/contentful-mcp) ☆`62`
 - Reads PubNub SDK docs and manages apps, messages, and presence [pubnub/pubnub-mcp-server](https://github.com/pubnub/pubnub-mcp-server) ☆`33`
-- MCP server for Django REST Framework [zacharypodbela/django-rest-framework-mcp](https://github.com/zacharypodbela/django-rest-framework-mcp) ☆`55`
-- MCP Server for gRPC [adiom-data/grpcmcp](https://github.com/adiom-data/grpcmcp) ☆`29`
-- Create Insomnia collections, requests and environments [anggasct/mcp-insomnia](https://github.com/anggasct/mcp-insomnia) ☆`28`
-- Drupal MCP module companion [Omedia/mcp-server-drupal](https://github.com/Omedia/mcp-server-drupal) ☆`51`
-- Browser-like HTTP with TLS fingerprinting [xxxbrian/mcp-rquest](https://github.com/xxxbrian/mcp-rquest) ☆`47`
-- JSON-RPC via OpenRPC [shanejonas/openrpc-mcp-server](https://github.com/shanejonas/openrpc-mcp-server) ☆`41`
-- GraphQL Schema Model Context Protocol Server [hannesj/mcp-graphql-schema](https://github.com/hannesj/mcp-graphql-schema) ☆`46`
-- Convert Spring REST API to MCP Server with OpenRewrite [addozhang/spring-rest-to-mcp](https://github.com/addozhang/spring-rest-to-mcp) ☆`39`
-- MCP server for text-to-GraphQL conversion [Arize-ai/text-to-graphql-mcp](https://github.com/Arize-ai/text-to-graphql-mcp) ☆`27`
-- MCP server for custom API serving [Jktfe/serveMyAPI](https://github.com/Jktfe/serveMyAPI) ☆`25`
-- REST client replacing Postman/Insomnia [hijaz/postmancer](https://github.com/hijaz/postmancer) ☆`29`
-- Turn any GraphQL endpoint into a set of MCP tools [fotoetienne/gqai](https://github.com/fotoetienne/gqai) ☆`23`
-- REST endpoint to MCP conversion [cromwellian/hippycampus](https://github.com/cromwellian/hippycampus) ☆`20`
+- Exposes Django REST Framework APIs as tools [zacharypodbela/django-rest-framework-mcp](https://github.com/zacharypodbela/django-rest-framework-mcp) ☆`55`
+- Proxies a gRPC service through descriptors or reflection [adiom-data/grpcmcp](https://github.com/adiom-data/grpcmcp) ☆`29`
+- Creates Insomnia collections, requests, and environments [anggasct/mcp-insomnia](https://github.com/anggasct/mcp-insomnia) ☆`28`
+- Connects over stdio to the Drupal MCP module [Omedia/mcp-server-drupal](https://github.com/Omedia/mcp-server-drupal) ☆`51`
+- Sends HTTP with a browser TLS fingerprint and converts HTML or PDF [xxxbrian/mcp-rquest](https://github.com/xxxbrian/mcp-rquest) ☆`47`
+- Calls JSON-RPC methods described by OpenRPC [shanejonas/openrpc-mcp-server](https://github.com/shanejonas/openrpc-mcp-server) ☆`41`
+- Explores a GraphQL schema file without calling the API [hannesj/mcp-graphql-schema](https://github.com/hannesj/mcp-graphql-schema) ☆`46`
+- Rewrites Spring REST controllers into MCP tools [addozhang/spring-rest-to-mcp](https://github.com/addozhang/spring-rest-to-mcp) ☆`39`
+- Turns a question into a GraphQL query [Arize-ai/text-to-graphql-mcp](https://github.com/Arize-ai/text-to-graphql-mcp) ☆`27`
+- Calls REST endpoints from a local client [hijaz/postmancer](https://github.com/hijaz/postmancer) ☆`29`
+- Turns GraphQL operations into MCP tools [fotoetienne/gqai](https://github.com/fotoetienne/gqai) ☆`23`
+- Turns REST endpoints into MCP resources [cromwellian/hippycampus](https://github.com/cromwellian/hippycampus) ☆`20`
 
 <a id="developer-tools--cicd--devops"></a>
 **CI/CD & DevOps**
@@ -2873,6 +2872,7 @@
 - EntraID via Microsoft Graph API [hieuttmmo/entraid-mcp-server](https://github.com/hieuttmmo/entraid-mcp-server) ☆`41`
 - Descope user management and audits [descope-sample-apps/descope-mcp-server-stdio](https://github.com/descope-sample-apps/descope-mcp-server-stdio) ☆`38`
 - Secrets management for AI agents via MCP • @janeesecure [rsdouglas/janee](https://github.com/rsdouglas/janee) ☆`30`
+- Stores API keys in the local keychain or an encrypted file [Jktfe/serveMyAPI](https://github.com/Jktfe/serveMyAPI) ☆`25`
 
 <a id="security--mcp-security"></a>
 **MCP Security**
@@ -3297,7 +3297,7 @@
 1. Searches and sends personal WhatsApp chats, including media [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) ☆`7,035`
 1. MCP server for Godot game engine [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) ☆`6,965`
 1. Frontend development with AI like Magic [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) ☆`6,915`
-1. Unified observability DB for metrics, logs, traces [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) ☆`6,881`
+1. Stores metrics, logs, and traces in one engine [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) ☆`6,881`
 1. AI app framework for JavaScript and Go [genkit-ai/genkit](https://github.com/genkit-ai/genkit) ☆`6,715`
 1. Proxy in front of AI agents and MCP servers [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ☆`6,711`
 1. Find copy-pasted code across more than 200 languages [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ☆`6,668`
