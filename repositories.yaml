@@ -146,15 +146,16 @@ categories:
           - url: https://github.com/nikkoxgonzales/crash-mcp
             description: Structured reasoning with step validation
           - url: https://github.com/aquarius-wing/actor-critic-thinking-mcp
-            description: Dual-perspective thinking analysis server
+            description: "Two views of one thought, actor and critic"
           - url: https://github.com/Sim-xia/Blind-Auditor
           - url: https://github.com/gwbischof/free-will-mcp
-            description: Experimental AI self-prompting MCP server
+            description: "Lets an agent prompt itself and wake up later"
           - url: https://github.com/PV-Bhat/vibe-check-mcp-server
             description: "Maintenance-only mentor check for over-engineering"
           - url: https://github.com/r-huijts/ethics-check-mcp
             description: "Second opinion on an AI chat for sycophancy"
           - url: https://github.com/vasayxtx/mcp-prompt-engine
+            description: "Serves prompt templates with variables and conditionals"
           - url: https://github.com/JamesANZ/system-prompts-mcp-server
             description: "Model Context Protocol server exposing system prompt"
           - url: https://github.com/ooples/token-optimizer-mcp
@@ -162,9 +163,11 @@ categories:
           - url: https://github.com/osinmv/function-lookup-mcp
           - url: https://github.com/wn01011/llm-token-tracker
           - url: https://github.com/abhinav-mangla/inner-monologue-mcp
+            description: "Private structured reasoning before an answer"
           - url: https://github.com/abhinav-mangla/think-tool-mcp
+            description: "Think step during complex tool use"
           - url: https://github.com/ejentum/ejentum-mcp
-            description: Agent loop with reasoning, code, memory, and anti-deception
+            description: "Eight tools for reasoning, code, memory, and anti-deception"
           - url: https://github.com/VoDaiLocz/kilo-kit-mcp
             description: "Skill routing and a check before the agent finishes"
           - url: https://github.com/preflight-dev/preflight
@@ -192,16 +195,17 @@ categories:
           - url: https://github.com/agentic-mcp-tools/memora
             description: Persistent shared memories in SQLite
           - url: https://github.com/CheMiguel23/MemoryMesh
-            description: MCP server for knowledge graph memory
+            description: "Knowledge graph memory shaped by schema files"
           - url: https://github.com/jean-technologies/jean-memory
             description: AI memory with mem0 and graphiti
           - url: https://github.com/mem0ai/mem0-mcp
             description: MCP server for Mem0 long-term AI memory management
           - url: https://github.com/pi22by7/In-Memoria
+            description: "Remembers a codebase's patterns across sessions"
           - url: https://github.com/redleaves/context-keeper
-            description: Intelligent memory and context for AI agents
+            description: "LLM memory and context with RAG search"
           - url: https://github.com/ukkit/memcord
-            description: MCP server for memory and context management
+            description: "Saves and searches chat history on the local machine"
           - url: https://github.com/Yuchen20/Memory-Plus
             description: Enhanced persistent memory management
           - url: https://github.com/basicmachines-co/basic-memory
@@ -211,8 +215,9 @@ categories:
           - url: https://github.com/doobidoo/mcp-memory-service
             description: Automatic context memory for AI sessions
           - url: https://github.com/gannonh/memento-mcp
+            description: "Knowledge graph memory with semantic and temporal recall"
           - url: https://github.com/knowall-ai/mcp-neo4j-agent-memory
-            description: Memory management using Neo4j graphs
+            description: "Neo4j graph memory that maps entities and relations"
           - url: https://github.com/peless/claude-thread-continuity
             description: Save and restore project context
           - url: https://github.com/doobidoo/MCP-Context-Provider
@@ -221,6 +226,7 @@ categories:
             description: Personal intelligence framework in Haskell
           - url: https://github.com/skydeckai/mcp-server-rememberizer
           - url: https://github.com/vectorize-io/hindsight
+            description: "Memory that learns, rather than only storing chats"
           - url: https://github.com/JamesANZ/memory-mcp
             description: Shared memory store and retrieval for multiple LLMs
           - url: https://github.com/SebastiaanBoon/cloud-alter-ego
@@ -237,7 +243,7 @@ categories:
           - url: https://github.com/Smart-AI-Memory/empathy-framework
             description: "Git-native memory for context across agent sessions."
           - url: https://github.com/unibaseio/membase-mcp
-            description: Decentralized memory layer for AI agents
+            description: "One hosted memory that every connected agent reads"
           - url: https://github.com/Beever-AI/beever-atlas
             description: LLM Wiki memory for team chat (Slack, Discord, Teams)
           - url: https://github.com/jaybro2042-alt/liminality-mcp
@@ -253,7 +259,7 @@ categories:
           - url: https://github.com/shaneholloman/mcp-knowledge-graph
             description: "Local knowledge graph as memory for Claude"
           - url: https://github.com/riponcm/projectmem
-            description: "Record failed attempts and warn before the agent repeats one"
+            description: "Records failed attempts and warns before a repeat"
           - url: https://github.com/Ikalus1988/MisakaNet
             description: "Graded fixes for failures an agent has already solved"
           - url: https://github.com/syncable-dev/memtrace-public
@@ -269,7 +275,7 @@ categories:
           - url: https://github.com/dnotitia/akb
             description: "Org memory of docs, tables and files, addressed by URI"
           - url: https://github.com/Patdolitse/piia-engram
-            description: "Local memory you can read, edit and override"
+            description: "Local memory that can be read, edited, and overridden"
           - url: https://github.com/Bevel-Software/Hexis
             description: "Org-wide skills, tools, permissions and identity for agents"
           - url: https://github.com/IvenKooLab/loci
@@ -279,7 +285,7 @@ categories:
           - url: https://github.com/pinkpixel-dev/mem0-mcp
             description: "Long-term memory for agents, as a drop-in mem0 server"
           - url: https://github.com/spences10/mcp-memory-libsql
-            description: "Persistent memory with vector search on libSQL"
+            description: "Persistent memory with text search on libSQL"
           - url: https://github.com/decisionnode/DecisionNode
             description: "Shared structured memory any MCP client can query"
           - url: https://github.com/cdeust/Cortex
@@ -289,7 +295,7 @@ categories:
           - url: https://github.com/max-ramas/rms-memory-mcp
             description: "Local cross-editor memory, with semantic search in LanceDB"
           - url: https://github.com/ZengLiangYi/ChatCrystal
-            description: "Import coding chats, distill notes and search them"
+            description: "Imports coding chats, distills notes, and searches them"
           - url: https://github.com/crewAIInc/enterprise-mcp-server
             description: "Start a CrewAI deployment and check its status"
           - url: https://github.com/IzumiSy/mcp-duckdb-memory-server
@@ -301,7 +307,7 @@ categories:
           - url: https://github.com/BetaBots-LLC/callimachus
             description: "Searchable local index of coding-agent session history"
           - url: https://github.com/Abhigyan-Shekhar/Waggle-mcp
-            description: "External memory layer for agents, installable from PyPI"
+            description: "Project memory of decisions and their reasons"
           - url: https://github.com/Sivan22/mcp-sefaria-server
             description: "Fetch and read Jewish texts through the API of Sefaria.org"
           - url: https://github.com/majiayu000/remem
@@ -475,17 +481,17 @@ categories:
           - url: https://github.com/elvismdev/mem0-mcp-selfhosted
             description: "Self-hosted mem0 memory using Qdrant, Neo4j and Ollama"
           - url: https://github.com/roboticforce/sugar
-            description: Local persistent memory, cross-session context, and optional tasks
+            description: "Local board of agent tasks, cost, and history"
           - url: https://github.com/Thanatos9404/llmslim
             description: "Long-term memory and compression without another model"
           - url: https://github.com/cyberchitta/llm-context.py
-            description: Python library for LLM context management
+            description: "Picks the files a task needs and packs them"
           - url: https://github.com/rwnalds/engram
             description: "Shared memory in a git-backed markdown vault"
           - url: https://github.com/tonydzi/sqlite-graph-memory
             description: "Agent memory for Claude Code, Cursor, Codex"
           - url: https://github.com/lamemind/mcp-server-multiverse
-            description: MCP server for multiverse context management
+            description: "Runs isolated copies of one MCP server side by side"
           - url: https://github.com/contextstream/mcp-server
             description: Shared project context for AI coding agents across MCP clients
           - url: https://github.com/delorenj/mcp-qdrant-memory
