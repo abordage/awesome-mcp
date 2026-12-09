@@ -897,6 +897,8 @@ categories:
             description: "The agentic browser for your AI apps and agents, with built-in MCP and A2A support."
       - name: Browser Tools
         repos:
+          - url: https://github.com/eyalzh/browser-control-mcp
+            description: "Opens tabs and reads page text through a Firefox extension"
           - url: https://github.com/julianosig/easi.run
             description: "Hosts a Chrome session an agent can hand back to a person"
           - url: https://github.com/masakaai/rea-captcha
@@ -940,16 +942,12 @@ categories:
             description: "Lets Codex and Claude Code drive the Chrome already in use"
           - url: https://github.com/ymw0407/auth-fetch-mcp
             description: "Fetches a login-protected page after the person approves"
-          - url: https://github.com/ilien-dev/svipall
-            description: "Reads pages and search results locally, past anti-bot checks"
           - url: https://github.com/drisplabs/browser-mcp
             description: "Browser automation that uses semantic snapshots, not raw HTML"
           - url: https://github.com/LeonTing1010/tap
             description: "Records a logged-in browser task and replays it without a model"
           - url: https://github.com/protostatis/unbrowser
             description: "Browses without Chrome, and can hand off to a real browser"
-          - url: https://github.com/MayberryDT/ibara
-            description: "Runs an agent on a spare Omarchy desktop"
           - url: https://github.com/autokeren/ghostfox
             description: "Self-hosted stealth browser an agent can see and drive"
           - url: https://github.com/PrinceGabriel-lgtm/freshcontext-mcp
@@ -1013,20 +1011,18 @@ categories:
             description: "Cloud Chrome for blocked pages, with a human login"
       - name: DevTools
         repos:
-          - url: https://github.com/eyalzh/browser-control-mcp
-            description: "Opens tabs and reads page text through a Firefox extension"
           - url: https://github.com/freema/firefox-devtools-mcp
             description: "Lets an agent browse and debug pages in Firefox"
           - url: https://github.com/ChromeDevTools/chrome-devtools-mcp
             description: "Lets a coding agent inspect and drive live Chrome"
           - url: https://github.com/achiya-automation/safari-mcp
             description: "Drives the signed-in Safari through AppleScript"
-          - url: https://github.com/robertheadley/chrome-debug-mcp
-            description: "Drives a page with Playwright and Greasemonkey scripts"
           - url: https://github.com/AgentDeskAI/browser-tools-mcp
             description: "Streams console, network, and screenshots from Chrome"
       - name: Playwright
         repos:
+          - url: https://github.com/robertheadley/chrome-debug-mcp
+            description: "Drives a page with Playwright and Greasemonkey scripts"
           - url: https://github.com/VikashLoomba/MCP-Server-Playwright
             description: "Drives pages, takes screenshots, and runs JavaScript"
           - url: https://github.com/blackwhite084/playwright-plus-python-mcp
@@ -1064,6 +1060,8 @@ categories:
         description: "Runs commands in the current iTerm session"
       - url: https://github.com/g0t4/mcp-server-commands
         description: "Runs a shell command or an argv process on the host"
+      - url: https://github.com/MayberryDT/ibara
+        description: "Runs an agent on a spare Omarchy desktop"
       - url: https://github.com/misiektoja/kill-process-mcp
       - url: https://github.com/MladenSU/cli-mcp-server
         description: CLI with secure execution and custom policies
@@ -7680,6 +7678,8 @@ categories:
         description: "Award Travel Finder MCP server"
   - name: Web Scraping
     repos:
+      - url: https://github.com/ilien-dev/svipall
+        description: "Reads pages and search results locally, past anti-bot checks"
       - url: https://github.com/olostep/olostep-mcp-server
         description: Live web scrape, crawl, batch extract, and search
       - url: https://github.com/PhungXuanAnh/selenium-mcp-server
