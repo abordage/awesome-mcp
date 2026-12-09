@@ -1130,6 +1130,7 @@
 - Sends HTTP with a browser TLS fingerprint and converts HTML or PDF [xxxbrian/mcp-rquest](https://github.com/xxxbrian/mcp-rquest) ☆`47`
 - Calls JSON-RPC methods described by OpenRPC [shanejonas/openrpc-mcp-server](https://github.com/shanejonas/openrpc-mcp-server) ☆`41`
 - Explores a GraphQL schema file without calling the API [hannesj/mcp-graphql-schema](https://github.com/hannesj/mcp-graphql-schema) ☆`46`
+- Finds a tool and the steps that supply its inputs [SonAIengine/graph-tool-call](https://github.com/SonAIengine/graph-tool-call) ☆`18`
 - Rewrites Spring REST controllers into MCP tools [addozhang/spring-rest-to-mcp](https://github.com/addozhang/spring-rest-to-mcp) ☆`39`
 - Turns a question into a GraphQL query [Arize-ai/text-to-graphql-mcp](https://github.com/Arize-ai/text-to-graphql-mcp) ☆`27`
 - Calls REST endpoints from a local client [hijaz/postmancer](https://github.com/hijaz/postmancer) ☆`29`
@@ -1235,6 +1236,7 @@
 - Drives the debugger inside JetBrains IDEs [hechtcarmel/jetbrains-debugger-mcp-plugin](https://github.com/hechtcarmel/jetbrains-debugger-mcp-plugin) ☆`123`
 - Controls LLDB breakpoints, memory, and execution [stass/lldb-mcp](https://github.com/stass/lldb-mcp) ☆`114`
 - Controls GDB sessions, breakpoints, and stepping [pansila/mcp_server_gdb](https://github.com/pansila/mcp_server_gdb) ☆`69`
+- Debugs Safari on a real iPhone through the WebKit inspector [nnemirovsky/iwdp-mcp](https://github.com/nnemirovsky/iwdp-mcp) ☆`22`
 - Debugs a .NET app with a bundled debugger [magna-nz/aspnetcore-debugger-mcp](https://github.com/magna-nz/aspnetcore-debugger-mcp) ☆`16`
 
 <a id="developer-tools--design--ui"></a>
@@ -1262,6 +1264,7 @@
 - Serves Flowbite components, themes, and Figma-to-code [themesberg/flowbite-mcp](https://github.com/themesberg/flowbite-mcp) ☆`42`
 - Lists Webflow sites and reads one site [kapilduraphe/webflow-mcp-server](https://github.com/kapilduraphe/webflow-mcp-server) ☆`21`
 - Searches real product screens and website design systems [uxkin/agent](https://github.com/uxkin/agent) ☆`21`
+- Builds and validates Adaptive Cards for Teams [VikrantSingh01/adaptive-cards-mcp](https://github.com/VikrantSingh01/adaptive-cards-mcp) ☆`33`
 - Turns brand files into tokens an agent can check [Brandcode-Studio/brandsystem-mcp](https://github.com/Brandcode-Studio/brandsystem-mcp) ☆`16`
 - Builds UI blocks and pages from FlyonUI [themeselection/flyonui-mcp](https://github.com/themeselection/flyonui-mcp) ☆`34`
 - Lists and installs shadcn/ui components and blocks [heilgar/shadcn-ui-mcp-server](https://github.com/heilgar/shadcn-ui-mcp-server) ☆`26`
@@ -1415,65 +1418,61 @@
 - Controls mobile, web, TV, and desktop apps locally or remotely [callstack/agent-device](https://github.com/callstack/agent-device) ☆`5,662`
 - Taps, types, swipes, and reads the iOS Simulator UI [joshuayoes/ios-simulator-mcp](https://github.com/joshuayoes/ios-simulator-mcp) ☆`2,243`
 - Drives an Android phone or emulator by element refs over adb [minhalvp/android-mcp-server](https://github.com/minhalvp/android-mcp-server) ☆`820`
-- Drive a real Android phone or iPhone from an agent [ghost-in-the-droid/android-agent](https://github.com/ghost-in-the-droid/android-agent) ☆`439`
-- Control your Android devices with AI using Model Context Protocol [hyperb1iss/droidmind](https://github.com/hyperb1iss/droidmind) ☆`456`
-- Flutter toolkit with visual and semantic snapshots for agents [Arenukvern/mcp_flutter](https://github.com/Arenukvern/mcp_flutter) ☆`402`
-- MCP server for iOS simulator via IDB [InditexTech/mcp-server-simulator-ios-idb](https://github.com/InditexTech/mcp-server-simulator-ios-idb) ☆`347`
-- Control Android phone via ADB [hao-cyber/phone-mcp](https://github.com/hao-cyber/phone-mcp) ☆`255`
-- Figma design tokens for Flutter code agents [mhmzdev/figma-flutter-mcp](https://github.com/mhmzdev/figma-flutter-mcp) ☆`245`
-- Drive the Android emulator and phones from macOS [ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android) ☆`170`
-- Apps, builds, TestFlight and subscriptions in App Store Connect [zelentsov-dev/asc-mcp](https://github.com/zelentsov-dev/asc-mcp) ☆`94`
-- Mobile automation tools with MCP [zillow/auto-mobile](https://github.com/zillow/auto-mobile) ☆`80`
-- Screenshots, taps and logcat on an Android emulator [martingeidobler/android-mcp-server](https://github.com/martingeidobler/android-mcp-server) ☆`77`
-- Listings and releases on the App Store and Google Play [mikusnuz/app-publish-mcp](https://github.com/mikusnuz/app-publish-mcp) ☆`44`
-- Review Swift and run the app in the Simulator [Nagarjuna2997/ios-agent-skill](https://github.com/Nagarjuna2997/ios-agent-skill) ☆`44`
-- MCP server for iOS Simulator control [JoshuaRileyDev/simulator-mcp-server](https://github.com/JoshuaRileyDev/simulator-mcp-server) ☆`53`
-- Screenshots, taps and logcat on Android over adb [iksnerd/adb-mcp](https://github.com/iksnerd/adb-mcp) ☆`26`
-- Ionic and Capacitor mobile app development [Tommertom/awesome-ionic-mcp](https://github.com/Tommertom/awesome-ionic-mcp) ☆`45`
-- Expose an Android phone as an MCP server on the local network [axonixtools/PocketMCP](https://github.com/axonixtools/PocketMCP) ☆`22`
-- Debug iOS Safari through ios-webkit-debug-proxy [nnemirovsky/iwdp-mcp](https://github.com/nnemirovsky/iwdp-mcp) ☆`22`
-- Ship iOS and Android builds to the stores and Expo [FidelisMM/shipstores](https://github.com/FidelisMM/shipstores) ☆`22`
-- Android control aimed at accessibility and fewer tokens [thecombatwombat/replicant-mcp](https://github.com/thecombatwombat/replicant-mcp) ☆`21`
-- MCP server for manipulating HarmonyOS next devices. [XixianLiang/HarmonyOS-mcp-server](https://github.com/XixianLiang/HarmonyOS-mcp-server) ☆`35`
-- Control Android devices and emulators over adb [Neverlow512/agent-droid-bridge](https://github.com/Neverlow512/agent-droid-bridge) ☆`24`
-- Control Android devices over ADB through an MCP [github-hewei/mcp-android-adb-server](https://github.com/github-hewei/mcp-android-adb-server) ☆`27`
-- Remote Android control via ADB for MCP clients [wolfcoming/adb_mcp_server](https://github.com/wolfcoming/adb_mcp_server) ☆`25`
-- MCP server for iOS Simulator control [ambar/simctl-mcp](https://github.com/ambar/simctl-mcp) ☆`20`
+- Drives a real Android phone or iPhone, or a farm [ghost-in-the-droid/android-agent](https://github.com/ghost-in-the-droid/android-agent) ☆`439`
+- Controls Android over ADB and reads logs, files, and heap dumps [hyperb1iss/droidmind](https://github.com/hyperb1iss/droidmind) ☆`456`
+- Drives a running Flutter app, with snapshots and hot reload [Arenukvern/mcp_flutter](https://github.com/Arenukvern/mcp_flutter) ☆`402`
+- Drives iOS and tvOS simulators through IDB [InditexTech/mcp-server-simulator-ios-idb](https://github.com/InditexTech/mcp-server-simulator-ios-idb) ☆`347`
+- Calls, texts, and taps an Android phone over ADB [hao-cyber/phone-mcp](https://github.com/hao-cyber/phone-mcp) ☆`255`
+- Guides Flutter code from Figma components and screens [mhmzdev/figma-flutter-mcp](https://github.com/mhmzdev/figma-flutter-mcp) ☆`245`
+- Takes screenshots and taps Android devices on a Mac [ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android) ☆`170`
+- Manages App Store Connect apps, builds, TestFlight, and reviews [zelentsov-dev/asc-mcp](https://github.com/zelentsov-dev/asc-mcp) ☆`94`
+- Archived; Android UI automation continued in a community fork [zillow/auto-mobile](https://github.com/zillow/auto-mobile) ☆`80`
+- Takes screenshots, taps, and reads logcat on Android [martingeidobler/android-mcp-server](https://github.com/martingeidobler/android-mcp-server) ☆`77`
+- Updates App Store and Play listings, screenshots, and releases [mikusnuz/app-publish-mcp](https://github.com/mikusnuz/app-publish-mcp) ☆`44`
+- Builds a SwiftUI app and runs it in the Simulator [Nagarjuna2997/ios-agent-skill](https://github.com/Nagarjuna2997/ios-agent-skill) ☆`44`
+- Lists, boots, and launches iOS Simulator apps [JoshuaRileyDev/simulator-mcp-server](https://github.com/JoshuaRileyDev/simulator-mcp-server) ☆`53`
+- Drives Android over adb and runs Gradle builds and tests [iksnerd/adb-mcp](https://github.com/iksnerd/adb-mcp) ☆`26`
+- Looks up Ionic and Capacitor docs and runs their CLI [Tommertom/awesome-ionic-mcp](https://github.com/Tommertom/awesome-ionic-mcp) ☆`45`
+- Turns an Android phone into an MCP server on the local network [axonixtools/PocketMCP](https://github.com/axonixtools/PocketMCP) ☆`22`
+- Sends iOS and Android builds to the stores and Expo [FidelisMM/shipstores](https://github.com/FidelisMM/shipstores) ☆`22`
+- Drives Android apps from the accessibility tree [thecombatwombat/replicant-mcp](https://github.com/thecombatwombat/replicant-mcp) ☆`21`
+- Controls a HarmonyOS device [XixianLiang/HarmonyOS-mcp-server](https://github.com/XixianLiang/HarmonyOS-mcp-server) ☆`35`
+- Exposes ADB for Android testing and reverse engineering [Neverlow512/agent-droid-bridge](https://github.com/Neverlow512/agent-droid-bridge) ☆`24`
+- Drives Android over ADB, with a vision model [github-hewei/mcp-android-adb-server](https://github.com/github-hewei/mcp-android-adb-server) ☆`27`
+- Controls a connected Android phone: screen, apps, and files [wolfcoming/adb_mcp_server](https://github.com/wolfcoming/adb_mcp_server) ☆`25`
+- Runs simctl on the iOS Simulator over stdio or HTTP [ambar/simctl-mcp](https://github.com/ambar/simctl-mcp) ☆`20`
 
 <a id="developer-tools--openapi"></a>
 **OpenAPI**
 
-- Complex OpenAPI exploration with plain language [janwilmake/openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) ☆`906`
-- Convert Any OpenAPI V3 API to MCP Server [automation-ai-labs/mcp-link](https://github.com/automation-ai-labs/mcp-link) ☆`625`
-- MCP generator for OpenAPIs [mattt/emcee](https://github.com/mattt/emcee) ☆`339`
-- Turn an OpenAPI spec into MCP resources [ivo-toby/mcp-openapi-server](https://github.com/ivo-toby/mcp-openapi-server) ☆`302`
-- OpenAPI document to a Higress MCP server config [higress-group/openapi-to-mcpserver](https://github.com/higress-group/openapi-to-mcpserver) ☆`296`
-- Dockerized OpenAPI to MCP conversion [ckanthony/openapi-mcp](https://github.com/ckanthony/openapi-mcp) ☆`200`
-- OpenAPI to MCP tools and Twilio APIs [twilio-labs/mcp](https://github.com/twilio-labs/mcp) ☆`115`
-- Token-efficient OpenAPI/Swagger exploration [kadykov/mcp-openapi-schema-explorer](https://github.com/kadykov/mcp-openapi-schema-explorer) ☆`77`
-- OpenAPI specification MCP server. [ReAPI-com/mcp-openapi](https://github.com/ReAPI-com/mcp-openapi) ☆`90`
-- OpenAPI/Swagger to MCP conversion [zaizaizhao/mcp-swagger-server](https://github.com/zaizaizhao/mcp-swagger-server) ☆`77`
-- Call APIs via semantic search [baryhuang/mcp-server-any-openapi](https://github.com/baryhuang/mcp-server-any-openapi) ☆`81`
-- Generate an MCP server from an OpenAPI or Discovery spec [gunpal5/QuickMCP](https://github.com/gunpal5/QuickMCP) ☆`70`
-- OpenAPI Schema Model Context Protocol Server [hannesj/mcp-openapi-schema](https://github.com/hannesj/mcp-openapi-schema) ☆`50`
-- Mount any OpenAPI/Swagger API as an MCP server from one [mroops0111/openapi-mcp-gateway](https://github.com/mroops0111/openapi-mcp-gateway) ☆`27`
-- Turn an OpenAPI spec into MCP servers, skills and agent docs [MonadWorks/agentify](https://github.com/MonadWorks/agentify) ☆`41`
-- Pick the right tools for an agent from a graph [SonAIengine/graph-tool-call](https://github.com/SonAIengine/graph-tool-call) ☆`18`
-- An MCP server for your API [criteo/openapi-to-mcp](https://github.com/criteo/openapi-to-mcp) ☆`35`
+- Searches OpenAPI specs on oapis.org in plain language [janwilmake/openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) ☆`906`
+- Turns an OpenAPI v3 document into an MCP server [automation-ai-labs/mcp-link](https://github.com/automation-ai-labs/mcp-link) ☆`625`
+- Serves any OpenAPI spec as an MCP server [mattt/emcee](https://github.com/mattt/emcee) ☆`339`
+- Exposes OpenAPI endpoints as MCP tools [ivo-toby/mcp-openapi-server](https://github.com/ivo-toby/mcp-openapi-server) ☆`302`
+- Converts an OpenAPI spec into a Higress MCP config [higress-group/openapi-to-mcpserver](https://github.com/higress-group/openapi-to-mcpserver) ☆`296`
+- Runs a Docker MCP server from an OpenAPI file [ckanthony/openapi-mcp](https://github.com/ckanthony/openapi-mcp) ☆`200`
+- Exposes Twilio APIs and can serve any OpenAPI spec [twilio-labs/mcp](https://github.com/twilio-labs/mcp) ☆`115`
+- Browses large OpenAPI specs via resource templates [kadykov/mcp-openapi-schema-explorer](https://github.com/kadykov/mcp-openapi-schema-explorer) ☆`77`
+- Loads several OpenAPI specs for an editor [ReAPI-com/mcp-openapi](https://github.com/ReAPI-com/mcp-openapi) ☆`90`
+- Turns an OpenAPI spec into MCP tools from the CLI [zaizaizhao/mcp-swagger-server](https://github.com/zaizaizhao/mcp-swagger-server) ☆`77`
+- Finds OpenAPI operations by meaning and calls them [baryhuang/mcp-server-any-openapi](https://github.com/baryhuang/mcp-server-any-openapi) ☆`81`
+- Builds a .NET MCP server from OpenAPI or Discovery specs [gunpal5/QuickMCP](https://github.com/gunpal5/QuickMCP) ☆`70`
+- Browses an OpenAPI file: paths, schemas, and search [hannesj/mcp-openapi-schema](https://github.com/hannesj/mcp-openapi-schema) ☆`50`
+- Mounts OpenAPI specs as MCP servers, with access rules [mroops0111/openapi-mcp-gateway](https://github.com/mroops0111/openapi-mcp-gateway) ☆`27`
+- Writes MCP servers, skills, and agent docs from OpenAPI [MonadWorks/agentify](https://github.com/MonadWorks/agentify) ☆`41`
+- Exposes OpenAPI endpoints as typed MCP tools [criteo/openapi-to-mcp](https://github.com/criteo/openapi-to-mcp) ☆`35`
 
 <a id="developer-tools--package-managers"></a>
 **Package Managers**
 
 - Searches NixOS packages, options, and Home Manager [utensils/mcp-nixos](https://github.com/utensils/mcp-nixos) ☆`899`
-- Maven Central dependency intelligence for JVM build tools [arvindand/maven-tools-mcp](https://github.com/arvindand/maven-tools-mcp) ☆`38`
-- Look up Maven dependencies and how they are used [kirich1409/maven-mcp](https://github.com/kirich1409/maven-mcp) ☆`38`
-- Cut Manus AI credit use, with a free MCP server [rafsilva85/credit-optimizer-v5](https://github.com/rafsilva85/credit-optimizer-v5) ☆`55`
-- Generate and validate Adaptive Cards [VikrantSingh01/adaptive-cards-mcp](https://github.com/VikrantSingh01/adaptive-cards-mcp) ☆`33`
-- NPM, Cargo, PyPi, NuGet package search [Artmann/package-registry-mcp](https://github.com/Artmann/package-registry-mcp) ☆`39`
-- Maven build and dependency tools [Bigsy/maven-mcp-server](https://github.com/Bigsy/maven-mcp-server) ☆`34`
-- Homebrew package management [jeannier/homebrew-mcp](https://github.com/jeannier/homebrew-mcp) ☆`30`
-- MCP server for searching npm packages [btwiuse/npm-search-mcp-server](https://github.com/btwiuse/npm-search-mcp-server) ☆`16`
-- MCP server for Ruby Bundler integration [subelsky/bundler_mcp](https://github.com/subelsky/bundler_mcp) ☆`21`
+- Checks Maven Central versions, licenses, and transitive CVEs [arvindand/maven-tools-mcp](https://github.com/arvindand/maven-tools-mcp) ☆`38`
+- Scans a build for outdated Maven artifacts and CVEs [kirich1409/maven-mcp](https://github.com/kirich1409/maven-mcp) ☆`38`
+- Searches npm, Cargo, PyPI, and NuGet packages [Artmann/package-registry-mcp](https://github.com/Artmann/package-registry-mcp) ☆`39`
+- Checks Maven Central for the latest dependency versions [Bigsy/maven-mcp-server](https://github.com/Bigsy/maven-mcp-server) ☆`34`
+- Installs, searches, and upgrades packages with Homebrew [jeannier/homebrew-mcp](https://github.com/jeannier/homebrew-mcp) ☆`30`
+- Searches npm packages with the npm search command [btwiuse/npm-search-mcp-server](https://github.com/btwiuse/npm-search-mcp-server) ☆`16`
+- Lists gems in a project's Gemfile and reads their source [subelsky/bundler_mcp](https://github.com/subelsky/bundler_mcp) ☆`21`
 
 <a id="developer-tools--robotics--automation"></a>
 **Robotics & Automation**
@@ -1584,6 +1583,7 @@
 - MCP Server for whois lookups. [bharathvaj-ganesan/whois-mcp](https://github.com/bharathvaj-ganesan/whois-mcp) ☆`61`
 - Query a semantic graph and AST of a codebase [angrysky56/ast-mcp-server](https://github.com/angrysky56/ast-mcp-server) ☆`37`
 - Self-hosted CMS with an admin UI, REST, MCP and semantic search [metavert-io/lightcms](https://github.com/metavert-io/lightcms) ☆`37`
+- Routes Manus tasks so they spend fewer credits [rafsilva85/credit-optimizer-v5](https://github.com/rafsilva85/credit-optimizer-v5) ☆`55`
 - Current time check for Claude via MCP [andybrandt/mcp-simple-timeserver](https://github.com/andybrandt/mcp-simple-timeserver) ☆`33`
 - MCP server for random number generation [zazencodes/random-number-mcp](https://github.com/zazencodes/random-number-mcp) ☆`50`
 - Outlook mail, calendar and SharePoint through Microsoft Graph [XenoXilus/outlook-mcp](https://github.com/XenoXilus/outlook-mcp) ☆`33`
@@ -1595,8 +1595,8 @@
 - Personal prompt library manager [newtype-01/prompthouse-mcp](https://github.com/newtype-01/prompthouse-mcp) ☆`54`
 - PortOne MCP Server for Developers [portone-io/mcp-server](https://github.com/portone-io/mcp-server) ☆`30`
 - Edits files without breaking their encoding [knewstimek/agent-tool](https://github.com/knewstimek/agent-tool) ☆`28`
-- Complexity, hotspots and blast radius for a codebase [panbanda/omen](https://github.com/panbanda/omen) ☆`25`
 - MCP Server for Harvest [taiste/harvest-mcp-server](https://github.com/taiste/harvest-mcp-server) ☆`37`
+- Complexity, hotspots and blast radius for a codebase [panbanda/omen](https://github.com/panbanda/omen) ☆`25`
 - Governed, audited access to customer systems of record [fastn-ai/fastn-mcp](https://github.com/fastn-ai/fastn-mcp) ☆`23`
 - Check claims, sources and signs of manipulation [bmorphism/anti-bullshit-mcp-server](https://github.com/bmorphism/anti-bullshit-mcp-server) ☆`23`
 - A simple example of building an MCP client using C#. [Ming-jiayou/mcp_demo](https://github.com/Ming-jiayou/mcp_demo) ☆`47`
@@ -1623,12 +1623,12 @@
 - Everyday developer tools behind one MCP server [nguyenvanduocit/dev-kit](https://github.com/nguyenvanduocit/dev-kit) ☆`33`
 - Explore a .NET codebase [willibrandon/NetContextServer](https://github.com/willibrandon/NetContextServer) ☆`32`
 - Dates and times with natural language and timezones [TheoBrigitte/mcp-time](https://github.com/TheoBrigitte/mcp-time) ☆`25`
-- Lists and tasks in Microsoft To Do [MAG-Cie/mcp-microsoft-todo](https://github.com/MAG-Cie/mcp-microsoft-todo) ☆`23`
 - Lightweight MCP server to give you access to the Stakpak API. [stakpak/mcp](https://github.com/stakpak/mcp) ☆`18`
+- Lists and tasks in Microsoft To Do [MAG-Cie/mcp-microsoft-todo](https://github.com/MAG-Cie/mcp-microsoft-todo) ☆`23`
 - Compress and decompress local files [7gugu/zip-mcp](https://github.com/7gugu/zip-mcp) ☆`16`
 - MCP tool that lets Cline inquire about a code base [davidvc/code-knowledge-mcptool](https://github.com/davidvc/code-knowledge-mcptool) ☆`24`
-- Campus services MCP for schedules, library bookings [SJTU-Geek/sjtu-mcp-server](https://github.com/SJTU-Geek/sjtu-mcp-server) ☆`20`
 - A collection of tools for your LLMs that run on Modal [philipp-eisen/modal-mcp-toolbox](https://github.com/philipp-eisen/modal-mcp-toolbox) ☆`25`
+- Campus services MCP for schedules, library bookings [SJTU-Geek/sjtu-mcp-server](https://github.com/SJTU-Geek/sjtu-mcp-server) ☆`20`
 - Reduce installation-friction for your MCP servers [janwilmake/install-this-mcp](https://github.com/janwilmake/install-this-mcp) ☆`25`
 - A simple Hello World MCP server for CI/CD test [lobehub/mcp-hello-world](https://github.com/lobehub/mcp-hello-world) ☆`22`
 - VIBE CODING lol [ajtazer/ZAP-MCP](https://github.com/ajtazer/ZAP-MCP) ☆`23`
