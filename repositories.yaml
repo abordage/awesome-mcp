@@ -2086,20 +2086,14 @@ categories:
             description: Prisma database workflows
           - url: https://github.com/runekaagaard/mcp-alchemy
             description: "Lists SQLAlchemy tables and reads their schema"
-          - url: https://github.com/schemacrawler/SchemaCrawler-AI-MCP-Server-Usage
-            description: "Calls the SchemaCrawler AI server"
           - url: https://github.com/TheRaLabs/legion-mcp
             description: "Queries several SQL databases through one API"
           - url: https://github.com/XGenerationLab/xiyan_mcp_server
             description: "Turns questions into SQL for a connected database"
-          - url: https://github.com/damms005/devdb-vscode
-            description: "Browses a project's database in VS Code or Cursor"
           - url: https://github.com/executeautomation/mcp-database-server
             description: "Queries SQLite, SQL Server, Postgres, and MySQL"
           - url: https://github.com/GibsonAI/mcp
           - url: https://github.com/HarperFast/mcp-server
-          - url: https://github.com/FROWNINGdev/orm-lens
-            description: "Diagrams Django and SQLAlchemy models and flags N+1 risk"
           - url: https://github.com/yimindev/dati
             description: "Publishes databases as access-controlled MCP tools"
           - url: https://github.com/FocusSearch/focus_mcp_sql
@@ -2549,6 +2543,8 @@ categories:
             description: "Unofficial MCP server for Make.com build, validate & deploy automation scenarios with AI. 200+ modules, auto-healing blueprints, router support. Community project, not affiliated"
       - name: Code Analysis
         repos:
+          - url: https://github.com/FROWNINGdev/orm-lens
+            description: "Diagrams Django and SQLAlchemy models and flags N+1 risk"
           - url: https://github.com/winfunc/asterisk-mcp-server
             description: "Scans code snippets and changes for security issues"
           - url: https://github.com/admica/FileScopeMCP
@@ -2932,6 +2928,8 @@ categories:
             description: "Coding guidelines and practices a model can look up"
       - name: IDE & Editors
         repos:
+          - url: https://github.com/damms005/devdb-vscode
+            description: "Browses a project's database in VS Code or Cursor"
           - url: https://github.com/biegehydra/BifrostMCP
             description: VS Code semantic tools via MCP
           - url: https://github.com/cameroncooke/xcodebuildmcp
@@ -5050,6 +5048,8 @@ categories:
             description: "MCP server for OpenWeatherMap API integration"
   - name: MCP Clients
     repos:
+      - url: https://github.com/schemacrawler/SchemaCrawler-AI-MCP-Server-Usage
+        description: "Calls the SchemaCrawler AI server"
       - url: https://github.com/jagan-shanmugam/mattermost-mcp-host
         description: "Connects Mattermost to MCP servers through LangGraph"
       - url: https://github.com/Mubboo-Ai/mubboo-flights-mcp
