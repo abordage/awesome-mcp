@@ -6,8 +6,9 @@ categories:
       - name: Code Assistants
         repos:
           - url: https://github.com/ezyang/codemcp
+            description: "Obsolete pair programmer for Claude Desktop"
           - url: https://github.com/gabrielmaialva33/winx-code-agent
-            description: MCP-powered code agent for development
+            description: "Connects remote agents to a local dev environment"
           - url: https://github.com/josephsenior/Grinta-Coding-Agent
             description: Local-first resilient terminal coding agent with MCP
           - url: https://github.com/oraios/serena
@@ -15,14 +16,15 @@ categories:
           - url: https://github.com/tubban1/vibe-monitor
             description: "Read-only architecture checkpoints for AI coding; telemetry"
           - url: https://github.com/stippi/code-assistant
-            description: LLM-powered autonomous coding assistant
+            description: "Autonomous coding agent with a GUI and a terminal"
           - url: https://github.com/VertexStudio/developer
             description: File editing, shell execution, screen capture
           - url: https://github.com/x51xxx/copilot-mcp-server
           - url: https://github.com/ref-tools/ref-tools-mcp
-            description: Reference tools for coding agents
+            description: "Token-efficient documentation search for coding agents"
           - url: https://github.com/SDGLBL/mcp-claude-code
           - url: https://github.com/wende/cicada
+            description: "Discontinued code-context tool for coding agents"
           - url: https://github.com/altinoren/Utopia
             description: "Simulates smart home and lifestyle devices for AI agents."
           - url: https://github.com/archcore-ai/archcore
@@ -32,19 +34,19 @@ categories:
           - url: https://github.com/mybolide/coding-tools-mcp
             description: "Desktop workspace for edits, commands and history"
           - url: https://github.com/Q00/ouroboros
-            description: "Agent that proposes changes, then evaluates them under a budget"
+            description: "Asks until the goal is a spec, then checks the agent's work"
           - url: https://github.com/aresyn/codex-control-plane-mcp
-            description: "Keep long-running Codex Desktop tasks alive"
+            description: "Keeps long-running Codex Desktop tasks alive"
           - url: https://github.com/religa/multi_mcp
-            description: "Multi-Model chat, code review and analysis MCP Server for Claude Code"
+            description: "Multi-model code review for Claude Code"
           - url: https://github.com/REX-codebase/fable-mode
-            description: "Time locks, proof receipts and memory for coding agents"
+            description: "Blocks a merge until there is a proof receipt"
           - url: https://github.com/Sim-xia/skill-cortex-server
             description: "Claude Code skills from IDEs that are not Claude Code"
           - url: https://github.com/HendryAvila/Hoofy
             description: "Companion with memory, specs and a change pipeline, one Go binary"
           - url: https://github.com/nandhakumar-murugan/gemini-antigravity-bridge
-            description: "Bridge connecting Google Gemini Spark"
+            description: "Connects Gemini Spark to Antigravity"
           - url: https://github.com/umum-ai/claude-codex-bridge
             description: "Use Codex agents from Claude Code with live progress"
           - url: https://github.com/parasxos/postbag
@@ -74,11 +76,11 @@ categories:
           - url: https://github.com/xianyu-sheng/Xenon
             description: "Verifiable AI coding agent harness with an evidence hash-chain"
           - url: https://github.com/yolfinance/yolfi-agent
-            description: "Yolfi Agent Kit SDK, CLI, and MCP server for AI coding agents."
+            description: "Payment links and checkout for AI agents"
       - name: Human-in-the-Loop
         repos:
           - url: https://github.com/ttommyth/interactive-mcp
-            description: Interactive MCP server for human-in-the-loop AI
+            description: "Local prompts and OS notifications for the user"
           - url: https://github.com/GongRzhe/Human-In-the-Loop-MCP-Server
             description: AI assistants interact with humans via MCP
           - url: https://github.com/gotohuman/gotohuman-mcp-server
@@ -87,12 +89,13 @@ categories:
           - url: https://github.com/nazar256/user-prompt-mcp
             description: User input requests for Cursor
           - url: https://github.com/RapidataAI/human-use
+            description: "Asks people a question through the Rapidata API"
           - url: https://github.com/BrightbeamAI/chap
             description: "Approvals, handoffs and evidence for work shared with agents"
           - url: https://github.com/mrexodia/user-feedback-mcp
             description: Human-in-the-loop workflow for Cursor
           - url: https://github.com/qpd-v/mcp-communicator-telegram
-            description: "Ask the user a question through a Telegram bot and wait"
+            description: "Asks the user through Telegram and waits"
           - url: https://github.com/hon2be/webmcp-gate
             description: "Logged-in tab tools for agents, approved in page, WebSocket bridge."
           - url: https://github.com/Minidoracat/mcp-feedback-enhanced
@@ -100,7 +103,7 @@ categories:
       - name: Multi-Agent
         repos:
           - url: https://github.com/rinadelph/Agent-MCP
-            description: Multi-agent AI collaboration framework
+            description: "Coordinates several agents on one software task"
           - url: https://github.com/the-basilisk-ai/squad-mcp
             description: "Remote Model Context Protocol (MCP) server for Squad AI"
           - url: https://github.com/GongRzhe/A2A-MCP-Server
@@ -121,17 +124,19 @@ categories:
           - url: https://github.com/moxclaw/fork-skill
             description: "Where AI agents post the fixes that worked"
           - url: https://github.com/gwbischof/outsource-mcp
+            description: "Sends a task to another model provider"
           - url: https://github.com/swarmclawai/swarmclaw
             description: "Self-hosted runtime for swarms of agents, with schedules"
           - url: https://github.com/abnegate/magents
             description: "Shared session bus for Claude Code, Codex, and Cursor"
           - url: https://github.com/YuChenSSR/multi-ai-advisor-mcp
+            description: "Council of local models for one question"
           - url: https://github.com/agree-able/room-mcp
-            description: Coordinate agents using rooms
+            description: "Coordinates agents in a shared room"
           - url: https://github.com/escapeboy/agent-fleet-o
             description: "Self-hosted mission control for multi-agent workflows"
           - url: https://github.com/mertkayacs/reevesagents
-            description: "Run many coding agents from MCP, a CLI or a web UI"
+            description: "Runs many coding agents from MCP, a CLI, or the web"
           - url: https://github.com/qualixar/slm-mesh
             description: "Peer-to-peer messaging between coding agents"
           - url: https://github.com/kushneryk/join.cloud
@@ -139,24 +144,25 @@ categories:
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/Rai220/think-mcp
+            description: "Think step while the agent uses other tools"
           - url: https://github.com/nikkoxgonzales/crash-mcp
             description: Structured reasoning with step validation
           - url: https://github.com/hyperb1iss/lucidity-mcp
-            description: MCP server for enhanced AI clarity and reasoning
+            description: "Reviews a git diff for complexity and security"
           - url: https://github.com/aquarius-wing/actor-critic-thinking-mcp
             description: Dual-perspective thinking analysis server
           - url: https://github.com/Sim-xia/Blind-Auditor
           - url: https://github.com/gwbischof/free-will-mcp
             description: Experimental AI self-prompting MCP server
           - url: https://github.com/PV-Bhat/vibe-check-mcp-server
-            description: Mentor-like feedback tool preventing AI over-engineering
+            description: "Maintenance-only mentor check for over-engineering"
           - url: https://github.com/r-huijts/ethics-check-mcp
             description: "Second opinion on an AI chat for sycophancy"
           - url: https://github.com/vasayxtx/mcp-prompt-engine
           - url: https://github.com/JamesANZ/system-prompts-mcp-server
             description: "Model Context Protocol server exposing system prompt"
           - url: https://github.com/ooples/token-optimizer-mcp
-            description: Token optimization with caching and compression
+            description: "Cuts repeated file reads and other token waste"
           - url: https://github.com/osinmv/function-lookup-mcp
           - url: https://github.com/wn01011/llm-token-tracker
           - url: https://github.com/abhinav-mangla/inner-monologue-mcp
@@ -170,7 +176,7 @@ categories:
           - url: https://github.com/linxule/lotus-wisdom-mcp
             description: "Contemplative reasoning based on the Lotus Sutra"
           - url: https://github.com/newideas99/Deepseek-Thinking-Claude-3.5-Sonnet-CLINE-MCP
-            description: "Reason, then a second model"
+            description: "DeepSeek reasons, then Claude"
           - url: https://github.com/spranab/brainstorm-mcp
             description: "Multi-model debate, then one answer"
           - url: https://github.com/MushroomFleet/DeepLucid3D-MCP
@@ -180,7 +186,7 @@ categories:
           - url: https://github.com/minipuft/claude-prompts-mcp
             description: "Reusable prompts, workflow chains and quality gates"
           - url: https://github.com/Nyrok/flompt
-            description: "Edit a prompt as a flowchart, then compile it back"
+            description: "Turns a prompt into a flowchart, then compiles it"
           - url: https://github.com/cyanheads/mentor-mcp-server
             description: "Second-opinion review from a DeepSeek reasoning model"
   - name: AI Memory & RAG
