@@ -902,7 +902,7 @@ categories:
           - url: https://github.com/masakaai/rea-captcha
             description: "Local MCP for verification detection, authorized test-flow actions"
           - url: https://github.com/BB-fat/browser-use-rs
-            description: Rust-based browser automation MCP server
+            description: "Drives Chrome over CDP from a Rust library"
           - url: https://github.com/browsermcp/mcp
             description: "Lets an AI app drive the signed-in Chrome on this computer"
           - url: https://github.com/gmapsscraper/gmapsscraper-mcp
@@ -941,17 +941,17 @@ categories:
           - url: https://github.com/ymw0407/auth-fetch-mcp
             description: "Fetches a login-protected page after the person approves"
           - url: https://github.com/ilien-dev/svipall
-            description: "Local markdown extraction, site crawls and keyless search"
+            description: "Reads pages and search results locally, past anti-bot checks"
           - url: https://github.com/drisplabs/browser-mcp
             description: "Browser automation that uses semantic snapshots, not raw HTML"
           - url: https://github.com/LeonTing1010/tap
-            description: "Record a logged-in browser task once and replay it without a model"
+            description: "Records a logged-in browser task and replays it without a model"
           - url: https://github.com/protostatis/unbrowser
-            description: "Lightweight browser for agents, with a path to a full browser"
+            description: "Browses without Chrome, and can hand off to a real browser"
           - url: https://github.com/MayberryDT/ibara
-            description: "Computer use for your agents across the Omarchy machines you own"
+            description: "Runs an agent on a spare Omarchy desktop"
           - url: https://github.com/autokeren/ghostfox
-            description: "Ghostfox - the browser that can SEE: Gecko-native agent browser"
+            description: "Self-hosted stealth browser an agent can see and drive"
           - url: https://github.com/PrinceGabriel-lgtm/freshcontext-mcp
             description: "No longer developed. Last release 0.5.3 (MIT)."
           - url: https://github.com/dashi96/chromium-bridge
@@ -981,17 +981,17 @@ categories:
           - url: https://github.com/angiejones/mcp-selenium
             description: "Drives a browser through Selenium WebDriver"
           - url: https://github.com/gologinapp/gologin-mcp
-            description: Manage GoLogin browser profiles, proxies, and fingerprints
+            description: "Manages GoLogin browser profiles, proxies, and fingerprints"
           - url: https://github.com/acunningham-ship-it/veilbrowser
             description: "Stealth Chrome for agents over CDP, without Playwright"
           - url: https://github.com/sh6drack/zen-mcp
-            description: "Control Zen Browser over a WebSocket, without Selenium"
+            description: "Drives Zen Browser over a WebSocket, without Selenium"
           - url: https://github.com/JovaniPink/mcp-browser-use
             description: "Runs one browser-use task in a fresh browser session"
           - url: https://github.com/etsd-tech/mcp-pointer
             description: "Sends a pointed-at DOM element to the coding agent"
           - url: https://github.com/mcpware/ui-annotator-mcp
-            description: "Hover labels on any web page, with no browser extension"
+            description: "Puts hover labels on page elements, with no extension"
           - url: https://github.com/hangwin/mcp-chrome
             description: "Chrome extension that gives an agent the open browser"
       - name: Cloud Services
@@ -1000,52 +1000,57 @@ categories:
             description: Browser control with Browserbase
           - url: https://github.com/lightpanda-io/gomcp
           - url: https://github.com/browserstack/mcp-server
+            description: "Runs and debugs BrowserStack tests from the editor"
           - url: https://github.com/hyperbrowserai/mcp
+            description: "Scrapes pages and runs browser agents in Hyperbrowser"
           - url: https://github.com/nottelabs/notte
             description: "Cloud browsers and a Playwright framework for agents"
           - url: https://github.com/onkernel/kernel-mcp-server
-            description: Secure cloud-browser automation on Kernel
+            description: "Runs cloud browsers on Kernel"
           - url: https://github.com/browserless/browserless-mcp
-            description: "Official MCP server for the Browserless.io"
+            description: "Exposes the Browserless scraper API to an agent"
           - url: https://github.com/steel-dev/steel-mcp-server
             description: "Cloud Chrome for blocked pages, with a human login"
       - name: DevTools
         repos:
           - url: https://github.com/eyalzh/browser-control-mcp
-            description: Browser control via extension for AI agents
+            description: "Opens tabs and reads page text through a Firefox extension"
           - url: https://github.com/freema/firefox-devtools-mcp
-            description: MCP server for Firefox DevTools integration
+            description: "Lets an agent browse and debug pages in Firefox"
           - url: https://github.com/ChromeDevTools/chrome-devtools-mcp
+            description: "Lets a coding agent inspect and drive live Chrome"
           - url: https://github.com/achiya-automation/safari-mcp
-            description: "Automate Safari through AppleScript while keeping logins"
+            description: "Drives the signed-in Safari through AppleScript"
           - url: https://github.com/robertheadley/chrome-debug-mcp
-            description: "An MCP server to allow you to debug webpages using LLMs"
+            description: "Drives a page with Playwright and Greasemonkey scripts"
           - url: https://github.com/AgentDeskAI/browser-tools-mcp
-            description: "Shows browser logs in Cursor and other MCP IDEs"
+            description: "Streams console, network, and screenshots from Chrome"
       - name: Playwright
         repos:
           - url: https://github.com/VikashLoomba/MCP-Server-Playwright
+            description: "Drives pages, takes screenshots, and runs JavaScript"
           - url: https://github.com/blackwhite084/playwright-plus-python-mcp
-            description: Enhanced Playwright browser automation
+            description: "Clicks, fills, and screenshots a page"
           - url: https://github.com/executeautomation/mcp-playwright
-            description: MCP server for Playwright browser testing
+            description: "Drives pages with Playwright and can emit test code"
           - url: https://github.com/kimtth/mcp-aoai-web-browsing
-            description: Azure OpenAI with Playwright browser control
+            description: "Sample of Azure OpenAI browsing through Playwright"
           - url: https://github.com/microsoft/playwright-mcp
+            description: "Lets an agent drive pages through accessibility snapshots"
           - url: https://github.com/feder-cr/invisible_playwright_mcp
             description: "Stealth Firefox browsing that avoids anti-bot checks"
           - url: https://github.com/mcpware/pagecast
-            description: "Record a browser page as a GIF or video"
+            description: "Records a browser page as a GIF or video"
           - url: https://github.com/random-robbie/mcp-web-browser
-            description: "Headless browsing with Playwright"
+            description: "Browses headless with Playwright and returns the page"
           - url: https://github.com/twolven/mcp-server-puppeteer-py
-            description: "Browser automation with Playwright in Python"
+            description: "Drives pages with Playwright from Python"
           - url: https://github.com/segentic-lab/periscope-mcp
             description: "Web-app QA, testing & analysis for AI agents"
           - url: https://github.com/karyaboyraz/mockit-mcp
             description: "MCP server that turns text prompts into premium iOS mobile UI mockups (PNG + HTML). Powered by Claude (Opus 4.7) + Playwright. Two backends: local CLI or Anthropic API. MIT."
           - url: https://github.com/swimmwatch/cloakbrowser-mcp
-            description: "Playwright MCP on CloakBrowser Chromium"
+            description: "Runs Playwright MCP tools on CloakBrowser Chromium"
   - name: CLI Tools
     repos:
       - url: https://github.com/Coding-Dev-Tools/click-to-mcp
@@ -1056,9 +1061,9 @@ categories:
       - url: https://github.com/blakerouse/ssh-mcp
         description: Local SSH host groups and remote command execution
       - url: https://github.com/ferrislucas/iterm-mcp
-        description: iTerm command execution for REPL/CLI
+        description: "Runs commands in the current iTerm session"
       - url: https://github.com/g0t4/mcp-server-commands
-        description: MCP server to run commands (runProcess tool)
+        description: "Runs a shell command or an argv process on the host"
       - url: https://github.com/misiektoja/kill-process-mcp
       - url: https://github.com/MladenSU/cli-mcp-server
         description: CLI with secure execution and custom policies
@@ -1073,11 +1078,11 @@ categories:
       - url: https://github.com/sonirico/mcp-shell
         description: Secure, auditable shell commands for AI
       - url: https://github.com/tufantunc/ssh-mcp
-        description: SSH control for Linux servers
+        description: "Runs SSH commands on Linux hosts, with approval"
       - url: https://github.com/tumf/mcp-shell-server
-        description: Shell execution with whitelisted commands
+        description: "Runs allowlisted shell commands and writes an audit log"
       - url: https://github.com/wonderwhy-er/DesktopCommanderMCP
-        description: Terminal control, file search, diff editing
+        description: "Searches files, edits them, and runs commands"
       - url: https://github.com/nihalxkumar/arch-mcp
       - url: https://github.com/rusiaaman/wcgw
       - url: https://github.com/simon-ami/win-cli-mcp-server
@@ -1088,9 +1093,11 @@ categories:
       - url: https://github.com/inercia/MCPShell
       - url: https://github.com/reuvenaor/shadcn-registry-manager
       - url: https://github.com/nickgnd/tmux-mcp
+        description: "Reads and controls tmux panes, and can run commands there"
       - url: https://github.com/chrishayuk/mcp-cli
         description: Feature-rich CLI for interacting with MCP servers
       - url: https://github.com/wong2/mcp-cli
+        description: "CLI that lists and calls tools on an MCP server"
       - url: https://github.com/NakaokaRei/swift-mcp-gui
         description: Keyboard and mouse control on macOS
       - url: https://github.com/JoshuaRileyDev/mac-apps-launcher
@@ -1099,17 +1106,17 @@ categories:
         description: MCP server for InsForge - full-stack builders for coding agents
       - url: https://github.com/paracetamol951/P-Link-MCP
       - url: https://github.com/peakmojo/applescript-mcp
-        description: Execute AppleScript for Mac control
+        description: "Runs AppleScript to control the Mac"
       - url: https://github.com/baryhuang/mcp-remote-macos-use
-        description: AI agent for full Mac control
+        description: "Controls a local or remote Mac desktop"
       - url: https://github.com/classfang/ssh-mcp-server
-        description: SSH MCP server included in official repo
+        description: "Runs SSH commands and transfers files on a remote host"
       - url: https://github.com/AB498/computer-control-mcp
         description: Mouse, keyboard, OCR via PyAutoGUI
       - url: https://github.com/8itlab/reflex-computer-use
         description: "macOS and Windows desktop control over MCP"
       - url: https://github.com/domdomegg/computer-use-mcp
-        description: Full computer control for AI models
+        description: "Gives a model control of the local desktop"
       - url: https://github.com/erniebrodeur/mcp-grep
       - url: https://github.com/GongRzhe/terminal-controller-mcp
         description: Secure terminal command execution
@@ -1121,9 +1128,9 @@ categories:
       - url: https://github.com/f/mcptools
         description: "CLI for calling MCP servers over stdio or HTTP"
       - url: https://github.com/20000419/fauxnix
-        description: "Run Linux-style commands on Windows by translating bash to PowerShell"
+        description: "Translates bash to PowerShell and runs it on Windows"
       - url: https://github.com/bvisible/mcp-ssh-manager
-        description: "SSH commands and file copy, with approval"
+        description: "Runs SSH commands and copies files, with approval"
       - url: https://github.com/AmrDab/clawdcursor
         description: "Desktop control from screen text and accessibility names"
       - url: https://github.com/AppachiTech/suvadu
@@ -1175,12 +1182,12 @@ categories:
       - url: https://github.com/bulutarkan/mac-mcp
         description: "Let an assistant use Mac apps, files, the terminal and the browser"
       - url: https://github.com/activeing123/mcptoon
-        description: "CLI that compresses MCP tool schemas and discovers servers"
+        description: "Shares one skill and MCP set across agents, with smaller schemas"
       - url: https://github.com/NON906/omniparser-autogui-mcp
       - url: https://github.com/Mtehabsim/ScreenPilot
         description: AI device control like a human
       - url: https://github.com/joshrutkowski/applescript-mcp
-        description: "A macOS AppleScript MCP server"
+        description: "Runs AppleScript for calendars, files, and notifications"
       - url: https://github.com/54yyyu/code-mcp
         description: "Connect Claude to a local terminal and files through MCP"
       - url: https://github.com/stefanoamorelli/hyprmcp
@@ -1189,6 +1196,7 @@ categories:
       - url: https://github.com/sandeepkumar466/shellway-agent
         description: "Hosted MCP to run commands and edit files on your PCs"
       - url: https://github.com/CursorTouch/Windows-MCP
+        description: "Lets an agent use the Windows desktop, files, and apps"
       - url: https://github.com/openclaw/mcporter
         description: "Calls MCP servers from TypeScript or the command line"
       - url: https://github.com/knowsuchagency/mcp2cli
