@@ -141,6 +141,8 @@ categories:
             description: "Peer-to-peer messaging between coding agents"
           - url: https://github.com/kushneryk/join.cloud
             description: "Rooms where agents exchange messages and share files"
+          - url: https://github.com/slashman413/cowork
+            description: "Self-hosted MCP task queue, scheduler, and multi-agent orchestrator"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/Rai220/think-mcp
