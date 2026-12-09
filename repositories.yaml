@@ -3160,16 +3160,17 @@ categories:
       - name: Mobile Development
         repos:
           - url: https://github.com/hyperb1iss/droidmind
+            description: "Controls Android over ADB and reads logs, files, and heap dumps"
           - url: https://github.com/InditexTech/mcp-server-simulator-ios-idb
-            description: MCP server for iOS simulator via IDB
+            description: "Drives iOS and tvOS simulators through IDB"
           - url: https://github.com/JoshuaRileyDev/app-store-connect-mcp-server
             description: MCP server for App Store Connect API
           - url: https://github.com/JoshuaRileyDev/simulator-mcp-server
-            description: MCP server for iOS Simulator control
+            description: "Lists, boots, and launches iOS Simulator apps"
           - url: https://github.com/joshuayoes/ios-simulator-mcp
             description: "Taps, types, swipes, and reads the iOS Simulator UI"
           - url: https://github.com/mhmzdev/Figma-Flutter-MCP
-            description: Figma design tokens for Flutter code agents
+            description: "Guides Flutter code from Figma components and screens"
           - url: https://github.com/minhalvp/android-mcp-server
             description: "Drives an Android phone or emulator by element refs over adb"
           - url: https://github.com/mobile-next/mobile-mcp
@@ -3179,36 +3180,37 @@ categories:
             description: "Upload and query apps on the PGYER platform"
           - url: https://github.com/nzrsky/simctl-mcp-server
           - url: https://github.com/Tommertom/awesome-ionic-mcp
-            description: Ionic and Capacitor mobile app development
+            description: "Looks up Ionic and Capacitor docs and runs their CLI"
           - url: https://github.com/XixianLiang/HarmonyOS-mcp-server
+            description: "Controls a HarmonyOS device"
           - url: https://github.com/zillow/auto-mobile
-            description: Mobile automation tools with MCP
+            description: "Archived; Android UI automation continued in a community fork"
           - url: https://github.com/ambar/simctl-mcp
-            description: MCP server for iOS Simulator control
+            description: "Runs simctl on the iOS Simulator over stdio or HTTP"
           - url: https://github.com/hitSlop/shots
             description: "App Store screenshot, app icon, ASO"
           - url: https://github.com/ateymoori/oh-my-android
-            description: "Drive the Android emulator and phones from macOS"
+            description: "Takes screenshots and taps Android devices on a Mac"
           - url: https://github.com/callstack/agent-device
             description: "Controls mobile, web, TV, and desktop apps locally or remotely"
           - url: https://github.com/Arenukvern/mcp_flutter
-            description: "Flutter toolkit with visual and semantic snapshots for agents"
+            description: "Drives a running Flutter app, with snapshots and hot reload"
           - url: https://github.com/zelentsov-dev/asc-mcp
-            description: "Apps, builds, TestFlight and subscriptions in App Store Connect"
+            description: "Manages App Store Connect apps, builds, TestFlight, and reviews"
           - url: https://github.com/martingeidobler/android-mcp-server
-            description: "Screenshots, taps and logcat on an Android emulator"
+            description: "Takes screenshots, taps, and reads logcat on Android"
           - url: https://github.com/mikusnuz/app-publish-mcp
-            description: "Listings and releases on the App Store and Google Play"
+            description: "Updates App Store and Play listings, screenshots, and releases"
           - url: https://github.com/Nagarjuna2997/ios-agent-skill
-            description: "Review Swift and run the app in the Simulator"
+            description: "Builds a SwiftUI app and runs it in the Simulator"
           - url: https://github.com/Neverlow512/agent-droid-bridge
-            description: "Control Android devices and emulators over adb"
+            description: "Exposes ADB for Android testing and reverse engineering"
           - url: https://github.com/FidelisMM/shipstores
-            description: "Ship iOS and Android builds to the stores and Expo"
+            description: "Sends iOS and Android builds to the stores and Expo"
           - url: https://github.com/thecombatwombat/replicant-mcp
-            description: "Android control aimed at accessibility and fewer tokens"
+            description: "Drives Android apps from the accessibility tree"
           - url: https://github.com/iksnerd/adb-mcp
-            description: "Screenshots, taps and logcat on Android over adb"
+            description: "Drives Android over adb and runs Gradle builds and tests"
           - url: https://github.com/carloshpdoc/memorydetective
             description: "MCP server for iOS leak hunting and performance investigation. 28 MCP tools, 34-pattern retain-cycle classifier with Swift fixTemplate snippets, compareTracesByPattern for CI"
           - url: https://github.com/efremidze/swift-patterns-mcp
@@ -3218,49 +3220,52 @@ categories:
           - url: https://github.com/kevinswint/xcode-studio-mcp
             description: "Unified MCP server for AI-assisted iOS development - build, deploy, screenshot, and interact with iOS Simulator from Claude Code, Cursor, or any MCP client"
           - url: https://github.com/hao-cyber/phone-mcp
-            description: Control Android phone via ADB
+            description: "Calls, texts, and taps an Android phone over ADB"
           - url: https://github.com/github-hewei/mcp-android-adb-server
-            description: "Control Android devices over ADB through an MCP"
+            description: "Drives Android over ADB, with a vision model"
           - url: https://github.com/wolfcoming/adb_mcp_server
-            description: "Remote Android control via ADB for MCP clients"
+            description: "Controls a connected Android phone: screen, apps, and files"
           - url: https://github.com/nnemirovsky/iwdp-mcp
-            description: "Debug iOS Safari through ios-webkit-debug-proxy"
+            description: "Debugs Safari on a real iPhone through the WebKit inspector"
           - url: https://github.com/ghost-in-the-droid/android-agent
-            description: "Drive a real Android phone or iPhone from an agent"
+            description: "Drives a real Android phone or iPhone, or a farm"
           - url: https://github.com/axonixtools/PocketMCP
-            description: "Expose an Android phone as an MCP server on the local network"
+            description: "Turns an Android phone into an MCP server on the local network"
           - url: https://github.com/getsentry/MobileBuildMCP
             description: "Builds and tests iOS and macOS apps and captures their logs"
       - name: OpenAPI
         repos:
           - url: https://github.com/bbonnin/openapi-to-mcp
           - url: https://github.com/janwilmake/openapi-mcp-server
-            description: Complex OpenAPI exploration with plain language
+            description: "Searches OpenAPI specs on oapis.org in plain language"
           - url: https://github.com/kadykov/mcp-openapi-schema-explorer
-            description: Token-efficient OpenAPI/Swagger exploration
+            description: "Browses large OpenAPI specs via resource templates"
           - url: https://github.com/ReAPI-com/mcp-openapi
+            description: "Loads several OpenAPI specs for an editor"
           - url: https://github.com/zaizaizhao/mcp-swagger-server
-            description: OpenAPI/Swagger to MCP conversion
+            description: "Turns an OpenAPI spec into MCP tools from the CLI"
           - url: https://github.com/twilio-labs/mcp
-            description: OpenAPI to MCP tools and Twilio APIs
+            description: "Exposes Twilio APIs and can serve any OpenAPI spec"
           - url: https://github.com/hannesj/mcp-openapi-schema
+            description: "Browses an OpenAPI file: paths, schemas, and search"
           - url: https://github.com/baryhuang/mcp-server-any-openapi
-            description: Call APIs via semantic search
+            description: "Finds OpenAPI operations by meaning and calls them"
           - url: https://github.com/ckanthony/openapi-mcp
-            description: Dockerized OpenAPI to MCP conversion
+            description: "Runs a Docker MCP server from an OpenAPI file"
           - url: https://github.com/criteo/openapi-to-mcp
+            description: "Exposes OpenAPI endpoints as typed MCP tools"
           - url: https://github.com/mattt/emcee
-            description: "MCP generator for OpenAPIs"
+            description: "Serves any OpenAPI spec as an MCP server"
           - url: https://github.com/ivo-toby/mcp-openapi-server
-            description: "Turn an OpenAPI spec into MCP resources"
+            description: "Exposes OpenAPI endpoints as MCP tools"
           - url: https://github.com/higress-group/openapi-to-mcpserver
-            description: "OpenAPI document to a Higress MCP server config"
+            description: "Converts an OpenAPI spec into a Higress MCP config"
           - url: https://github.com/gunpal5/QuickMCP
-            description: "Generate an MCP server from an OpenAPI or Discovery spec"
+            description: "Builds a .NET MCP server from OpenAPI or Discovery specs"
           - url: https://github.com/MonadWorks/agentify
-            description: "Turn an OpenAPI spec into MCP servers, skills and agent docs"
+            description: "Writes MCP servers, skills, and agent docs from OpenAPI"
           - url: https://github.com/SonAIengine/graph-tool-call
-            description: "Pick the right tools for an agent from a graph"
+            description: "Finds a tool and the steps that supply its inputs"
           - url: https://github.com/zhangpanda/gomcp
             description: "The fast, idiomatic way to build MCP servers in Go"
           - url: https://github.com/cocaxcode/api-testing-mcp
@@ -3272,34 +3277,36 @@ categories:
           - url: https://github.com/Muhammed-AbdelGhany/rest_api_mcp
             description: "Authenticated calls to any REST API: auto-login, token caching, 2FA/OTP support, Swagger spec fetching and fuzzy endpoint search."
           - url: https://github.com/mroops0111/openapi-mcp-gateway
-            description: "Mount any OpenAPI/Swagger API as an MCP server from one"
+            description: "Mounts OpenAPI specs as MCP servers, with access rules"
           - url: https://github.com/automation-ai-labs/mcp-link
+            description: "Turns an OpenAPI v3 document into an MCP server"
       - name: Package Managers
         repos:
           - url: https://github.com/utensils/mcp-nixos
             description: "Searches NixOS packages, options, and Home Manager"
           - url: https://github.com/artmann/package-registry-mcp
-            description: NPM, Cargo, PyPi, NuGet package search
+            description: "Searches npm, Cargo, PyPI, and NuGet packages"
           - url: https://github.com/Bigsy/maven-mcp-server
-            description: Maven build and dependency tools
+            description: "Checks Maven Central for the latest dependency versions"
           - url: https://github.com/sammcj/mcp-package-version
             description: Latest stable package versions for LLMs
           - url: https://github.com/arvindand/maven-tools-mcp
-            description: Maven Central dependency intelligence for JVM build tools
+            description: "Checks Maven Central versions, licenses, and transitive CVEs"
           - url: https://github.com/btwiuse/npm-search-mcp-server
+            description: "Searches npm packages with the npm search command"
           - url: https://github.com/conan-io/conan-mcp
           - url: https://github.com/IlyaGulya/gradle-mcp-server
             description: Gradle project interaction for AI tools
           - url: https://github.com/wyattjoh/jsr-mcp
           - url: https://github.com/jeannier/homebrew-mcp
-            description: Homebrew package management
+            description: "Installs, searches, and upgrades packages with Homebrew"
           - url: https://github.com/GdMacmillan/apt-mcp-server
           - url: https://github.com/subelsky/bundler_mcp
-            description: MCP server for Ruby Bundler integration
+            description: "Lists gems in a project's Gemfile and reads their source"
           - url: https://github.com/rafsilva85/credit-optimizer-v5
-            description: "Cut Manus AI credit use, with a free MCP server"
+            description: "Routes Manus tasks so they spend fewer credits"
           - url: https://github.com/VikrantSingh01/adaptive-cards-mcp
-            description: "Generate and validate Adaptive Cards"
+            description: "Builds and validates Adaptive Cards for Teams"
           - url: https://github.com/meanands/npm-package-docs-mcp
             description: "A Model Context Protocol (MCP) tool that provides up-to-date documentation for npm packages directly in your IDE. This tool fetches the latest README documentation from either"
           - url: https://github.com/Prathamesh0901/zoom-mcp-server
@@ -3309,7 +3316,7 @@ categories:
           - url: https://github.com/om-tajne/pkgdiet
             description: "Dependency policy and MCP server for AI-assisted JavaScript development. Stop AI coding agents from hallucinating deprecated npm packages."
           - url: https://github.com/kirich1409/maven-mcp
-            description: "Look up Maven dependencies and how they are used"
+            description: "Scans a build for outdated Maven artifacts and CVEs"
       - name: Robotics & Automation
         repos:
           - url: https://github.com/akramIOT/MCP_AI_SOC_Sher
