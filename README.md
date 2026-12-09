@@ -181,6 +181,7 @@
 - Hands judgment-only steps to the Jev model [shitianfang/jev-use](https://github.com/shitianfang/jev-use) ☆`87`
 - Git-native specs and context for coding agents [archcore-ai/archcore](https://github.com/archcore-ai/archcore) ☆`80`
 - Verifiable AI coding agent harness with an evidence hash-chain [xianyu-sheng/Xenon](https://github.com/xianyu-sheng/Xenon) ☆`56`
+- Writes business rules to files and audits agent changes [KongFangXun/sofagent](https://github.com/KongFangXun/sofagent) ☆`56`
 - Discontinued code-context tool for coding agents [wende/cicada](https://github.com/wende/cicada) ☆`52`
 - Connects remote agents to a local dev environment [gabrielmaialva33/winx-code-agent](https://github.com/gabrielmaialva33/winx-code-agent) ☆`41`
 - Spec-driven plans that can resume and must converge [mybolide/mcp-probe-kit](https://github.com/mybolide/mcp-probe-kit) ☆`41`
@@ -598,6 +599,7 @@
 - Lets a coding agent launch, drive, and debug a native GUI app [fixed-width/glass](https://github.com/fixed-width/glass) ☆`33`
 - Clicks desktop apps via accessibility and browsers via CDP [Touchpoint-Labs/Touchpoint](https://github.com/Touchpoint-Labs/Touchpoint) ☆`50`
 - Drives Windows apps by control name, not by pixels [Harusame64/desktop-touch-mcp](https://github.com/Harusame64/desktop-touch-mcp) ☆`28`
+- Gives an agent a persistent interactive terminal [yiwenlu66/PiloTY](https://github.com/yiwenlu66/PiloTY) ☆`44`
 - Opens interactive shells, SSH sessions, and serial ports [raychao-oao/pty-mcp](https://github.com/raychao-oao/pty-mcp) ☆`21`
 - Runs the command after approval and keeps a signed receipt [OthmaneBlial/term_mcp_deepseek](https://github.com/OthmaneBlial/term_mcp_deepseek) ☆`17`
 - Combines screenshots, OCR, windows, and shortcuts in the menu bar [ostapondo/Plonk](https://github.com/ostapondo/Plonk) ☆`17`
@@ -1174,6 +1176,7 @@
 - Manages Harness pipelines, services, and GitOps [harness/mcp-server](https://github.com/harness/mcp-server) ☆`120`
 - Retired; Octopus Server 2026.3 serves MCP itself [OctopusDeploy/mcp-server](https://github.com/OctopusDeploy/mcp-server) ☆`103`
 - Reads Buildkite pipelines, builds, jobs, and tests [buildkite/buildkite-mcp-server](https://github.com/buildkite/buildkite-mcp-server) ☆`57`
+- Unmaintained; Microsoft publishes the replacement [Vortiago/mcp-azure-devops](https://github.com/Vortiago/mcp-azure-devops) ☆`79`
 - Inspects and triggers DAGs on Airflow 2 and 3 [call518/MCP-Airflow-API](https://github.com/call518/MCP-Airflow-API) ☆`53`
 - Reads Azure DevOps work items, repos, and boards [RyanCardin15/AzureDevOps-MCP](https://github.com/RyanCardin15/AzureDevOps-MCP) ☆`60`
 - Manages Bitrise apps, builds, and artifacts [bitrise-io/bitrise-mcp](https://github.com/bitrise-io/bitrise-mcp) ☆`44`
@@ -1614,59 +1617,53 @@
 - Reads a GitHub repository layout and its key files [adhikasp/mcp-git-ingest](https://github.com/adhikasp/mcp-git-ingest) ☆`315`
 - Clones, commits, branches, and merges local git repos [cyanheads/git-mcp-server](https://github.com/cyanheads/git-mcp-server) ☆`246`
 - Reads Bitbucket Cloud and Server repos and pull requests [MatanYemini/bitbucket-mcp](https://github.com/MatanYemini/bitbucket-mcp) ☆`169`
-- Atlassian Bitbucket repositories and PRs [aashari/mcp-server-atlassian-bitbucket](https://github.com/aashari/mcp-server-atlassian-bitbucket) ☆`163`
-- Mcp server for gitingest [puravparab/Gitingest-MCP](https://github.com/puravparab/Gitingest-MCP) ☆`139`
-- MCP server for GitLab merge requests and issues [kopfrechner/gitlab-mr-mcp](https://github.com/kopfrechner/gitlab-mr-mcp) ☆`94`
-- MCP server for Gitee repositories [oschina/mcp-gitee](https://github.com/oschina/mcp-gitee) ☆`65`
-- AI assistants with Azure DevOps [Vortiago/mcp-azure-devops](https://github.com/Vortiago/mcp-azure-devops) ☆`79`
-- Find and run GitLab actions, with a read-only mode [jmrplens/gitlab-mcp-server](https://github.com/jmrplens/gitlab-mcp-server) ☆`58`
-- Write business rules into files, then audit what the agent did [KongFangXun/sofagent](https://github.com/KongFangXun/sofagent) ☆`56`
-- Manage Gitea and Forgejo repositories [raohwork/forgejo-mcp](https://github.com/raohwork/forgejo-mcp) ☆`72`
+- Reads Bitbucket code, repos, and pull requests [aashari/mcp-server-atlassian-bitbucket](https://github.com/aashari/mcp-server-atlassian-bitbucket) ☆`163`
+- Reads a GitHub repository summary, tree, and files [puravparab/Gitingest-MCP](https://github.com/puravparab/Gitingest-MCP) ☆`139`
+- Reads and comments on GitLab merge requests and issues [kopfrechner/gitlab-mr-mcp](https://github.com/kopfrechner/gitlab-mr-mcp) ☆`94`
+- Manages Gitee repositories, issues, and pull requests [oschina/mcp-gitee](https://github.com/oschina/mcp-gitee) ☆`65`
+- Finds and runs GitLab actions, with a read-only mode [jmrplens/gitlab-mcp-server](https://github.com/jmrplens/gitlab-mcp-server) ☆`58`
+- Manages Gitea and Forgejo repositories [raohwork/forgejo-mcp](https://github.com/raohwork/forgejo-mcp) ☆`72`
 - Lists trending GitHub repositories and developers [hetaoBackend/mcp-github-trending](https://github.com/hetaoBackend/mcp-github-trending) ☆`62`
-- GitHub repository reading [Ryan0204/github-repo-mcp](https://github.com/Ryan0204/github-repo-mcp) ☆`33`
-- Git MCP based on mcp-go [geropl/git-mcp-go](https://github.com/geropl/git-mcp-go) ☆`37`
-- Github-enterprise-mcp [ddukbg/github-enterprise-mcp](https://github.com/ddukbg/github-enterprise-mcp) ☆`29`
-- GitHub Repos Manager MCP Server for MCP clients [kurdin/github-repos-manager-mcp](https://github.com/kurdin/github-repos-manager-mcp) ☆`22`
+- Browses a public GitHub repository and reads its files [Ryan0204/github-repo-mcp](https://github.com/Ryan0204/github-repo-mcp) ☆`33`
+- Reads, stages, and commits in local Git repositories [geropl/git-mcp-go](https://github.com/geropl/git-mcp-go) ☆`37`
+- Reads GitHub Enterprise repos, issues, and pull requests [ddukbg/github-enterprise-mcp](https://github.com/ddukbg/github-enterprise-mcp) ☆`29`
+- Manages GitHub repos with a personal access token [kurdin/github-repos-manager-mcp](https://github.com/kurdin/github-repos-manager-mcp) ☆`22`
 ## Embedded & IoT
 
-- Voice chatbot firmware for ESP32, spoken over MCP [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ☆`34,330`
-- Configures and runs Home Assistant automations [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
-- A MCP server for Home Assistant [tevonsb/homeassistant-mcp](https://github.com/tevonsb/homeassistant-mcp) ☆`573`
-- Lets an assistant manage a MikroTik router [wiresage/mikrotik-mcp](https://github.com/wiresage/mikrotik-mcp) ☆`374`
-- Home Assistant control and queries from LLMs [voska/hass-mcp](https://github.com/voska/hass-mcp) ☆`353`
-- Bridge from MCP to MQTT for smart home devices and hardware [mcp2everything/mcp2mqtt](https://github.com/mcp2everything/mcp2mqtt) ☆`373`
-- Apple Shortcuts automation on macOS [recursechat/mcp-server-apple-shortcuts](https://github.com/recursechat/mcp-server-apple-shortcuts) ☆`358`
-- MCP for calling Siri Shorcuts from LLMs [dvcrn/mcp-server-siri-shortcuts](https://github.com/dvcrn/mcp-server-siri-shortcuts) ☆`197`
-- MCP server for TeslaMate vehicle data and analytics [cobanov/teslamate-mcp](https://github.com/cobanov/teslamate-mcp) ☆`144`
-- ESP32 commands and getting started [horw/esp-mcp](https://github.com/horw/esp-mcp) ☆`162`
-- Let LLMs control embedded devices via the Model Context Protocol. [golioth/tinymcp](https://github.com/golioth/tinymcp) ☆`158`
-- Predictive maintenance and fault diagnosis [LGDiMaggio/predictive-maintenance-mcp](https://github.com/LGDiMaggio/predictive-maintenance-mcp) ☆`127`
-- Automate MikroTik RouterOS routers and SwOS switches [AliKarami/MikroMCP](https://github.com/AliKarami/MikroMCP) ☆`116`
-- Talk to serial and UART devices with timed JSON macros [Adancurusul/serial-mcp-server](https://github.com/Adancurusul/serial-mcp-server) ☆`99`
-- MCP server for ThingsBoard IoT platform interaction [thingsboard/thingsboard-mcp](https://github.com/thingsboard/thingsboard-mcp) ☆`99`
-- Control LG, Samsung, Roku and Android TVs [Hybirdss/smartest-tv](https://github.com/Hybirdss/smartest-tv) ☆`63`
-- Bridge between Xiaomi Mijia devices, MCP and HomeKit [handsomejustin/mijia-control](https://github.com/handsomejustin/mijia-control) ☆`80`
-- Control Home Assistant devices [jango-blockchained/advanced-homeassistant-mcp](https://github.com/jango-blockchained/advanced-homeassistant-mcp) ☆`58`
-- Commodore 64 Ultimate, Ultimate II, and VICE control [chrisgleissner/c64bridge](https://github.com/chrisgleissner/c64bridge) ☆`53`
-- Aqara's official MCP Server [aqara/aqara-mcp-server](https://github.com/aqara/aqara-mcp-server) ☆`52`
-- Devices and data on the ThingsPanel IoT platform [ThingsPanel/thingspanel-mcp](https://github.com/ThingsPanel/thingspanel-mcp) ☆`48`
-- MCP server for GNU Radio [yoelbassin/gr-mcp](https://github.com/yoelbassin/gr-mcp) ☆`58`
-- Health, OTA, pairing and bindings for a Zigbee2MQTT network [alexpfau/zigbee2mqtt-mcp](https://github.com/alexpfau/zigbee2mqtt-mcp) ☆`39`
-- Validate and repair a KNX project in ETS [NickoScope/nickol-knx-mcp](https://github.com/NickoScope/nickol-knx-mcp) ☆`37`
-- Control a FRITZ!Box from an assistant [kambriso/fritzbox-mcp-server](https://github.com/kambriso/fritzbox-mcp-server) ☆`28`
-- Control and monitor Home Assistant devices [hekmon8/Homeassistant-server-mcp](https://github.com/hekmon8/Homeassistant-server-mcp) ☆`48`
-- Control hardware such as a Raspberry Pi Pico over serial [mcp2everything/mcp2serial](https://github.com/mcp2everything/mcp2serial) ☆`50`
-- Build, flash, debug stm32 projects [shieldyguy/stm32-mcp](https://github.com/shieldyguy/stm32-mcp) ☆`26`
-- AI pilot for PTY operations - control terminals via MCP [yiwenlu66/PiloTY](https://github.com/yiwenlu66/PiloTY) ☆`44`
-- Query DMTF Redfish servers, systems, and network interfaces [nokia-steward/mcp-redfish](https://github.com/nokia-steward/mcp-redfish) ☆`20`
-- Audits smart home devices on your own network. [emirmrkaljevic/iotaudit](https://github.com/emirmrkaljevic/iotaudit) ☆`16`
-- ThinQ Connect MCP Server [thinq-connect/thinqconnect-mcp](https://github.com/thinq-connect/thinqconnect-mcp) ☆`37`
-- An MCP server that connects to OPC UA-enabled industrial systems. [kukapay/opcua-mcp](https://github.com/kukapay/opcua-mcp) ☆`31`
-- Industrial Modbus data for AI [kukapay/modbus-mcp](https://github.com/kukapay/modbus-mcp) ☆`25`
-- Bluetooth-mcp-server for Claude AI [Hypijump31/bluetooth-mcp-server](https://github.com/Hypijump31/bluetooth-mcp-server) ☆`25`
-- Find and control Home Assistant devices from Cursor [hpohlmann/home-assistant-mcp](https://github.com/hpohlmann/home-assistant-mcp) ☆`24`
-- MCP server on Android TV with ADB [MiddlePoint-Solutions/mcp-on-android-tv](https://github.com/MiddlePoint-Solutions/mcp-on-android-tv) ☆`24`
-- Philips Hue lights, including Morse code [ykhli/mcp-light-control](https://github.com/ykhli/mcp-light-control) ☆`22`
+- Runs a voice chatbot on ESP32 and controls devices over MCP [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ☆`34,330`
+- Manages a Home Assistant instance from an agent [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
+- Controls and monitors a Home Assistant instance [tevonsb/homeassistant-mcp](https://github.com/tevonsb/homeassistant-mcp) ☆`573`
+- Manages MikroTik RouterOS devices from an agent [wiresage/mikrotik-mcp](https://github.com/wiresage/mikrotik-mcp) ☆`374`
+- Controls and queries Home Assistant devices [voska/hass-mcp](https://github.com/voska/hass-mcp) ☆`353`
+- Bridges MCP to MQTT so an agent can control devices [mcp2everything/mcp2mqtt](https://github.com/mcp2everything/mcp2mqtt) ☆`373`
+- Lists and runs Apple Shortcuts on macOS [recursechat/mcp-server-apple-shortcuts](https://github.com/recursechat/mcp-server-apple-shortcuts) ☆`358`
+- Lists, opens, and runs Siri Shortcuts on macOS [dvcrn/mcp-server-siri-shortcuts](https://github.com/dvcrn/mcp-server-siri-shortcuts) ☆`197`
+- Reads TeslaMate drives, charging, and battery data [cobanov/teslamate-mcp](https://github.com/cobanov/teslamate-mcp) ☆`144`
+- Runs ESP-IDF install, build, flash, and tests [horw/esp-mcp](https://github.com/horw/esp-mcp) ☆`162`
+- Controls embedded devices through the Golioth API [golioth/tinymcp](https://github.com/golioth/tinymcp) ☆`158`
+- Operates MikroTik RouterOS routers and SwOS switches [AliKarami/MikroMCP](https://github.com/AliKarami/MikroMCP) ☆`116`
+- Talks to serial devices through timed JSON macros [Adancurusul/serial-mcp-server](https://github.com/Adancurusul/serial-mcp-server) ☆`99`
+- Queries ThingsBoard devices, entities, and telemetry [thingsboard/thingsboard-mcp](https://github.com/thingsboard/thingsboard-mcp) ☆`99`
+- Controls LG, Samsung, Roku, and Android TVs [Hybirdss/smartest-tv](https://github.com/Hybirdss/smartest-tv) ☆`63`
+- Controls Xiaomi Mijia devices over MCP and HomeKit [handsomejustin/mijia-control](https://github.com/handsomejustin/mijia-control) ☆`80`
+- Controls Home Assistant devices [jango-blockchained/advanced-homeassistant-mcp](https://github.com/jango-blockchained/advanced-homeassistant-mcp) ☆`58`
+- Drives a C64 in VICE or on Ultimate hardware [chrisgleissner/c64bridge](https://github.com/chrisgleissner/c64bridge) ☆`53`
+- Connects an agent to Aqara homes and devices [aqara/aqara-mcp-server](https://github.com/aqara/aqara-mcp-server) ☆`52`
+- Reads and controls devices on the ThingsPanel platform [ThingsPanel/thingspanel-mcp](https://github.com/ThingsPanel/thingspanel-mcp) ☆`48`
+- Checks Zigbee2MQTT mesh health, pairing, and OTA [alexpfau/zigbee2mqtt-mcp](https://github.com/alexpfau/zigbee2mqtt-mcp) ☆`39`
+- Designs and checks a KNX project without the live bus [NickoScope/nickol-knx-mcp](https://github.com/NickoScope/nickol-knx-mcp) ☆`37`
+- Controls a FRITZ!Box router from an agent [kambriso/fritzbox-mcp-server](https://github.com/kambriso/fritzbox-mcp-server) ☆`28`
+- Controls and monitors Home Assistant devices [hekmon8/Homeassistant-server-mcp](https://github.com/hekmon8/Homeassistant-server-mcp) ☆`48`
+- Controls hardware devices over a serial connection [mcp2everything/mcp2serial](https://github.com/mcp2everything/mcp2serial) ☆`50`
+- Builds, flashes, and talks to STM32 boards [shieldyguy/stm32-mcp](https://github.com/shieldyguy/stm32-mcp) ☆`26`
+- Queries Redfish servers, systems, and network interfaces [nokia-steward/mcp-redfish](https://github.com/nokia-steward/mcp-redfish) ☆`20`
+- Reads and controls LG ThinQ devices [thinq-connect/thinqconnect-mcp](https://github.com/thinq-connect/thinqconnect-mcp) ☆`37`
+- Reads and writes OPC UA nodes on industrial systems [kukapay/opcua-mcp](https://github.com/kukapay/opcua-mcp) ☆`31`
+- Reads and writes Modbus registers and coils [kukapay/modbus-mcp](https://github.com/kukapay/modbus-mcp) ☆`25`
+- Scans nearby Bluetooth devices and reads their details [Hypijump31/bluetooth-mcp-server](https://github.com/Hypijump31/bluetooth-mcp-server) ☆`25`
+- Finds and controls Home Assistant lights and devices [hpohlmann/home-assistant-mcp](https://github.com/hpohlmann/home-assistant-mcp) ☆`24`
+- Controls an Android TV over local ADB [MiddlePoint-Solutions/mcp-on-android-tv](https://github.com/MiddlePoint-Solutions/mcp-on-android-tv) ☆`24`
+- Controls Philips Hue lights and sends Morse code [ykhli/mcp-light-control](https://github.com/ykhli/mcp-light-control) ☆`22`
 - ESP RainMaker MCP server [espressif/esp-rainmaker-mcp](https://github.com/espressif/esp-rainmaker-mcp) ☆`19`
 ## File Systems & Storage
 
@@ -2671,12 +2668,14 @@
 - Geotechnical simulations in PFC, FLAC and other ITASCA engines [yusong652/itasca-mcp](https://github.com/yusong652/itasca-mcp) ☆`247`
 - Comprehensive research with reports [reading-plus-ai/mcp-server-deep-research](https://github.com/reading-plus-ai/mcp-server-deep-research) ☆`213`
 - Constraint optimization and solving [szeider/mcp-solver](https://github.com/szeider/mcp-solver) ☆`188`
+- Diagnoses machine faults from vibration evidence [LGDiMaggio/predictive-maintenance-mcp](https://github.com/LGDiMaggio/predictive-maintenance-mcp) ☆`127`
 - Deep research via OpenAI, Gemini, Tavily or self-hosted [pminervini/deep-research-mcp](https://github.com/pminervini/deep-research-mcp) ☆`121`
 - NASA imagery, astronomy and other public NASA APIs [ProgramComputer/NASA-MCP-server](https://github.com/ProgramComputer/NASA-MCP-server) ☆`96`
 - AI-powered comprehensive research and analysis [OctagonAI/octagon-deep-research-mcp](https://github.com/OctagonAI/octagon-deep-research-mcp) ☆`94`
 - Secure NotebookLM MCP with 14 security layers [Pantheon-Security/notebooklm-mcp-secure](https://github.com/Pantheon-Security/notebooklm-mcp-secure) ☆`87`
 - Patents from major offices, plus PubMed and arXiv [patsnap/patent-literature-search-mcp](https://github.com/patsnap/patent-literature-search-mcp) ☆`88`
 - Wolfram Alpha computational intelligence [SecretiveShell/MCP-wolfram-alpha](https://github.com/SecretiveShell/MCP-wolfram-alpha) ☆`76`
+- Surveys a simulated spectrum and writes GNU Radio graphs [yoelbassin/gr-mcp](https://github.com/yoelbassin/gr-mcp) ☆`58`
 - Family trees in Gramps Web [Scormave/gramps-web-mcp](https://github.com/Scormave/gramps-web-mcp) ☆`29`
 - MCP server connecting AI agents to YADE [yusong652/yade-mcp](https://github.com/yusong652/yade-mcp) ☆`27`
 - Run a Modelica simulation [odeplus/MCP](https://github.com/odeplus/MCP) ☆`23`
@@ -2946,8 +2945,8 @@
 - Map an external attack surface for recon and bug bounty [MorDavid/ExternalAttacker-MCP](https://github.com/MorDavid/ExternalAttacker-MCP) ☆`78`
 - DNS fuzzing for phishing detection [w0h1v/mcp-dnstwist](https://github.com/w0h1v/mcp-dnstwist) ☆`52`
 - Looks up domain registration with whois [bharathvaj-ganesan/whois-mcp](https://github.com/bharathvaj-ganesan/whois-mcp) ☆`61`
-- CVEs, MITRE, Sigma rules, email posture and domain intel [UPinar/contrastapi](https://github.com/UPinar/contrastapi) ☆`38`
 - Security testing and vulnerability research for bug bounty [telmon95/VulneraMCP](https://github.com/telmon95/VulneraMCP) ☆`52`
+- CVEs, MITRE, Sigma rules, email posture and domain intel [UPinar/contrastapi](https://github.com/UPinar/contrastapi) ☆`38`
 - Burp Suite extension that exposes the proxy to an assistant [swgee/BurpMCP](https://github.com/swgee/BurpMCP) ☆`58`
 - Linux security audit tool [girste/CHIHUAUDIT](https://github.com/girste/CHIHUAUDIT) ☆`55`
 - Live reconnaissance and attack-surface mapping for agents [AynOps/AynOps](https://github.com/AynOps/AynOps) ☆`28`
@@ -2959,6 +2958,7 @@
 - An MCP server to let AI agents control Intruder [intruder-io/intruder-mcp](https://github.com/intruder-io/intruder-mcp) ☆`25`
 - MobSF APK and IPA security scanning [pullkitsan/mobsf-mcp-server](https://github.com/pullkitsan/mobsf-mcp-server) ☆`24`
 - Checks whether many domain names are registered [bingal/FastDomainCheck-MCP-Server](https://github.com/bingal/FastDomainCheck-MCP-Server) ☆`40`
+- Audits smart-home devices on the local network [emirmrkaljevic/iotaudit](https://github.com/emirmrkaljevic/iotaudit) ☆`16`
 - Reads MalwareBazaar threat reports and sample metadata [mytechnotalent/MalwareBazaar_MCP](https://github.com/mytechnotalent/MalwareBazaar_MCP) ☆`32`
 - Tellix conversational recon interface [nickpending/mcp-recon](https://github.com/nickpending/mcp-recon) ☆`31`
 - Query Shodan for host and search reconnaissance [ADEOSec/mcp-shodan](https://github.com/ADEOSec/mcp-shodan) ☆`27`
@@ -3242,7 +3242,7 @@
 1. Draws and edits draw.io diagrams from chat [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,436`
 1. Gives agents desktop drivers, sandboxes, and computer-use benchmarks [trycua/cua](https://github.com/trycua/cua) ☆`35,176`
 1. Manages GitHub repositories, issues, and pull requests [github/github-mcp-server](https://github.com/github/github-mcp-server) ☆`35,088`
-1. Voice chatbot firmware for ESP32, spoken over MCP [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ☆`34,330`
+1. Runs a voice chatbot on ESP32 and controls devices over MCP [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ☆`34,330`
 1. Python scraper based on AI [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) ☆`33,108`
 1. Semantic code retrieval and editing toolkit [oraios/serena](https://github.com/oraios/serena) ☆`32,074`
 1. Autonomous research agent that can use any LLM provider [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,104`
@@ -3286,7 +3286,7 @@
 1. Build agents with MCP and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,602`
 1. Indexes a repo for callers, health, and dead code [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ☆`8,551`
 1. Serves documentation for any GitHub project [idosal/git-mcp](https://github.com/idosal/git-mcp) ☆`8,543`
-1. Configures and runs Home Assistant automations [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
+1. Manages a Home Assistant instance from an agent [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
 1. Web scraping and search for LLM clients [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) ☆`8,025`
 1. Build autonomous AI agents in Python. [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) ☆`7,973`
 1. Red-team scans of agents, MCP servers and jailbreaks [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) ☆`7,905`
