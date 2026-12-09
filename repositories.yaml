@@ -2998,7 +2998,7 @@ categories:
           - url: https://github.com/bigcodegen/mcp-neovim-server
             description: "Drives Neovim buffers, commands, and search"
           - url: https://github.com/AB498/code-context-provider-mcp
-            description: Code context and analysis for AI
+            description: "Extracts symbols from JavaScript, TypeScript, and Python"
           - url: https://github.com/AI-QL/mcp-devcontainers
           - url: https://github.com/Oncorporation/filesystem_server
             description: "Give AI agents access to additional folders in Visual"
@@ -3031,6 +3031,7 @@ categories:
           - url: https://github.com/cafeTechne/antigravity-link-extension
             description: "Mirrors an Antigravity session on a phone"
           - url: https://github.com/xxczaki/local-history-mcp
+            description: "Lists, searches, and restores Cursor and VS Code history"
           - url: https://github.com/LeulAria/VOLT
             description: "Edits with coding agents on the VS Code core"
           - url: https://github.com/blackwell-systems/agent-lsp
@@ -3052,15 +3053,15 @@ categories:
           - url: https://github.com/lucasmontano/mcp-montano-server
             description: "TypeScript server project for an MCP client"
           - url: https://github.com/Epistates/turbomcp
-            description: High-performance MCP framework
+            description: "Rust SDK for MCP servers and clients, with macros"
           - url: https://github.com/mark3labs/mcp-go
-            description: Go implementation of MCP
+            description: "Builds MCP servers in Go with tools, resources, and prompts"
           - url: https://github.com/oatpp/oatpp-mcp
-            description: C++ MCP implementation for Oat++ framework
+            description: "Generates MCP tools from an Oat++ API controller"
           - url: https://github.com/opgginc/laravel-mcp-server
-            description: Laravel package for MCP servers
+            description: "Registers Streamable HTTP MCP routes in Laravel and Lumen"
           - url: https://github.com/php-mcp/laravel
-            description: Laravel SDK for building MCP servers
+            description: "Builds Laravel MCP servers over HTTP and stdio"
           - url: https://github.com/polygonlab-ai/mcp-php-kit
             description: "Build MCP servers in plain PHP"
           - url: https://github.com/profullstack/mcp-server
@@ -3068,27 +3069,29 @@ categories:
           - url: https://github.com/punkpeye/fastmcp
             description: TypeScript framework for MCP servers with sessions
           - url: https://github.com/QuantGeekDev/mcp-framework
-            description: TypeScript framework with auto-discovery
+            description: "Discovers TypeScript MCP tools, prompts, and resources"
           - url: https://github.com/stephencme/create-mcp-ts
-            description: TypeScript MCP server template
+            description: "Scaffolds a TypeScript MCP server and registers it in editors"
           - url: https://github.com/super-i-tech/mcp_plexus
-            description: Multi-tenant MCP framework built on FastMCP
+            description: "Hosts multi-tenant MCP servers on FastMCP, with OAuth"
           - url: https://github.com/reflagcom/javascript
+            description: "TypeScript feature-flag SDKs for web, mobile, Node, and OpenFeature"
           - url: https://github.com/mumez/pharo-smalltalk-interop-mcp-server
           - url: https://github.com/bhauman/clojure-mcp
+            description: "Connects a coding agent to a Clojure REPL"
           - url: https://github.com/kpavlov/tachyon
-            description: Java/Kotlin MCP runtime with HTTP, Netty, and sessions
+            description: "Runs Java and Kotlin MCP servers on Netty, with optional sessions"
 
           - url: https://github.com/modelcontextprotocol/python-sdk
             description: "Official Python SDK for MCP servers and clients"
           - url: https://github.com/modelcontextprotocol/typescript-sdk
-            description: "Official TypeScript SDK for MCP"
+            description: "Official TypeScript SDK for servers and clients"
           - url: https://github.com/modelcontextprotocol/go-sdk
             description: "Official Go SDK for MCP servers and clients"
           - url: https://github.com/modelcontextprotocol/csharp-sdk
             description: "Official C# SDK for MCP servers and clients"
           - url: https://github.com/modelcontextprotocol/rust-sdk
-            description: "The official Rust SDK for the Model Context Protocol"
+            description: "Official Rust SDK for MCP servers and clients"
           - url: https://github.com/modelcontextprotocol/java-sdk
             description: "Official Java SDK for MCP servers and clients"
           - url: https://github.com/modelcontextprotocol/php-sdk
@@ -3098,29 +3101,29 @@ categories:
           - url: https://github.com/modelcontextprotocol/kotlin-sdk
             description: "Official Kotlin SDK for MCP servers and clients"
           - url: https://github.com/metoro-io/mcp-golang
-            description: "Write an MCP server in a few lines of Go"
+            description: "Unofficial Go SDK for typed MCP servers and clients"
           - url: https://github.com/modelcontextprotocol/ruby-sdk
             description: "Official Ruby SDK for MCP servers and clients"
           - url: https://github.com/baidubce/app-builder
-            description: "SDK for building AI applications on Baidu AppBuilder"
+            description: "Client for Baidu AppBuilder models, components, RAG, and workflows"
           - url: https://github.com/zcaceres/easy-mcp
-            description: "Absurdly easy Model Context Protocol Servers in Typescript"
+            description: "Beta TypeScript API for MCP tools, prompts, and resources"
           - url: https://github.com/agentfront/frontmcp
-            description: "TypeScript framework for MCP tools, services and access rules"
+            description: "Serves typed MCP tools with auth, jobs, and dependency injection"
           - url: https://github.com/agentcathq/agentcat-typescript-sdk
-            description: "TypeScript SDK for analytics on your MCP server"
+            description: "Tracks MCP tool calls and intent in TypeScript"
           - url: https://github.com/justjoehere/mcp_gradio_client
             description: "Example of a Gradio UI built on the MCP Python client"
           - url: https://github.com/edwin-finance/edwin
-            description: "Empowering AI agents to dominate DeFAI"
+            description: "Lets agents lend, borrow, and add liquidity across chains"
           - url: https://github.com/agentcathq/agentcat-python-sdk
-            description: "Python SDK for analytics on your MCP server"
+            description: "Tracks MCP tool calls and intent in Python"
           - url: https://github.com/micl2e2/mcpc
-            description: "Cross-platform C SDK for Model Context Protocol (MCP), in modern C23."
+            description: "C23 SDK for MCP servers over stdio; the client is unfinished"
           - url: https://github.com/IvanMurzak/MCP-Plugin-dotnet
-            description: "Expose a .NET app's methods as MCP tools"
+            description: "Exposes a running .NET app's tools, prompts, and resources"
           - url: https://github.com/mcpagents-ai/mcpagentai
-            description: "Python SDK for connecting to MCP servers and calling tools"
+            description: "Wraps Python tools for Twitter, crypto, weather, and stocks"
           - url: https://github.com/d-stoll/attio-js
             description: "A community-maintained JavaScript/TypeScript SDK for Attio"
           - url: https://github.com/CrestApps/CrestApps.AgentSkills
@@ -3136,23 +3139,26 @@ categories:
           - url: https://github.com/modelcontextprotocol/ext-apps
             description: "Spec and SDK for MCP apps embedded in a chat"
           - url: https://github.com/xzq-xu/jvm-mcp-server
-            description: JVM-based MCP server implementation
+            description: "Inspects a live JVM with jps, jstack, and jmap"
           - url: https://github.com/php-mcp/client
+            description: "PHP client for MCP servers over stdio and server-sent events"
           - url: https://github.com/posit-dev/mcptools
+            description: "Serves a running R session and calls other MCP servers"
           - url: https://github.com/mojolicious/mojo-mcp
+            description: "Perl SDK for MCP servers on Mojolicious; the API is still changing"
           - url: https://github.com/abap-ai/mcp
           - url: https://github.com/tadata-org/fastapi_mcp
-            description: Expose FastAPI endpoints as MCP tools
+            description: "Exposes FastAPI endpoints as MCP tools, with auth and schemas"
           - url: https://github.com/cyanheads/mcp-ts-core
-            description: "Agent-native TypeScript framework for building MCP servers."
+            description: "TypeScript framework for MCP servers on Node, Bun, and Workers"
           - url: https://github.com/leehack/mcp_dart
-            description: "Dart implementation of MCP SDK"
+            description: "Dart and Flutter SDK for MCP clients, servers, and hosts"
           - url: https://github.com/riza-io/mcp-go
-            description: "Build Model Context Protocol (MCP) servers in Go"
+            description: "Go SDK for MCP clients and servers over stdio"
           - url: https://github.com/johnrobinsn/askit
-            description: "LLM Function Calling Library and CLI with Support for MCP Servers"
+            description: "Python library and CLI that calls MCP tools and local functions"
           - url: https://github.com/quarkiverse/quarkus-mcp-server
-            description: "Quarkus extension for implementing an MCP server"
+            description: "Adds MCP tools, resources, and prompts to a Quarkus app"
           - url: https://github.com/theronic/modex
             description: "Clojure library for MCP tools, resources and prompts"
       - name: Mobile Development
@@ -3165,12 +3171,13 @@ categories:
           - url: https://github.com/JoshuaRileyDev/simulator-mcp-server
             description: MCP server for iOS Simulator control
           - url: https://github.com/joshuayoes/ios-simulator-mcp
+            description: "Taps, types, swipes, and reads the iOS Simulator UI"
           - url: https://github.com/mhmzdev/Figma-Flutter-MCP
             description: Figma design tokens for Flutter code agents
           - url: https://github.com/minhalvp/android-mcp-server
-            description: Android device control via adb
+            description: "Drives an Android phone or emulator by element refs over adb"
           - url: https://github.com/mobile-next/mobile-mcp
-            description: Mobile automation for iOS, Android, emulators
+            description: "Drives iOS and Android apps on virtual and real devices"
           - url: https://github.com/simpleswift/spm-mcp
           - url: https://github.com/PGYER/pgyer-mcp-server
             description: "Upload and query apps on the PGYER platform"
@@ -3187,7 +3194,7 @@ categories:
           - url: https://github.com/ateymoori/oh-my-android
             description: "Drive the Android emulator and phones from macOS"
           - url: https://github.com/callstack/agent-device
-            description: "Control phones, browsers, TVs and desktop apps on devices"
+            description: "Controls mobile, web, TV, and desktop apps locally or remotely"
           - url: https://github.com/Arenukvern/mcp_flutter
             description: "Flutter toolkit with visual and semantic snapshots for agents"
           - url: https://github.com/zelentsov-dev/asc-mcp
@@ -3227,7 +3234,7 @@ categories:
           - url: https://github.com/axonixtools/PocketMCP
             description: "Expose an Android phone as an MCP server on the local network"
           - url: https://github.com/getsentry/MobileBuildMCP
-            description: "Builds and inspects iOS and macOS apps from an agent"
+            description: "Builds and tests iOS and macOS apps and captures their logs"
       - name: OpenAPI
         repos:
           - url: https://github.com/bbonnin/openapi-to-mcp
