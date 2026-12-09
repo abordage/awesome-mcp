@@ -1543,7 +1543,7 @@ categories:
           - url: https://github.com/mailveri/mailveri-mcp
             description: "Email verification for AI agents via the MailVeri API: SMTP, catch-all, disposable and role detection"
           - url: https://github.com/egyptianego17/email-mcp-server
-            description: Send emails with attachments via SMTP
+            description: "Sends plain or HTML email with attachments over SMTP"
           - url: https://github.com/MadLlama25/fastmail-mcp
             description: "Reads and sends Fastmail mail, contacts, and calendar"
           - url: https://github.com/ZilongXue/claude-post
@@ -1576,15 +1576,15 @@ categories:
           - url: https://github.com/desek/outlook-local-mcp
             description: "Manages Outlook calendar and mail, and drafts messages"
           - url: https://github.com/littlebearapps/outlook-assistant
-            description: "Outlook mail, calendar and contacts"
+            description: "Manages Outlook mail, calendar, contacts, and rules"
           - url: https://github.com/marlinjai/email-mcp
-            description: "One server for Gmail, Outlook, iCloud and IMAP"
+            description: "Reads and sends Gmail, Outlook, iCloud, and IMAP from one server"
           - url: https://github.com/wildsurfer/your-mail-mcp
-            description: "Read-only IMAP mail from a local notmuch index"
+            description: "Serves read-only IMAP mail from a local notmuch index"
           - url: https://github.com/Zacccck/Claude-MCP-Read-Email-Attachments
-            description: "Read Outlook mail and send local files"
+            description: "Parses Outlook attachments, sends local files"
           - url: https://github.com/adecubed/gigamail
-            description: "Permissioned email, calendar and files for agents"
+            description: "Gives an agent approved access to mail, calendar, and files"
           - url: https://github.com/Albretsen/MCPEmails
             description: "Hosted email MCP server for AI agents"
           - url: https://github.com/Sealjay/mcp-hey
@@ -1604,9 +1604,9 @@ categories:
           - url: https://github.com/imdinu/apple-mail-mcp
             description: "Searches the full text of Apple Mail, including large mailboxes"
           - url: https://github.com/parasxos/apple-mail-mcp
-            description: "Fast search of Apple Mail, including verified sends"
+            description: "Searches Apple Mail's own index, sends mail, and triages by plan"
           - url: https://github.com/baryhuang/mcp-headless-gmail
-            description: Gmail without local credentials
+            description: "Reads and sends Gmail without storing credentials locally"
           - url: https://github.com/nylas/cli
             description: "Manages Nylas mail, calendar, and contacts from the CLI or MCP"
           - url: https://github.com/fbossiere/proton-safe-mcp
@@ -1616,45 +1616,46 @@ categories:
       - name: Messengers
         repos:
           - url: https://github.com/areweai/tsgram-mcp
-            description: Telegram for local Claude Code debug
+            description: "Lets local Claude Code answer about a repo from Telegram"
           - url: https://github.com/chaindead/telegram-mcp
-            description: Telegram dialogs, messages, drafts, statuses
+            description: "Lists Telegram dialogs, reads messages, and sends drafts"
           - url: https://github.com/chigwell/telegram-mcp
-            description: MCP server for Telegram messaging
+            description: "Searches, drafts, and sends Telegram chats, media, and contacts"
           - url: https://github.com/lharries/whatsapp-mcp
+            description: "Searches and sends personal WhatsApp chats, including media"
           - url: https://github.com/yehudashtein/wa-bridge-mcp
             description: "MCP client that connects a WhatsApp number"
           - url: https://github.com/line/line-bot-mcp-server
-            description: LINE Messaging API for AI agents
+            description: "Sends text and flex messages from a LINE Official Account"
           - url: https://github.com/mjknowles/matrix-mcp-server
-            description: Matrix server integration and chat
+            description: "Reads and sends Matrix rooms, messages, and direct chats"
           - url: https://github.com/DLHellMe/telegram-mcp-server
-            description: Scrape and analyze Telegram content
+            description: "Scrapes Telegram channels through the API or a browser"
           - url: https://github.com/YCloud-Developers/ycloud-whatsapp-mcp-server
           - url: https://github.com/intentos-labs/beeper-mcp
           - url: https://github.com/Kashyap-AI-ML-Solutions/webex-messaging-mcp-server
           - url: https://github.com/wassengerhq/mcp-wassenger
             description: "WhatsApp Business API tools for any MCP client"
           - url: https://github.com/pubnub/pubnub-mcp-server
-            description: PubNub Model Context Protocol Server
+            description: "Reads PubNub SDK docs and manages apps, messages, and presence"
           - url: https://github.com/Tencent-RTC/mcp
             description: "MCP server for Tencent RTC (TRTC/IM/Call/Live/Room) docs & APIs"
           - url: https://github.com/netease-im/yunxin-mcp-server
           - url: https://github.com/kone-net/mcp_server_lark
           - url: https://github.com/GeiserX/telegram-archive-mcp
-            description: "Search and read archived Telegram history"
+            description: "Searches a Telegram-Archive of chats, topics, and photos"
           - url: https://github.com/mcp-telegram/mcp-telegram
-            description: "Personal Telegram account over MTProto, self-hosted or hosted"
+            description: "Runs a personal Telegram account, self-hosted or hosted"
           - url: https://github.com/leshchenko1979/fast-mcp-telegram
-            description: "Telegram gateway for agents, over HTTP or stdio"
+            description: "Exposes eight Telegram tools over HTTP or stdio"
           - url: https://github.com/yjcho9317/nworks
-            description: "LINE WORKS messages, calendar, drive, mail and tasks"
+            description: "Operates LINE WORKS messages, calendar, drive, mail, tasks, and boards"
           - url: https://github.com/belaytzev/Telebrief
-            description: "Daily or weekly digests of Telegram chats and channels"
+            description: "Summarizes Telegram channels and chats into a daily or weekly digest"
           - url: https://github.com/EthanQC/feishu-user-plugin
             description: "飞书 MCP 服务器 + CLI 工具：让 Claude Code/Codex/脚本 直接接管你的飞书工作流 - 84 个工具、3 层鉴权 cookie / 官方 API / OAuth，以你本人身份发消息、读取群和私聊、操作文档 / 多维表格 / 知识库 / 云空间 / 日历 / 任务 / OKR"
           - url: https://github.com/googlarz/signal-mcp
-            description: "Signal for AI assistants"
+            description: "Searches a local Signal history and can send, reply, and react"
           - url: https://github.com/aeoess/mingle-mcp
             description: "Your AI meets other people's AIs"
           - url: https://github.com/FantomaSkaRus1/telegram-bot-mcp
@@ -1672,53 +1673,58 @@ categories:
           - url: https://github.com/puffo-ai/huddo-mcp
             description: "MCP server for Huddo: a group chat where people and AI agents talk"
           - url: https://github.com/sparfenyuk/mcp-telegram
-            description: "MCP server to work with Telegram through MTProto"
+            description: "Reads Telegram dialogs and unread messages"
           - url: https://github.com/walkover-mcp/msg91
             description: "MSG91 is a cloud communication platform that helps businesses improve"
           - url: https://github.com/amornpan/py-mcp-line
-            description: "python mcp LINE"
+            description: "Reads LINE bot messages, including text, stickers, and images"
       - name: Notifications
         repos:
           - url: https://github.com/Cactusinhand/mcp_server_notify
+            description: "Shows a desktop alert with sound when an agent task ends"
           - url: https://github.com/gitmotion/ntfy-me-mcp
-            description: MCP server for ntfy push notifications
+            description: "Sends and reads ntfy messages on ntfy.sh or a self-hosted server"
           - url: https://github.com/teddyzxcv/ntfy-mcp
-            description: MCP server for ntfy push notifications
+            description: "Sends an ntfy notification when an agent task finishes"
           - url: https://github.com/aahl/mcp-notify
-            description: Notify to Weixin, Telegram, Bark, Lark, DingTalk
+            description: "Pushes to WeCom, DingTalk, Lark, Telegram, Bark, ntfy, and Home Assistant"
           - url: https://github.com/ashiknesin/pushover-mcp
+            description: "Sends Pushover alerts that can repeat until acknowledged"
           - url: https://github.com/777genius/agent-notifications
-            description: "Desktop alerts when an agent needs you"
+            description: "Shows desktop alerts when a coding agent needs attention"
           - url: https://github.com/turlockmike/apple-notifier-mcp
-            description: "Notifications on a Mac, also a small MCP server example"
+            description: "Sends macOS alerts, prompts, speech, and screenshots"
       - name: Team Chat
         repos:
           - url: https://github.com/discourse/discourse-mcp
+            description: "Searches Discourse topics and posts, and can write when enabled"
           - url: https://github.com/jagan-shanmugam/mattermost-mcp-host
-            description: Mattermost integration with LangGraph agent
+            description: "Connects Mattermost to MCP servers through LangGraph"
           - url: https://github.com/korotovsky/slack-mcp-server
-            description: MCP server for Slack workspace integration
+            description: "Reads Slack channels and DMs and posts only when enabled"
           - url: https://github.com/SaseQ/discord-mcp
-            description: MCP server for Discord integration
+            description: "Sends Discord messages and manages channels, categories, and webhooks"
           - url: https://github.com/v-3/discordmcp
+            description: "Sends and reads Discord channel messages"
           - url: https://github.com/zencoderai/slack-mcp-server
-            description: Slack workspace interaction and messaging
+            description: "Reads and posts Slack channels and threads through a bot"
           - url: https://github.com/knocklabs/agent-toolkit
           - url: https://github.com/AshDevFr/discourse-mcp-server
           - url: https://github.com/joinly-ai/joinly
+            description: "Joins Google Meet, Zoom, or Teams and speaks or chats in the call"
           - url: https://github.com/chatmcp/mcp-server-chatsum
           - url: https://github.com/jtalk22/slack-mcp-server
-            description: "Search Slack and read threads without adding a bot"
+            description: "Reads Slack from a Chrome session, including files and canvases"
           - url: https://github.com/PaSympa/discord-mcp
-            description: "Messages, roles and moderation on Discord"
+            description: "Moderates Discord and manages roles, channels, forums, and events"
           - url: https://github.com/OrygnsCode/Omnicord
             description: "Discord management for agents, with destructive actions gated"
           - url: https://github.com/conarti/mattermost-mcp
             description: "Mattermost MCP server to enable Claude"
           - url: https://github.com/hanweg/mcp-discord
-            description: "MCP server for discord bot"
+            description: "Sends Discord messages, manages roles, and can time a user out"
           - url: https://github.com/gotoolkits/mcp-wecombot-server
-            description: "Post messages to a WeCom group robot"
+            description: "Sends text, markdown, and images to a WeCom group robot"
       - name: Voice & Telephony
         repos:
           - url: https://github.com/gerkensm/callcenter.js-mcp
@@ -1729,25 +1735,25 @@ categories:
             description: "Manage CallHub contacts, campaigns, and phone lists"
           - url: https://github.com/team-telnyx/telnyx-mcp-server
           - url: https://github.com/voygr-tech/placecall
-            description: "Phone a US business and return the transcript and recording"
+            description: "Calls a US business and returns outcome, transcript, and recording"
           - url: https://github.com/radres/call-me
-            description: "Ring the user's iPhone so the agent can ask out loud"
+            description: "Rings an iPhone or Android phone and returns the spoken answer"
           - url: https://github.com/mohitbadwal/ringback
-            description: "Agent places a live phone call and can be interrupted"
+            description: "Places a self-hosted phone call the user can interrupt"
           - url: https://github.com/ictinnovations/pbx-mcp
-            description: "Channels and dialplan on Asterisk or FreeSWITCH"
+            description: "Inspects Asterisk or FreeSWITCH and can place calls when enabled"
           - url: https://github.com/ictinnovations/ictpbx-mcp
-            description: "Read extensions, trunks and tenants on ICTPBX"
+            description: "Reads ICTPBX extensions, DIDs, trunks, tenants, and statistics"
           - url: https://github.com/callforme-tel/callforme
             description: "Remote MCP server that phones businesses for your agent"
           - url: https://github.com/Hire-Overseas/humancalls-mcp
             description: "A person phones a US or Canadian business for your agent"
           - url: https://github.com/winfunc/asterisk-mcp-server
-            description: "Asterisk Model Context Protocol (MCP) server."
+            description: "Scans code snippets and changes for security issues"
           - url: https://github.com/skeptrunedev/call4me
-            description: "Place phone calls through Telnyx and a live voice model"
+            description: "Calls via Telnyx and a live voice model and returns a transcript"
           - url: https://github.com/ictinnovations/ictfax-mcp
-            description: "List, upload and send faxes through ICTFax"
+            description: "Lists ICTFax status and can send a fax when writes are on"
   - name: Data & Analytics
     subcategories:
       - name: AI/ML Platforms
