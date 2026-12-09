@@ -2855,18 +2855,19 @@ categories:
           - url: https://github.com/upstash/context7
             description: "Fetches current library docs and code examples"
           - url: https://github.com/inkeep/mcp-server-python
+            description: "Answers from docs hosted in your Inkeep project"
           - url: https://github.com/mrjoshuak/godoc-mcp
             description: "Serves Go package docs without reading the source"
           - url: https://github.com/yikakia/godoc-mcp-server
-            description: Go package docs from pkg.go.dev
+            description: "Searches Go packages and docs on pkg.go.dev"
           - url: https://github.com/V0v1kkk/DotNetMetadataMcpServer
-            description: .NET type metadata for AI coding agents
+            description: "Lists .NET types from compiled assemblies"
           - url: https://github.com/Excoriate/mcp-terragrunt-docs
-            description: Terragrunt documentation context
+            description: "Reads Terragrunt docs and GitHub issues"
           - url: https://github.com/sykuang/mcp-autogen-doc
           - url: https://github.com/Yeok-c/latex-mcp-server
           - url: https://github.com/yWorks/mcp-typescribe
-            description: TypeScript library support for LLMs
+            description: "Suspended; yFiles ships the follow-up MCP server"
           - url: https://github.com/ztuskes/garmin-documentation-mcp-server
           - url: https://github.com/khromov/svelte-llm-mcp
             description: "Serves Svelte 5 and SvelteKit documentation"
@@ -2875,7 +2876,7 @@ categories:
           - url: https://github.com/kimsungwhee/apple-docs-mcp
             description: "Searches Apple developer docs and WWDC videos"
           - url: https://github.com/mishafyi/Apple-Docs-2.0-MCP
-            description: "Apple docs, Human Interface Guidelines and WWDC sessions"
+            description: "Searches Apple docs, interface guidelines, and WWDC"
           - url: https://github.com/andrea9293/mcp-documentation-server
             description: "Indexes local documents and searches them"
           - url: https://github.com/clix-so/clix-mcp-server
@@ -2884,14 +2885,14 @@ categories:
           - url: https://github.com/port-labs/port-mcp-server
           - url: https://github.com/vaadin/vaadin-mcp
           - url: https://github.com/tosin2013/mcp-adr-analysis-server
-            description: AI-powered ADR and architecture analysis
+            description: "Checks architecture decisions against the code"
           - url: https://github.com/tosin2013/documcp
             description: "Analyzes a repository and deploys its docs to GitHub Pages."
           - url: https://github.com/oborchers/mcp-server-docy
-            description: Documentation access capabilities
+            description: "Archived; lock its SSE server to loopback"
           - url: https://github.com/jobswithgpt/mcp
           - url: https://github.com/guyru/man-mcp-server
-            description: "Searches and retrieves man pages on the local machine."
+            description: "Searches man pages on the local machine"
           - url: https://github.com/Yorick-Ryu/md2doc-mcp
           - url: https://github.com/da1z/docsmcp
           - url: https://github.com/Govcraft/rust-docs-mcp-server
@@ -2913,11 +2914,11 @@ categories:
           - url: https://github.com/spences10/mcp-svelte-docs
             description: "Looks up Svelte 5 and SvelteKit definitions"
           - url: https://github.com/0xKoda/mcp-rust-docs
-            description: "An MCP to retrieve rust crate documentation for LLM's"
+            description: "Fetches Rust crate pages from docs.rs"
           - url: https://github.com/KallistoX/mcp-unifi-applications
             description: "Searches official UniFi API docs and schemas"
           - url: https://github.com/jonathanfischer97/juliadoc-mcp
-            description: "Fetch Julia docstrings and source"
+            description: "Reads Julia docstrings and the matching source"
           - url: https://github.com/AviOfLagos/MCP-coding-assistant
             description: "Detect hallucinations, repetitive bug fix (AKA. bottomless pit) and help AI coder's with access to documentations and suggest fixes."
           - url: https://github.com/cyanheads/mcp-reporter
@@ -2933,100 +2934,102 @@ categories:
           - url: https://github.com/swayammaheshwari/docstar-mcp
             description: "Turns your product's API into published docs"
           - url: https://github.com/ryanjoachim/mcp-rtfm
-            description: "Generate the manual a project is missing"
+            description: "Writes the missing manual for a project"
           - url: https://github.com/SecretiveShell/MCP-llms-txt
-            description: "Pull llms.txt documentation into the conversation"
+            description: "Loads llms.txt pages from its curated list"
           - url: https://github.com/IvanAmador/vercel-ai-docs-mcp
-            description: Vercel AI SDK documentation search
+            description: "Answers questions from the Vercel AI SDK docs"
           - url: https://github.com/taskade/taskade
             description: "Publishes Taskade docs, guides, and app kits"
           - url: https://github.com/cometchat/docs-mcp
             description: "Reads CometChat docs and writes chat, voice, and video"
           - url: https://github.com/infobip/mcp
+            description: "Sends SMS, WhatsApp, and email through Infobip"
           - url: https://github.com/ByteAsk/ByteAsk-Embedded-MCP
-            description: "Cited answers from embedded-systems documentation"
+            description: "Returns page-cited snippets from embedded docs"
           - url: https://github.com/dodopayments/context-mcp
             description: "Indexes your docs into Pinecone and serves search"
           - url: https://github.com/A11yance/aria-query
             description: "Looks up WAI-ARIA 1.2 roles from code"
           - url: https://github.com/dioptx/web3-docs
-            description: "EIPs, BIPs and other Web3 protocol documents"
+            description: "Searches local indexes of EIPs, BIPs, and chain specs"
           - url: https://github.com/yamanoku/baseline-mcp-server
-            description: Web API Baseline status information
+            description: "Reports Baseline browser support for a web feature"
           - url: https://github.com/thedaviddias/mcp-llms-txt-explorer
             description: "Checks sites for llms.txt and lists known ones"
           - url: https://github.com/withastro/docs-mcp
             description: "Serves the current Astro documentation"
           - url: https://github.com/CartographAI/atlas-docs-mcp
-            description: "Clean markdown docs for libraries and frameworks"
+            description: "Serves library and framework docs as markdown"
           - url: https://github.com/izzzzzi/codewiki-mcp
-            description: "Search and ask questions against codewiki.google"
+            description: "Searches codewiki.google and fetches a repo's docs"
           - url: https://github.com/ggerve/coding-standards-mcp
-            description: "Coding guidelines and practices a model can look up"
+            description: "Looks up Java, Python, and React style guides"
       - name: IDE & Editors
         repos:
           - url: https://github.com/damms005/devdb-vscode
             description: "Browses a project's database in VS Code or Cursor"
           - url: https://github.com/biegehydra/BifrostMCP
-            description: VS Code semantic tools via MCP
+            description: "Exposes VS Code find-usages and rename"
           - url: https://github.com/cameroncooke/xcodebuildmcp
             description: MCP server for Xcode build operations
           - url: https://github.com/dotemacs/domain-lookup-mcp
           - url: https://github.com/hechtcarmel/jetbrains-index-mcp-plugin
-            description: JetBrains plugin for MCP index integration
+            description: "Serves JetBrains code index to an agent"
           - url: https://github.com/isaacphi/mcp-language-server
-            description: MCP server implementing Language Server Protocol
+            description: "Runs a language server for definitions and renames"
           - url: https://github.com/JetBrains/mcp-jetbrains
-            description: MCP server for JetBrains IDE integration
+            description: "Retired; JetBrains IDEs since 2025.2 serve MCP"
           - url: https://github.com/linw1995/nvim-mcp
-            description: MCP server for Neovim integration
+            description: "Connects several Neovim instances and reads diagnostics"
           - url: https://github.com/r-huijts/xcode-mcp-server
-            description: Xcode project management
+            description: "Manages Xcode projects, builds, and simulators"
           - url: https://github.com/ShenghaiWang/xcodebuild
-            description: Xcode iOS build with error feedback
+            description: "Builds and tests an Xcode project and returns errors"
           - url: https://github.com/tumf/mcp-text-editor
-            description: Line-oriented text editing for LLM tools
+            description: "Edits text files by line and checks for conflicts"
           - url: https://github.com/laurynas-biveinis/elisp-dev-mcp
-            description: Emacs Elisp development tools for LLMs
+            description: "Gives an agent Elisp tools inside Emacs"
           - url: https://github.com/marimo-team/codemirror-mcp
-            description: CodeMirror MCP extension
+            description: "Adds MCP resource mentions to a CodeMirror editor"
           - url: https://github.com/hloiseau/mcp-gopls
-            description: Go LSP server via gopls
+            description: "Navigates Go with gopls and runs its tests"
           - url: https://github.com/nzrsky/xctools-mcp-server
           - url: https://github.com/bigcodegen/mcp-neovim-server
-            description: Control Neovim via MCP
+            description: "Drives Neovim buffers, commands, and search"
           - url: https://github.com/AB498/code-context-provider-mcp
             description: Code context and analysis for AI
           - url: https://github.com/AI-QL/mcp-devcontainers
           - url: https://github.com/Oncorporation/filesystem_server
             description: "Give AI agents access to additional folders in Visual"
           - url: https://github.com/Tritlo/lsp-mcp
+            description: "Asks an LSP server for hover and completion"
           - url: https://github.com/johnpapa/peacock-mcp
           - url: https://github.com/thisis-romar/vscode-ai-model-detector
           - url: https://github.com/juehang/vscode-mcp-server
-            description: VS Code editing features for LLM coding
+            description: "Edits files in VS Code and can run shell commands"
           - url: https://github.com/PrefectHQ/fastmcp
-            description: "The fast, Pythonic way to build MCP servers and clients."
+            description: "Builds MCP servers, clients, and apps in Python"
           - url: https://github.com/maquina-app/rails-mcp-server
-            description: "Let a model inspect and work inside a Rails project"
+            description: "Archived; agents now read Rails projects themselves"
           - url: https://github.com/hanlulong/stata-mcp
-            description: "Stata MCP Extension for VS Code, Cursor, and Antigravity IDE"
+            description: "Runs Stata from VS Code, Cursor, and Antigravity"
           - url: https://github.com/lucasmontano/mcp-montano-server
-            description: "Simple MCP Server Implementation"
+            description: "TypeScript server project for an MCP client"
           - url: https://github.com/vertile-ai/next-mcp-server
-            description: "Help LLMs to understand your Next apps better"
+            description: "Lists Next.js API routes, methods, and schemas"
           - url: https://github.com/AllAboutAI-YT/mcp-servers
             description: "All About AI MCP Servers"
           - url: https://github.com/lucianoayres/mcp-server-node
-            description: "Example Node.js MCP server with a prompt and custom tools"
+            description: "Shows a Node MCP server with an add tool"
           - url: https://github.com/aashari/boilerplate-mcp-server
-            description: "TypeScript MCP boilerplate with an IP lookup"
+            description: "TypeScript MCP starter with a working IP lookup"
           - url: https://github.com/paulburgess1357/nvim-mcp
-            description: "Drive a running Neovim instance, with no plugin"
+            description: "Drives a running Neovim instance, with no plugin"
           - url: https://github.com/phughesmcr/deno-mcp-template
-            description: "Template for a local, remote or binary MCP server in Deno"
+            description: "Deno starter for a local, remote, or binary MCP server"
           - url: https://github.com/WatermelonBros/reado
-            description: "Comment on lines and let the agent resolve them"
+            description: "Anchors review comments for an agent to resolve"
           - url: https://github.com/dalisys/i18n-mcp
             description: "Manage translation files and find hardcoded strings"
           - url: https://github.com/MarcelRoozekrans/memorylens-mcp
@@ -3038,16 +3041,16 @@ categories:
           - url: https://github.com/intbjw/fofa-mcp-server
             description: "基于 MCP (Model Control Protocol)的 FOFA API 查询服务器，提供简单易用的 FOFA 数据查询接口。"
           - url: https://github.com/cafeTechne/antigravity-link-extension
-            description: "Phone companion for the Antigravity IDE"
+            description: "Mirrors an Antigravity session on a phone"
           - url: https://github.com/xxczaki/local-history-mcp
           - url: https://github.com/LeulAria/VOLT
-            description: "AI editor on the VS Code core, with an MCP client"
+            description: "Edits with coding agents on the VS Code core"
           - url: https://github.com/blackwell-systems/agent-lsp
-            description: "Language servers packaged as tools for coding agents"
+            description: "Orchestrates language servers into agent workflows"
           - url: https://github.com/LadislavSopko/mcp-ai-server-visual-studio
-            description: "Roslyn tools inside Visual Studio"
+            description: "Refactors C# with Roslyn in Visual Studio"
           - url: https://github.com/pzalutski-pixel/javalens-mcp
-            description: "Navigate, search and refactor Java through Eclipse JDT"
+            description: "Navigates and refactors Java with Eclipse JDT"
       - name: MCP SDKs
         repos:
           - url: https://github.com/Epistates/turbomcp
