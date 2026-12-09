@@ -5276,6 +5276,8 @@ categories:
         description: "Find perfect leads and run outreach campaigns on Linkedin, email"
       - url: https://github.com/ahonn/mcp-server-gsc
         description: Google Search Console data access
+      - url: https://github.com/sensai-academy/sensai-gsc
+        description: "Free MCP server and CLI by SensAI for read-only access to Google Search Console."
       - url: https://github.com/ictinnovations/ictbroadcast-mcp
         description: "Start, stop and watch ICTBroadcast campaigns"
       - url: https://github.com/isiahw1/mcp-server-bing-webmaster
