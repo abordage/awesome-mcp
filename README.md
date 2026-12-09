@@ -959,6 +959,7 @@
 - Queries SQLite, SQL Server, Postgres, and MySQL [executeautomation/mcp-database-server](https://github.com/executeautomation/mcp-database-server) ☆`410`
 - Turns questions into SQL for a connected database [XGenerationLab/xiyan_mcp_server](https://github.com/XGenerationLab/xiyan_mcp_server) ☆`238`
 - Reads SQLite, MySQL, and Postgres without writes [donghao1393/mcp-dbutils](https://github.com/donghao1393/mcp-dbutils) ☆`89`
+- Queries SQL, Redis, MongoDB, Milvus, and Kafka [wenb1n-dev/SmartDB_MCP](https://github.com/wenb1n-dev/SmartDB_MCP) ☆`78`
 - Publishes databases as access-controlled MCP tools [yimindev/dati](https://github.com/yimindev/dati) ☆`78`
 - Queries several SQL databases through one API [TheRaLabs/legion-mcp](https://github.com/TheRaLabs/legion-mcp) ☆`95`
 - Queries MySQL, MariaDB, Postgres, and SQLite with redaction [haymon-ai/dbmcp](https://github.com/haymon-ai/dbmcp) ☆`34`
@@ -1006,65 +1007,63 @@
 - Ships OceanBase servers for SQL and cluster ops [oceanbase/awesome-oceanbase-mcp](https://github.com/oceanbase/awesome-oceanbase-mcp) ☆`111`
 - Reads and writes a SQLite database [jparkerweb/mcp-sqlite](https://github.com/jparkerweb/mcp-sqlite) ☆`130`
 - Runs read-only SQL on SQLite [hannesrudolph/sqlite-explorer-fastmcp-mcp-server](https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server) ☆`106`
-- Query MySQL, Postgres, Redis, and other databases over MCP [wenb1n-dev/SmartDB_MCP](https://github.com/wenb1n-dev/SmartDB_MCP) ☆`78`
-- Teradata database integration [Teradata/teradata-mcp-server](https://github.com/Teradata/teradata-mcp-server) ☆`60`
-- MCP server for RDS Services via OPENAPI. [aliyun/alibabacloud-rds-openapi-mcp-server](https://github.com/aliyun/alibabacloud-rds-openapi-mcp-server) ☆`55`
-- Controlled access to Microsoft SQL Server [JexinSam/mssql_mcp_server](https://github.com/JexinSam/mssql_mcp_server) ☆`63`
-- Per-person read-only Postgres access, with PII masking [B0yko/pgwarden](https://github.com/B0yko/pgwarden) ☆`52`
-- Go-based MCP server for MySQL [Zhwt/go-mcp-mysql](https://github.com/Zhwt/go-mcp-mysql) ☆`66`
-- Local context packets, code facts and diagnostics for agents [drhalto/agentmako](https://github.com/drhalto/agentmako) ☆`54`
-- MCP server for YDB distributed database [ydb-platform/ydb-mcp](https://github.com/ydb-platform/ydb-mcp) ☆`29`
-- Mssql mcp server [daobataotie/mssql-mcp](https://github.com/daobataotie/mssql-mcp) ☆`40`
-- Query and manage PostgreSQL [antonorlov/mcp-postgres-server](https://github.com/antonorlov/mcp-postgres-server) ☆`25`
-- MCP server for libSQL database [Xexr/mcp-libsql](https://github.com/Xexr/mcp-libsql) ☆`21`
-- SingleStore database management API [singlestore-labs/mcp-server-singlestore](https://github.com/singlestore-labs/mcp-server-singlestore) ☆`33`
-- The MCP server for Dolt [dolthub/dolt-mcp](https://github.com/dolthub/dolt-mcp) ☆`19`
-- Turso databases, with separate platform and database auth [spences10/mcp-turso-cloud](https://github.com/spences10/mcp-turso-cloud) ☆`18`
-- TiDB AI SDK for apps and agents [pingcap/pytidb](https://github.com/pingcap/pytidb) ☆`34`
+- Queries Teradata and can profile, chart, and administer [Teradata/teradata-mcp-server](https://github.com/Teradata/teradata-mcp-server) ☆`60`
+- Manages Alibaba Cloud RDS instances [aliyun/alibabacloud-rds-openapi-mcp-server](https://github.com/aliyun/alibabacloud-rds-openapi-mcp-server) ☆`55`
+- Lists SQL Server tables and runs read or write SQL [JexinSam/mssql_mcp_server](https://github.com/JexinSam/mssql_mcp_server) ☆`63`
+- Gives each person read-only Postgres, writes need approval [B0yko/pgwarden](https://github.com/B0yko/pgwarden) ☆`52`
+- Runs MySQL CRUD in Go, with a read-only mode [Zhwt/go-mcp-mysql](https://github.com/Zhwt/go-mcp-mysql) ☆`66`
+- Runs YDB SQL and explains the query plan [ydb-platform/ydb-mcp](https://github.com/ydb-platform/ydb-mcp) ☆`29`
+- Queries several SQL Server databases and can write [daobataotie/mssql-mcp](https://github.com/daobataotie/mssql-mcp) ☆`40`
+- Queries Postgres and writes only when that is enabled [antonorlov/mcp-postgres-server](https://github.com/antonorlov/mcp-postgres-server) ☆`25`
+- Reads and writes libSQL, including tables and schema [Xexr/mcp-libsql](https://github.com/Xexr/mcp-libsql) ☆`21`
+- Manages SingleStore workspaces [singlestore-labs/mcp-server-singlestore](https://github.com/singlestore-labs/mcp-server-singlestore) ☆`33`
+- Queries versioned Dolt databases and their branches [dolthub/dolt-mcp](https://github.com/dolthub/dolt-mcp) ☆`19`
+- Manages Turso databases and runs read or write SQL [spences10/mcp-turso-cloud](https://github.com/spences10/mcp-turso-cloud) ☆`18`
+- Stores and searches TiDB data from Python [pingcap/pytidb](https://github.com/pingcap/pytidb) ☆`34`
 - Postgres MCP Server [devopam/MCPg](https://github.com/devopam/MCPg) ☆`17`
-- Postgres mcp implementation [tyrchen/postgres-mcp](https://github.com/tyrchen/postgres-mcp) ☆`33`
-- MCP server to connect to Oracle Database [rahgadda/oracledb_mcp_server](https://github.com/rahgadda/oracledb_mcp_server) ☆`35`
-- Provides AI-powered PostgreSQL performance tuning capabilities. [isdaniel/pgtuner_mcp](https://github.com/isdaniel/pgtuner_mcp) ☆`31`
-- MCP server for PostgreSQL [ahmedmustahid/postgres-mcp-server](https://github.com/ahmedmustahid/postgres-mcp-server) ☆`31`
-- SQLite with Datasette metadata support [panasenco/mcp-sqlite](https://github.com/panasenco/mcp-sqlite) ☆`28`
-- Beginner MCP server template for PostgreSQL [NetanelBollag/simple-psql-mcp](https://github.com/NetanelBollag/simple-psql-mcp) ☆`32`
-- Py-mcp-mssql [amornpan/py-mcp-mssql](https://github.com/amornpan/py-mcp-mssql) ☆`27`
-- Create and edit rows in PostgreSQL [vignesh-codes/ai-agents-mcp-pg](https://github.com/vignesh-codes/ai-agents-mcp-pg) ☆`27`
-- Full access postgres mcp server [syahiidkamil/mcp-postgres-full-access](https://github.com/syahiidkamil/mcp-postgres-full-access) ☆`25`
-- Model Context Protocol server to access oracle database [hdcola/mcp-server-oracle](https://github.com/hdcola/mcp-server-oracle) ☆`25`
-- MySQL schema for large databases, without the rows [shibayu36/mysql-schema-explorer-mcp](https://github.com/shibayu36/mysql-schema-explorer-mcp) ☆`22`
-- ODBC server with FastAPI and SQLAlchemy [OpenLinkSoftware/mcp-sqlalchemy-server](https://github.com/OpenLinkSoftware/mcp-sqlalchemy-server) ☆`25`
-- Query Microsoft SQL Server [ian-cowley/MCPSqlServer](https://github.com/ian-cowley/MCPSqlServer) ☆`19`
-- Mcp server for tidb [c4pt0r/mcp-server-tidb](https://github.com/c4pt0r/mcp-server-tidb) ☆`23`
-- Mcp model-context-protocol mysql cursor n8n [dave-wind/mysql-mcp-server](https://github.com/dave-wind/mysql-mcp-server) ☆`16`
-- MCP Server for Trino [Dataring-engineering/mcp-server-trino](https://github.com/Dataring-engineering/mcp-server-trino) ☆`18`
-- An mcp server that provides read-only access to MariaDB. [abel9851/mcp-server-mariadb](https://github.com/abel9851/mcp-server-mariadb) ☆`19`
+- Runs Postgres SELECT and INSERT across connections [tyrchen/postgres-mcp](https://github.com/tyrchen/postgres-mcp) ☆`33`
+- Turns questions into Oracle SQL and returns rows [rahgadda/oracledb_mcp_server](https://github.com/rahgadda/oracledb_mcp_server) ☆`35`
+- Finds slow Postgres queries and tests hypothetical indexes [isdaniel/pgtuner_mcp](https://github.com/isdaniel/pgtuner_mcp) ☆`31`
+- Runs read-only Postgres SQL over HTTP or stdio [ahmedmustahid/postgres-mcp-server](https://github.com/ahmedmustahid/postgres-mcp-server) ☆`31`
+- Queries SQLite, with Datasette metadata and canned SQL [panasenco/mcp-sqlite](https://github.com/panasenco/mcp-sqlite) ☆`28`
+- Offers a Postgres server as an MCP learning template [NetanelBollag/simple-psql-mcp](https://github.com/NetanelBollag/simple-psql-mcp) ☆`32`
+- Inspects SQL Server schemas and runs SQL [amornpan/py-mcp-mssql](https://github.com/amornpan/py-mcp-mssql) ☆`27`
+- Creates and edits Postgres tables and rows [vignesh-codes/ai-agents-mcp-pg](https://github.com/vignesh-codes/ai-agents-mcp-pg) ☆`27`
+- Runs Postgres SQL, including DML and DDL [syahiidkamil/mcp-postgres-full-access](https://github.com/syahiidkamil/mcp-postgres-full-access) ☆`25`
+- Connects to Oracle through a connection string [hdcola/mcp-server-oracle](https://github.com/hdcola/mcp-server-oracle) ☆`25`
+- Lists MySQL tables and keys, without the rows [shibayu36/mysql-schema-explorer-mcp](https://github.com/shibayu36/mysql-schema-explorer-mcp) ☆`22`
+- Lists ODBC schemas and describes tables [OpenLinkSoftware/mcp-sqlalchemy-server](https://github.com/OpenLinkSoftware/mcp-sqlalchemy-server) ☆`25`
+- Explores SQL Server schema and runs queries and procedures [ian-cowley/MCPSqlServer](https://github.com/ian-cowley/MCPSqlServer) ☆`19`
+- Connects to a TiDB Cloud database [c4pt0r/mcp-server-tidb](https://github.com/c4pt0r/mcp-server-tidb) ☆`23`
+- Runs read-only SQL on MySQL [dave-wind/mysql-mcp-server](https://github.com/dave-wind/mysql-mcp-server) ☆`16`
+- Lists Trino tables and runs SQL [Dataring-engineering/mcp-server-trino](https://github.com/Dataring-engineering/mcp-server-trino) ☆`18`
+- Runs read-only SQL on MariaDB [abel9851/mcp-server-mariadb](https://github.com/abel9851/mcp-server-mariadb) ☆`19`
 
 <a id="databases--search-engines"></a>
 **Search Engines**
 
-- Elasticsearch queries and index management [elastic/mcp-server-elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) ☆`741`
-- Elasticsearch and OpenSearch interaction [cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) ☆`325`
-- Meilisearch interaction via LLM interfaces [meilisearch/meilisearch-mcp](https://github.com/meilisearch/meilisearch-mcp) ☆`198`
-- OpenSearch cluster interaction for AI [opensearch-project/opensearch-mcp-server-py](https://github.com/opensearch-project/opensearch-mcp-server-py) ☆`162`
-- Solr MCP Server [apache/solr-mcp](https://github.com/apache/solr-mcp) ☆`24`
-- Typesense search for AI assistants [suhail-ak-2/mcp-typesense-server](https://github.com/suhail-ak-2/mcp-typesense-server) ☆`19`
+- Searches Elasticsearch and runs ES|QL [elastic/mcp-server-elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) ☆`741`
+- Searches Elasticsearch or OpenSearch indices [cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) ☆`325`
+- Retired Meilisearch wrapper; the server is now built in [meilisearch/meilisearch-mcp](https://github.com/meilisearch/meilisearch-mcp) ☆`198`
+- Searches OpenSearch indices and mappings [opensearch-project/opensearch-mcp-server-py](https://github.com/opensearch-project/opensearch-mcp-server-py) ☆`162`
+- Searches Solr collections and can index documents [apache/solr-mcp](https://github.com/apache/solr-mcp) ☆`24`
+- Searches Typesense collections and fetches documents [suhail-ak-2/mcp-typesense-server](https://github.com/suhail-ak-2/mcp-typesense-server) ☆`19`
 
 <a id="databases--spreadsheets--no-code"></a>
 **Spreadsheets & No-Code**
 
-- No-code database, apps, agents with AI [baserow/baserow](https://github.com/baserow/baserow) ☆`6,462`
-- Excel file manipulation [haris-musa/excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) ☆`4,414`
-- Google Drive and Sheets integration [xing5/mcp-google-sheets](https://github.com/xing5/mcp-google-sheets) ☆`1,027`
-- Read and write Excel workbooks [negokaz/excel-mcp-server](https://github.com/negokaz/excel-mcp-server) ☆`1,047`
-- Excel MCP Server - 23 tools for AI-powered automation [sbroenne/mcp-server-excel](https://github.com/sbroenne/mcp-server-excel) ☆`989`
-- Airtable bases integration for AI systems [domdomegg/airtable-mcp-server](https://github.com/domdomegg/airtable-mcp-server) ☆`456`
-- Google Sheets read, write, manipulate [freema/mcp-gsheets](https://github.com/freema/mcp-gsheets) ☆`107`
-- Airtable integration for AI applications [rashidazarang/airtable-mcp](https://github.com/rashidazarang/airtable-mcp) ☆`90`
-- Analyze and edit spreadsheets with a small tool set [PSU3D0/agent-spreadsheet](https://github.com/PSU3D0/agent-spreadsheet) ☆`68`
-- Nocodb mcp server [edwinbernadus/nocodb-mcp-server](https://github.com/edwinbernadus/nocodb-mcp-server) ☆`76`
-- Manage Airtable bases and records [felores/airtable-mcp](https://github.com/felores/airtable-mcp) ☆`75`
-- Spreadsheet an agent can calculate in, then export as xlsx [logisky/logisheets-mcp](https://github.com/logisky/logisheets-mcp) ☆`41`
+- Builds no-code databases, apps, and agents on shared data [baserow/baserow](https://github.com/baserow/baserow) ☆`6,462`
+- Creates and edits Excel files with no Excel app [haris-musa/excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) ☆`4,414`
+- Lists and edits Google Sheets in Drive [xing5/mcp-google-sheets](https://github.com/xing5/mcp-google-sheets) ☆`1,027`
+- Reads and writes Excel cells, formulas, and sheets [negokaz/excel-mcp-server](https://github.com/negokaz/excel-mcp-server) ☆`1,047`
+- Drives installed Excel, including Power Query and DAX [sbroenne/mcp-server-excel](https://github.com/sbroenne/mcp-server-excel) ☆`989`
+- Reads and writes Airtable schemas and records [domdomegg/airtable-mcp-server](https://github.com/domdomegg/airtable-mcp-server) ☆`456`
+- Reads and writes Google Sheets [freema/mcp-gsheets](https://github.com/freema/mcp-gsheets) ☆`107`
+- Manages Airtable schema, comments, and webhooks [rashidazarang/airtable-mcp](https://github.com/rashidazarang/airtable-mcp) ☆`90`
+- Reads, checks, and edits Excel workbooks [PSU3D0/agent-spreadsheet](https://github.com/PSU3D0/agent-spreadsheet) ☆`68`
+- Creates, reads, updates, and deletes NocoDB rows [edwinbernadus/nocodb-mcp-server](https://github.com/edwinbernadus/nocodb-mcp-server) ☆`76`
+- Creates Airtable tables, fields, and records [felores/airtable-mcp](https://github.com/felores/airtable-mcp) ☆`75`
+- Calculates spreadsheet formulas and exports xlsx [logisky/logisheets-mcp](https://github.com/logisky/logisheets-mcp) ☆`41`
 - Headless spreadsheet formulas, edits, and JSON persistence [proompteng/bilig](https://github.com/proompteng/bilig) ☆`35`
 - MCP Server for Google Spreadsheet [kazz187/mcp-google-spreadsheet](https://github.com/kazz187/mcp-google-spreadsheet) ☆`51`
 - Read images embedded in an Excel file [VOYAGER-Inc/excel-vision-mcp](https://github.com/VOYAGER-Inc/excel-vision-mcp) ☆`20`
@@ -1206,6 +1205,7 @@
 - Graph RAG over C and C++ source, built on clangd [2015xli/clangd-graph-rag](https://github.com/2015xli/clangd-graph-rag) ☆`63`
 - Loads a codebase into Gemini and queries it [Mitek99/deepview-mcp](https://github.com/Mitek99/deepview-mcp) ☆`66`
 - Codelogic software dependency analysis [lineai-intelligence/lineai-mcp-server](https://github.com/lineai-intelligence/lineai-mcp-server) ☆`37`
+- Indexes a repo and answers from local code facts [drhalto/agentmako](https://github.com/drhalto/agentmako) ☆`54`
 - MCP server for C++ codebase analysis using libclang [kandrwmrtn/cplusplus_mcp](https://github.com/kandrwmrtn/cplusplus_mcp) ☆`34`
 - React code analysis and docs generation [azer/react-analyzer-mcp](https://github.com/azer/react-analyzer-mcp) ☆`58`
 - Count lines of code in a public GitHub repo without cloning it [huanglizhuo/OctoCounts](https://github.com/huanglizhuo/OctoCounts) ☆`31`
@@ -3302,7 +3302,7 @@
 1. Proxy in front of AI agents and MCP servers [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ☆`6,711`
 1. Find copy-pasted code across more than 200 languages [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ☆`6,668`
 1. Builds and inspects iOS and macOS apps from an agent [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) ☆`6,631`
-1. No-code database, apps, agents with AI [baserow/baserow](https://github.com/baserow/baserow) ☆`6,462`
+1. Builds no-code databases, apps, and agents on shared data [baserow/baserow](https://github.com/baserow/baserow) ☆`6,462`
 1. Desktop assistant that connects models to personal tools [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,437`
 1. Asks until the goal is a spec, then checks the agent's work [Q00/ouroboros](https://github.com/Q00/ouroboros) ☆`6,420`
 1. MCP server for Atlassian tools (Confluence, Jira) [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,196`
