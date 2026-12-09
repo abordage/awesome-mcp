@@ -564,6 +564,7 @@
 - Runs allowlisted shell commands and writes an audit log [tumf/mcp-shell-server](https://github.com/tumf/mcp-shell-server) ☆`201`
 - CLI and local server for many clients and model APIs, with rollback [sandbaseai/cli](https://github.com/sandbaseai/cli) ☆`184`
 - Controls the mouse and keyboard and reads the screen with OCR [AB498/computer-control-mcp](https://github.com/AB498/computer-control-mcp) ☆`180`
+- Gives an agent Android environments to develop and test on [babelcloud/gbox](https://github.com/babelcloud/gbox) ☆`184`
 - Runs allowlisted commands and flags in one directory [MladenSU/cli-mcp-server](https://github.com/MladenSU/cli-mcp-server) ☆`177`
 - Local shell history that also records what agents ran [AppachiTech/suvadu](https://github.com/AppachiTech/suvadu) ☆`136`
 - Runs file and git tools, with a raw shell only if enabled [sonirico/mcp-shell](https://github.com/sonirico/mcp-shell) ☆`115`
@@ -619,65 +620,64 @@
 <a id="cloud--infrastructure--aws"></a>
 **AWS**
 
-- AWS MCP servers for AI assistants [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,009`
-- Block wasteful AWS spend before it ships [towardsthecloud/cloudburn](https://github.com/towardsthecloud/cloudburn) ☆`1,801`
-- MCP server for understanding AWS spend [aarora79/aws-cost-explorer-mcp-server](https://github.com/aarora79/aws-cost-explorer-mcp-server) ☆`127`
-- MCP server for AWS resource operations [rishikavikondala/mcp-server-aws](https://github.com/rishikavikondala/mcp-server-aws) ☆`128`
-- Retrieve PDFs and data from AWS S3 [aws-samples/sample-mcp-server-s3](https://github.com/aws-samples/sample-mcp-server-s3) ☆`79`
-- Inspect AWS security services and the resources they see [groovyBugify/aws-security-mcp](https://github.com/groovyBugify/aws-security-mcp) ☆`84`
-- LocalStack AWS emulation [localstack/localstack-mcp-server](https://github.com/localstack/localstack-mcp-server) ☆`30`
-- AWS resources and drift across databases, queues and functions [Sidd27/infrawise](https://github.com/Sidd27/infrawise) ☆`22`
-- Run boto3 code to manage AWS resources [baryhuang/mcp-server-aws-resources-python](https://github.com/baryhuang/mcp-server-aws-resources-python) ☆`24`
+- Collects specialized MCP servers for AWS services [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,009`
+- Blocks wasteful AWS spend in IaC and in a live account [towardsthecloud/cloudburn](https://github.com/towardsthecloud/cloudburn) ☆`1,801`
+- Reads AWS Cost Explorer spend and Bedrock usage [aarora79/aws-cost-explorer-mcp-server](https://github.com/aarora79/aws-cost-explorer-mcp-server) ☆`127`
+- Runs S3 and DynamoDB operations and logs them [rishikavikondala/mcp-server-aws](https://github.com/rishikavikondala/mcp-server-aws) ☆`128`
+- Lists S3 buckets and reads objects, including PDFs [aws-samples/sample-mcp-server-s3](https://github.com/aws-samples/sample-mcp-server-s3) ☆`79`
+- Reads GuardDuty, Security Hub, and CloudTrail findings [groovyBugify/aws-security-mcp](https://github.com/groovyBugify/aws-security-mcp) ☆`84`
+- Lets an agent start LocalStack and deploy into it [localstack/localstack-mcp-server](https://github.com/localstack/localstack-mcp-server) ☆`30`
+- Inspects AWS databases, queues, functions, and IaC drift [Sidd27/infrawise](https://github.com/Sidd27/infrawise) ☆`22`
+- Runs boto3 code against AWS resources [baryhuang/mcp-server-aws-resources-python](https://github.com/baryhuang/mcp-server-aws-resources-python) ☆`24`
 
 <a id="cloud--infrastructure--cloud-platforms"></a>
 **Cloud Platforms**
 
-- Google MCP [google/mcp](https://github.com/google/mcp) ☆`4,760`
-- Cloudflare services management [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) ☆`4,523`
-- MCP server for the Cloudflare API [cloudflare/mcp](https://github.com/cloudflare/mcp) ☆`1,247`
-- Connect CloudBase to AI agents [TencentCloudBase/CloudBase-AI-Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) ☆`1,177`
-- Gcloud MCP server [googleapis/gcloud-mcp](https://github.com/googleapis/gcloud-mcp) ☆`963`
-- MCP server to deploy apps to Cloud Run [GoogleCloudPlatform/cloud-run-mcp](https://github.com/GoogleCloudPlatform/cloud-run-mcp) ☆`643`
-- Talk to a Cloudflare Worker from Claude Desktop! [cloudflare/workers-mcp](https://github.com/cloudflare/workers-mcp) ☆`649`
-- Volcengine MCP Servers [volcengine/mcp-server](https://github.com/volcengine/mcp-server) ☆`336`
-- The Official Render MCP Server [render-oss/render-mcp-server](https://github.com/render-oss/render-mcp-server) ☆`206`
-- MCP server for Hostinger API integration [hostinger/api-mcp-server](https://github.com/hostinger/api-mcp-server) ☆`180`
-- Query a Google Cloud project in natural language [eniayomi/gcp-mcp](https://github.com/eniayomi/gcp-mcp) ☆`199`
-- AI control for Android, browser, desktop [babelcloud/gbox](https://github.com/babelcloud/gbox) ☆`184`
-- AlibabaCloud CloudOps MCP Server [aliyun/alibaba-cloud-ops-mcp-server](https://github.com/aliyun/alibaba-cloud-ops-mcp-server) ☆`137`
-- Hetzner Cloud management [dkruyt/mcp-hetzner](https://github.com/dkruyt/mcp-hetzner) ☆`158`
-- Heroku Platform MCP Server using the Heroku CLI [heroku/heroku-mcp-server](https://github.com/heroku/heroku-mcp-server) ☆`83`
-- Fetch costs and usage from Vantage [vantage-sh/vantage-mcp-server](https://github.com/vantage-sh/vantage-mcp-server) ☆`86`
-- Cloud and AI cost knowledge for agents [OptimNow/cloud-finops-skills](https://github.com/OptimNow/cloud-finops-skills) ☆`78`
-- Manage Backblaze B2 buckets and objects [backblaze-labs/b2-mcp](https://github.com/backblaze-labs/b2-mcp) ☆`50`
+- Lists Google's official MCP servers and Cloud examples [google/mcp](https://github.com/google/mcp) ☆`4,760`
+- Exposes separate MCP servers for Cloudflare products [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) ☆`4,523`
+- Calls the Cloudflare API from a small code-mode tool set [cloudflare/mcp](https://github.com/cloudflare/mcp) ☆`1,247`
+- Runs CloudBase databases, functions, and storage [TencentCloudBase/CloudBase-AI-Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) ☆`1,177`
+- Lets an agent run gcloud commands [googleapis/gcloud-mcp](https://github.com/googleapis/gcloud-mcp) ☆`963`
+- Deploys apps to Cloud Run and reads their logs [GoogleCloudPlatform/cloud-run-mcp](https://github.com/GoogleCloudPlatform/cloud-run-mcp) ☆`643`
+- Exposes Cloudflare Worker methods as MCP tools [cloudflare/workers-mcp](https://github.com/cloudflare/workers-mcp) ☆`649`
+- Shares Volcengine MCP servers for its cloud products [volcengine/mcp-server](https://github.com/volcengine/mcp-server) ☆`336`
+- Manages Render services, databases, and deploy logs [render-oss/render-mcp-server](https://github.com/render-oss/render-mcp-server) ☆`206`
+- Calls the Hostinger API, hosted or from this package [hostinger/api-mcp-server](https://github.com/hostinger/api-mcp-server) ☆`180`
+- Queries and edits Google Cloud resources [eniayomi/gcp-mcp](https://github.com/eniayomi/gcp-mcp) ☆`199`
+- Manages ECS, RDS, OSS, and VPC on Alibaba Cloud [aliyun/alibaba-cloud-ops-mcp-server](https://github.com/aliyun/alibaba-cloud-ops-mcp-server) ☆`137`
+- Manages Hetzner servers, volumes, firewalls, and SSH keys [dkruyt/mcp-hetzner](https://github.com/dkruyt/mcp-hetzner) ☆`158`
+- Manages Heroku apps through the Heroku CLI [heroku/heroku-mcp-server](https://github.com/heroku/heroku-mcp-server) ☆`83`
+- Queries cloud costs, tags, and usage in Vantage [vantage-sh/vantage-mcp-server](https://github.com/vantage-sh/vantage-mcp-server) ☆`86`
+- Answers cloud cost questions from FinOps playbooks [OptimNow/cloud-finops-skills](https://github.com/OptimNow/cloud-finops-skills) ☆`78`
+- Manages Backblaze B2 buckets, objects, and keys [backblaze-labs/b2-mcp](https://github.com/backblaze-labs/b2-mcp) ☆`50`
 - Lets a coding agent add auth, a database, storage, and functions [InsForge/insforge-mcp](https://github.com/InsForge/insforge-mcp) ☆`38`
-- Domains, DNS and the rest of the Porkbun v3 API [oborseth/Porkbun-MCP](https://github.com/oborseth/Porkbun-MCP) ☆`39`
-- One terminal UI for AWS, Hetzner, OVH and your own servers [zb-ss/servonaut](https://github.com/zb-ss/servonaut) ☆`33`
-- MCP server for Liveblocks. [liveblocks/liveblocks-mcp-server](https://github.com/liveblocks/liveblocks-mcp-server) ☆`20`
-- Manage PythonAnywhere files, apps, and tasks [pythonanywhere/pythonanywhere-mcp-server](https://github.com/pythonanywhere/pythonanywhere-mcp-server) ☆`18`
-- Cloud and AI cost checks an agent can query before it spends [getnable/finopsmcp](https://github.com/getnable/finopsmcp) ☆`20`
-- Azure Resource Graph query interface [hardik-id/azure-resource-graph-mcp-server](https://github.com/hardik-id/azure-resource-graph-mcp-server) ☆`18`
-- Samples and resources for Azure MCP [Azure-Samples/mcp](https://github.com/Azure-Samples/mcp) ☆`42`
-- Tencent Cloud COS storage integration [Tencent/cos-mcp](https://github.com/Tencent/cos-mcp) ☆`41`
-- Docker-MCP-Server - An MCP server covering the full management [L337-org/docker-mcp](https://github.com/L337-org/docker-mcp) ☆`17`
-- Qiniu Cloud storage, CDN, and media processing [qiniu/qiniu-mcp-server](https://github.com/qiniu/qiniu-mcp-server) ☆`39`
-- MCP server for Fly.io CLI integration with Claude Desktop [superfly/flymcp](https://github.com/superfly/flymcp) ☆`34`
-- MCP IPFS Server [alexbakers/mcp-ipfs](https://github.com/alexbakers/mcp-ipfs) ☆`22`
-- A consul MCP Server (modelcontextprotocol) [kocierik/consul-mcp-server](https://github.com/kocierik/consul-mcp-server) ☆`18`
+- Manages Porkbun domains, DNS, and the rest of the v3 API [oborseth/Porkbun-MCP](https://github.com/oborseth/Porkbun-MCP) ☆`39`
+- Manages AWS, Hetzner, OVH, and SSH hosts from one terminal [zb-ss/servonaut](https://github.com/zb-ss/servonaut) ☆`33`
+- Manages Liveblocks rooms, comments, and storage [liveblocks/liveblocks-mcp-server](https://github.com/liveblocks/liveblocks-mcp-server) ☆`20`
+- Prices a planned cloud command before the agent runs it [getnable/finopsmcp](https://github.com/getnable/finopsmcp) ☆`20`
+- Manages PythonAnywhere files, apps, and tasks [pythonanywhere/pythonanywhere-mcp-server](https://github.com/pythonanywhere/pythonanywhere-mcp-server) ☆`18`
+- Runs Azure Resource Graph queries [hardik-id/azure-resource-graph-mcp-server](https://github.com/hardik-id/azure-resource-graph-mcp-server) ☆`18`
+- Collects Azure samples for hosting and calling MCP servers [Azure-Samples/mcp](https://github.com/Azure-Samples/mcp) ☆`42`
+- Uploads, lists, and processes files in Tencent COS [Tencent/cos-mcp](https://github.com/Tencent/cos-mcp) ☆`41`
+- Manages local and remote Docker daemons with typed tools [L337-org/docker-mcp](https://github.com/L337-org/docker-mcp) ☆`17`
+- Manages Qiniu storage, CDN, images, and live streams [qiniu/qiniu-mcp-server](https://github.com/qiniu/qiniu-mcp-server) ☆`39`
+- Runs flyctl commands for Fly.io apps [superfly/flymcp](https://github.com/superfly/flymcp) ☆`34`
+- Manages storacha.network spaces and uploads through w3 [alexbakers/mcp-ipfs](https://github.com/alexbakers/mcp-ipfs) ☆`22`
+- Manages Consul services, health checks, and the KV store [kocierik/consul-mcp-server](https://github.com/kocierik/consul-mcp-server) ☆`18`
 
 <a id="cloud--infrastructure--kubernetes"></a>
 **Kubernetes**
 
-- Kubernetes UI with issues, topology and a built-in MCP server [skyhook-io/radar](https://github.com/skyhook-io/radar) ☆`4,377`
-- Kubernetes and OpenShift management [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) ☆`2,311`
-- MCP Server for kubernetes management commands [Flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) ☆`1,618`
-- Kubernetes cluster chat with Claude/Cursor [rohitg00/kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server) ☆`974`
-- Proxy and lifecycle manager for MCP on Kubernetes [microsoft/mcp-gateway](https://github.com/microsoft/mcp-gateway) ☆`935`
-- Mini Kubernetes AI Dashboard [weibaohui/k8m](https://github.com/weibaohui/k8m) ☆`899`
-- Manage Argo CD applications [argoproj-labs/mcp-for-argocd](https://github.com/argoproj-labs/mcp-for-argocd) ☆`616`
-- Go-based Kubernetes connection [strowk/mcp-k8s-go](https://github.com/strowk/mcp-k8s-go) ☆`383`
-- Deploy apps to any Kubernetes cluster [vfarcic/dot-ai](https://github.com/vfarcic/dot-ai) ☆`338`
-- Kubernetes cluster management [reza-gholizade/k8s-mcp-server](https://github.com/reza-gholizade/k8s-mcp-server) ☆`191`
+- Shows Kubernetes issues and topology, and serves them over MCP [skyhook-io/radar](https://github.com/skyhook-io/radar) ☆`4,377`
+- Manages Kubernetes and OpenShift resources and Helm [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) ☆`2,311`
+- Manages Kubernetes resources from a kubeconfig [Flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) ☆`1,618`
+- Manages Kubernetes workloads and Helm through chat [rohitg00/kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server) ☆`974`
+- Routes and manages MCP servers running on Kubernetes [microsoft/mcp-gateway](https://github.com/microsoft/mcp-gateway) ☆`935`
+- Runs a multi-cluster Kubernetes dashboard with built-in MCP [weibaohui/k8m](https://github.com/weibaohui/k8m) ☆`899`
+- Manages Argo CD applications [argoproj-labs/mcp-for-argocd](https://github.com/argoproj-labs/mcp-for-argocd) ☆`616`
+- Lists and edits Kubernetes resources, pods, and logs [strowk/mcp-k8s-go](https://github.com/strowk/mcp-k8s-go) ☆`383`
+- Recommends Kubernetes deploys and remediates issues [vfarcic/dot-ai](https://github.com/vfarcic/dot-ai) ☆`338`
+- Reads and edits Kubernetes resources and pod logs [reza-gholizade/k8s-mcp-server](https://github.com/reza-gholizade/k8s-mcp-server) ☆`191`
 - Multi-cluster Kubernetes dashboard with natural-language MCP [kubestellar/console](https://github.com/kubestellar/console) ☆`158`
 - Kubernetes cluster interaction [silenceper/mcp-k8s](https://github.com/silenceper/mcp-k8s) ☆`152`
 - Kubernetes SDK wrapping kubectl [weibaohui/kom](https://github.com/weibaohui/kom) ☆`150`
@@ -3281,7 +3281,7 @@
 1. Modern Firebase with real-time database [instantdb/instant](https://github.com/instantdb/instant) ☆`10,589`
 1. Searches files, edits them, and runs commands [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,580`
 1. Gateway for models, MCP, and agents, with failover [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,309`
-1. AWS MCP servers for AI assistants [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,009`
+1. Collects specialized MCP servers for AWS services [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,009`
 1. Specification and documentation for MCP [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,872`
 1. Local microVM runtime and library [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,352`
 1. Go implementation of MCP [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) ☆`9,287`
@@ -3323,7 +3323,7 @@
 1. Gateway and registry in front of MCP, A2A and REST APIs [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) ☆`4,966`
 1. AI conversations that remember context [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) ☆`4,888`
 1. AI-powered bridge connecting LLMs to Unity Editor [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) ☆`4,807`
-1. Google MCP [google/mcp](https://github.com/google/mcp) ☆`4,760`
+1. Lists Google's official MCP servers and Cloud examples [google/mcp](https://github.com/google/mcp) ☆`4,760`
 1. Official Notion MCP Server [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) ☆`4,744`
 1. Official C# SDK for MCP servers and clients [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) ☆`4,679`
 1. MCP server integration for DaVinci Resolve Studio [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,668`
