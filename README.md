@@ -1249,64 +1249,62 @@
 - Searches SVG icons and writes one into the repo [LeulAria/Aria-Icons](https://github.com/LeulAria/Aria-Icons) ☆`114`
 - Builds a Tailwind palette from any color [bourhaouta/vscode-tailwindshades](https://github.com/bourhaouta/vscode-tailwindshades) ☆`79`
 - Builds .icon bundles and renders Liquid Glass [ethbak/icon-composer-mcp](https://github.com/ethbak/icon-composer-mcp) ☆`77`
-- MCP server for extracting design system components [freema/mcp-design-system-extractor](https://github.com/freema/mcp-design-system-extractor) ☆`73`
-- Figma MCP Server with full API functionality [thirdstrandstudio/mcp-figma](https://github.com/thirdstrandstudio/mcp-figma) ☆`78`
-- MCP server for AvaloniaUI [decriptor/DilettoLabs.AvaloniaUI.MCP](https://github.com/decriptor/DilettoLabs.AvaloniaUI.MCP) ☆`39`
-- Starwind UI for Cursor and Windsurf [starwind-ui/starwind-ui-mcp](https://github.com/starwind-ui/starwind-ui-mcp) ☆`35`
-- Mcp server to run scripts on adobe illustrator [spencerhhubert/illustrator-mcp-server](https://github.com/spencerhhubert/illustrator-mcp-server) ☆`57`
-- Figma to code with Flowbite [themesberg/flowbite-mcp](https://github.com/themesberg/flowbite-mcp) ☆`42`
-- Webflow MCP server [kapilduraphe/webflow-mcp-server](https://github.com/kapilduraphe/webflow-mcp-server) ☆`21`
-- Real UI references for AI coding agents: 500,000+ screens [uxkin/agent](https://github.com/uxkin/agent) ☆`21`
-- Issue tracker for the NonicaTab Revit AI Connector [NonicaTeam/AI-Connector-for-Revit](https://github.com/NonicaTeam/AI-Connector-for-Revit) ☆`19`
-- Use existing brand guidelines with AI [Brandcode-Studio/brandsystem-mcp](https://github.com/Brandcode-Studio/brandsystem-mcp) ☆`16`
-- MCP server for flyonUI [themeselection/flyonui-mcp](https://github.com/themeselection/flyonui-mcp) ☆`34`
-- MCP server for shadcn/ui component library [heilgar/shadcn-ui-mcp-server](https://github.com/heilgar/shadcn-ui-mcp-server) ☆`26`
+- Extracts Storybook component HTML and styles [freema/mcp-design-system-extractor](https://github.com/freema/mcp-design-system-extractor) ☆`73`
+- Calls the Figma REST API, from files to webhooks [thirdstrandstudio/mcp-figma](https://github.com/thirdstrandstudio/mcp-figma) ☆`78`
+- Validates XAML and scaffolds Avalonia projects [decriptor/DilettoLabs.AvaloniaUI.MCP](https://github.com/decriptor/DilettoLabs.AvaloniaUI.MCP) ☆`39`
+- Guides Starwind UI v3 in Astro, React, Vue, and Svelte [starwind-ui/starwind-ui-mcp](https://github.com/starwind-ui/starwind-ui-mcp) ☆`35`
+- Runs scripts inside Adobe Illustrator [spencerhhubert/illustrator-mcp-server](https://github.com/spencerhhubert/illustrator-mcp-server) ☆`57`
+- Serves Flowbite components, themes, and Figma-to-code [themesberg/flowbite-mcp](https://github.com/themesberg/flowbite-mcp) ☆`42`
+- Lists Webflow sites and reads one site [kapilduraphe/webflow-mcp-server](https://github.com/kapilduraphe/webflow-mcp-server) ☆`21`
+- Searches real product screens and website design systems [uxkin/agent](https://github.com/uxkin/agent) ☆`21`
+- Turns brand files into tokens an agent can check [Brandcode-Studio/brandsystem-mcp](https://github.com/Brandcode-Studio/brandsystem-mcp) ☆`16`
+- Builds UI blocks and pages from FlyonUI [themeselection/flyonui-mcp](https://github.com/themeselection/flyonui-mcp) ☆`34`
+- Lists and installs shadcn/ui components and blocks [heilgar/shadcn-ui-mcp-server](https://github.com/heilgar/shadcn-ui-mcp-server) ☆`26`
 
 <a id="developer-tools--diagrams"></a>
 **Diagrams**
 
-- Draw and edit draw.io diagrams by chatting [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,436`
-- Creates and edits Excalidraw diagrams from an agent [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) ☆`2,730`
-- Diagrams to and from Terraform [patrickchugh/terravision](https://github.com/patrickchugh/terravision) ☆`1,705`
-- Generate mermaid diagram and chart with AI MCP dynamically. [hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid) ☆`655`
-- Design a network and export PowerPoint and Excel [cisco-open/network-sketcher](https://github.com/cisco-open/network-sketcher) ☆`430`
-- Markdown to interactive mind maps [jinzcdev/markmap-mcp-server](https://github.com/jinzcdev/markmap-mcp-server) ☆`291`
-- Render a Mermaid diagram to PNG [peng-shawn/mermaid-mcp-server](https://github.com/peng-shawn/mermaid-mcp-server) ☆`234`
-- MCP Server to previewing mermaid diagrams with live reload [veelenga/claude-mermaid](https://github.com/veelenga/claude-mermaid) ☆`224`
-- Mindmap, mcp server, artifact [YuChenSSR/mindmap-mcp-server](https://github.com/YuChenSSR/mindmap-mcp-server) ☆`240`
-- Architecture graph drawn as an Excalidraw diagram [BV-Venky/excalidraw-architect-mcp](https://github.com/BV-Venky/excalidraw-architect-mcp) ☆`164`
-- Diagrams for AWS, Azure, GCP and Kubernetes [andrewmoshu/diagram-mcp-server](https://github.com/andrewmoshu/diagram-mcp-server) ☆`150`
-- MCP server for Miro whiteboard manipulation and sticky creation [evalstate/mcp-miro](https://github.com/evalstate/mcp-miro) ☆`112`
-- Analyze and query XMind mind maps [apeyroux/mcp-xmind](https://github.com/apeyroux/mcp-xmind) ☆`95`
-- Miro integration for Model Context Protocol [k-jarzyna/mcp-miro](https://github.com/k-jarzyna/mcp-miro) ☆`65`
-- MCP server for Mermaid diagram generation [Narasimhaponnada/mermaid-mcp](https://github.com/Narasimhaponnada/mermaid-mcp) ☆`53`
-- Search, export, and create Lucid charts and diagrams [smartzan63/lucid-mcp-server](https://github.com/smartzan63/lucid-mcp-server) ☆`19`
+- Draws and edits draw.io diagrams from chat [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,436`
+- Draws on a live Excalidraw canvas and exports it [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) ☆`2,730`
+- Draws cloud diagrams from a prompt or from Terraform [patrickchugh/terravision](https://github.com/patrickchugh/terravision) ☆`1,705`
+- Draws a Mermaid diagram and exports the picture [hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid) ☆`655`
+- Designs a network and exports SVG and PowerPoint [cisco-open/network-sketcher](https://github.com/cisco-open/network-sketcher) ☆`430`
+- Turns Markdown into an interactive mind map [jinzcdev/markmap-mcp-server](https://github.com/jinzcdev/markmap-mcp-server) ☆`291`
+- Renders a Mermaid diagram to PNG or SVG [peng-shawn/mermaid-mcp-server](https://github.com/peng-shawn/mermaid-mcp-server) ☆`234`
+- Previews Mermaid diagrams with live reload [veelenga/claude-mermaid](https://github.com/veelenga/claude-mermaid) ☆`224`
+- Turns Markdown into a markmap HTML page [YuChenSSR/mindmap-mcp-server](https://github.com/YuChenSSR/mindmap-mcp-server) ☆`240`
+- Lays out architecture diagrams in Excalidraw [BV-Venky/excalidraw-architect-mcp](https://github.com/BV-Venky/excalidraw-architect-mcp) ☆`164`
+- Draws diagrams for AWS, Azure, GCP, and Kubernetes [andrewmoshu/diagram-mcp-server](https://github.com/andrewmoshu/diagram-mcp-server) ☆`150`
+- Reads a Miro board and creates stickies and shapes [evalstate/mcp-miro](https://github.com/evalstate/mcp-miro) ☆`112`
+- Creates and reads XMind mind maps [apeyroux/mcp-xmind](https://github.com/apeyroux/mcp-xmind) ☆`95`
+- Creates Miro boards, cards, stickies, and connectors [k-jarzyna/mcp-miro](https://github.com/k-jarzyna/mcp-miro) ☆`65`
+- Draws Mermaid diagrams from built-in templates [Narasimhaponnada/mermaid-mcp](https://github.com/Narasimhaponnada/mermaid-mcp) ☆`53`
+- Searches Lucid documents and creates diagrams [smartzan63/lucid-mcp-server](https://github.com/smartzan63/lucid-mcp-server) ☆`19`
 
 <a id="developer-tools--documentation"></a>
 **Documentation**
 
-- Up-to-date code docs for LLMs [upstash/context7](https://github.com/upstash/context7) ☆`66,143`
-- Cross-language curriculum for learning MCP [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) ☆`17,819`
-- Specification and documentation for MCP [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,872`
-- Chinese getting-started guide [liaokongVFX/MCP-Chinese-Getting-Started-Guide](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) ☆`3,590`
-- Microsoft Learn MCP for LLMs [MicrosoftDocs/mcp](https://github.com/MicrosoftDocs/mcp) ☆`2,037`
-- Serve library documentation so model answers stay grounded [arabold/docs-mcp-server](https://github.com/arabold/docs-mcp-server) ☆`1,950`
-- Servers and clients from the MCP tutorials [modelcontextprotocol/quickstart-resources](https://github.com/modelcontextprotocol/quickstart-resources) ☆`1,254`
-- Apple Developer Documentation search [kimsungwhee/apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp) ☆`1,394`
-- Collect project context so a model sees the right files [context-hub/generator](https://github.com/context-hub/generator) ☆`345`
-- Document management with Gemini [andrea9293/mcp-documentation-server](https://github.com/andrea9293/mcp-documentation-server) ☆`347`
-- Rust documentation lookup [Govcraft/rust-docs-mcp-server](https://github.com/Govcraft/rust-docs-mcp-server) ☆`301`
-- MCP server for Dash, the macOS API documentation browser [Kapeli/dash-mcp-server](https://github.com/Kapeli/dash-mcp-server) ☆`192`
-- CometChat docs and bundles for adding chat, voice and video [cometchat/docs-mcp](https://github.com/cometchat/docs-mcp) ☆`160`
-- Svelte developer documentation as an MCP and in llms.txt format [khromov/svelte-llm-mcp](https://github.com/khromov/svelte-llm-mcp) ☆`156`
-- Search the Svelte documentation [spences10/mcp-svelte-docs](https://github.com/spences10/mcp-svelte-docs) ☆`124`
-- Structured Go docs to avoid dumping source into context [mrjoshuak/godoc-mcp](https://github.com/mrjoshuak/godoc-mcp) ☆`132`
+- Fetches current library docs and code examples [upstash/context7](https://github.com/upstash/context7) ☆`66,143`
+- Teaches MCP through samples in six languages [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) ☆`17,819`
+- Holds the MCP specification and schema [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,872`
+- Teaches MCP servers in Chinese [liaokongVFX/MCP-Chinese-Getting-Started-Guide](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) ☆`3,590`
+- Serves Microsoft Learn docs and code samples [MicrosoftDocs/mcp](https://github.com/MicrosoftDocs/mcp) ☆`2,037`
+- Indexes library docs by the version you use [arabold/docs-mcp-server](https://github.com/arabold/docs-mcp-server) ☆`1,950`
+- Ships MCP tutorial servers and clients [modelcontextprotocol/quickstart-resources](https://github.com/modelcontextprotocol/quickstart-resources) ☆`1,254`
+- Searches Apple developer docs and WWDC videos [kimsungwhee/apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp) ☆`1,394`
+- Indexes local documents and searches them [andrea9293/mcp-documentation-server](https://github.com/andrea9293/mcp-documentation-server) ☆`347`
+- Answers questions from one Rust crate's docs [Govcraft/rust-docs-mcp-server](https://github.com/Govcraft/rust-docs-mcp-server) ☆`301`
+- Searches docsets installed in Dash [Kapeli/dash-mcp-server](https://github.com/Kapeli/dash-mcp-server) ☆`192`
+- Reads CometChat docs and writes chat, voice, and video [cometchat/docs-mcp](https://github.com/cometchat/docs-mcp) ☆`160`
+- Serves Svelte 5 and SvelteKit documentation [khromov/svelte-llm-mcp](https://github.com/khromov/svelte-llm-mcp) ☆`156`
+- Looks up Svelte 5 and SvelteKit definitions [spences10/mcp-svelte-docs](https://github.com/spences10/mcp-svelte-docs) ☆`124`
+- Serves Go package docs without reading the source [mrjoshuak/godoc-mcp](https://github.com/mrjoshuak/godoc-mcp) ☆`132`
 - Returns docs, types, and examples for any npm package [augmnt/augments-mcp-server](https://github.com/augmnt/augments-mcp-server) ☆`127`
-- Self-hosted MCP server for your documentation [dodopayments/context-mcp](https://github.com/dodopayments/context-mcp) ☆`95`
-- Public docs and starter kits for the Taskade workspace [taskade/taskade](https://github.com/taskade/taskade) ☆`73`
-- MCP to explore websites with llms.txt files [thedaviddias/mcp-llms-txt-explorer](https://github.com/thedaviddias/mcp-llms-txt-explorer) ☆`78`
-- Astro Docs MCP Server [withastro/docs-mcp](https://github.com/withastro/docs-mcp) ☆`67`
-- Search the official UniFi API docs and schemas [KallistoX/mcp-unifi-applications](https://github.com/KallistoX/mcp-unifi-applications) ☆`42`
+- Indexes your docs into Pinecone and serves search [dodopayments/context-mcp](https://github.com/dodopayments/context-mcp) ☆`95`
+- Publishes Taskade docs, guides, and app kits [taskade/taskade](https://github.com/taskade/taskade) ☆`73`
+- Checks sites for llms.txt and lists known ones [thedaviddias/mcp-llms-txt-explorer](https://github.com/thedaviddias/mcp-llms-txt-explorer) ☆`78`
+- Serves the current Astro documentation [withastro/docs-mcp](https://github.com/withastro/docs-mcp) ☆`67`
+- Searches official UniFi API docs and schemas [KallistoX/mcp-unifi-applications](https://github.com/KallistoX/mcp-unifi-applications) ☆`42`
 - AI-powered ADR and architecture analysis [tosin2013/mcp-adr-analysis-server](https://github.com/tosin2013/mcp-adr-analysis-server) ☆`36`
 - Web API Baseline status information [yamanoku/baseline-mcp-server](https://github.com/yamanoku/baseline-mcp-server) ☆`37`
 - Infobip Remote MCP Servers Documentation [infobip/mcp](https://github.com/infobip/mcp) ☆`36`
@@ -1709,6 +1707,7 @@
 ## File Systems & Storage
 
 - Go filesystem operations via MCP [mark3labs/mcp-filesystem-server](https://github.com/mark3labs/mcp-filesystem-server) ☆`699`
+- Reads and edits project files from one binary [context-hub/generator](https://github.com/context-hub/generator) ☆`345`
 - Manages files and downloads on a Synology NAS [atom2ueki/mcp-server-synology](https://github.com/atom2ueki/mcp-server-synology) ☆`269`
 - Context-aware AI-crafted replacement for tree command [8b-is/smart-tree](https://github.com/8b-is/smart-tree) ☆`274`
 - Fast async filesystem operations [rust-mcp-stack/rust-mcp-filesystem](https://github.com/rust-mcp-stack/rust-mcp-filesystem) ☆`192`
@@ -2249,6 +2248,7 @@
 - MCP server and live XML bridge for DipTrace [fireostendere/mcp_diptrace](https://github.com/fireostendere/mcp_diptrace) ☆`31`
 - Trace connectivity and hierarchy in SystemVerilog and VHDL [keplertech/naja-scope](https://github.com/keplertech/naja-scope) ☆`23`
 - Revit-mcp [ZedMoster/revit-mcp](https://github.com/ZedMoster/revit-mcp) ☆`39`
+- Inspects and edits elements in a Revit model [NonicaTeam/AI-Connector-for-Revit](https://github.com/NonicaTeam/AI-Connector-for-Revit) ☆`19`
 - CLI + MCP server that turns FreeCAD into a mechanical-design [gchen19/AnkusDrive](https://github.com/gchen19/AnkusDrive) ☆`16`
 - Control JupyterCAD in natural language [asmith26/jupytercad-mcp](https://github.com/asmith26/jupytercad-mcp) ☆`20`
 - GNucleus Text To CAD MCP server [gNucleus/text-to-cad-mcp](https://github.com/gNucleus/text-to-cad-mcp) ☆`19`
@@ -3230,7 +3230,7 @@
 1. News, geopolitics and infrastructure on one dashboard [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ☆`91,630`
 1. Hire, schedule and report on a team of agents [lobehub/lobehub](https://github.com/lobehub/lobehub) ☆`86,514`
 1. Memory that learns, rather than only storing chats [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ☆`66,891`
-1. Up-to-date code docs for LLMs [upstash/context7](https://github.com/upstash/context7) ☆`66,143`
+1. Fetches current library docs and code examples [upstash/context7](https://github.com/upstash/context7) ☆`66,143`
 1. Lets a coding agent inspect and drive live Chrome [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`62,334`
 1. Agent that installs, edits, runs and tests code with any LLM [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,421`
 1. Your AI workspace for models, agents, and productivity. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,229`
@@ -3239,7 +3239,7 @@
 1. Lets an agent drive pages through accessibility snapshots [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`40,803`
 1. Runs an agent workspace for research, writing, and coding [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,913`
 1. "Vibe-Trading: Your Personal Trading Agent" [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`39,799`
-1. Draw and edit draw.io diagrams by chatting [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,436`
+1. Draws and edits draw.io diagrams from chat [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,436`
 1. MCP server for CUA platform [trycua/cua](https://github.com/trycua/cua) ☆`35,176`
 1. GitHub's official MCP Server [github/github-mcp-server](https://github.com/github/github-mcp-server) ☆`35,088`
 1. Voice chatbot firmware for ESP32, spoken over MCP [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ☆`34,330`
@@ -3256,7 +3256,7 @@
 1. Self-hosted Douyin and TikTok download API [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) ☆`21,806`
 1. MCP server for Apify web scraping and data extraction [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) ☆`19,934`
 1. Composes and deploys AI runtimes on a C++ engine [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) ☆`19,903`
-1. Cross-language curriculum for learning MCP [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) ☆`17,819`
+1. Teaches MCP through samples in six languages [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) ☆`17,819`
 1. MCP for xiaohongshu.com [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) ☆`17,574`
 1. Dynamic API gateway with an AI gateway as well [apache/apisix](https://github.com/apache/apisix) ☆`17,412`
 1. Connects agents to databases and hosts custom tools [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) ☆`17,173`
@@ -3280,7 +3280,7 @@
 1. Searches files, edits them, and runs commands [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,580`
 1. Gateway for models, MCP, and agents, with failover [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,309`
 1. Collects specialized MCP servers for AWS services [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,009`
-1. Specification and documentation for MCP [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,872`
+1. Holds the MCP specification and schema [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,872`
 1. Local microVM runtime and library [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,352`
 1. Go implementation of MCP [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) ☆`9,287`
 1. Build agents with MCP and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,602`
