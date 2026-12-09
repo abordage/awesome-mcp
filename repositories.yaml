@@ -1722,6 +1722,7 @@ categories:
           - url: https://github.com/joinly-ai/joinly
             description: "Joins Google Meet, Zoom, or Teams and speaks or chats in the call"
           - url: https://github.com/gerkensm/callcenter.js-mcp
+            description: "Places a VoIP call and runs the conversation"
           - url: https://github.com/khan2a/telephony-mcp-server
           - url: https://github.com/ChatterBoxIO/chatterboxio-mcp-server
           - url: https://github.com/UserAd/didlogic_mcp
@@ -1751,21 +1752,24 @@ categories:
       - name: AI/ML Platforms
         repos:
           - url: https://github.com/arrismo/kaggle-mcp
+            description: "Searches and downloads Kaggle datasets"
           - url: https://github.com/ChronulusAI/chronulus-mcp
-            description: Chronulus AI forecasting and prediction agents
+            description: "Chats with Chronulus forecasting and prediction agents"
           - url: https://github.com/MigoXLab/dingo
-            description: AI data, model, app quality evaluation
+            description: "Evaluates the quality of AI data, models, and apps"
           - url: https://github.com/HumanSignal/label-studio-mcp-server
-            description: MCP server for Label Studio data labeling
+            description: "Manages Label Studio projects, tasks, predictions"
           - url: https://github.com/optuna/optuna-mcp
-            description: Optuna hyperparameter optimization
+            description: "Runs Optuna studies and plots the results"
           - url: https://github.com/kumo-ai/kumo-rfm-mcp
           - url: https://github.com/privetin/dataset-viewer
+            description: "Browses Hugging Face dataset rows, stats, and search"
           - url: https://github.com/evalstate/mcp-hfspace
-            description: HuggingFace Spaces integration
+            description: "Calls Hugging Face Spaces and is replaced by the official server"
           - url: https://github.com/zenml-io/mcp-zenml
-            description: ZenML MLOps platform connection
+            description: "Reads ZenML pipelines and models, and can trigger a run"
           - url: https://github.com/YanxingLiu/dify-mcp-server
+            description: "Invokes Dify workflows by their app keys"
           - url: https://github.com/KrishnaPramodParupudi/kaggle-mcp-server
           - url: https://github.com/jettyio/mlcbakery
           - url: https://github.com/root-signals/scorable-mcp
@@ -1774,13 +1778,15 @@ categories:
           - url: https://github.com/nobrainer-tech/langflow-mcp
             description: "MCP server for Langflow — gives AI assistants full access"
           - url: https://github.com/0xshellming/mcp-summarizer
+            description: "Summarizes text, pages, PDFs, and EPUB books with Gemini"
           - url: https://github.com/zhuyansen/new-term-radar
-            description: "New model and product names before keyword tools"
+            description: "Reports new AI model and product names before keyword tools"
           - url: https://github.com/huggingface/hf-mcp-server
-            description: "Hugging Face MCP Server"
+            description: "Searches the Hugging Face Hub and calls Gradio apps"
           - url: https://github.com/gotoolkits/mcp-difyworkflow-server
-            description: MCP server for Dify workflow invocation
+            description: "Lists named Dify workflows and runs them"
           - url: https://github.com/prassanna-ravishankar/clearml-mcp
+            description: "Reads ClearML experiments, metrics, and models"
       - name: Data APIs
         repos:
           - url: https://github.com/BlockRunAI/blockrun-mcp
@@ -1797,15 +1803,16 @@ categories:
           - url: https://github.com/jwaxman19/qlik-mcp
           - url: https://github.com/Coresignal-com/coresignal-mcp
           - url: https://github.com/YangLiangwei/PersonalizationMCP
-            description: Personal data hub for AI from Steam, YouTube, Bilibili
+            description: "Reads Steam, YouTube, Bilibili, Spotify, and Reddit"
           - url: https://github.com/cbinsights/cbi-mcp-server
           - url: https://github.com/explorium-ai/mcp-explorium
           - url: https://github.com/Jellyfish-AI/jellyfish-mcp
+            description: "Reads Jellyfish engineering metrics, teams, and delivery"
           - url: https://github.com/domdomegg/aws-open-data-mcp
           - url: https://github.com/X-lab2017/open-digger-mcp-server
           - url: https://github.com/thsmale/usaspending-mcp-server
           - url: https://github.com/anshumax/world_bank_mcp_server
-            description: World Bank open data API
+            description: "Lists World Bank countries and their indicators"
           - url: https://github.com/TakoData/tako-mcp
             description: "Tako MCP gives your agent industry-leading live web search"
           - url: https://github.com/data-skunks/kpu-mcp
@@ -1819,17 +1826,17 @@ categories:
           - url: https://github.com/azmartone67/dchub-mcp-server
             description: "Orchestration layer for data-center and energy data"
           - url: https://github.com/cliwant/mcp-sam-gov
-            description: "US federal and state contracting, spending and sanctions data"
+            description: "Reads US federal and state contracts, spending, and sanctions"
           - url: https://github.com/bruno-portfolio/agrobr-mcp
-            description: "Brazilian crop prices, trade, climate and fire data"
+            description: "Reads Brazilian crop prices, trade, climate, and fires"
           - url: https://github.com/drivly/auto-dev-skill
-            description: "Automotive Data for AI Agents"
+            description: "Searches car listings, decodes VINs, and checks recalls"
           - url: https://github.com/street1983nk/infranode
-            description: "InfraNode - free, key-less open-data REST API + MCP server"
+            description: "Reads open data for 84 German cities, including transit"
           - url: https://github.com/QuantGeekDev/fiscal-data-mcp
-            description: "US Treasury fiscal data"
+            description: "Reads daily US Treasury statements and recent history"
           - url: https://github.com/aviveldan/datagov-mcp
-            description: "MCP server for Israel Government Data"
+            description: "Searches Israel open data and can chart or map it"
           - url: https://github.com/paperandbeyond23-gif/edgrapi-skills
             description: "US government and SEC data: SAM.gov, grants, EDGAR"
           - url: https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp
@@ -1837,13 +1844,14 @@ categories:
       - name: Data Exploration
         repos:
           - url: https://github.com/kdqed/zaturn
+            description: "Queries databases and files with SQL and plots results"
           - url: https://github.com/reading-plus-ai/mcp-server-data-exploration
-            description: Interactive CSV data exploration
+            description: "Loads a CSV and runs Python on it"
           - url: https://github.com/brightlikethelight/networkx-mcp-server
-            description: NetworkX graph algorithms for AI conversations
+            description: "Builds graphs and runs NetworkX algorithms"
           - url: https://github.com/GongRzhe/JSON-MCP-Server
           - url: https://github.com/santoshray02/csv-editor
-            description: AI-powered CSV data manipulation and analysis
+            description: "Edits CSV, Excel, Parquet, and JSON files, with undo"
           - url: https://github.com/Archerkattri/mathlas
             description: "Airtight math tools an AI uses over MCP - 3.7M-theorem search"
           - url: https://github.com/Whatsonyourmind/oraclaw
@@ -1859,43 +1867,48 @@ categories:
           - url: https://github.com/ShipItAndPray/mcp-turboquant
             description: "MCP server for LLM quantization. Compress any model to GGUF/GPTQ/AWQ in one tool call. First MCP server for model compression."
           - url: https://github.com/kehvinbehvin/json-mcp-filter
+            description: "Filters JSON from files or URLs and builds a schema"
       - name: Data Platforms
         repos:
           - url: https://github.com/atlanhq/agent-toolkit
             description: "Deprecated local search over the Atlan catalog"
           - url: https://github.com/dbt-labs/dbt-mcp
+            description: "Queries dbt models and runs jobs, SQL, and the CLI"
           - url: https://github.com/keboola/mcp-server
+            description: "Exposes Keboola storage, SQL, and job triggers"
           - url: https://github.com/mattijsdp/dbt-docs-mcp
-            description: dbt documentation interaction
+            description: "Searches a local dbt manifest, docs, and lineage"
           - url: https://github.com/kubeflow/mcp-apache-spark-history-server
-            description: Apache Spark History Server bridge
+            description: "Inspects Spark jobs in the History Server"
           - url: https://github.com/acryldata/mcp-server-datahub
-            description: Official MCP server for DataHub
+            description: "Searches DataHub assets and traces their lineage"
           - url: https://github.com/thoughtspot/mcp-server
+            description: "Queries a ThoughtSpot instance and returns live answers"
           - url: https://github.com/RafaelCartenet/mcp-databricks-server
-            description: AI agents interact with Databricks
+            description: "Reads Databricks Unity Catalog and runs SQL"
           - url: https://github.com/Microsoft/fabric-rti-mcp
-            description: Fabric Real-Time Intelligence server
+            description: "Queries Fabric Eventhouse and manages Eventstreams"
           - url: https://github.com/yangkyeongmo/mcp-server-openmetadata
             description: OpenMetadata integration for data catalog
           - url: https://github.com/growthbook/growthbook-mcp
-            description: GrowthBook flags and experiments
+            description: "Reads and writes GrowthBook flags and experiments"
           - url: https://github.com/flowcore-io/mcp-flowcore-platform
           - url: https://github.com/JordiNeil/mcp-databricks-server
+            description: "Runs Databricks SQL and lists jobs"
           - url: https://github.com/yashshingvi/databricks-genie-MCP
-            description: Ask Databricks Genie questions and run SQL queries
+            description: "Asks Databricks Genie and returns SQL plus results"
           - url: https://github.com/Peliqan-io/mcp-server-peliqan
           - url: https://github.com/Verodat/verodat-mcp-server
           - url: https://github.com/BauplanLabs/bauplan-mcp-server
           - url: https://github.com/IBM/data-intelligence-mcp-server
-            description: Watsonx Data Intelligence gateway across microservices
+            description: "Governs IBM metadata, quality, and lineage"
           - url: https://github.com/kkruglik/mlflow-mcp
           - url: https://github.com/call518/MCP-Ambari-API
             description: "Natural-language Hadoop cluster management via MCP"
           - url: https://github.com/ognis1205/mcp-server-unitycatalog
           - url: https://github.com/reltio-ai/reltio-mcp-server
           - url: https://github.com/datumnova/ms-fabric-mcp
-            description: Microsoft Fabric workspaces, lakehouses, and PySpark notebooks
+            description: "Manages Fabric workspaces, lakehouses, and notebooks"
           - url: https://github.com/mbrummerstedt/powerbi-analyst-mcp
             description: "Connects Power BI to a local LLM for analysis."
           - url: https://github.com/alanpcf/brasil-data-mcp
@@ -1907,20 +1920,23 @@ categories:
           - url: https://github.com/soil-dev/capsulemcp
             description: "Capsule CRM tools for Claude"
           - url: https://github.com/datastrato/mcp-server-gravitino
+            description: "Manages Gravitino catalogs, tables, tags, and models"
           - url: https://github.com/aliyun/alibabacloud-dataworks-mcp-server
-            description: Alibaba Cloud DataWorks API integration
+            description: "Manages DataWorks resources via the Open API"
           - url: https://github.com/Alation/alation-ai-agent-sdk
-            description: "Call the Alation API from agent workflows"
+            description: "Searches an Alation catalog and can write SQL against it"
           - url: https://github.com/mindsdb/mindsdb
-            description: Query Engine for AI Analytics - self-reasoning agents on live data
+            description: "Runs an agent workspace for research, writing, and coding"
           - url: https://github.com/microsoft/powerbi-modeling-mcp
             description: "Edits Power BI semantic models from an agent"
           - url: https://github.com/tableau/tableau-mcp
-            description: "Official MCP server for Tableau data"
+            description: "Queries Tableau data and browses workbooks and views"
       - name: Jupyter & Notebooks
         repos:
           - url: https://github.com/datalayer/jupyter-mcp-server
+            description: "Edits Jupyter notebooks and runs their cells"
           - url: https://github.com/jjsantos01/jupyter-notebook-mcp
+            description: "Drives Jupyter Notebook 6: insert, run, and read cells"
           - url: https://github.com/phisanti/MCPR
             description: AI agents in interactive R sessions
           - url: https://github.com/UsamaK98/python-notebook-mcp
