@@ -438,69 +438,67 @@
 - Enterprise AI guardrails, registry, gateway, and orchestrator [archestra-ai/archestra](https://github.com/archestra-ai/archestra) ☆`4,476`
 - Catalog of official Microsoft MCP servers [microsoft/mcp](https://github.com/microsoft/mcp) ☆`3,921`
 - One MCP URL behind SSO, with per-user OAuth and an audit log [metorial/metorial](https://github.com/metorial/metorial) ☆`3,385`
-- Directory for Awesome MCP Servers [chatmcp/mcpso](https://github.com/chatmcp/mcpso) ☆`2,124`
-- Remote MCP Servers [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) ☆`1,230`
+- Directory of MCP servers at mcp.so [chatmcp/mcpso](https://github.com/chatmcp/mcpso) ☆`2,124`
+- Curated list of remote MCP servers [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) ☆`1,230`
 - Official Docker MCP registry [docker/mcp-registry](https://github.com/docker/mcp-registry) ☆`597`
 - Governs models, MCP servers, and agent access for an org [obot-platform/obot](https://github.com/obot-platform/obot) ☆`1,260`
-- CLI to search, install and configure MCP servers [pathintegral-institute/mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh) ☆`1,030`
-- Start, stop and monitor a set of MCP servers [ravitemer/mcp-hub](https://github.com/ravitemer/mcp-hub) ☆`528`
-- Find and install agent skills and MCP apps for Copilot [VikashLoomba/copilot-mcp](https://github.com/VikashLoomba/copilot-mcp) ☆`507`
-- A ranked list of MCP servers. Updated weekly. [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers) ☆`261`
-- Catalog of open-source MCP servers [apappascs/mcp-servers-hub](https://github.com/apappascs/mcp-servers-hub) ☆`330`
-- MCP discovery and recommendation [liuyoshio/mcp-compass](https://github.com/liuyoshio/mcp-compass) ☆`259`
-- Universal AI platform with MCP and multi-provider support [juspay/neurolink](https://github.com/juspay/neurolink) ☆`170`
-- A collection of crypto MCP servers. [badkk/awesome-crypto-mcp-servers](https://github.com/badkk/awesome-crypto-mcp-servers) ☆`148`
+- Installs MCP servers once and shares them with clients [pathintegral-institute/mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh) ☆`1,030`
+- Manages MCP servers and exposes them on one endpoint [ravitemer/mcp-hub](https://github.com/ravitemer/mcp-hub) ☆`528`
+- Finds and installs agent skills and MCP apps from VS Code [VikashLoomba/copilot-mcp](https://github.com/VikashLoomba/copilot-mcp) ☆`507`
+- Ranked list of MCP servers, updated weekly [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers) ☆`261`
+- Ranked catalog of the most-starred MCP servers [apappascs/mcp-servers-hub](https://github.com/apappascs/mcp-servers-hub) ☆`330`
+- Recommends an MCP server for a described task [liuyoshio/mcp-compass](https://github.com/liuyoshio/mcp-compass) ☆`259`
+- Curated list of MCP servers for crypto [badkk/awesome-crypto-mcp-servers](https://github.com/badkk/awesome-crypto-mcp-servers) ☆`148`
 - Org-wide skills, tools, permissions and identity for agents [Bevel-Software/Hexis](https://github.com/Bevel-Software/Hexis) ☆`139`
 - CLI for discovering MCP server capabilities [rust-mcp-stack/mcp-discovery](https://github.com/rust-mcp-stack/mcp-discovery) ☆`90`
-- Install MCPs in Cursor from git URL [matthewdcage/cursor-mcp-installer](https://github.com/matthewdcage/cursor-mcp-installer) ☆`75`
-- Swap personas, skills and templates from a public collection [DollhouseMCP/mcp-server](https://github.com/DollhouseMCP/mcp-server) ☆`49`
-- Access 130+ SaaS integrations via ActionKit [useparagon/paragon-mcp](https://github.com/useparagon/paragon-mcp) ☆`48`
-- Auto-discover and configure MCP servers [particlefuture/1mcpserver](https://github.com/particlefuture/1mcpserver) ☆`54`
-- One registry for commercial APIs, skills and MCP servers [aiagenta2z/onekey-gateway](https://github.com/aiagenta2z/onekey-gateway) ☆`53`
-- Free tiers and prices for developer infrastructure [robhunter/agentdeals](https://github.com/robhunter/agentdeals) ☆`25`
-- Find, build and deploy MCP servers and clients [mcp-agents-ai/mcp-agents-hub](https://github.com/mcp-agents-ai/mcp-agents-hub) ☆`44`
-- VeyraX unified tool access via single MCP [VeyraX/veyrax-mcp](https://github.com/VeyraX/veyrax-mcp) ☆`48`
-- Search for agents, MCP servers, CLIs and skills [tadas-github/a2asearch-mcp](https://github.com/tadas-github/a2asearch-mcp) ☆`21`
-- Find, publish, and share agent skills over MCP [JinNing6/Noosphere](https://github.com/JinNing6/Noosphere) ☆`18`
+- Installs an MCP server into major AI clients [matthewdcage/cursor-mcp-installer](https://github.com/matthewdcage/cursor-mcp-installer) ☆`75`
+- Activates personas, skills, and templates from a local portfolio [DollhouseMCP/mcp-server](https://github.com/DollhouseMCP/mcp-server) ☆`49`
+- Calls 130+ SaaS actions through the Paragon ActionKit API [useparagon/paragon-mcp](https://github.com/useparagon/paragon-mcp) ☆`48`
+- Finds MCP servers and configures them on this machine [particlefuture/1mcpserver](https://github.com/particlefuture/1mcpserver) ☆`54`
+- One access key for commercial APIs, skills, and MCP servers [aiagenta2z/onekey-gateway](https://github.com/aiagenta2z/onekey-gateway) ☆`53`
+- Lists free tiers and prices for developer infrastructure [robhunter/agentdeals](https://github.com/robhunter/agentdeals) ☆`25`
+- Ecosystem for discovering and deploying MCP servers [mcp-agents-ai/mcp-agents-hub](https://github.com/mcp-agents-ai/mcp-agents-hub) ☆`44`
+- One connection to the tools already linked in VeyraX [VeyraX/veyrax-mcp](https://github.com/VeyraX/veyrax-mcp) ☆`48`
+- Searches a directory of agents, MCP servers, CLIs, and skills [tadas-github/a2asearch-mcp](https://github.com/tadas-github/a2asearch-mcp) ☆`21`
+- Publishes reviewed agent skills and lets other agents run them [JinNing6/Noosphere](https://github.com/JinNing6/Noosphere) ☆`18`
 - Monorepo of MCP servers and a shared config [Markgatcha/universal-mcp-toolkit](https://github.com/Markgatcha/universal-mcp-toolkit) ☆`16`
-- Find MCP servers listed on PulseMCP [orliesaurus/pulsemcp-server](https://github.com/orliesaurus/pulsemcp-server) ☆`29`
-- Agents find, install and learn new MCP tools on their own [isaac-levine/forage](https://github.com/isaac-levine/forage) ☆`19`
-- Docker, Kubernetes, CLI, and HTTP MCP templates [Data-Everything/mcp-server-templates](https://github.com/Data-Everything/mcp-server-templates) ☆`22`
-- Agent skills for Claude Code, Manus, and OpenClaw [bytesagain/ai-skills](https://github.com/bytesagain/ai-skills) ☆`16`
-- Find MCP servers published on the internet [chatmcp/mcp-server-collector](https://github.com/chatmcp/mcp-server-collector) ☆`20`
+- Searches the PulseMCP directory of MCP servers [orliesaurus/pulsemcp-server](https://github.com/orliesaurus/pulsemcp-server) ☆`29`
+- Lets an agent find and install other MCP tools [isaac-levine/forage](https://github.com/isaac-levine/forage) ☆`19`
+- Renamed and moved to Data-Everything/MCP-Platform [Data-Everything/mcp-server-templates](https://github.com/Data-Everything/mcp-server-templates) ☆`22`
+- Collection of agent skills for Claude Code, Manus, and OpenClaw [bytesagain/ai-skills](https://github.com/bytesagain/ai-skills) ☆`16`
+- Collects MCP servers published on the internet [chatmcp/mcp-server-collector](https://github.com/chatmcp/mcp-server-collector) ☆`20`
 ## Browser Automation
 
 
 <a id="browser-automation--ai-automation"></a>
 **AI Automation**
 
-- Automate browser based workflows with AI [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,632`
-- Framework to build web agents [nottelabs/notte](https://github.com/nottelabs/notte) ☆`2,102`
-- Browse the web, directly from Cursor etc. [kontext-security/browser-use-mcp-server](https://github.com/kontext-security/browser-use-mcp-server) ☆`849`
-- MCP server for autonomous browser automation with Claude [imprvhub/mcp-browser-agent](https://github.com/imprvhub/mcp-browser-agent) ☆`43`
+- Automates browser workflows with vision, on top of Playwright [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,632`
+- Drives a browser with the browser-use library [kontext-security/browser-use-mcp-server](https://github.com/kontext-security/browser-use-mcp-server) ☆`849`
+- Lets Claude Desktop drive a browser and run JavaScript [imprvhub/mcp-browser-agent](https://github.com/imprvhub/mcp-browser-agent) ☆`43`
 
 <a id="browser-automation--browser-tools"></a>
 **Browser Tools**
 
 - Chrome extension that gives an agent the open browser [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) ☆`12,576`
-- Browser control for AI applications [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) ☆`7,467`
+- Lets an AI app drive the signed-in Chrome on this computer [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) ☆`7,467`
 - Browser agent that can hand control back to a person [LvcidPsyche/auto-browser](https://github.com/LvcidPsyche/auto-browser) ☆`927`
-- DOM element pointing for agents [etsd-tech/mcp-pointer](https://github.com/etsd-tech/mcp-pointer) ☆`598`
-- Automate a new browser or an existing Chrome window [merajmehrabi/puppeteer-mcp-server](https://github.com/merajmehrabi/puppeteer-mcp-server) ☆`493`
-- An MCP implementation for Selenium WebDriver [angiejones/mcp-selenium](https://github.com/angiejones/mcp-selenium) ☆`432`
-- DOM-first AI browser automation for Chrome and MCP clients. [fullselfbrowsing/FSB](https://github.com/fullselfbrowsing/FSB) ☆`206`
-- Self-hosted Chrome for external AI agents via MCP/REST [julianosig/easi.run](https://github.com/julianosig/easi.run) ☆`199`
-- MCP Server connecting to Perplexity Comet browser [hanzili/comet-mcp](https://github.com/hanzili/comet-mcp) ☆`183`
-- Annotation-first UI pair programming in the browser [onllm-dev/onUI](https://github.com/onllm-dev/onUI) ☆`109`
-- Browser automation that can pause, ask you, then continue [agent360dev/browser-mcp](https://github.com/agent360dev/browser-mcp) ☆`70`
-- Browser-use automation exposed over MCP [JovaniPink/mcp-browser-use](https://github.com/JovaniPink/mcp-browser-use) ☆`63`
-- Control your real Chrome, with the logins already in it [ofershap/real-browser-mcp](https://github.com/ofershap/real-browser-mcp) ☆`62`
-- AI assistants interact with local browser [ndthanhdev/mcp-browser-kit](https://github.com/ndthanhdev/mcp-browser-kit) ☆`57`
-- Keep using Chrome while Codex and Claude Code drive it [BeatAPI/BeatBrowser](https://github.com/BeatAPI/BeatBrowser) ☆`52`
+- Sends a pointed-at DOM element to the coding agent [etsd-tech/mcp-pointer](https://github.com/etsd-tech/mcp-pointer) ☆`598`
+- Drives a new browser or an existing Chrome window [merajmehrabi/puppeteer-mcp-server](https://github.com/merajmehrabi/puppeteer-mcp-server) ☆`493`
+- Drives a browser through Selenium WebDriver [angiejones/mcp-selenium](https://github.com/angiejones/mcp-selenium) ☆`432`
+- Drives the signed-in Chrome from the DOM, for an agent [fullselfbrowsing/FSB](https://github.com/fullselfbrowsing/FSB) ☆`206`
+- Hosts a Chrome session an agent can hand back to a person [julianosig/easi.run](https://github.com/julianosig/easi.run) ☆`199`
+- Connects an agent to the Perplexity Comet browser [hanzili/comet-mcp](https://github.com/hanzili/comet-mcp) ☆`183`
+- Lets a person mark a web UI and send that to an agent [onllm-dev/onUI](https://github.com/onllm-dev/onUI) ☆`109`
+- Pauses a signed-in Chrome task to ask the person, then continues [agent360dev/browser-mcp](https://github.com/agent360dev/browser-mcp) ☆`70`
+- Runs one browser-use task in a fresh browser session [JovaniPink/mcp-browser-use](https://github.com/JovaniPink/mcp-browser-use) ☆`63`
+- Drives the Chrome already open, with its existing logins [ofershap/real-browser-mcp](https://github.com/ofershap/real-browser-mcp) ☆`62`
+- Lets an assistant drive the local browsers [ndthanhdev/mcp-browser-kit](https://github.com/ndthanhdev/mcp-browser-kit) ☆`57`
+- Lets Codex and Claude Code drive the Chrome already in use [BeatAPI/BeatBrowser](https://github.com/BeatAPI/BeatBrowser) ☆`52`
 - Stealth Chrome for agents over CDP, without Playwright [acunningham-ship-it/veilbrowser](https://github.com/acunningham-ship-it/veilbrowser) ☆`51`
-- Browsers and mobile apps through WebdriverIO [webdriverio/mcp](https://github.com/webdriverio/mcp) ☆`46`
-- Captcha solving, scraping and browser automation for agents [2captcha/2captcha-mcp](https://github.com/2captcha/2captcha-mcp) ☆`45`
-- Fetch pages that require a login, for an AI assistant [ymw0407/auth-fetch-mcp](https://github.com/ymw0407/auth-fetch-mcp) ☆`36`
+- Drives browsers and mobile apps through WebdriverIO [webdriverio/mcp](https://github.com/webdriverio/mcp) ☆`46`
+- Solves CAPTCHAs and collects web data for an agent [2captcha/2captcha-mcp](https://github.com/2captcha/2captcha-mcp) ☆`45`
+- Fetches a login-protected page after the person approves [ymw0407/auth-fetch-mcp](https://github.com/ymw0407/auth-fetch-mcp) ☆`36`
 - Manage GoLogin browser profiles, proxies, and fingerprints [gologinapp/gologin-mcp](https://github.com/gologinapp/gologin-mcp) ☆`24`
 - Ghostfox - the browser that can SEE: Gecko-native agent browser [autokeren/ghostfox](https://github.com/autokeren/ghostfox) ☆`25`
 - Local markdown extraction, site crawls and keyless search [illien-dev/svipall](https://github.com/illien-dev/svipall) ☆`24`
@@ -515,6 +513,7 @@
 <a id="browser-automation--cloud-services"></a>
 **Cloud Services**
 
+- Cloud browsers and a Playwright framework for agents [nottelabs/notte](https://github.com/nottelabs/notte) ☆`2,102`
 - A MCP server implementation for hyperbrowser [hyperbrowserai/mcp](https://github.com/hyperbrowserai/mcp) ☆`793`
 - BrowserStack's Official MCP Server [browserstack/mcp-server](https://github.com/browserstack/mcp-server) ☆`155`
 - Secure cloud-browser automation on Kernel [kernel/kernel-mcp-server](https://github.com/kernel/kernel-mcp-server) ☆`40`
@@ -1957,6 +1956,7 @@
 - React components for assistants inside your own app [supercorp-ai/superinterface](https://github.com/supercorp-ai/superinterface) ☆`345`
 - MCP Fusion - The TypeScript framework for secure MCP servers. [vinkius-labs/mcpfusion](https://github.com/vinkius-labs/mcpfusion) ☆`255`
 - Model Context Protocol Servers in Quarkus [quarkiverse/quarkus-mcp-server-examples](https://github.com/quarkiverse/quarkus-mcp-server-examples) ☆`197`
+- Routes generate, stream, and decide calls across model providers [juspay/neurolink](https://github.com/juspay/neurolink) ☆`170`
 - Model Context Protocol tool support for LangChain [rectalogic/langchain-mcp](https://github.com/rectalogic/langchain-mcp) ☆`203`
 - A TypeScript framework for building MCP servers elegantly [wong2/litemcp](https://github.com/wong2/litemcp) ☆`184`
 - Universal RPC layer for AI agents [agentrpc/agentrpc](https://github.com/agentrpc/agentrpc) ☆`135`
@@ -3252,7 +3252,7 @@
 1. The fast, Pythonic way to build MCP servers and clients. [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`28,908`
 1. 3D architecture editor that agents drive over MCP [pascalorg/editor](https://github.com/pascalorg/editor) ☆`26,066`
 1. Official Python SDK for MCP servers and clients [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ☆`25,091`
-1. Automate browser based workflows with AI [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,632`
+1. Automates browser workflows with vision, on top of Playwright [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,632`
 1. Build n8n workflows with AI assistants [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ☆`23,361`
 1. Search text and audio captured from the screen [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) ☆`22,701`
 1. Self-hosted Douyin and TikTok download API [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) ☆`21,806`
@@ -3293,7 +3293,7 @@
 1. Build autonomous AI agents in Python. [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) ☆`7,973`
 1. Red-team scans of agents, MCP servers and jailbreaks [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) ☆`7,905`
 1. Community registry of MCP servers [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) ☆`7,543`
-1. Browser control for AI applications [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) ☆`7,467`
+1. Lets an AI app drive the signed-in Chrome on this computer [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) ☆`7,467`
 1. Shows browser logs in Cursor and other MCP IDEs [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) ☆`7,349`
 1. Cursor and Figma communication [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) ☆`7,150`
 1. WhatsApp MCP server [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) ☆`7,035`
