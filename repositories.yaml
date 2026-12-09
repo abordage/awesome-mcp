@@ -209,7 +209,7 @@ categories:
           - url: https://github.com/ukkit/memcord
             description: "Saves and searches chat history on the local machine"
           - url: https://github.com/Yuchen20/Memory-Plus
-            description: Enhanced persistent memory management
+            description: "Local RAG store of notes the agent can edit"
           - url: https://github.com/basicmachines-co/basic-memory
             description: AI conversations that remember context
           - url: https://github.com/DrDroidLab/open-index
@@ -221,22 +221,23 @@ categories:
           - url: https://github.com/knowall-ai/mcp-neo4j-agent-memory
             description: "Neo4j graph memory that maps entities and relations"
           - url: https://github.com/peless/claude-thread-continuity
-            description: Save and restore project context
+            description: "Saves and restores a Claude thread at the token limit"
           - url: https://github.com/doobidoo/MCP-Context-Provider
             description: Persistent tool context for AI models
           - url: https://github.com/hungryrobot1/MCP-PIF
-            description: Personal intelligence framework in Haskell
+            description: "Lambda calculus runtime that lets an agent build tools"
           - url: https://github.com/skydeckai/mcp-server-rememberizer
+            description: "Searches Rememberizer documents and Slack threads"
           - url: https://github.com/vectorize-io/hindsight
             description: "Memory that learns, rather than only storing chats"
           - url: https://github.com/JamesANZ/memory-mcp
-            description: Shared memory store and retrieval for multiple LLMs
+            description: "Knowledge graph and vector memory in embedded KuzuDB"
           - url: https://github.com/SebastiaanBoon/cloud-alter-ego
             description: Shared memory and rules for Claude, synced via Git.
           - url: https://github.com/mattjoyce/mcp-persona-sessions
           - url: https://github.com/MWG-Logan/Central-Memory-MCP
           - url: https://github.com/hubertciebiada/context-crystallizer
-            description: Large repos into AI-consumable knowledge for agents
+            description: "Turns a large repo into knowledge an agent can search"
           - url: https://github.com/mschultheiss83/context-processor
           - url: https://github.com/ginylil/context-templates
             description: "Public agent skills for Codex, Cursor, and Claude Code"
@@ -295,19 +296,19 @@ categories:
           - url: https://github.com/ZengLiangYi/ChatCrystal
             description: "Imports coding chats, distills notes, and searches them"
           - url: https://github.com/crewAIInc/enterprise-mcp-server
-            description: "Start a CrewAI deployment and check its status"
+            description: "Starts a CrewAI deployment and checks its status"
           - url: https://github.com/IzumiSy/mcp-duckdb-memory-server
-            description: "MCP Memory Server with DuckDB backend"
+            description: "Knowledge graph memory stored in DuckDB"
           - url: https://github.com/roampal-ai/roampal-core
             description: "Memory that promotes advice that worked and demotes what failed"
           - url: https://github.com/T1nker-1220/memories-with-lessons-mcp-server
-            description: "Memory server extended with lessons"
+            description: "Graph memory plus lessons from past errors"
           - url: https://github.com/BetaBots-LLC/callimachus
             description: "Searchable local index of coding-agent session history"
           - url: https://github.com/Abhigyan-Shekhar/Waggle-mcp
             description: "Project memory of decisions and their reasons"
           - url: https://github.com/Sivan22/mcp-sefaria-server
-            description: "Fetch and read Jewish texts through the API of Sefaria.org"
+            description: "Reads Jewish texts from the Sefaria API"
           - url: https://github.com/majiayu000/remem
             description: "Local memory for long coding sessions, with an audit trail"
           - url: https://github.com/nicholasglazer/gnosis-mcp
@@ -321,9 +322,9 @@ categories:
           - url: https://github.com/masondelan/selvedge
             description: "Why a decision was made, what was rejected, and the history"
           - url: https://github.com/Siddhant-K-code/memory-journal-mcp-server
-            description: "Search and analyze an iCloud photo library"
+            description: "Searches an iCloud Photos library"
           - url: https://github.com/TheStack-ai/jarvis-orb
-            description: "3D orb that shows Claude Code reasoning as it happens"
+            description: "Remembers decisions and shows reasoning as a 3D orb"
           - url: https://github.com/terrizoaguimor/celiums-memory
             description: "Memory, a journal and an ethics layer for agents"
           - url: https://github.com/get-engram/engram
@@ -331,13 +332,13 @@ categories:
           - url: https://github.com/VonderVuflya/Yggdrasil
             description: "Local memory in SQLite and markdown, de-duplicated"
           - url: https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS
-            description: "Choose what enters and leaves searchable memory"
+            description: "Local memory of files and chats, with a human gate"
           - url: https://github.com/paladini/mcp-me
-            description: "Local profile so an assistant knows who you are"
+            description: "Local profile so an assistant knows the user"
           - url: https://github.com/hjqcan/GoodMemory
             description: "Local memory for apps and coding agents, with an audit trail"
           - url: https://github.com/grooverLab/fable
-            description: "Local transcript of Claude Code sessions you can search exactly"
+            description: "Local exact search over Claude Code transcripts"
           - url: https://github.com/besslframework-stack/project-tessera
             description: "Local memory of what a conversation learned"
           - url: https://github.com/ihorponom/agentpack
@@ -347,11 +348,11 @@ categories:
           - url: https://github.com/michielinksee/linksee-memory
             description: "Local cross-agent memory, with a cache of file diffs"
           - url: https://github.com/remembra-ai/remembra
-            description: "Hand the next coding agent a summary built from git facts"
+            description: "Hands the next coding agent a summary built from git"
           - url: https://github.com/AliceLJY/recallnest
             description: "One memory, every terminal"
           - url: https://github.com/ashlesh-t/cognirepo
-            description: "Local cognitive infrastructure for AI coding agents"
+            description: "Symbol lookup and memory that cut tokens on a repo"
           - url: https://github.com/nachosystems/deep-thinker
             description: "Advanced cognitive reasoning MCP server - DAG thought graph, 10 strategies, metacognition, self-critique, knowledge integration, and pruning"
           - url: https://github.com/xChuCx/agent-memory
@@ -417,7 +418,7 @@ categories:
           - url: https://github.com/krimto-labs/krimto
             description: "Open-source team memory layer for AI coding agents - markdown files in git, user→team→org hierarchy, cross-vendor MCP server. Apache-2.0."
           - url: https://github.com/mlapeter/counterparts
-            description: "Memory for AI, modeled on human memory"
+            description: "The agent writes what it learned, and the rest fades"
           - url: https://github.com/mtct/journaling-mcp
             description: "MCP Server for journaling"
           - url: https://github.com/timmx7/acheron-mcp-server
@@ -485,9 +486,9 @@ categories:
           - url: https://github.com/rwnalds/engram
             description: "Shared memory in a git-backed markdown vault"
           - url: https://github.com/tonydzi/sqlite-graph-memory
-            description: "Agent memory for Claude Code, Cursor, Codex"
+            description: "Follows wikilinks across markdown notes for coding agents"
           - url: https://github.com/contextstream/mcp-server
-            description: Shared project context for AI coding agents across MCP clients
+            description: "Code search, graphs, and saved team decisions"
           - url: https://github.com/delorenj/mcp-qdrant-memory
             description: "Knowledge graph with semantic search in Qdrant"
           - url: https://github.com/walkover-mcp/liliphant
@@ -504,15 +505,16 @@ categories:
           - url: https://github.com/Prem5123/BookMCP
             description: "Local PDF book retrieval with page citations for agent system design"
           - url: https://github.com/apecloud/ApeRAG
-            description: Production GraphRAG with multi-modal
+            description: "GraphRAG with vector, full-text, and multimodal search"
           - url: https://github.com/graphlit/graphlit-mcp-server
+            description: "Ingests Slack, Drive, mail, and tickets into Graphlit"
           - url: https://github.com/hannesrudolph/mcp-ragdocs
-            description: MCP server for RAG document retrieval
+            description: "Retrieves documentation through vector search"
           - url: https://github.com/ragieai/ragie-mcp-server
           - url: https://github.com/run-llama/mcp-server-llamacloud
             description: LlamaCloud managed indexes connection
           - url: https://github.com/shinpr/mcp-local-rag
-            description: MCP server for local RAG operations
+            description: "Local semantic and keyword search over private docs"
           - url: https://github.com/vectara/vectara-mcp
           - url: https://github.com/GreatScottyMac/context-portal
             description: Memory bank MCP with knowledge graph
@@ -526,7 +528,7 @@ categories:
           - url: https://github.com/dmayboroda/minima
           - url: https://github.com/Lspace-io/lspace-server
           - url: https://github.com/heymrun/heym
-            description: "Run agent workflows, inspect each step and keep a person in control"
+            description: "Self-hosted runtime to run and inspect agent workflows"
           - url: https://github.com/lyonzin/knowledge-rag
             description: "Local RAG with hybrid search and reranking, no API key"
           - url: https://github.com/jztan/pdf-mcp
