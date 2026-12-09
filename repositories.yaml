@@ -2761,8 +2761,6 @@ categories:
           - url: https://github.com/paulvandermeijs/figma-mcp
           - url: https://github.com/modao-dev/modao-proto-mcp
             description: Connect Modao Proto to AI clients
-          - url: https://github.com/NonicaTeam/AI-Connector-for-Revit
-            description: "Inspects and edits elements in a Revit model"
           - url: https://github.com/starwind-ui/starwind-ui-mcp
             description: "Guides Starwind UI v3 in Astro, React, Vue, and Svelte"
           - url: https://github.com/kapilduraphe/webflow-mcp-server
@@ -2910,8 +2908,6 @@ categories:
             description: "Indexes library docs by the version you use"
           - url: https://github.com/modelcontextprotocol/quickstart-resources
             description: "Ships MCP tutorial servers and clients"
-          - url: https://github.com/context-hub/generator
-            description: "Reads and edits project files from one binary"
           - url: https://github.com/Kapeli/dash-mcp-server
             description: "Searches docsets installed in Dash"
           - url: https://github.com/spences10/mcp-svelte-docs
@@ -3994,6 +3990,8 @@ categories:
   - name: File Systems & Storage
     repos:
 
+      - url: https://github.com/context-hub/generator
+        description: "Reads and edits project files from one binary"
       - url: https://github.com/tidybytetools/pdf-table-pull-lite
         description: "Pull tables from local text PDFs into CSV files (CLI +"
       - url: https://github.com/tidybytetools/doc2md-lite
@@ -5444,6 +5442,8 @@ categories:
             description: 3D printing live status and control
       - name: CAD & Electronics
         repos:
+          - url: https://github.com/NonicaTeam/AI-Connector-for-Revit
+            description: "Inspects and edits elements in a Revit model"
           - url: https://github.com/daobataotie/CAD-MCP
             description: "CAD MCP Server"
           - url: https://github.com/puran-water/autocad-mcp
