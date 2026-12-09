@@ -2438,8 +2438,6 @@ categories:
             description: "Calls JSON-RPC methods described by OpenRPC"
           - url: https://github.com/webflow/mcp-server
           - url: https://github.com/apimatic/apimatic-validator-mcp
-          - url: https://github.com/Jktfe/serveMyAPI
-            description: "Stores API keys in the local keychain or an encrypted file"
           - url: https://github.com/alimo7amed93/webhook-tester-mcp
           - url: https://github.com/JordanDalton/RestCsvMcpServer
           - url: https://github.com/zazencodes/public-apis-mcp
@@ -7029,6 +7027,8 @@ categories:
     subcategories:
       - name: Identity & Access
         repos:
+          - url: https://github.com/Jktfe/serveMyAPI
+            description: "Stores API keys in the local keychain or an encrypted file"
           - url: https://github.com/firstorderai/authenticator_mcp
             description: Authenticator App for AI agents
           - url: https://github.com/hieuttmmo/entraid-mcp-server
