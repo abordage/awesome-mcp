@@ -3486,6 +3486,8 @@ categories:
             description: "Runs pytest, Jest, Cypress, Go, and Maestro tests"
           - url: https://github.com/getmockd/mockd
             description: "Mocks HTTP, gRPC, MQTT, GraphQL, and WebSocket in one binary"
+          - url: https://github.com/themalmicompany/malm
+            description: "Runs agents on real tasks with your MCP server or CLI and grades the result"
           - url: https://github.com/mclenhard/mcp-evals
             description: "Scores MCP tools with a model and offers a GitHub Action"
           - url: https://github.com/ai-dashboad/flutter-skill
