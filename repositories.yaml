@@ -859,6 +859,8 @@ categories:
             description: "Read-only directory of MCP servers and skills for engineering."
           - url: https://github.com/Jackalope-Dev/allmcps-server
             description: "Search the AllMCPs directory and get install configs"
+          - url: https://github.com/plugmcp-ai/plugmcp-mcp
+            description: "Search the PlugMCP directory of MCP servers and agent skills."
           - url: https://github.com/badkk/awesome-crypto-mcp-servers
             description: "Curated list of MCP servers for crypto"
           - url: https://github.com/orliesaurus/pulsemcp-server
