@@ -598,6 +598,8 @@ categories:
         description: "MCP server for Perspective AI"
       - url: https://github.com/oculairmedia/Letta-MCP-server
         description: "Manages a Letta server and talks to its agents"
+      - url: https://github.com/baidubce/app-builder
+        description: "Client for Baidu AppBuilder models, components, RAG, and workflows"
   - name: Aggregators & Gateways
     subcategories:
       - name: Aggregators
@@ -2525,6 +2527,8 @@ categories:
           - url: https://github.com/deployhq/deployhq-mcp-server
           - url: https://github.com/launchdarkly/mcp-server
             description: "Serves LaunchDarkly flags for EU and Federal hosts"
+          - url: https://github.com/reflagcom/javascript
+            description: "TypeScript feature-flag SDKs for web, mobile, Node, and OpenFeature"
           - url: https://github.com/OctopusDeploy/mcp-server
             description: "Retired; Octopus Server 2026.3 serves MCP itself"
           - url: https://github.com/Cronlytic/cronlytic-mcp-server
@@ -2603,6 +2607,8 @@ categories:
             description: "Shows method and database impact from Lineai"
           - url: https://github.com/janreges/ai-distiller
             description: "Extracts public signatures and types from a codebase"
+          - url: https://github.com/AB498/code-context-provider-mcp
+            description: "Extracts symbols from JavaScript, TypeScript, and Python"
           - url: https://github.com/sapientpants/sonarqube-mcp-server
           - url: https://github.com/semgrep/mcp
           - url: https://github.com/SonarSource/sonarqube-mcp-server
@@ -2990,6 +2996,8 @@ categories:
             description: "Builds and tests an Xcode project and returns errors"
           - url: https://github.com/laurynas-biveinis/elisp-dev-mcp
             description: "Gives an agent Elisp tools inside Emacs"
+          - url: https://github.com/bhauman/clojure-mcp
+            description: "Connects a coding agent to a Clojure REPL"
           - url: https://github.com/marimo-team/codemirror-mcp
             description: "Adds MCP resource mentions to a CodeMirror editor"
           - url: https://github.com/hloiseau/mcp-gopls
@@ -2997,8 +3005,6 @@ categories:
           - url: https://github.com/nzrsky/xctools-mcp-server
           - url: https://github.com/bigcodegen/mcp-neovim-server
             description: "Drives Neovim buffers, commands, and search"
-          - url: https://github.com/AB498/code-context-provider-mcp
-            description: "Extracts symbols from JavaScript, TypeScript, and Python"
           - url: https://github.com/AI-QL/mcp-devcontainers
           - url: https://github.com/Oncorporation/filesystem_server
             description: "Give AI agents access to additional folders in Visual"
@@ -3074,11 +3080,7 @@ categories:
             description: "Scaffolds a TypeScript MCP server and registers it in editors"
           - url: https://github.com/super-i-tech/mcp_plexus
             description: "Hosts multi-tenant MCP servers on FastMCP, with OAuth"
-          - url: https://github.com/reflagcom/javascript
-            description: "TypeScript feature-flag SDKs for web, mobile, Node, and OpenFeature"
           - url: https://github.com/mumez/pharo-smalltalk-interop-mcp-server
-          - url: https://github.com/bhauman/clojure-mcp
-            description: "Connects a coding agent to a Clojure REPL"
           - url: https://github.com/kpavlov/tachyon
             description: "Runs Java and Kotlin MCP servers on Netty, with optional sessions"
 
@@ -3104,8 +3106,6 @@ categories:
             description: "Unofficial Go SDK for typed MCP servers and clients"
           - url: https://github.com/modelcontextprotocol/ruby-sdk
             description: "Official Ruby SDK for MCP servers and clients"
-          - url: https://github.com/baidubce/app-builder
-            description: "Client for Baidu AppBuilder models, components, RAG, and workflows"
           - url: https://github.com/zcaceres/easy-mcp
             description: "Beta TypeScript API for MCP tools, prompts, and resources"
           - url: https://github.com/agentfront/frontmcp
@@ -3114,8 +3114,6 @@ categories:
             description: "Tracks MCP tool calls and intent in TypeScript"
           - url: https://github.com/justjoehere/mcp_gradio_client
             description: "Example of a Gradio UI built on the MCP Python client"
-          - url: https://github.com/edwin-finance/edwin
-            description: "Lets agents lend, borrow, and add liquidity across chains"
           - url: https://github.com/agentcathq/agentcat-python-sdk
             description: "Tracks MCP tool calls and intent in Python"
           - url: https://github.com/micl2e2/mcpc
@@ -3138,8 +3136,6 @@ categories:
             description: "Common Lisp SDK for Model Context Protocol (MCP) and Agent-to-Agent Protocol (A2A)"
           - url: https://github.com/modelcontextprotocol/ext-apps
             description: "Spec and SDK for MCP apps embedded in a chat"
-          - url: https://github.com/xzq-xu/jvm-mcp-server
-            description: "Inspects a live JVM with jps, jstack, and jmap"
           - url: https://github.com/php-mcp/client
             description: "PHP client for MCP servers over stdio and server-sent events"
           - url: https://github.com/posit-dev/mcptools
@@ -4329,6 +4325,8 @@ categories:
             description: "Send BNB, move BEP-20 tokens and call contracts on BSC"
           - url: https://github.com/demcp/demcp-defillama-mcp
             description: "DeFi protocol data from DefiLlama"
+          - url: https://github.com/edwin-finance/edwin
+            description: "Lets agents lend, borrow, and add liquidity across chains"
           - url: https://github.com/dcSpark/mcp-server-helius
             description: "an Model Context Protocol (MCP) server that provides Claude with access to Solana blockchain data via the Helius API."
           - url: https://github.com/aifusionone/allai-mcp
@@ -5924,6 +5922,8 @@ categories:
         description: "Official Datadog MCP Server"
       - url: https://github.com/dynatrace-oss/dynatrace-managed-mcp
         description: "Query a self-hosted Dynatrace Managed instance"
+      - url: https://github.com/xzq-xu/jvm-mcp-server
+        description: "Inspects a live JVM with jps, jstack, and jmap"
   - name: Productivity
     subcategories:
       - name: Atlassian
