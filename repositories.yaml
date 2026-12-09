@@ -1636,8 +1636,6 @@ categories:
           - url: https://github.com/Kashyap-AI-ML-Solutions/webex-messaging-mcp-server
           - url: https://github.com/wassengerhq/mcp-wassenger
             description: "WhatsApp Business API tools for any MCP client"
-          - url: https://github.com/pubnub/pubnub-mcp-server
-            description: "Reads PubNub SDK docs and manages apps, messages, and presence"
           - url: https://github.com/Tencent-RTC/mcp
             description: "MCP server for Tencent RTC (TRTC/IM/Call/Live/Room) docs & APIs"
           - url: https://github.com/netease-im/yunxin-mcp-server
@@ -1648,8 +1646,6 @@ categories:
             description: "Runs a personal Telegram account, self-hosted or hosted"
           - url: https://github.com/leshchenko1979/fast-mcp-telegram
             description: "Exposes eight Telegram tools over HTTP or stdio"
-          - url: https://github.com/yjcho9317/nworks
-            description: "Operates LINE WORKS messages, calendar, drive, mail, tasks, and boards"
           - url: https://github.com/belaytzev/Telebrief
             description: "Summarizes Telegram channels and chats into a daily or weekly digest"
           - url: https://github.com/EthanQC/feishu-user-plugin
@@ -1698,8 +1694,6 @@ categories:
         repos:
           - url: https://github.com/discourse/discourse-mcp
             description: "Searches Discourse topics and posts, and can write when enabled"
-          - url: https://github.com/jagan-shanmugam/mattermost-mcp-host
-            description: "Connects Mattermost to MCP servers through LangGraph"
           - url: https://github.com/korotovsky/slack-mcp-server
             description: "Reads Slack channels and DMs and posts only when enabled"
           - url: https://github.com/SaseQ/discord-mcp
@@ -1710,8 +1704,6 @@ categories:
             description: "Reads and posts Slack channels and threads through a bot"
           - url: https://github.com/knocklabs/agent-toolkit
           - url: https://github.com/AshDevFr/discourse-mcp-server
-          - url: https://github.com/joinly-ai/joinly
-            description: "Joins Google Meet, Zoom, or Teams and speaks or chats in the call"
           - url: https://github.com/chatmcp/mcp-server-chatsum
           - url: https://github.com/jtalk22/slack-mcp-server
             description: "Reads Slack from a Chrome session, including files and canvases"
@@ -1727,6 +1719,8 @@ categories:
             description: "Sends text, markdown, and images to a WeCom group robot"
       - name: Voice & Telephony
         repos:
+          - url: https://github.com/joinly-ai/joinly
+            description: "Joins Google Meet, Zoom, or Teams and speaks or chats in the call"
           - url: https://github.com/gerkensm/callcenter.js-mcp
           - url: https://github.com/khan2a/telephony-mcp-server
           - url: https://github.com/ChatterBoxIO/chatterboxio-mcp-server
@@ -1748,8 +1742,6 @@ categories:
             description: "Remote MCP server that phones businesses for your agent"
           - url: https://github.com/Hire-Overseas/humancalls-mcp
             description: "A person phones a US or Canadian business for your agent"
-          - url: https://github.com/winfunc/asterisk-mcp-server
-            description: "Scans code snippets and changes for security issues"
           - url: https://github.com/skeptrunedev/call4me
             description: "Calls via Telnyx and a live voice model and returns a transcript"
           - url: https://github.com/ictinnovations/ictfax-mcp
@@ -2376,6 +2368,8 @@ categories:
     subcategories:
       - name: API Tools
         repos:
+          - url: https://github.com/pubnub/pubnub-mcp-server
+            description: "Reads PubNub SDK docs and manages apps, messages, and presence"
           - url: https://github.com/Arize-ai/text-to-graphql-mcp
             description: MCP server for text-to-GraphQL conversion
           - url: https://github.com/blurrah/mcp-graphql
@@ -2519,6 +2513,8 @@ categories:
             description: "Unofficial MCP server for Make.com build, validate & deploy automation scenarios with AI. 200+ modules, auto-healing blueprints, router support. Community project, not affiliated"
       - name: Code Analysis
         repos:
+          - url: https://github.com/winfunc/asterisk-mcp-server
+            description: "Scans code snippets and changes for security issues"
           - url: https://github.com/admica/FileScopeMCP
             description: Codebase dependency diagrams
           - url: https://github.com/ai-1st/deepview-mcp
@@ -5018,6 +5014,8 @@ categories:
             description: "MCP server for OpenWeatherMap API integration"
   - name: MCP Clients
     repos:
+      - url: https://github.com/jagan-shanmugam/mattermost-mcp-host
+        description: "Connects Mattermost to MCP servers through LangGraph"
       - url: https://github.com/Mubboo-Ai/mubboo-flights-mcp
         description: "MIT client examples and connection configs"
       - url: https://github.com/mario-andreschak/FLUJO
@@ -5861,6 +5859,8 @@ categories:
             description: "Open source MCP server for Jira & Atlassian - manage issues, sprints & Confluence via Claude, Cursor, or any MCP client. No install, just npx."
       - name: Collaboration
         repos:
+          - url: https://github.com/yjcho9317/nworks
+            description: "Operates LINE WORKS messages, calendar, drive, mail, tasks, and boards"
           - url: https://github.com/Fibery-inc/fibery-mcp-server
             description: MCP server for Fibery workspace integration
           - url: https://github.com/hiromitsusasaki/raindrop-io-mcp-server
