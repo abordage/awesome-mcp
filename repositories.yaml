@@ -75,8 +75,6 @@ categories:
             description: "Local desktop coding agent, bring your own key"
           - url: https://github.com/xianyu-sheng/Xenon
             description: "Verifiable AI coding agent harness with an evidence hash-chain"
-          - url: https://github.com/yolfinance/yolfi-agent
-            description: "Payment links and checkout for AI agents"
       - name: Human-in-the-Loop
         repos:
           - url: https://github.com/ttommyth/interactive-mcp
@@ -147,8 +145,6 @@ categories:
             description: "Think step while the agent uses other tools"
           - url: https://github.com/nikkoxgonzales/crash-mcp
             description: Structured reasoning with step validation
-          - url: https://github.com/hyperb1iss/lucidity-mcp
-            description: "Reviews a git diff for complexity and security"
           - url: https://github.com/aquarius-wing/actor-critic-thinking-mcp
             description: Dual-perspective thinking analysis server
           - url: https://github.com/Sim-xia/Blind-Auditor
@@ -2486,6 +2482,8 @@ categories:
         repos:
           - url: https://github.com/admica/FileScopeMCP
             description: Codebase dependency diagrams
+          - url: https://github.com/hyperb1iss/lucidity-mcp
+            description: "Reviews a git diff for complexity and security"
           - url: https://github.com/vitali87/code-graph-rag
             description: Knowledge graph RAG for multi-language codebase analysis
           - url: https://github.com/ArchAI-Labs/fastmcp-sonarqube-metrics
@@ -4242,6 +4240,8 @@ categories:
             description: "MCP server for M-PESA Daraja API - STK push, B2C, balance, status"
           - url: https://github.com/craigmbrown/blindoracle-mcp
             description: ERC-8004 agent passports, x402 USDC on Base, MASSAT audits
+          - url: https://github.com/yolfinance/yolfi-agent
+            description: "Payment links and checkout for AI agents"
       - name: Stock Data & Analytics
         repos:
           - url: https://github.com/anirbanbasu/frankfurtermcp
