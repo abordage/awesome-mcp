@@ -706,8 +706,6 @@ categories:
             description: "Turns existing APIs and MCP servers into MCP endpoints"
           - url: https://github.com/docker/mcp-gateway
             description: "CLI plugin that runs MCP servers from the Docker catalog"
-          - url: https://github.com/obot-platform/obot
-            description: "Governs models, MCP servers, and agent access for an org"
           - url: https://github.com/TheLunarCompany/lunar
             description: "Governs outbound API and agent traffic, with live metrics"
           - url: https://github.com/Nexus-Router/nexus
@@ -790,6 +788,8 @@ categories:
             description: Universal AI platform with MCP and multi-provider support
           - url: https://github.com/Markgatcha/universal-mcp-toolkit
             description: "Monorepo of MCP servers and a shared config"
+          - url: https://github.com/obot-platform/obot
+            description: "Governs models, MCP servers, and agent access for an org"
           - url: https://github.com/wegotdocs/open-mcp
             description: Open standard and registry for converting web APIs into MCP servers
           - url: https://github.com/hashgraph-online/hashnet-mcp
