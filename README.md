@@ -168,6 +168,7 @@
 <a id="ai-agents--code-assistants"></a>
 **Code Assistants**
 
+- Runs an agent workspace for research, writing, and coding [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,913`
 - Semantic code retrieval and editing toolkit [oraios/serena](https://github.com/oraios/serena) ☆`32,074`
 - Asks until the goal is a spec, then checks the agent's work [Q00/ouroboros](https://github.com/Q00/ouroboros) ☆`6,420`
 - Obsolete pair programmer for Claude Desktop [ezyang/codemcp](https://github.com/ezyang/codemcp) ☆`1,604`
@@ -802,80 +803,78 @@
 - Calls via Telnyx and a live voice model and returns a transcript [skeptrunedev/call4me](https://github.com/skeptrunedev/call4me) ☆`21`
 - Places a self-hosted phone call the user can interrupt [mohitbadwal/ringback](https://github.com/mohitbadwal/ringback) ☆`35`
 - Reads ICTPBX extensions, DIDs, trunks, tenants, and statistics [ictinnovations/ictpbx-mcp](https://github.com/ictinnovations/ictpbx-mcp) ☆`16`
-- Callcenter.JS AI Voice Agent VOIP Connector, MCP + CLI [gerkensm/callcenter.js-mcp](https://github.com/gerkensm/callcenter.js-mcp) ☆`25`
+- Places a VoIP call and runs the conversation [gerkensm/callcenter.js-mcp](https://github.com/gerkensm/callcenter.js-mcp) ☆`25`
 ## Data & Analytics
 
 
 <a id="data--analytics--aiml-platforms"></a>
 **AI/ML Platforms**
 
-- New model and product names before keyword tools [zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) ☆`2,269`
-- AI data, model, app quality evaluation [MigoXLab/dingo](https://github.com/MigoXLab/dingo) ☆`771`
-- HuggingFace Spaces integration [evalstate/mcp-hfspace](https://github.com/evalstate/mcp-hfspace) ☆`386`
-- Hugging Face MCP Server [huggingface/hf-mcp-server](https://github.com/huggingface/hf-mcp-server) ☆`329`
-- Model Context Protocol (MCP) Server for dify workflows [YanxingLiu/dify-mcp-server](https://github.com/YanxingLiu/dify-mcp-server) ☆`278`
-- MCP Server for AI Summarization [0xshellming/mcp-summarizer](https://github.com/0xshellming/mcp-summarizer) ☆`166`
-- Optuna hyperparameter optimization [optuna/optuna-mcp](https://github.com/optuna/optuna-mcp) ☆`95`
-- Chronulus AI forecasting and prediction agents [ChronulusAI/chronulus-mcp](https://github.com/ChronulusAI/chronulus-mcp) ☆`113`
-- ZenML MLOps platform connection [zenml-io/mcp-zenml](https://github.com/zenml-io/mcp-zenml) ☆`49`
-- MCP server for Dify workflow invocation [gotoolkits/mcp-difyworkflow-server](https://github.com/gotoolkits/mcp-difyworkflow-server) ☆`62`
-- MCP server for Kaggle [arrismo/kaggle-mcp](https://github.com/arrismo/kaggle-mcp) ☆`39`
-- Lightweight MCP server for ClearML [prassanna-ravishankar/clearml-mcp](https://github.com/prassanna-ravishankar/clearml-mcp) ☆`17`
-- MCP server for Label Studio data labeling [HumanSignal/label-studio-mcp-server](https://github.com/HumanSignal/label-studio-mcp-server) ☆`40`
-- MCP server for Hugging Face dataset viewer [privetin/dataset-viewer](https://github.com/privetin/dataset-viewer) ☆`31`
+- Evaluates the quality of AI data, models, and apps [MigoXLab/dingo](https://github.com/MigoXLab/dingo) ☆`771`
+- Calls Hugging Face Spaces and is replaced by the official server [evalstate/mcp-hfspace](https://github.com/evalstate/mcp-hfspace) ☆`386`
+- Searches the Hugging Face Hub and calls Gradio apps [huggingface/hf-mcp-server](https://github.com/huggingface/hf-mcp-server) ☆`329`
+- Invokes Dify workflows by their app keys [YanxingLiu/dify-mcp-server](https://github.com/YanxingLiu/dify-mcp-server) ☆`278`
+- Summarizes text, pages, PDFs, and EPUB books with Gemini [0xshellming/mcp-summarizer](https://github.com/0xshellming/mcp-summarizer) ☆`166`
+- Runs Optuna studies and plots the results [optuna/optuna-mcp](https://github.com/optuna/optuna-mcp) ☆`95`
+- Chats with Chronulus forecasting and prediction agents [ChronulusAI/chronulus-mcp](https://github.com/ChronulusAI/chronulus-mcp) ☆`113`
+- Reads ZenML pipelines and models, and can trigger a run [zenml-io/mcp-zenml](https://github.com/zenml-io/mcp-zenml) ☆`49`
+- Lists named Dify workflows and runs them [gotoolkits/mcp-difyworkflow-server](https://github.com/gotoolkits/mcp-difyworkflow-server) ☆`62`
+- Searches and downloads Kaggle datasets [arrismo/kaggle-mcp](https://github.com/arrismo/kaggle-mcp) ☆`39`
+- Reads ClearML experiments, metrics, and models [prassanna-ravishankar/clearml-mcp](https://github.com/prassanna-ravishankar/clearml-mcp) ☆`17`
+- Manages Label Studio projects, tasks, predictions [HumanSignal/label-studio-mcp-server](https://github.com/HumanSignal/label-studio-mcp-server) ☆`40`
+- Browses Hugging Face dataset rows, stats, and search [privetin/dataset-viewer](https://github.com/privetin/dataset-viewer) ☆`31`
 
 <a id="data--analytics--data-apis"></a>
 **Data APIs**
 
 - Paid tools for search, markets, crypto, and trades [BlockRunAI/blockrun-mcp](https://github.com/BlockRunAI/blockrun-mcp) ☆`393`
-- MCP server for Israel Government Data [aviveldan/datagov-mcp](https://github.com/aviveldan/datagov-mcp) ☆`145`
-- Personal data hub for AI from Steam, YouTube, Bilibili [YangLiangwei/PersonalizationMCP](https://github.com/YangLiangwei/PersonalizationMCP) ☆`64`
-- World Bank open data API [anshumax/world_bank_mcp_server](https://github.com/anshumax/world_bank_mcp_server) ☆`50`
-- Brazilian crop prices, trade, climate and fire data [bruno-portfolio/agrobr-mcp](https://github.com/bruno-portfolio/agrobr-mcp) ☆`31`
-- US federal and state contracting, spending and sanctions data [cliwant/mcp-sam-gov](https://github.com/cliwant/mcp-sam-gov) ☆`21`
-- Jellyfish MCP server [Jellyfish-AI/jellyfish-mcp](https://github.com/Jellyfish-AI/jellyfish-mcp) ☆`19`
-- InfraNode - free, key-less open-data REST API + MCP server [street1983nk/infranode](https://github.com/street1983nk/infranode) ☆`19`
-- Automotive Data for AI Agents [drivly/auto-dev-skill](https://github.com/drivly/auto-dev-skill) ☆`20`
-- US Treasury fiscal data [QuantGeekDev/fiscal-data-mcp](https://github.com/QuantGeekDev/fiscal-data-mcp) ☆`20`
+- Searches Israel open data and can chart or map it [aviveldan/datagov-mcp](https://github.com/aviveldan/datagov-mcp) ☆`145`
+- Reads Steam, YouTube, Bilibili, Spotify, and Reddit [YangLiangwei/PersonalizationMCP](https://github.com/YangLiangwei/PersonalizationMCP) ☆`64`
+- Lists World Bank countries and their indicators [anshumax/world_bank_mcp_server](https://github.com/anshumax/world_bank_mcp_server) ☆`50`
+- Reads Brazilian crop prices, trade, climate, and fires [bruno-portfolio/agrobr-mcp](https://github.com/bruno-portfolio/agrobr-mcp) ☆`31`
+- Reads US federal and state contracts, spending, and sanctions [cliwant/mcp-sam-gov](https://github.com/cliwant/mcp-sam-gov) ☆`21`
+- Reads Jellyfish engineering metrics, teams, and delivery [Jellyfish-AI/jellyfish-mcp](https://github.com/Jellyfish-AI/jellyfish-mcp) ☆`19`
+- Reads open data for 84 German cities, including transit [street1983nk/infranode](https://github.com/street1983nk/infranode) ☆`19`
+- Searches car listings, decodes VINs, and checks recalls [drivly/auto-dev-skill](https://github.com/drivly/auto-dev-skill) ☆`20`
+- Reads daily US Treasury statements and recent history [QuantGeekDev/fiscal-data-mcp](https://github.com/QuantGeekDev/fiscal-data-mcp) ☆`20`
 
 <a id="data--analytics--data-exploration"></a>
 **Data Exploration**
 
-- Interactive CSV data exploration [reading-plus-ai/mcp-server-data-exploration](https://github.com/reading-plus-ai/mcp-server-data-exploration) ☆`544`
-- Data Analysis With Vibes [kdqed/zaturn](https://github.com/kdqed/zaturn) ☆`75`
-- AI-powered CSV data manipulation and analysis [santoshray02/csv-editor](https://github.com/santoshray02/csv-editor) ☆`25`
-- NetworkX graph algorithms for AI conversations [brightlikethelight/networkx-mcp-server](https://github.com/brightlikethelight/networkx-mcp-server) ☆`22`
-- JSON MCP server to filter only relevant data for your LLM [kehvinbehvin/json-mcp-filter](https://github.com/kehvinbehvin/json-mcp-filter) ☆`26`
+- Loads a CSV and runs Python on it [reading-plus-ai/mcp-server-data-exploration](https://github.com/reading-plus-ai/mcp-server-data-exploration) ☆`544`
+- Queries databases and files with SQL and plots results [kdqed/zaturn](https://github.com/kdqed/zaturn) ☆`75`
+- Edits CSV, Excel, Parquet, and JSON files, with undo [santoshray02/csv-editor](https://github.com/santoshray02/csv-editor) ☆`25`
+- Builds graphs and runs NetworkX algorithms [brightlikethelight/networkx-mcp-server](https://github.com/brightlikethelight/networkx-mcp-server) ☆`22`
+- Filters JSON from files or URLs and builds a schema [kehvinbehvin/json-mcp-filter](https://github.com/kehvinbehvin/json-mcp-filter) ☆`26`
 
 <a id="data--analytics--data-platforms"></a>
 **Data Platforms**
 
-- Query Engine for AI Analytics - self-reasoning agents on live data [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,913`
 - Edits Power BI semantic models from an agent [microsoft/powerbi-modeling-mcp](https://github.com/microsoft/powerbi-modeling-mcp) ☆`1,321`
-- A MCP (Model Context Protocol) server for interacting with dbt. [dbt-labs/dbt-mcp](https://github.com/dbt-labs/dbt-mcp) ☆`626`
-- Official MCP server for Tableau data [tableau/tableau-mcp](https://github.com/tableau/tableau-mcp) ☆`386`
-- Apache Spark History Server bridge [kubeflow/mcp-apache-spark-history-server](https://github.com/kubeflow/mcp-apache-spark-history-server) ☆`211`
-- Fabric Real-Time Intelligence server [microsoft/fabric-rti-mcp](https://github.com/microsoft/fabric-rti-mcp) ☆`136`
-- Official MCP server for DataHub [acryldata/mcp-server-datahub](https://github.com/acryldata/mcp-server-datahub) ☆`85`
-- Model Context Protocol (MCP) Server for the Keboola Platform [keboola/mcp-server](https://github.com/keboola/mcp-server) ☆`84`
+- Queries dbt models and runs jobs, SQL, and the CLI [dbt-labs/dbt-mcp](https://github.com/dbt-labs/dbt-mcp) ☆`626`
+- Queries Tableau data and browses workbooks and views [tableau/tableau-mcp](https://github.com/tableau/tableau-mcp) ☆`386`
+- Inspects Spark jobs in the History Server [kubeflow/mcp-apache-spark-history-server](https://github.com/kubeflow/mcp-apache-spark-history-server) ☆`211`
+- Queries Fabric Eventhouse and manages Eventstreams [microsoft/fabric-rti-mcp](https://github.com/microsoft/fabric-rti-mcp) ☆`136`
+- Searches DataHub assets and traces their lineage [acryldata/mcp-server-datahub](https://github.com/acryldata/mcp-server-datahub) ☆`85`
+- Exposes Keboola storage, SQL, and job triggers [keboola/mcp-server](https://github.com/keboola/mcp-server) ☆`84`
 - Deprecated local search over the Atlan catalog [atlanhq/agent-toolkit](https://github.com/atlanhq/agent-toolkit) ☆`43`
-- Alibaba Cloud DataWorks API integration [aliyun/alibabacloud-dataworks-mcp-server](https://github.com/aliyun/alibabacloud-dataworks-mcp-server) ☆`60`
-- The ThoughtSpot MCP Server [thoughtspot/mcp-server](https://github.com/thoughtspot/mcp-server) ☆`36`
-- GrowthBook flags and experiments [growthbook/growthbook-mcp](https://github.com/growthbook/growthbook-mcp) ☆`26`
-- MCP Server for Databricks [JordiNeil/mcp-databricks-server](https://github.com/JordiNeil/mcp-databricks-server) ☆`50`
-- AI agents interact with Databricks [RafaelCartenet/mcp-databricks-server](https://github.com/RafaelCartenet/mcp-databricks-server) ☆`43`
-- Watsonx Data Intelligence gateway across microservices [IBM/data-intelligence-mcp-server](https://github.com/IBM/data-intelligence-mcp-server) ☆`21`
-- Call the Alation API from agent workflows [Alation/alation-ai-agent-sdk](https://github.com/Alation/alation-ai-agent-sdk) ☆`19`
-- MCP server for Apache Gravitino [datastrato/mcp-server-gravitino](https://github.com/datastrato/mcp-server-gravitino) ☆`23`
-- Dbt documentation interaction [mattijsdp/dbt-docs-mcp](https://github.com/mattijsdp/dbt-docs-mcp) ☆`23`
-- Microsoft Fabric workspaces, lakehouses, and PySpark notebooks [datumnova/ms-fabric-mcp](https://github.com/datumnova/ms-fabric-mcp) ☆`17`
-- Ask Databricks Genie questions and run SQL queries [yashshingvi/databricks-genie-MCP](https://github.com/yashshingvi/databricks-genie-MCP) ☆`17`
+- Manages DataWorks resources via the Open API [aliyun/alibabacloud-dataworks-mcp-server](https://github.com/aliyun/alibabacloud-dataworks-mcp-server) ☆`60`
+- Queries a ThoughtSpot instance and returns live answers [thoughtspot/mcp-server](https://github.com/thoughtspot/mcp-server) ☆`36`
+- Reads and writes GrowthBook flags and experiments [growthbook/growthbook-mcp](https://github.com/growthbook/growthbook-mcp) ☆`26`
+- Runs Databricks SQL and lists jobs [JordiNeil/mcp-databricks-server](https://github.com/JordiNeil/mcp-databricks-server) ☆`50`
+- Reads Databricks Unity Catalog and runs SQL [RafaelCartenet/mcp-databricks-server](https://github.com/RafaelCartenet/mcp-databricks-server) ☆`43`
+- Governs IBM metadata, quality, and lineage [IBM/data-intelligence-mcp-server](https://github.com/IBM/data-intelligence-mcp-server) ☆`21`
+- Searches an Alation catalog and can write SQL against it [Alation/alation-ai-agent-sdk](https://github.com/Alation/alation-ai-agent-sdk) ☆`19`
+- Manages Gravitino catalogs, tables, tags, and models [datastrato/mcp-server-gravitino](https://github.com/datastrato/mcp-server-gravitino) ☆`23`
+- Searches a local dbt manifest, docs, and lineage [mattijsdp/dbt-docs-mcp](https://github.com/mattijsdp/dbt-docs-mcp) ☆`23`
+- Manages Fabric workspaces, lakehouses, and notebooks [datumnova/ms-fabric-mcp](https://github.com/datumnova/ms-fabric-mcp) ☆`17`
+- Asks Databricks Genie and returns SQL plus results [yashshingvi/databricks-genie-MCP](https://github.com/yashshingvi/databricks-genie-MCP) ☆`17`
 
 <a id="data--analytics--jupyter--notebooks"></a>
 **Jupyter & Notebooks**
 
-- Model Context Protocol (MCP) Server for Jupyter. [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) ☆`1,339`
-- A Model Context Protocol (MCP) for Jupyter Notebook [jjsantos01/jupyter-notebook-mcp](https://github.com/jjsantos01/jupyter-notebook-mcp) ☆`128`
+- Edits Jupyter notebooks and runs their cells [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) ☆`1,339`
+- Drives Jupyter Notebook 6: insert, run, and read cells [jjsantos01/jupyter-notebook-mcp](https://github.com/jjsantos01/jupyter-notebook-mcp) ☆`128`
 - Create and edit Jupyter notebooks [UsamaK98/python-notebook-mcp](https://github.com/UsamaK98/python-notebook-mcp) ☆`46`
 - AI agents in interactive R sessions [phisanti/MCPR](https://github.com/phisanti/MCPR) ☆`26`
 - Colab notebooks with GPU control, including on Windows [SebastianGilPinzon/colab-mcp](https://github.com/SebastianGilPinzon/colab-mcp) ☆`25`
@@ -2794,6 +2793,7 @@
 - News, geopolitics and infrastructure on one dashboard [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ☆`91,630`
 - Free, open-source MCP server for Chinese-language AI news [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ☆`11,976`
 - Live news, ratings and trading signals from many sources [6551Team/opennews-mcp](https://github.com/6551Team/opennews-mcp) ☆`2,451`
+- Reports new AI model and product names before keyword tools [zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) ☆`2,269`
 - Extract what matters from any media source [lfnovo/content-core](https://github.com/lfnovo/content-core) ☆`190`
 - Trending topics on major Chinese platforms [wopal-cn/mcp-hotnews-server](https://github.com/wopal-cn/mcp-hotnews-server) ☆`202`
 - MCP server for Google News integration [ChanMeng666/server-google-news](https://github.com/ChanMeng666/server-google-news) ☆`133`
@@ -3237,7 +3237,7 @@
 1. Persistent graph of code, docs and infrastructure [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ☆`49,785`
 1. Chat app with agents, MCP and many model providers [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`47,954`
 1. Lets an agent drive pages through accessibility snapshots [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`40,803`
-1. Query Engine for AI Analytics - self-reasoning agents on live data [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,913`
+1. Runs an agent workspace for research, writing, and coding [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,913`
 1. "Vibe-Trading: Your Personal Trading Agent" [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`39,799`
 1. Draw and edit draw.io diagrams by chatting [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,436`
 1. MCP server for CUA platform [trycua/cua](https://github.com/trycua/cua) ☆`35,176`
