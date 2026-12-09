@@ -1103,8 +1103,6 @@ categories:
         description: "Controls the macOS mouse and keyboard through SwiftAutoGUI"
       - url: https://github.com/JoshuaRileyDev/mac-apps-launcher
         description: "Lists and launches macOS apps, and opens files in them"
-      - url: https://github.com/InsForge/insforge-mcp
-        description: "Lets a coding agent add auth, a database, storage, and functions"
       - url: https://github.com/paracetamol951/P-Link-MCP
       - url: https://github.com/peakmojo/applescript-mcp
         description: "Runs AppleScript to control the Mac"
@@ -1147,8 +1145,6 @@ categories:
         description: "Clicks and types in the background via accessibility"
       - url: https://github.com/Harusame64/desktop-touch-mcp
         description: "Drives Windows apps by control name, not by pixels"
-      - url: https://github.com/faze79/WPFVisualTreeMcp
-        description: "Inspects a running WPF app and records the steps as tests"
       - url: https://github.com/amol21p/mcp-interactive-terminal
         description: "Opens REPLs, SSH, database clients, and Docker"
       - url: https://github.com/fixed-width/glass
@@ -1217,8 +1213,6 @@ categories:
         description: "Reads and edits Odoo records, and can run workflow actions"
       - url: https://github.com/MonadsAG/capsulecrm-mcp
         description: "Talk to Capsule CRM: contacts, pipeline, and tasks"
-      - url: https://github.com/augmnt/augments-mcp-server
-        description: "Returns docs, types, and examples for any npm package"
       - url: https://github.com/devhub/devhub-cms-mcp
       - url: https://github.com/picahq/mcp
       - url: https://github.com/smn2gnt/MCP-Salesforce
@@ -1244,8 +1238,6 @@ categories:
       - url: https://github.com/peakmojo/mcp-hubspot
         description: HubSpot CRM integration for AI assistants
       - url: https://github.com/avisangle/method-crm-mcp
-      - url: https://github.com/explorium-ai/vibeprospecting-mcp
-        description: "Finds companies and builds B2B lead lists"
       - url: https://github.com/inoyu-dev/inoyu-mcp-unomi-server
         description: "An implementation of Anthropic's Model Context"
       - url: https://github.com/ckalima/pipedrive-mcp-server
@@ -1298,6 +1290,8 @@ categories:
             description: "AWS resources and drift across databases, queues and functions"
       - name: Cloud Platforms
         repos:
+          - url: https://github.com/InsForge/insforge-mcp
+            description: "Lets a coding agent add auth, a database, storage, and functions"
           - url: https://github.com/4everland/4everland-hosting-mcp
           - url: https://github.com/alexbakers/mcp-ipfs
           - url: https://github.com/aliyun/alibaba-cloud-ops-mcp-server
@@ -2766,6 +2760,8 @@ categories:
             description: "Creates and edits Excalidraw diagrams from an agent"
       - name: Documentation
         repos:
+          - url: https://github.com/augmnt/augments-mcp-server
+            description: "Returns docs, types, and examples for any npm package"
           - url: https://github.com/sequa-ai/sequa-mcp
             description: "Turns a codebase into docs that stay current"
           - url: https://github.com/upstash/context7
@@ -3255,6 +3251,8 @@ categories:
             description: "Sample MCP Server for Spira by Inflectra (supports SpiraTest"
       - name: Testing & QA
         repos:
+          - url: https://github.com/faze79/WPFVisualTreeMcp
+            description: "Inspects a running WPF app and records the steps as tests"
           - url: https://github.com/hungthai1401/bruno-mcp
           - url: https://github.com/Hypersequent/qasphere-mcp
           - url: https://github.com/QAInsights/jmeter-mcp-server
@@ -5104,6 +5102,8 @@ categories:
         description: "Dashboard for Claude Code, Codex, skills and sessions"
   - name: Marketing & Analytics
     repos:
+      - url: https://github.com/explorium-ai/vibeprospecting-mcp
+        description: "Finds companies and builds B2B lead lists"
       - url: https://github.com/AdsMCP/tiktok-ads-mcp-server
         description: TikTok Ads Marketing API integration via MCP
       - url: https://github.com/louis030195/apollo-io-mcp
