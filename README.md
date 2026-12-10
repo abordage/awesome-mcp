@@ -133,6 +133,7 @@
   - [Tasks & Calendar](#productivity--tasks--calendar)
   - [Wiki & Collaboration](#productivity--wiki--collaboration)
   - [Education](#productivity--education)
+  - [Capture](#productivity--capture)
 - [Research & Science](#research--science)
 - [Sandboxing & Execution](#sandboxing--execution)
 - [Search & Extraction](#search--extraction)
@@ -319,6 +320,7 @@
 - Searches Rememberizer documents and Slack threads [skydeckai/mcp-server-rememberizer](https://github.com/skydeckai/mcp-server-rememberizer) ☆`36`
 - Local cross-agent memory, with a cache of file diffs [michielinksee/linksee-memory](https://github.com/michielinksee/linksee-memory) ☆`16`
 - The agent writes what it learned, and the rest fades [mlapeter/counterparts](https://github.com/mlapeter/counterparts) ☆`17`
+- Creates and retrieves agent memories in named spaces [StitchAI/stitch-ai-mcp](https://github.com/StitchAI/stitch-ai-mcp) ☆`39`
 - Remembers decisions and shows reasoning as a 3D orb [TheStack-ai/jarvis-orb](https://github.com/TheStack-ai/jarvis-orb) ☆`28`
 - Shared memory in a git-backed markdown vault [rwnalds/engram](https://github.com/rwnalds/engram) ☆`23`
 - Memory, a journal and an ethics layer for agents [terrizoaguimor/celiums-memory](https://github.com/terrizoaguimor/celiums-memory) ☆`23`
@@ -1933,6 +1935,7 @@
 - Builds and grades MCP servers from a spec, code, or brief [gabrielekarra/mcp-anything](https://github.com/gabrielekarra/mcp-anything) ☆`71`
 - Runs an agent that composes MCP tools in TypeScript [domdomegg/programmatic-mcp-prototype](https://github.com/domdomegg/programmatic-mcp-prototype) ☆`45`
 - Runs a mesh of Python, Java, and TypeScript agents on Kubernetes [dhyansraj/mcp-mesh](https://github.com/dhyansraj/mcp-mesh) ☆`42`
+- Saves interactive MCP apps and the data behind them [2nd1st/open-mcp-apps](https://github.com/2nd1st/open-mcp-apps) ☆`40`
 - Converts LangChain tools into FastMCP tools [xiaotonng/lc2mcp](https://github.com/xiaotonng/lc2mcp) ☆`54`
 - Uses MCP tools as Semantic Kernel functions [StefH/McpDotNet.Extensions.SemanticKernel](https://github.com/StefH/McpDotNet.Extensions.SemanticKernel) ☆`39`
 - Creates Python tools from a prompt; unfinished, Windows only [hanweg/mcp-tool-builder](https://github.com/hanweg/mcp-tool-builder) ☆`25`
@@ -2580,71 +2583,68 @@
 - Reads and edits ClickUp tasks, docs, and checklists [nsxdavid/clickup-mcp-server](https://github.com/nsxdavid/clickup-mcp-server) ☆`43`
 - Manages Polarion documents, work items, and test runs [devemberx/mcp-server-polarion](https://github.com/devemberx/mcp-server-polarion) ☆`18`
 - Lists Plane projects and creates or updates issues [kelvin6365/plane-mcp-server](https://github.com/kelvin6365/plane-mcp-server) ☆`40`
-- MCP server for Kanboard project management integration [bivex/kanboard-mcp](https://github.com/bivex/kanboard-mcp) ☆`30`
-- MCP Server to interact with Monday.com boards and items [Prat011/mcp-server-monday](https://github.com/Prat011/mcp-server-monday) ☆`34`
-- Tasks and workspaces in ClickUp [Nazruden/clickup-mcp-server](https://github.com/Nazruden/clickup-mcp-server) ☆`23`
-- Task breakdown, dependencies, and progress for AI teams [khaoss85/mcp-orchestro](https://github.com/khaoss85/mcp-orchestro) ☆`17`
+- Manages Kanboard projects, tasks, and users [bivex/kanboard-mcp](https://github.com/bivex/kanboard-mcp) ☆`30`
+- Reads and edits monday.com boards, items, and comments [Prat011/mcp-server-monday](https://github.com/Prat011/mcp-server-monday) ☆`34`
+- Reads and edits ClickUp tasks, spaces, and docs [Nazruden/clickup-mcp-server](https://github.com/Nazruden/clickup-mcp-server) ☆`23`
+- Breaks product work into tasks and tracks dependencies [khaoss85/mcp-orchestro](https://github.com/khaoss85/mcp-orchestro) ☆`17`
 
 <a id="productivity--jobs"></a>
 **Jobs**
 
-- Job search, a resume builder and career advice [workopia/workopia-mcp](https://github.com/workopia/workopia-mcp) ☆`314`
-- Search jobs across several listing sites [borgius/jobspy-mcp-server](https://github.com/borgius/jobspy-mcp-server) ☆`134`
-- A simple MCP server that delivers you jobs based on your needs [0xDAEF0F/job-searchoor](https://github.com/0xDAEF0F/job-searchoor) ☆`65`
-- ATS-friendly CVs, cover letters, and job-tailored emails [thechandanbhagat/cv-forge](https://github.com/thechandanbhagat/cv-forge) ☆`30`
-- Search jobs, tailor resumes and track applications [6figr-com/jobgpt-mcp-server](https://github.com/6figr-com/jobgpt-mcp-server) ☆`27`
-- Remote job search, listings, candidates, and salaries [Himalayas-App/himalayas-mcp](https://github.com/Himalayas-App/himalayas-mcp) ☆`22`
-- Search public Fiverr gig listings [KyuRish/mcp-server-for-fiverr-unofficial](https://github.com/KyuRish/mcp-server-for-fiverr-unofficial) ☆`18`
+- Searches jobs, tailors resumes, and tracks applications [workopia/workopia-mcp](https://github.com/workopia/workopia-mcp) ☆`314`
+- Searches jobs on Indeed, LinkedIn, and Glassdoor [borgius/jobspy-mcp-server](https://github.com/borgius/jobspy-mcp-server) ☆`134`
+- Lists jobs by keyword, date, and remote work [0xDAEF0F/job-searchoor](https://github.com/0xDAEF0F/job-searchoor) ☆`65`
+- Builds an ATS-friendly CV, cover letter, and email [thechandanbhagat/cv-forge](https://github.com/thechandanbhagat/cv-forge) ☆`30`
+- Searches jobs, tailors resumes, and submits applications [6figr-com/jobgpt-mcp-server](https://github.com/6figr-com/jobgpt-mcp-server) ☆`27`
+- Searches remote jobs, salaries, and candidates [Himalayas-App/himalayas-mcp](https://github.com/Himalayas-App/himalayas-mcp) ☆`22`
+- Searches public Fiverr gigs and sellers [KyuRish/mcp-server-for-fiverr-unofficial](https://github.com/KyuRish/mcp-server-for-fiverr-unofficial) ☆`18`
 
 <a id="productivity--tasks--calendar"></a>
 **Tasks & Calendar**
 
-- Search text and audio captured from the screen [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) ☆`22,715`
-- MCP integration for Google Calendar to manage events. [nspady/google-calendar-mcp](https://github.com/nspady/google-calendar-mcp) ☆`1,221`
-- Todoist tools for AI agents [todoist/todoist-mcp](https://github.com/todoist/todoist-mcp) ☆`569`
-- Todoist natural language task management [abhiz123/todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server) ☆`392`
-- Interact with MacOS Calendar [Omar-V2/mcp-ical](https://github.com/Omar-V2/mcp-ical) ☆`337`
-- Native integration with Apple Reminders and Calendar [FradSer/mcp-server-apple-events](https://github.com/FradSer/mcp-server-apple-events) ☆`247`
+- Reads and edits Google Calendar events across accounts [nspady/google-calendar-mcp](https://github.com/nspady/google-calendar-mcp) ☆`1,221`
+- Reads and updates Todoist tasks for an agent [todoist/todoist-mcp](https://github.com/todoist/todoist-mcp) ☆`569`
+- Creates and completes Todoist tasks in plain language [abhiz123/todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server) ☆`392`
+- Reads and edits events in the Mac calendar [Omar-V2/mcp-ical](https://github.com/Omar-V2/mcp-ical) ☆`337`
+- Reads and edits Apple reminders and calendar events [FradSer/mcp-server-apple-events](https://github.com/FradSer/mcp-server-apple-events) ☆`247`
 - Reads and edits Google Tasks from an assistant [zcaceres/gtasks-mcp](https://github.com/zcaceres/gtasks-mcp) ☆`180`
-- Async Python client for TickTick, with MCP tools [dev-mirzabicer/ticktick-sdk](https://github.com/dev-mirzabicer/ticktick-sdk) ☆`149`
-- CalDAV calendar sync [langmail/caldav-mcp](https://github.com/langmail/caldav-mcp) ☆`118`
-- TickTick task management [alexarevalo9/ticktick-mcp-server](https://github.com/alexarevalo9/ticktick-mcp-server) ☆`73`
-- MCP server for Google Tasks management [arpitbatra123/mcp-googletasks](https://github.com/arpitbatra123/mcp-googletasks) ☆`52`
-- Calendars, contacts and tasks over CalDAV and CardDAV [PhilflowIO/dav-mcp](https://github.com/PhilflowIO/dav-mcp) ☆`50`
-- Todoist Rest API and Sync API [stanislavlysenko0912/todoist-mcp-server](https://github.com/stanislavlysenko0912/todoist-mcp-server) ☆`63`
-- TickTick task management with filtering [jen6/ticktick-mcp](https://github.com/jen6/ticktick-mcp) ☆`67`
-- Google Calendar for Claude Desktop [takumi0706/google-calendar-mcp](https://github.com/takumi0706/google-calendar-mcp) ☆`59`
+- Reads and edits TickTick and Dida365 tasks [dev-mirzabicer/ticktick-sdk](https://github.com/dev-mirzabicer/ticktick-sdk) ☆`149`
+- Lists and edits CalDAV events and tasks [langmail/caldav-mcp](https://github.com/langmail/caldav-mcp) ☆`118`
+- Reads and edits TickTick tasks, projects, and habits [alexarevalo9/ticktick-mcp-server](https://github.com/alexarevalo9/ticktick-mcp-server) ☆`73`
+- Lists and edits Google Tasks lists and tasks [arpitbatra123/mcp-googletasks](https://github.com/arpitbatra123/mcp-googletasks) ☆`52`
+- Reads and edits calendars, contacts, and tasks over DAV [PhilflowIO/dav-mcp](https://github.com/PhilflowIO/dav-mcp) ☆`50`
+- Edits Todoist tasks, projects, and labels [stanislavlysenko0912/todoist-mcp-server](https://github.com/stanislavlysenko0912/todoist-mcp-server) ☆`63`
+- Filters and edits TickTick tasks, projects, and tags [jen6/ticktick-mcp](https://github.com/jen6/ticktick-mcp) ☆`67`
+- Reads and edits Google Calendar events [takumi0706/google-calendar-mcp](https://github.com/takumi0706/google-calendar-mcp) ☆`59`
 - Reads Toggl time entries and starts timers [verygoodplugins/mcp-toggl](https://github.com/verygoodplugins/mcp-toggl) ☆`36`
-- Interactive MCP apps whose data outlives the conversation [2nd1st/open-mcp-apps](https://github.com/2nd1st/open-mcp-apps) ☆`40`
-- Efficient task management with views [flesler/mcp-tasks](https://github.com/flesler/mcp-tasks) ☆`47`
-- MCP Server for TaskWarrior! [awwaiid/mcp-server-taskwarrior](https://github.com/awwaiid/mcp-server-taskwarrior) ☆`51`
+- Tracks tasks kept in Markdown, JSON, or YAML [flesler/mcp-tasks](https://github.com/flesler/mcp-tasks) ☆`47`
+- Lists, adds, and completes local Taskwarrior tasks [awwaiid/mcp-server-taskwarrior](https://github.com/awwaiid/mcp-server-taskwarrior) ☆`51`
 - Manages Harvest time entries, projects, and clients [taiste/harvest-mcp-server](https://github.com/taiste/harvest-mcp-server) ☆`37`
-- Tasks over TickTick, Notion, GitHub and Obsidian [renezander030/agentic-task-system](https://github.com/renezander030/agentic-task-system) ☆`19`
-- Create, complete and delete Apple Reminders [shadowfax92/apple-reminders-mcp](https://github.com/shadowfax92/apple-reminders-mcp) ☆`40`
-- MCP server for Things3 integration on macOS [urbanogardun/things3-mcp](https://github.com/urbanogardun/things3-mcp) ☆`25`
+- Reads TickTick, Notion, GitHub, and Obsidian tasks [renezander030/agentic-task-system](https://github.com/renezander030/agentic-task-system) ☆`19`
+- Lists, creates, and completes Apple reminders [shadowfax92/apple-reminders-mcp](https://github.com/shadowfax92/apple-reminders-mcp) ☆`40`
+- Reads and edits Things3 tasks, projects, and tags [urbanogardun/things3-mcp](https://github.com/urbanogardun/things3-mcp) ☆`25`
 - Reads and edits lists and tasks in Microsoft To Do [MAG-Cie/mcp-microsoft-todo](https://github.com/MAG-Cie/mcp-microsoft-todo) ☆`23`
-- MCP server for task management with Valkey persistence [jbrinkman/valkey-ai-tasks](https://github.com/jbrinkman/valkey-ai-tasks) ☆`25`
-- Goal tracking with AI-powered storytelling [hichana/goalstory-mcp](https://github.com/hichana/goalstory-mcp) ☆`18`
-- Cal.com event types, bookings, and schedule data [Danielpeter-99/calcom-mcp](https://github.com/Danielpeter-99/calcom-mcp) ☆`19`
+- Tracks plans and tasks stored in Valkey [jbrinkman/valkey-ai-tasks](https://github.com/jbrinkman/valkey-ai-tasks) ☆`25`
+- Guides one GoalMochi goal and writes a story around it [hichana/goalstory-mcp](https://github.com/hichana/goalstory-mcp) ☆`18`
+- Reads and edits Cal.com event types and bookings [Danielpeter-99/calcom-mcp](https://github.com/Danielpeter-99/calcom-mcp) ☆`19`
 
 <a id="productivity--wiki--collaboration"></a>
 **Wiki & Collaboration**
 
-- AI with Anytype encrypted local data [anyproto/anytype-mcp](https://github.com/anyproto/anytype-mcp) ☆`556`
-- Nextcloud MCP Server [cbcoutinho/nextcloud-mcp-server](https://github.com/cbcoutinho/nextcloud-mcp-server) ☆`433`
-- AI assistants with Outline docs [Vortiago/mcp-outline](https://github.com/Vortiago/mcp-outline) ☆`161`
-- Connect AI with any MediaWiki [ProfessionalWiki/MediaWiki-MCP-Server](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) ☆`155`
-- Git-backed team wiki with tables, whiteboards and live editing [evergreen-it-dev/folio](https://github.com/evergreen-it-dev/folio) ☆`116`
-- Self-hosted markdown wiki agents can read, edit and search [zcag/tela](https://github.com/zcag/tela) ☆`108`
-- Knowledge base with rich text, hybrid search and GraphRAG [HiAi-gg/docsmint](https://github.com/HiAi-gg/docsmint) ☆`72`
-- MCP server for operating on Markdown knowledge bases [lethain/library-mcp](https://github.com/lethain/library-mcp) ☆`92`
-- Yuque mcp server [HenryHaoson/Yuque-MCP-Server](https://github.com/HenryHaoson/Yuque-MCP-Server) ☆`69`
-- Knowledge-base format with a single-writer server and CLI [knaisoma/data-olympus](https://github.com/knaisoma/data-olympus) ☆`31`
-- Search, read and edit a MediaWiki wiki [olgasafonova/mediawiki-mcp-server](https://github.com/olgasafonova/mediawiki-mcp-server) ☆`25`
-- Self-hosted knowledge base with hybrid search and permissions [Destrayon/Connapse](https://github.com/Destrayon/Connapse) ☆`23`
-- GROWI wiki search and retrieval for AI answers [growilabs/growi-mcp-server](https://github.com/growilabs/growi-mcp-server) ☆`21`
-- Decentralized Knowledge Hub for AI [StitchAI/stitch-ai-mcp](https://github.com/StitchAI/stitch-ai-mcp) ☆`39`
-- MCP server for self-hosted Docmost (Community Edition) [wisflux/docmost-local-mcp](https://github.com/wisflux/docmost-local-mcp) ☆`19`
+- Searches and edits Anytype objects and spaces [anyproto/anytype-mcp](https://github.com/anyproto/anytype-mcp) ☆`556`
+- Edits Nextcloud notes, files, calendars, and mail [cbcoutinho/nextcloud-mcp-server](https://github.com/cbcoutinho/nextcloud-mcp-server) ☆`433`
+- Searches and edits Outline documents and comments [Vortiago/mcp-outline](https://github.com/Vortiago/mcp-outline) ☆`161`
+- Reads and edits pages on any MediaWiki wiki [ProfessionalWiki/MediaWiki-MCP-Server](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) ☆`155`
+- Hosts a Git-backed team wiki that people and agents edit [evergreen-it-dev/folio](https://github.com/evergreen-it-dev/folio) ☆`116`
+- Hosts a Markdown wiki that agents can read and edit [zcag/tela](https://github.com/zcag/tela) ☆`108`
+- Writes and searches notes for people and agents [HiAi-gg/docsmint](https://github.com/HiAi-gg/docsmint) ☆`72`
+- Searches a folder of Markdown posts by tag and text [lethain/library-mcp](https://github.com/lethain/library-mcp) ☆`92`
+- Searches and edits Yuque documents [HenryHaoson/Yuque-MCP-Server](https://github.com/HenryHaoson/Yuque-MCP-Server) ☆`69`
+- Stores agent decisions as Markdown and queues edits [knaisoma/data-olympus](https://github.com/knaisoma/data-olympus) ☆`31`
+- Searches and edits MediaWiki pages from MCP or CLI [olgasafonova/mediawiki-mcp-server](https://github.com/olgasafonova/mediawiki-mcp-server) ☆`25`
+- Searches files, docs, and tickets for agents [Destrayon/Connapse](https://github.com/Destrayon/Connapse) ☆`23`
+- Searches and edits GROWI pages, tags, and comments [growilabs/growi-mcp-server](https://github.com/growilabs/growi-mcp-server) ☆`21`
+- Reads and edits pages on a self-hosted Docmost [wisflux/docmost-local-mcp](https://github.com/wisflux/docmost-local-mcp) ☆`19`
 
 <a id="productivity--education"></a>
 **Education**
@@ -2654,6 +2654,11 @@
 - MCP server for EduBase e-learning platform [EduBase/MCP](https://github.com/EduBase/MCP) ☆`28`
 - Read exams and gradebooks, and publish exams in ICTExam [ictinnovations/ictexam-mcp](https://github.com/ictinnovations/ictexam-mcp) ☆`17`
 - Reads SJTU schedules, grades, and library bookings [SJTU-Geek/sjtu-mcp-server](https://github.com/SJTU-Geek/sjtu-mcp-server) ☆`20`
+
+<a id="productivity--capture"></a>
+**Capture**
+
+- Records computer work locally and finds repeated workflows [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) ☆`22,715`
 ## Research & Science
 
 - Autonomous research agent that can use any LLM provider [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,126`
@@ -3252,7 +3257,7 @@
 1. Official Python SDK for MCP servers and clients [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ☆`25,111`
 1. Automates browser workflows with vision, on top of Playwright [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,652`
 1. Debugs, edits, and validates n8n workflows [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ☆`23,365`
-1. Search text and audio captured from the screen [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) ☆`22,715`
+1. Records computer work locally and finds repeated workflows [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) ☆`22,715`
 1. Self-hosted Douyin and TikTok download API [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) ☆`21,836`
 1. MCP server for Apify web scraping and data extraction [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) ☆`19,934`
 1. Composes and deploys AI runtimes on a C++ engine [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) ☆`19,898`
