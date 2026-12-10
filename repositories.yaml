@@ -5492,90 +5492,98 @@ categories:
           - url: https://github.com/NonicaTeam/AI-Connector-for-Revit
             description: "Inspects and edits elements in a Revit model"
           - url: https://github.com/daobataotie/CAD-MCP
-            description: "CAD MCP Server"
+            description: "Draws and edits in AutoCAD, GstarCAD, and ZWCAD"
           - url: https://github.com/puran-water/autocad-mcp
-            description: "Draw in AutoCAD LT through AutoLISP, with undo"
+            description: "Draws in AutoCAD LT and can write a headless DXF"
           - url: https://github.com/zh19980811/Easy-MCP-AutoCad
-            description: "MCP server for creating and editing AutoCAD drawings"
+            description: "Lightly maintained; draws lines and circles in AutoCAD"
           - url: https://github.com/asmith26/jupytercad-mcp
-            description: "Control JupyterCAD in natural language"
+            description: "Builds JupyterCAD solids with booleans and fillets"
           - url: https://github.com/ZedMoster/revit-mcp
-            description: "revit-mcp"
+            description: "Creates walls, rooms, and MEP elements in Revit"
           - url: https://github.com/sharafutdinovdi/revit-model-mcp
-            description: "Talk to live Autodesk Revit models from Claude"
+            description: "Edits a live Revit model and keeps one undo"
           - url: https://github.com/circuit-synth/kicad-sch-api
-            description: "API for manipulating sexpr in KiCAD schematic editor"
+            description: "Reads and writes KiCad schematic files"
           - url: https://github.com/embedded-society/altium-designer-mcp
-            description: "Manage Altium Designer component libraries"
+            description: "Writes Altium footprint and symbol library files"
           - url: https://github.com/fireostendere/mcp_diptrace
-            description: "MCP server and live XML bridge for DipTrace"
+            description: "Reads and edits DipTrace schematics and boards"
           - url: https://github.com/lamaalrajih/kicad-mcp
-            description: KiCad integration for Mac, Windows, Linux
+            description: "Reads KiCad boards, schematics, and parts lists"
           - url: https://github.com/ProductOfAmerica/mcp-server-kicad
             description: "KiCad schematic and board tools, now maintenance-only"
           - url: https://github.com/coffeenmusic/altium-mcp
-            description: "Altium Model Context Protocol server and Altium API script"
+            description: "Queries and edits a live Altium Designer project"
           - url: https://github.com/gNucleus/text-to-cad-mcp
+            description: "Turns text into editable CAD files on gNucleus"
           - url: https://github.com/NellyW8/MCP4EDA
-            description: RTL-to-GDSII automation with LLM
+            description: "Synthesizes Verilog and runs an RTL-to-GDSII flow"
           - url: https://github.com/keplertech/naja-scope
-            description: "Trace connectivity and hierarchy in SystemVerilog and VHDL"
+            description: "Traces connectivity in SystemVerilog, Verilog, and VHDL"
           - url: https://github.com/skulitom/Nestbolt
-            description: "Free, open-source 2D nesting for fixed sheets: laser, CNC, plasma"
+            description: "Nests parts on sheets for laser, CNC, and plasma"
           - url: https://github.com/bonninr/freecad_mcp
-            description: "Drive FreeCAD: model, inspect and export from an assistant"
+            description: "Controls the open FreeCAD document"
           - url: https://github.com/gchen19/AnkusDrive
-            description: "CLI + MCP server that turns FreeCAD into a mechanical-design"
+            description: "Models FreeCAD parts and runs mechanical simulations"
           - url: https://github.com/hjbaard/SolidWorks-MCP
-            description: "Build and measure parts in a running SolidWorks session"
+            description: "Builds and measures parts in a running SolidWorks session"
           - url: https://github.com/pascalorg/editor
             description: "Edits 3D buildings in the browser and over MCP"
           - url: https://github.com/faust-machines/fusion360-mcp-server
+            description: "Sketches, extrudes, and exports Fusion 360 bodies"
       - name: Audio & Music
         repos:
           - url: https://github.com/Tommertom/sonos-ts-mcp
           - url: https://github.com/elevenlabs/elevenlabs-mcp
           - url: https://github.com/SkyworkAI/Mureka-mcp
-            description: AI lyrics, song, and music generation
+            description: "Generates lyrics, songs, and background music"
           - url: https://github.com/vsaez/mcp-spotify-player
+            description: "Plays Spotify and manages the queue"
           - url: https://github.com/TwelveTake-Studios/reaper-mcp
-            description: REAPER DAW mixing, mastering, MIDI, and production
+            description: "Mixes and masters in REAPER, including MIDI"
           - url: https://github.com/tiianhk/MaxMSP-MCP-Server
+            description: "Explains and builds patches in Max"
           - url: https://github.com/varunneal/spotify-mcp
+            description: "Inactive; plays Spotify and edits playlists"
           - url: https://github.com/marcelmarais/spotify-mcp-server
+            description: "Plays Spotify and builds playlists"
           - url: https://github.com/imprvhub/mcp-claude-spotify
-            description: Spotify interaction for Claude Desktop
+            description: "Plays Spotify and reads listening history"
           - url: https://github.com/Simon-Kansara/ableton-live-mcp-server
-            description: Ableton Live OSC control
+            description: "Controls Ableton Live through OSC"
           - url: https://github.com/glassBead-tc/audius-mcp-atris
           - url: https://github.com/adamjmurray/producer-pal
+            description: "Reads and edits an Ableton set over MCP or HTTP"
           - url: https://github.com/dschuler36/reaper-mcp-server
+            description: "Reads a REAPER project without changing it"
           - url: https://github.com/soundza/soundza-mcp
             description: "Search, preview and download free sound effects, music and ambience"
           - url: https://github.com/GeminiGeorge22/spotify-play-count-mcp
             description: "Spotify play counts, monthly listeners, followers"
           - url: https://github.com/ahujasid/ableton-mcp
-            description: "Create tracks, arrange clips and compose in Ableton Live"
+            description: "Creates tracks and arranges clips in Ableton Live"
           - url: https://github.com/rosasynthesiz/flstudio-mcp
-            description: "Mixing and arrangement inside FL Studio"
+            description: "Mixes, arranges, and edits notes in FL Studio"
           - url: https://github.com/xDarkzx/Reaper-MCP
-            description: "Composition, mixing and batch edits in REAPER"
+            description: "Composes, mixes, and masters inside REAPER"
           - url: https://github.com/AceDataCloud/SunoMCP
-            description: "Generate Suno music, lyrics and covers through Ace Data Cloud"
+            description: "Generates Suno songs, lyrics, and cover audio"
           - url: https://github.com/Pantani/ableton-mind
             description: "Definitive MCP server for Ableton Live - full LOM coverage"
           - url: https://github.com/AlonDrilich/internet-radio-mcp
             description: "Search 50,000+ internet radio stations"
           - url: https://github.com/austenstone/myinstants-mcp
-            description: "Play sound buttons from MyInstants"
+            description: "Searches and plays MyInstants sound buttons"
           - url: https://github.com/gupta-kush/spotify-mcp
             description: "Control Spotify from Claude, Cursor, or any MCP client. 100+ tools for playback, playlists, discovery, and curation."
           - url: https://github.com/wretcher207/reaper-daemon
-            description: "Drive REAPER: plugins, automation and measurements"
+            description: "Sets REAPER plugins and measures the mix change"
           - url: https://github.com/Cifero74/mcp-apple-music
-            description: "Search Apple Music and manage the library and playlists"
+            description: "Searches Apple Music and edits library playlists"
           - url: https://github.com/abhishekjairath/sonic-pi-mcp
-            description: "Control Sonic Pi from an assistant"
+            description: "Sends music code to Sonic Pi over OSC"
           - url: https://github.com/BluesPrince/thiri-mcp
             description: "Deterministic music-theory MCP server & API - chord analysis"
           - url: https://github.com/sfxmint/sfxmint-mcp
@@ -5583,15 +5591,15 @@ categories:
       - name: Image Generation
         repos:
           - url: https://github.com/hamflx/imagen3-mcp
-            description: MCP server for Google Imagen 3 image generation
+            description: "Generates images with Google Imagen 3"
           - url: https://github.com/awkoy/replicate-flux-mcp
-            description: MCP server for Replicate Flux image and SVG generation
+            description: "Generates images and SVG files through Replicate"
           - url: https://github.com/apinetwork/piapi-mcp-server
-            description: 'PiAPI media: Midjourney, Flux, Kling'
+            description: "Generates images, video, and music through PiAPI"
           - url: https://github.com/zxkane/mcp-server-amazon-bedrock
             description: Amazon Bedrock Nova Canvas image generation
           - url: https://github.com/GenWaveLLC/svgmaker-mcp
-            description: MCP server for SVG generation
+            description: "Generates, edits, and vectorizes SVG images"
           - url: https://github.com/rishimohan/orshot-mcp-server
           - url: https://github.com/recraft-ai/mcp-recraft-server
             description: Recraft API integration
@@ -5599,21 +5607,21 @@ categories:
           - url: https://github.com/GongRzhe/Image-Generation-MCP-Server
             description: Image generation with Replicate Flux
           - url: https://github.com/shinpr/mcp-image
-            description: AI image generation with Gemini 3
+            description: "Generates and edits images on Gemini, OpenAI, or Seedream"
           - url: https://github.com/felores/placid-mcp-server
           - url: https://github.com/jacwu/mcp-server-aoai-dalle3
           - url: https://github.com/WaveSpeedAI/mcp-server
-            description: Image and video generation with WaveSpeed AI
+            description: "Runs image, video, audio, and 3D models on WaveSpeed"
           - url: https://github.com/SureScaleAI/openai-gpt-image-mcp
             description: OpenAI GPT-4o image generation and editing
           - url: https://github.com/MohamedAbdallah-14/prompt-to-asset
-            description: Images from 30+ models through one API
+            description: "Builds icons, logos, and favicons from one brief"
           - url: https://github.com/runcomfy-com/runcomfy-mcp
             description: "Official RunComfy server for ComfyUI GPU deployments"
           - url: https://github.com/jau123/MeiGen-AI-Design-MCP
-            description: "Generate images and video from current AI models"
+            description: "Finds references and generates images and video"
           - url: https://github.com/glifxyz/glif-mcp-server
-            description: "Hosted tools for generating images, video and audio"
+            description: "Generates images, video, and audio on hosted Glif"
           - url: https://github.com/Lulu-The-Narwhal/dali-mcp
             description: "Creative intelligence MCP - score your prompt before you spend the credit"
           - url: https://github.com/AceDataCloud/NanoBananaMCP
@@ -5627,13 +5635,13 @@ categories:
           - url: https://github.com/i2v-ai/i2v-mcp
             description: "Image generation and text-to-video or image-to-video generation across 12"
           - url: https://github.com/raveenb/fal-mcp-server
-            description: Fal.ai image, video, music generation
+            description: "Generates and edits images, video, and audio on Fal"
           - url: https://github.com/ConstantineB6/comfy-pilot
-            description: "See and edit ComfyUI graphs from Claude Code"
+            description: "Sees, edits, and runs ComfyUI graphs"
           - url: https://github.com/arikusi/nakkas
             description: "MCP server that turns AI into an SVG artist"
           - url: https://github.com/mikeyny/ai-image-gen-mcp
-            description: "Generate images from text through Replicate"
+            description: "Generates images from text with Flux on Replicate"
           - url: https://github.com/Comfy-Org/comfy-mcp
             description: "Runs a local ComfyUI instance from an AI agent"
           - url: https://github.com/AIDC-AI/Pixelle-MCP
