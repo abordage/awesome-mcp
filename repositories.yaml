@@ -7009,106 +7009,116 @@ categories:
           - url: https://github.com/KKKKhazix/AIHOT
             description: "Scores Chinese AI news and writes a daily digest"
           - url: https://github.com/erithwik/mcp-hn
+            description: "Reads Hacker News stories, comments, and users"
           - url: https://github.com/imprvhub/mcp-claude-hackernews
             description: "An integration that allows Claude Desktop"
           - url: https://github.com/imprvhub/mcp-rss-aggregator
-            description: RSS feed aggregation for Claude Desktop
+            description: "Reads RSS feeds and groups them by category"
           - url: https://github.com/lfnovo/content-core
+            description: "Extracts text from pages, documents, and media"
           - url: https://github.com/pskill9/hn-server
+            description: "Lists Hacker News stories from the site"
           - url: https://github.com/the0807/GeekNews-MCP-Server
+            description: "Reads GeekNews articles and the weekly digest"
           - url: https://github.com/6551Team/opennews-mcp
-            description: "Live news, ratings and trading signals from many sources"
+            description: "Reads news with impact scores and trading signals"
           - url: https://github.com/wopal-cn/mcp-hotnews-server
-            description: "Trending topics on major Chinese platforms"
+            description: "Lists trending topics on Chinese platforms"
           - url: https://github.com/VectorInstitute/mcp-goodnews
-            description: "A feed of positive news stories"
+            description: "Ranks news stories by how positive they sound"
           - url: https://github.com/trendsmcp-ai/Trends-MCP
             description: "Live trends from Google, YouTube, TikTok, Reddit and Amazon"
           - url: https://github.com/pranciskus/newsmcp
-            description: "MCP server for real-time world news - free, no API key required"
+            description: "Clusters world news by topic and region"
           - url: https://github.com/aloth/cred-1
-            description: "Check a news source against a domain-credibility dataset"
+            description: "Scores a news domain against a credibility dataset"
           - url: https://github.com/cyanheads/gdelt-mcp-server
             description: "Search and analyze global news coverage"
           - url: https://github.com/koala73/worldmonitor
             description: "Tracks live news, geopolitics, and infrastructure"
           - url: https://github.com/angheljf/nyt
-            description: MCP server for New York Times article search
+            description: "Searches New York Times articles from the last 30 days"
           - url: https://github.com/ChanMeng666/server-google-news
-            description: MCP server for Google News integration
+            description: "Searches Google News and sorts articles by topic"
           - url: https://github.com/kwp-lab/rss-reader-mcp
             description: "MCP server for RSS feed aggregation and article content extraction"
       - name: Web Search Engines
         repos:
           - url: https://github.com/Aas-ee/open-webSearch
-            description: MCP server for open web search
+            description: "Searches several engines without an API key"
           - url: https://github.com/damionrashford/RivalSearchMCP
             description: "Searches the web, social, news, and academic sources"
           - url: https://github.com/Mearman/mcp-wayback-machine
             description: "Searches the Wayback Machine and reads saved pages"
           - url: https://github.com/ac3xx/mcp-servers-kagi
           - url: https://github.com/brave/brave-search-mcp-server
-            description: Brave Search with AI summarization
+            description: "Searches Brave for web, news, images, and places"
           - url: https://github.com/ConechoAI/openai-websearch-mcp
+            description: "Searches the web through OpenAI reasoning models"
           - url: https://github.com/exa-labs/exa-mcp-server
+            description: "Searches the web and reads pages through Exa"
           - url: https://github.com/keenableai/keenable-mcp
             description: "Web search and page fetch as clean Markdown"
           - url: https://github.com/fatwang2/search1api-mcp
             description: MCP server for web search and crawl via Search1API
           - url: https://github.com/ihor-sokoliuk/mcp-searxng
-            description: Private SearXNG web search for AI assistants
+            description: "Searches the web through your own SearXNG"
           - url: https://github.com/isnow890/naver-search-mcp
-            description: MCP server for Naver search integration
+            description: "Searches Naver web, news, blogs, and shopping"
           - url: https://github.com/jae-jae/g-search-mcp
-            description: Parallel Google search with summaries
+            description: "Runs several Google searches in one browser"
           - url: https://github.com/kagisearch/kagimcp
-            description: Official Kagi search MCP server
+            description: "Searches Kagi and reads pages as Markdown"
           - url: https://github.com/leehanchung/bing-search-mcp
+            description: "Searches Bing for web pages, news, and images"
           - url: https://github.com/mikechao/brave-search-mcp
-            description: MCP server for Brave Search with filtering options
+            description: "Searches Brave for web, news, images, and video"
           - url: https://github.com/mnhlt/WebSearch-MCP
             description: MCP server for web search integration
           - url: https://github.com/mrkrsl/web-search-mcp
-            description: Local web search for Claude Desktop
+            description: "Searches the web locally and reads full pages"
           - url: https://github.com/nickclyde/duckduckgo-mcp-server
-            description: MCP server for DuckDuckGo search
+            description: "Searches DuckDuckGo and reads result pages"
           - url: https://github.com/nkapila6/mcp-local-rag
-            description: RAG-like web search via MCP
+            description: "Searches the web locally and ranks passages on device"
           - url: https://github.com/parallel-web/search-mcp
           - url: https://github.com/Pearch-ai/mcp_pearch
             description: "The most accurate people search API/MCP"
           - url: https://github.com/searchcraft-inc/searchcraft-mcp-server
           - url: https://github.com/SecretiveShell/MCP-searxng
-            description: SearXNG search for agentic systems
+            description: "Searches the web through a SearXNG instance"
           - url: https://github.com/rocosen/flashdata-mcp
             description: "MCP server for Google SERP data, YouTube data"
           - url: https://github.com/serpapi/serpapi-mcp
+            description: "Searches Google, Bing, and other engines through SerpApi"
           - url: https://github.com/tanigami/mcp-server-perplexity
-            description: Perplexity API chat with citations
+            description: "Asks Perplexity and returns an answer with citations"
           - url: https://github.com/tavily-ai/tavily-mcp
-            description: Real-time search, extract, map and crawl
+            description: "Searches the web and crawls sites through Tavily"
           - url: https://github.com/theishangoswami/exa-mcp-server
           - url: https://github.com/Tomatio13/mcp-server-tavily
-            description: MCP Server for Tavily API integration
+            description: "Searches the web through the Tavily API"
           - url: https://github.com/vpuna/vpuna-ai-search
           - url: https://github.com/zhsama/duckduckgo-mcp-server
-            description: MCP server for DuckDuckGo web search
+            description: "Searches DuckDuckGo and returns Markdown results"
           - url: https://github.com/OvertliDS/mcp-searxng-enhanced
-            description: SearXNG web search with category awareness
+            description: "Searches SearXNG by category and reads pages"
           - url: https://github.com/rendyfebry/google-pse-mcp
           - url: https://github.com/LinkupPlatform/js-mcp-server
           - url: https://github.com/LinkupPlatform/python-mcp-server
           - url: https://github.com/pwilkin/mcp-searxng-public
-            description: Query public SearXNG instances
+            description: "Queries public SearXNG instances and parses HTML"
           - url: https://github.com/garylab/serper-mcp-server
           - url: https://github.com/erhwenkuo/mcp-searxng
           - url: https://github.com/RamXX/mcp-tavily
           - url: https://github.com/pskill9/web-search
+            description: "Searches Google and needs no API key"
           - url: https://github.com/gleanwork/mcp-server
           - url: https://github.com/moorcheh-ai/moorcheh-mcp
           - url: https://github.com/searchunify/su-mcp
           - url: https://github.com/coder-linping/azure-wiki-search-server
           - url: https://github.com/ubie-oss/mcp-vertexai-search
+            description: "Searches private documents through Vertex AI"
           - url: https://github.com/VivekKumarNeu/MCP-Lucene-Server
           - url: https://github.com/surabhya/SafetySearch
           - url: https://github.com/Cloudsway-AI/smartsearch
@@ -7120,27 +7130,27 @@ categories:
           - url: https://github.com/agentsearchhq-coder/agentsearch-mcp
             description: "Live web search, page extract"
           - url: https://github.com/spences10/mcp-omnisearch
-            description: "Search via Tavily, Brave, Kagi and Exa"
+            description: "Searches Tavily, Brave, Kagi, Exa, and Firecrawl"
           - url: https://github.com/DasDigitaleMomentum/searxNcrawl
-            description: "Self-hosted search and crawls of logged-in pages"
+            description: "Searches, then crawls pages to Markdown"
           - url: https://github.com/ScrapeGraphAI/scrapegraph-mcp
-            description: "ScapeGraph MCP Server"
+            description: "Scrapes pages through the ScrapeGraph API"
           - url: https://github.com/zoharbabin/web-researcher-mcp
-            description: "Search, read full pages and check each citation"
+            description: "Searches the web, reads pages, and checks citations"
           - url: https://github.com/goesByhc/cn-scraper-mcp
-            description: "Search Taobao, JD, Zhihu, Weibo, and Bilibili for an agent"
+            description: "Searches Taobao, JD, Xiaohongshu, Zhihu, and Weibo"
           - url: https://github.com/czottmann/kagi-ken-mcp
-            description: "Search and summarize Kagi with a session token, no API key"
+            description: "Searches and summarizes Kagi with a session token"
           - url: https://github.com/dorukardahan/domain-search-mcp
-            description: "Check whether a domain is free, with live pricing"
+            description: "Checks domain names, prices, and social handles"
           - url: https://github.com/youdotcom-oss/mcp
-            description: "Local stdio bridge to the hosted You.com MCP server"
+            description: "Forwards local MCP calls to the hosted You.com server"
           - url: https://github.com/n24q02m/wet
-            description: "Web search, page extraction and library docs, with no API key"
+            description: "Searches the web, extracts pages, and reads library docs"
           - url: https://github.com/oso95/domain-suite-mcp
             description: "Domains and DNS on Porkbun, Namecheap, GoDaddy and Cloudflare"
           - url: https://github.com/Role1776/mcp-retrieval
-            description: "Local web search, image search and page-to-markdown, no API key"
+            description: "Searches the web and images, and reads pages as Markdown"
           - url: https://github.com/lmcc-dev/mult-fetch-mcp-server
             description: "A versatile MCP-compliant web content fetching tool"
           - url: https://github.com/dreamworkhq/mcp
@@ -7204,15 +7214,15 @@ categories:
           - url: https://github.com/wd041216-bit/zero-api-key-web-search
             description: "Web search for agents, with no API key"
           - url: https://github.com/superagents-lab/search1api-mcp
-            description: "Web search, news, crawls and trends from Search1API"
+            description: "Searches the web and news through Search1API"
           - url: https://github.com/lennney/agent-search-mcp
-            description: "Chinese and English web search that needs no API key"
+            description: "Searches the English and Chinese web without an API key"
           - url: https://github.com/mnemox-ai/idea-reality-mcp
-            description: "Check GitHub, HN, npm and PyPI before building"
+            description: "Scans GitHub, Hacker News, npm, and PyPI for an idea"
           - url: https://github.com/adenot/mcp-google-search
-            description: "Google results through the Custom Search API"
+            description: "Searches Google and reads the result pages"
           - url: https://github.com/pfldy2850/py-mcp-naver
-            description: "python MCP NAVER"
+            description: "Searches Naver blogs, news, and books"
   - name: Security
     subcategories:
       - name: Identity & Access
