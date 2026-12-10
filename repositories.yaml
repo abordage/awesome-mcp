@@ -4654,21 +4654,24 @@ categories:
         description: "Routes generate, stream, and decide calls across model providers"
       - url: https://github.com/SerhatUzbas/mcp-server-generator
       - url: https://github.com/quarkiverse/quarkus-mcp-servers
+        description: "Ships Quarkus MCP demos, not for production"
       - url: https://github.com/mcpdotdirect/template-mcp-server
+        description: "Scaffolds a FastMCP server from the command line"
       - url: https://github.com/domdomegg/time-mcp-nuget
       - url: https://github.com/domdomegg/time-mcp-pypi
       - url: https://github.com/foobara/mcp-connector
       - url: https://github.com/strowk/foxy-contexts
-        description: Library for MCP context servers
+        description: "Builds Go MCP servers for tools, resources, and prompts"
       - url: https://github.com/vishalmysore/a2ajava
-        description: Google A2A protocol for Spring Boot
+        description: "Builds Spring A2A agents and exposes them as MCP tools"
       - url: https://github.com/mcpx-dev/mcp-badges
+        description: "Provides badges for MCP servers, clients, and developers"
       - url: https://github.com/domdomegg/programmatic-mcp-prototype
-        description: Programmatic MCP tool composition
+        description: "Runs an agent that composes MCP tools in TypeScript"
       - url: https://github.com/boost-community/boost-mcp
         description: Supply chain security for AI dependencies
       - url: https://github.com/tesla0225/mcp-create
-        description: Dynamic MCP server creation and management
+        description: "Creates and runs child MCP servers from TypeScript"
       - url: https://github.com/antoinedelorme/kweenkl-mcp
       - url: https://github.com/pureugong/mmk-mcp
       - url: https://github.com/aekanun2020/mcp-server
@@ -4679,117 +4682,120 @@ categories:
       - url: https://github.com/lastmile-ai/mcp-agent
         description: "Builds agents from MCP tools and workflow patterns"
       - url: https://github.com/agentrpc/agentrpc
-        description: Universal RPC layer for AI agents
+        description: "Registers remote functions in TypeScript, Go, and Python over MCP"
       - url: https://github.com/i-am-bee/acp-mcp
       - url: https://github.com/mcp-use/mcp-use
         description: "Builds MCP apps and servers for agents"
       - url: https://github.com/afrise/MCPSharp
-        description: ".NET library for building MCP servers and clients"
+        description: "Builds MCP servers and clients in .NET"
       - url: https://github.com/vinkius-labs/mcpfusion
-        description: "MCP Fusion - The TypeScript framework for secure MCP servers."
+        description: "Builds TypeScript MCP servers behind an egress firewall"
       - url: https://github.com/wong2/litemcp
-        description: "A TypeScript framework for building MCP servers elegantly"
+        description: "Unmaintained TypeScript MCP framework; official SDK is similar"
       - url: https://github.com/tekspry/DotnetFastMCP
         description: "A lightweight .NET framework for building Model Context Protocol"
       - url: https://github.com/dhyansraj/mcp-mesh
-        description: "Framework for many specialized agents, deployable on Kubernetes"
+        description: "Runs a mesh of Python, Java, and TypeScript agents on Kubernetes"
       - url: https://github.com/vercel-labs/mcp-handler
-        description: "MCP server helper for Next.js, Nuxt and Svelte"
+        description: "Mounts an MCP server in Next.js, Nuxt, SvelteKit, and Hono"
       - url: https://github.com/yepcode/mcp-server-js
-        description: JavaScript MCP server framework by YepCode
+        description: "Runs YepCode processes and scripts as MCP tools"
       - url: https://github.com/ckanthony/gin-mcp
+        description: "Exposes existing Gin routes as MCP tools"
       - url: https://github.com/Upsonic/Upsonic
         description: "Builds autonomous agents in Python"
       - url: https://github.com/truffle-ai/dexto
-        description: "Harness, CLI and SDKs for building agents"
+        description: "Runs stateful agents from YAML, with a CLI and SDKs"
       - url: https://github.com/cuga-project/cuga-agent
-        description: "Enterprise agent harness for tasks on the web and on APIs"
+        description: "Runs policy-controlled agents on apps, APIs, and documents"
       - url: https://github.com/waldzellai/mcp-agent-ts
-        description: "TypeScript port of the MCP Agent framework"
+        description: "TypeScript port that builds agents from MCP tools and workflows"
       - url: https://github.com/firebase/genkit
-        description: AI app framework for JavaScript and Go
+        description: "Builds AI apps in JavaScript and Go; Python is beta, Dart is preview"
       - url: https://github.com/supercorp-ai/superinterface
-        description: "React components for assistants inside your own app"
+        description: "Builds chats and wizards from React components and hooks"
       - url: https://github.com/rectalogic/langchain-mcp
-        description: "Model Context Protocol tool support for LangChain"
+        description: "Adds MCP tools to LangChain; official adapter supersedes it"
       - url: https://github.com/xiaotonng/lc2mcp
-        description: "Convert LangChain tools to FastMCP tools"
+        description: "Converts LangChain tools into FastMCP tools"
       - url: https://github.com/gabrielekarra/mcp-anything
-        description: "One command to turn any codebase into an MCP server"
+        description: "Builds and grades MCP servers from a spec, code, or brief"
       - url: https://github.com/portel-dev/photon
         description: "One TypeScript file becomes a CLI, an MCP server and a web UI"
       - url: https://github.com/StefH/McpDotNet.Extensions.SemanticKernel
-        description: "Use MCP tools as Semantic Kernel functions"
+        description: "Uses MCP tools as Semantic Kernel functions"
       - url: https://github.com/hanweg/mcp-tool-builder
-        description: "MCP server that creates its own tools as needed"
+        description: "Creates Python tools from a prompt; unfinished, Windows only"
       - url: https://github.com/MCP-UI-Org/mcp-ui
-        description: "SDK for building user interfaces over MCP"
+        description: "Creates MCP app interfaces in TypeScript, Python, and Ruby"
   - name: Gaming
     repos:
       - url: https://github.com/BergerBerger/brass-perch-agent
         description: "Base L2 crypto mining game & P2P market MCP (14 tools)"
       - url: https://github.com/CoderGamester/mcp-unity
-        description: MCP server for Unity game engine integration
+        description: "Edits Unity scenes, components, and prefabs, and runs tests"
       - url: https://github.com/Coding-Solo/godot-mcp
-        description: MCP server for Godot game engine
+        description: "Launches Godot, runs the project, and reads debug output"
       - url: https://github.com/ddsky/gamebrain-api-clients
         description: "MCP setup for the GameBrain games API"
       - url: https://github.com/hkaanengin/opendota-mcp-server
         description: "MCP server providing AI assistants with access"
       - url: https://github.com/IvanMurzak/Unity-MCP
-        description: AI-powered bridge connecting LLMs to Unity Editor
+        description: "Edits Unity scenes and C#, runs tests, and takes screenshots"
       - url: https://github.com/IvanMurzak/Godot-MCP
-        description: Godot 4.x editor and runtime for AI agents
+        description: "Edits scenes and scripts in the .NET build of Godot 4.3+"
       - url: https://github.com/IvanMurzak/Unreal-MCP
-        description: Unreal Engine 5.7 editor and runtime for AI agents
+        description: "Edits actors, Blueprints, and C++ in Unreal Engine 5.5-5.9"
       - url: https://github.com/IvanMurzak/GameDev-MCP-Server
         description: "Shared server behind the Unity, Godot and Unreal plugins"
       - url: https://github.com/jiayao/mcp-chess
       - url: https://github.com/kkjdaniel/bgg-mcp
-        description: MCP server for BoardGameGeek data
+        description: "Reads BoardGameGeek games, collections, prices, and rules"
       - url: https://github.com/opgginc/opgg-mcp
         description: MCP server for OP.GG game data (LoL, TFT, Valorant)
       - url: https://github.com/pab1it0/chess-mcp
-        description: MCP server for Chess.com player data, games and statistics
+        description: "Reads Chess.com profiles, games, clubs, and titled players"
       - url: https://github.com/sonirico/mcp-stockfish
       - url: https://github.com/stjepko-xyz/mcp-server-runescape
       - url: https://github.com/tomholford/mcp-tic-tac-toe
       - url: https://github.com/codemaestroai/advanced-unity-mcp
-        description: Advanced Unity game engine integration
+        description: "Creates Unity scripts, materials, and prefabs"
       - url: https://github.com/skullzarmy/vibealive
       - url: https://github.com/Wolfe-Jam/claude-faf-mcp
       - url: https://github.com/Roblox/studio-rust-mcp-server
       - url: https://github.com/playcanvas/editor-mcp-server
+        description: "Automates the PlayCanvas Editor and checks that scenes run"
       - url: https://github.com/jalpp/chessagine-mcp
-        description: Advanced chess analysis capabilities
+        description: "Gives agents chess domain knowledge"
       - url: https://github.com/wilson-urdaneta/chesspal-mcp-engine
       - url: https://github.com/jifrozen0110/mcp-riot
       - url: https://github.com/quazaai/UnityMCPIntegration
+        description: "Runs C# in Unity, reads the scene, and toggles play mode"
       - url: https://github.com/cr2007/mcp-wordle-python
       - url: https://github.com/asusevski/opendota-mcp-server
       - url: https://github.com/GeLi2001/tft-mcp-server
       - url: https://github.com/sawa-zen/vrchat-mcp
-        description: VRChat API interaction
+        description: "Reads and changes VRChat friends, avatars, worlds, and groups"
       - url: https://github.com/youichi-uda/godot-mcp-pro
-        description: "Godot 4 scenes, animation, physics and shaders"
+        description: "Paid Godot 4 editor server; this repo ships only the addon"
       - url: https://github.com/ee0pdt/Godot-MCP
-        description: "Create and edit games in the Godot editor"
+        description: "Edits Godot nodes, scripts, and scenes from an editor plugin"
       - url: https://github.com/kvick-games/UnrealMCP
-        description: "MCP to allow AI agents to control Unreal"
+        description: "Edits Unreal scenes; unfinished and tested on Windows"
       - url: https://github.com/ayeletstudioindia/unreal-analyzer-mcp
-        description: "MCP server for Unreal Engine 5"
+        description: "Analyzes Unreal C++ classes and their references"
       - url: https://github.com/tonypan2/minesweeper-mcp-server
-        description: "An MCP server for playing Minesweeper"
+        description: "Plays Minesweeper against a local game server"
       - url: https://github.com/Erodenn/godot-mcp-runtime
-        description: "Drive a running Godot 4 editor with no extra plugin weight"
+        description: "Drives Godot 4 headless and at runtime, with no addon"
       - url: https://github.com/hope1026/weppy-roblox-mcp
-        description: "Scripts, terrain and lighting in Roblox Studio"
+        description: "Edits Roblox Studio scripts, terrain, lighting, and UI"
       - url: https://github.com/Dokujaa/Godot-MCP
-        description: "An MCP for Godot that leverages Claude"
+        description: "Lets Claude Desktop control the Godot editor and import Meshy meshes"
       - url: https://github.com/procload/dnd-mcp
         description: "Dungeons and Dragons 5e rules, spells and monsters"
       - url: https://github.com/beckettlab/beckett-godot-mcp
-        description: "Inspect, edit and run Godot from inside the editor"
+        description: "Edits Godot 4 inside the editor and screenshots the game"
       - url: https://github.com/runeape-sats/unreal-mcp
         description: "pure python Unreal Engine MCP server"
       - url: https://github.com/cryppadotta/scryfall-mcp
@@ -4851,7 +4857,7 @@ categories:
       - url: https://github.com/SalyyS1/pluginscope
         description: "Static bytecode and packaging auditor and stdio MCP server"
       - url: https://github.com/sato942/game-asset-mcp
-        description: "2D and 3D game assets from text, using Hugging Face models"
+        description: "Generates 2D and 3D game assets from text with Hugging Face"
       - url: https://github.com/CoplayDev/unity-mcp
         description: "Controls the Unity Editor from an AI assistant"
   - name: Healthcare & Bioinformatics
