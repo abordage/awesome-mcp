@@ -6825,48 +6825,50 @@ categories:
       - name: Academic Research
         repos:
           - url: https://github.com/akalaric/mcp-wolframalpha
-            description: Wolfram Alpha integration for Python
+            description: "Answers Wolfram Alpha queries from a Python client"
           - url: https://github.com/andybrandt/mcp-simple-arxiv
-            description: arXiv paper search and reading
+            description: "Searches arXiv and reads papers as Markdown"
           - url: https://github.com/andybrandt/mcp-simple-pubmed
-            description: PubMed medical research search
+            description: "Searches PubMed and reads open-access full text"
           - url: https://github.com/nickjlamb/pubcrawl
             description: "Reads PubMed, Europe PMC, drug labels, and trials"
           - url: https://github.com/blazickjp/arxiv-mcp-server
             description: "Reads arXiv papers by LaTeX section and stores them"
           - url: https://github.com/gemy411/multi-agents-research
-            description: Kotlin multi-agent research server on Ktor
+            description: "Splits a research question across several agents"
           - url: https://github.com/hbg/mcp-paperswithcode
-            description: MCP interface for PapersWithCode API
+            description: "Finds papers and the code repositories behind them"
           - url: https://github.com/mzxrai/mcp-webresearch
           - url: https://github.com/nyxn-ai/NyxDocs
           - url: https://github.com/QuentinCody/catalysishub-mcp-server
           - url: https://github.com/takashiishida/arxiv-latex-mcp
-            description: MCP server for arXiv LaTeX paper retrieval
+            description: "Reads arXiv papers from their LaTeX source"
           - url: https://github.com/tianqitang1/enrichr-mcp-server
           - url: https://github.com/vitorpavinato/ncbi-mcp-server
           - url: https://github.com/JackKuo666/Google-Scholar-MCP-Server
-            description: Search Google Scholar papers
+            description: "Searches Google Scholar papers and authors"
           - url: https://github.com/adityak74/mcp-scholarly
+            description: "Searches arXiv and Google Scholar"
           - url: https://github.com/prashalruchiranga/arxiv-mcp-server
-            description: arXiv API via natural language
+            description: "Searches arXiv and downloads papers as PDF"
           - url: https://github.com/JackKuo666/bioRxiv-MCP-Server
-            description: Access bioRxiv papers
+            description: "Searches bioRxiv and stores papers locally"
           - url: https://github.com/szeider/mcp-dblp
-            description: Access DBLP computer science bibliography
+            description: "Searches a local DBLP copy and exports BibTeX"
           - url: https://github.com/mochow13/google-scholar-mcp
-            description: MCP server for Google Scholar written in TypeScript
+            description: "Searches Google Scholar over HTTP"
           - url: https://github.com/JackKuo666/medRxiv-MCP-Server
           - url: https://github.com/HzaCode/OneCite
-            description: Parse and format academic references
+            description: "Turns mixed references into BibTeX or CSL-JSON"
           - url: https://github.com/drAbreu/alex-mcp
+            description: "Disambiguates OpenAlex authors and lists their papers"
           - url: https://github.com/anyakors/openreview-mcp-server
-            description: "Fetches OpenReview papers and saves PDFs as JSON."
+            description: "Fetches OpenReview papers and saves PDF and JSON"
           - url: https://github.com/JackKuo666/PubMed-MCP-Server
-            description: Search and analyze PubMed articles
+            description: "Searches PubMed articles and their metadata"
           - url: https://github.com/QuentinCody/datacite-mcp-server
           - url: https://github.com/kaliaboi/mcp-zotero
-            description: Zotero collections for Claude Desktop
+            description: "Lists and searches a Zotero library"
           - url: https://github.com/connerlambden/bgpt-mcp
             description: Search scientific papers with structured experimental data from full-text studies
           - url: https://github.com/LAHutchins91/papers-mcp
@@ -6878,31 +6880,31 @@ categories:
           - url: https://github.com/iosifache/annas-mcp
             description: "Searches Anna's Archive and downloads books and articles"
           - url: https://github.com/kujenga/zotero-mcp
-            description: "Search a Zotero library through the API"
+            description: "Searches a Zotero library and reads PDF text"
           - url: https://github.com/afrise/academic-search-mcp-server
-            description: "Search papers on Semantic Scholar and Crossref"
+            description: "Searches papers on Semantic Scholar and Crossref"
           - url: https://github.com/oscardvs/zoteus
-            description: "Search Zotero, add by DOI and pull PDF page images"
+            description: "Searches Zotero, adds by DOI, and quotes PDF pages"
           - url: https://github.com/dvdsosa/zotero-native-mcp
-            description: "MCP server for Zotero 10+"
+            description: "Reads and edits a local Zotero 10 library"
           - url: https://github.com/michaelellis003/paperboy
             description: "MCP server that delivers research papers to your e-reader - Zotero as the source of truth. Search, discover, queue, and send to Kindle/Kobo from Claude."
           - url: https://github.com/SokolskyNikita/annas-mcp
             description: "Anna's Archive MCP server and CLI for Claude, Cursor and Codex"
           - url: https://github.com/anuj0456/arxiv-mcp-server
-            description: "Search, analyze and export arXiv papers"
+            description: "Searches arXiv and exports papers in several formats"
           - url: https://github.com/smaniches/semantic-scholar-mcp
-            description: "Papers, citations and authors on Semantic Scholar"
+            description: "Searches Semantic Scholar papers and citations"
           - url: https://github.com/grll/pubmedmcp
-            description: "A MCP server for PubMed data"
+            description: "Searches PubMed and fetches article records"
           - url: https://github.com/wavelovey/pubmed_search
-            description: "MCP PubMed Search Server"
+            description: "Searches PubMed and returns MEDLINE records"
           - url: https://github.com/pallaprolus/mendeley-mcp
-            description: "Search and manage a Mendeley library"
+            description: "Searches and edits a Mendeley library"
           - url: https://github.com/kidzik/other-public-mcps
-            description: "Biomedical databases for literature and life-science research"
+            description: "Searches PubMed, trials, drugs, and preprints"
           - url: https://github.com/WenyuChiou/research-hub
-            description: "Research workspace over Zotero, Obsidian and NotebookLM"
+            description: "Links Zotero, Obsidian, and NotebookLM in one workspace"
       - name: Data APIs
         repos:
           - url: https://github.com/amzscout-corp/amzscout-skill-mcp
@@ -6911,14 +6913,14 @@ categories:
           - url: https://github.com/boikot-xyz/boikot
           - url: https://github.com/co0ontty/chaitin-ip-intelligence-search-tool
           - url: https://github.com/DappierAI/dappier-mcp
-            description: MCP server for Dappier AI integration
+            description: "Searches the web and reads news, markets, and sports"
           - url: https://github.com/DealExpress/mcp-server
           - url: https://github.com/emicklei/melrose-mcp
             description: "MCP server (STDIO) that uses melrose tool"
           - url: https://github.com/imprvhub/mcp-domain-availability
-            description: MCP server to check domain availability
+            description: "Checks whether a domain name is available"
           - url: https://github.com/jhomen368/overseerr-mcp
-            description: Overseerr/Seerr media search, requests, and library
+            description: "Searches and requests media in Overseerr or Seerr"
           - url: https://github.com/jobspipe/mcp
             description: "Search live job postings from 30+ ATS feeds and job boards via hosted MCP"
           - url: https://github.com/johnisanerd/alphaosint-mcp-servers
@@ -6930,7 +6932,7 @@ categories:
           - url: https://github.com/shopsavvy/shopsavvy-mcp-server
             description: "Free MCP server for ShopSavvy: gives Claude, ChatGPT"
           - url: https://github.com/siva010928/multi-chat-mcp-server
-            description: MCP server for multi-chat capabilities
+            description: "Searches and posts messages in Google Chat"
           - url: https://github.com/TheBestCo/bestprice-mcp
             description: "Official BestPrice.gr shopping search, live offers"
           - url: https://github.com/truonggiang0111/b2b-market-intel-mcp
@@ -6940,17 +6942,19 @@ categories:
           - url: https://github.com/urlbox/urlbox-mcp-server
             description: "Website screenshots, PDFs, and video for AI assistants"
           - url: https://github.com/8enSmith/mcp-open-library
-            description: MCP server for Open Library book and author search
+            description: "Searches Open Library books, authors, and covers"
           - url: https://github.com/cantian-ai/bazi-mcp
-            description: Bazi Chinese astrology information
+            description: "Calculates a Bazi chart from a solar or lunar date"
           - url: https://github.com/cswkim/discogs-mcp-server
+            description: "Searches Discogs and edits a music collection"
           - url: https://github.com/djalal/quran-mcp-server
-            description: Quran.com verses, translations, tafsir
+            description: "Reads Quran verses, translations, and tafsir"
           - url: https://github.com/mikechao/metmuseum-mcp
-            description: Met Museum art collection discovery
+            description: "Searches the Met collection and reads artwork details"
           - url: https://github.com/r-huijts/rijksmuseum-mcp
-            description: Rijksmuseum artwork exploration
+            description: "Searches the Rijksmuseum collection and its images"
           - url: https://github.com/yuna0x0/anilist-mcp
+            description: "Searches AniList anime, manga, and characters"
           - url: https://github.com/drakonkat/wizzy-mcp-tmdb
           - url: https://github.com/molanojustin/smithsonian-mcp
             description: "A Model Context Protocol (MCP) server that provides AI"
@@ -6958,23 +6962,26 @@ categories:
           - url: https://github.com/ALAPI-SDK/mcp-alapi-cn
           - url: https://github.com/pkolawa/krs-poland-mcp-server
           - url: https://github.com/OpenDataMCP/OpenDataMCP
+            description: "Reads public datasets and publishes new ones"
           - url: https://github.com/Rudra-ravi/wikipedia-mcp
-            description: Retrieve Wikipedia information
+            description: "Searches Wikipedia and reads articles in many languages"
           - url: https://github.com/AdbC99/ai-bible
           - url: https://github.com/trevato/bible-mcp
+            description: "Reads Bible verses and chapters in many translations"
           - url: https://github.com/delorenj/mcp-server-ticketmaster
-            description: Ticketmaster Discovery API
+            description: "Finds Ticketmaster events, venues, and attractions"
           - url: https://github.com/mochow13/ticketmaster-mcp-server
           - url: https://github.com/riemannzeta/patent_mcp_server
+            description: "Searches USPTO patents and trademarks"
           - url: https://github.com/zzaebok/mcp-wikidata
-            description: Wikidata API implementation
+            description: "Searches Wikidata and runs SPARQL queries"
           - url: https://github.com/kld3v/reed_jobs_mcp
           - url: https://github.com/QuentinCody/wikidata-sparql-mcp-server
           - url: https://github.com/Fredibau/wikifunctions-mcp-fredibau
           - url: https://github.com/QuentinCody/civic-mcp-server
             description: "Query clinical interpretations of cancer variants"
           - url: https://github.com/cameronrye/openzim-mcp
-            description: MCP server for OpenZIM archive access
+            description: "Searches offline ZIM archives, including Wikipedia"
           - url: https://github.com/Sivan22/mcp-otzaria-server
             description: "Searches Jewish texts and literature"
           - url: https://github.com/deshabhishek007/domain-tools-mcp-server
@@ -6990,9 +6997,9 @@ categories:
           - url: https://github.com/Recall-Kitchen/rk-mcp
             description: "Go client for the hosted Recall Kitchen MCP"
           - url: https://github.com/Laksh-star/mcp-server-tmdb
-            description: "Movies and TV: discovery, watch plans, and where to stream"
+            description: "Plans movies and TV and checks where they stream"
           - url: https://github.com/cfpramod/open-museum-mcp
-            description: "One MCP search across open-access museum collections (The Met"
+            description: "Searches many museums and returns rights-checked works"
       - name: News & Content
         repos:
           - url: https://github.com/zhuyansen/new-term-radar
@@ -7000,7 +7007,7 @@ categories:
           - url: https://github.com/ourongxing/newsnow-mcp-server
             description: "Reads NewsNow headlines from many sources"
           - url: https://github.com/KKKKhazix/AIHOT
-            description: "Free, open-source MCP server for Chinese-language AI news"
+            description: "Scores Chinese AI news and writes a daily digest"
           - url: https://github.com/erithwik/mcp-hn
           - url: https://github.com/imprvhub/mcp-claude-hackernews
             description: "An integration that allows Claude Desktop"
@@ -7024,7 +7031,7 @@ categories:
           - url: https://github.com/cyanheads/gdelt-mcp-server
             description: "Search and analyze global news coverage"
           - url: https://github.com/koala73/worldmonitor
-            description: "News, geopolitics and infrastructure on one dashboard"
+            description: "Tracks live news, geopolitics, and infrastructure"
           - url: https://github.com/angheljf/nyt
             description: MCP server for New York Times article search
           - url: https://github.com/ChanMeng666/server-google-news
