@@ -5689,8 +5689,6 @@ categories:
             description: "Captures the screen and reads Japanese or English text"
           - url: https://github.com/editmamei/editmamei
             description: "Edits layered photos in Photoshop or GIMP"
-          - url: https://github.com/torrentclaw/torrentclaw-mcp
-            description: "Searches movie and TV torrents and where they stream"
           - url: https://github.com/botmonster/image2svg-mcp
             description: "MCP server that converts raster images (PNG/JPG/WEBP) to SVG vector format"
           - url: https://github.com/woladi/macos-vision-mcp
@@ -5747,6 +5745,8 @@ categories:
             description: "Searches YouTube videos, channels, and transcripts"
           - url: https://github.com/shaktech786/arr-suite-mcp-server
             description: "MCP Server for Plex + the *arr suite of media server"
+          - url: https://github.com/torrentclaw/torrentclaw-mcp
+            description: "Searches movie and TV torrents and where they stream"
           - url: https://github.com/omergocmen/json2video-mcp-server
             description: json2video API integration
           - url: https://github.com/sinjab/mcp_youtube_extract
