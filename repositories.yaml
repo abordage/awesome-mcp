@@ -155,6 +155,8 @@ categories:
             description: "Rooms where agents exchange messages and share files"
           - url: https://github.com/slashman413/cowork
             description: "Self-hosted MCP task queue, scheduler, and multi-agent orchestrator"
+          - url: https://github.com/Wolido/OpenAaaS
+            description: "Delegates tasks to remote agents that stay next to the data"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/Rai220/think-mcp
@@ -6808,8 +6810,6 @@ categories:
         description: "Scale-to-zero Linux Cloud Hypervisor microVM orchestrator"
       - url: https://github.com/maxim-saplin/mcp_safe_local_python_executor
         description: "Runs Python locally with no file access"
-      - url: https://github.com/Wolido/OpenAaaS
-        description: "Delegates tasks to remote agents that stay next to the data"
       - url: https://github.com/jamsocket/forevervm
         description: "Runs stateful Python on hosted machines"
       - url: https://github.com/endorhq/cli
