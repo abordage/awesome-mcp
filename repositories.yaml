@@ -6620,19 +6620,19 @@ categories:
       - name: Education
         repos:
           - url: https://github.com/RohanMuppa/brightspace-mcp-server
-            description: "Grades, due dates and course content in Brightspace"
+            description: "Reads Brightspace grades, due dates, and files"
           - url: https://github.com/SJTU-Geek/sjtu-mcp-server
             description: "Reads SJTU schedules, grades, and library bookings"
           - url: https://github.com/AnonymousOnyx22/brightspace-d2l-mcp
             description: "Brightspace deadlines, skipping submitted work"
           - url: https://github.com/ictinnovations/ictexam-mcp
-            description: "Read exams and gradebooks, and publish exams in ICTExam"
+            description: "Reads ICTExam exams and gradebooks, and can publish"
           - url: https://github.com/alejooroncoy/campus-cli
             description: "CLI no oficial para UPC Aula Virtual (Blackboard Learn)"
           - url: https://github.com/giacomomaria81/scorm-mcp-server
             description: "Turn HTML, Claude Design bundles"
           - url: https://github.com/EduBase/MCP
-            description: MCP server for EduBase e-learning platform
+            description: "Reads and edits EduBase exams, questions, and results"
           - url: https://github.com/wilsonbright/clema-mcp
             description: "Higher-ed IR requests plus IPEDS and College Scorecard SQL"
           - url: https://github.com/vishalsachdev/canvas-mcp
@@ -6649,49 +6649,50 @@ categories:
         description: "Reads Jewish texts from the Sefaria API"
       - url: https://github.com/thinkchainai/agentinterviews_mcp
       - url: https://github.com/Pantheon-Security/notebooklm-mcp-secure
-        description: Secure NotebookLM MCP with 14 security layers
+        description: "Queries and creates NotebookLM notebooks"
       - url: https://github.com/reuvenaor/israel-statistics-mcp
       - url: https://github.com/IO-Aerospace-software-engineering/mcp-server
       - url: https://github.com/SecretiveShell/MCP-wolfram-alpha
-        description: Wolfram Alpha computational intelligence
+        description: "Answers questions through the Wolfram Alpha API"
       - url: https://github.com/jagan-shanmugam/climatiq-mcp-server
       - url: https://github.com/reeeeemo/ancestry-mcp
         description: Ancestry genealogy data interaction
       - url: https://github.com/oOo0oOo/lean-lsp-mcp
+        description: "Checks Lean proofs and searches theorems"
       - url: https://github.com/szeider/mcp-solver
-        description: Constraint optimization and solving
+        description: "Solves SAT, SMT, and answer-set programs"
       - url: https://github.com/NASA-PDS/pds-mcp-server
         description: "Agentic Search System for NASA's Planetary Data System (PDS)"
       - url: https://github.com/dianfengxiaobo/optimade-mcp-server
       - url: https://github.com/amornpan/tmd-earthquake-server-1.0
       - url: https://github.com/neuromechanist/matlab-mcp-tools
-        description: MATLAB pipelines by section and figure inspection
+        description: "Runs MATLAB scripts by section and inspects figures"
       - url: https://github.com/Scento-com/perfume-mcp-server
         description: "Remote, read-only perfume knowledge server"
       - url: https://github.com/10ml-com/perfume-finder-mcp
         description: "Free remote perfume knowledge server"
       - url: https://github.com/rrrrrredy/research-toolkit
-        description: "Research methods and an independent review step for agents"
+        description: "Turns evidence into a report and reviews the draft"
       - url: https://github.com/yusong652/itasca-mcp
-        description: "Geotechnical simulations in PFC, FLAC and other ITASCA engines"
+        description: "Runs PFC, FLAC, and other ITASCA simulations"
       - url: https://github.com/LGDiMaggio/predictive-maintenance-mcp
         description: "Diagnoses machine faults from vibration evidence"
       - url: https://github.com/yoelbassin/gr-mcp
         description: "Surveys a simulated spectrum and writes GNU Radio graphs"
       - url: https://github.com/pminervini/deep-research-mcp
-        description: "Deep research via OpenAI, Gemini, Tavily or self-hosted"
+        description: "Runs deep research via OpenAI, Gemini, Tavily, or local"
       - url: https://github.com/ProgramComputer/NASA-MCP-server
-        description: "NASA imagery, astronomy and other public NASA APIs"
+        description: "Reads imagery and other data from public NASA APIs"
       - url: https://github.com/patsnap/patent-literature-search-mcp
-        description: "Patents from major offices, plus PubMed and arXiv"
+        description: "Searches patents, PubMed, arXiv, and papers"
       - url: https://github.com/Orthogonalpub/modelica_simulation_mcp_server
-        description: "Run a Modelica simulation"
+        description: "Builds and simulates Modelica models in ODE+"
       - url: https://github.com/Scormave/gramps-web-mcp
-        description: "Family trees in Gramps Web"
+        description: "Reads and edits a family tree in Gramps Web"
       - url: https://github.com/nguyenvanduocit/research-kit
-        description: "Toolkit to help you get started with Spec-Driven Research"
+        description: "Guides an agent through phased research with templates"
       - url: https://github.com/yusong652/yade-mcp
-        description: "MCP server connecting AI agents to YADE"
+        description: "Runs YADE simulations and looks up the API"
       - url: https://github.com/simpolism/AstroMCP
         description: "An MCP server for querying astrological data."
       - url: https://github.com/HasData/google-scholar-mcp
@@ -6725,17 +6726,17 @@ categories:
       - url: https://github.com/roomi-fields/notebooklm-mcp
         description: "NotebookLM questions, citations and Studio generation"
       - url: https://github.com/Jacck/mcp-ortools
-        description: "Constraint solving with Google OR-Tools"
+        description: "Solves constraint models with Google OR-Tools"
       - url: https://github.com/OctagonAI/octagon-deep-research-mcp
-        description: AI-powered comprehensive research and analysis
+        description: "Runs Octagon deep research across many sources"
       - url: https://github.com/reading-plus-ai/mcp-server-deep-research
-        description: Comprehensive research with reports
+        description: "Writes a cited report for one question"
       - url: https://github.com/parallel-web/task-mcp
-        description: Hosted deep research and dataset enrichment via Parallel
+        description: "Runs hosted research and enriches datasets on Parallel"
       - url: https://github.com/assafelovic/gpt-researcher
-        description: "Autonomous research agent that can use any LLM provider"
+        description: "Writes cited research reports from web and local files"
       - url: https://github.com/ameeralns/DeepResearchMCP
-        description: "Multi-step research assistant over MCP"
+        description: "Searches the web and writes a cited research report"
       - url: https://github.com/marcello-pichini/ai-science-tracker
         description: Open catalog of AI-enabled scientific discoveries.
       - url: https://github.com/mjyoo2/OverleafMCP
@@ -6743,19 +6744,19 @@ categories:
   - name: Sandboxing & Execution
     repos:
       - url: https://github.com/alfonsograziano/node-code-sandbox-mcp
-        description: MCP server for Node.js code sandbox execution
+        description: "Runs JavaScript in ephemeral Docker containers"
       - url: https://github.com/hileamlakB/Python-Runtime-Interpreter-MCP-Server
-        description: Safe Python runtime interpreter
+        description: "Runs Python in a fresh sandbox"
       - url: https://github.com/hungryrobot1/MCP-PIF
         description: "Lambda calculus runtime that lets an agent build tools"
       - url: https://github.com/r33drichards/mcp-js
-        description: MCP server exposing V8 JavaScript runtime for AI agents
+        description: "Runs JavaScript and TypeScript in a sandboxed V8 isolate"
       - url: https://github.com/dagger/container-use
-        description: MCP server for container orchestration
+        description: "Archived; gives each coding agent its own container"
       - url: https://github.com/sandbaseai/sandbase-harness
-        description: Sandboxed local agent runtime with approvals and audit
+        description: "Runs local agents in a sandbox, with approvals and audit"
       - url: https://github.com/zerocore-ai/microsandbox
-        description: "Local microVM runtime and library"
+        description: "Runs untrusted workloads in fast local microVMs"
       - url: https://github.com/e2b-dev/mcp-server
         description: E2B code execution for Claude
       - url: https://github.com/yepcode/mcp-server-js
@@ -6764,29 +6765,29 @@ categories:
       - url: https://github.com/kimtth/mcp-remote-call-ping-pong
       - url: https://github.com/spacecode-ai/SpaceBridge-MCP
       - url: https://github.com/bazinga012/mcp_code_executor
-        description: Execute Python in Conda environment
+        description: "Runs Python in a Conda, venv, or uv environment"
       - url: https://github.com/Automata-Labs-team/code-sandbox-mcp
-        description: Secure code sandbox in Docker
+        description: "Runs code in isolated Docker containers"
       - url: https://github.com/gradion-ai/ipybox
-        description: Python code execution sandbox with MCP tool calling
+        description: "Runs Python, shell, and MCP calls in one IPython kernel"
       - url: https://github.com/avd1729/Onyx
       - url: https://github.com/irskep/persistproc
       - url: https://github.com/hopx-ai/mcp
-        description: Execute code in isolated cloud containers
+        description: "Runs Python, JavaScript, Bash, and Go in cloud containers"
       - url: https://github.com/microsoft/wassette
-        description: "Run WebAssembly components through MCP, with a security focus"
+        description: "Runs WebAssembly components in a Wasmtime sandbox"
       - url: https://github.com/docker/labs-ai-tools-for-devs
-        description: "Find MCP tools and run them from Docker"
+        description: "Deprecated; runs Markdown prompts and tools in Docker"
       - url: https://github.com/formulahendry/mcp-server-code-runner
-        description: "Code Runner MCP Server"
+        description: "Runs code snippets in many languages"
       - url: https://github.com/Alec2435/python_mcp
         description: "MCP Server to run python code locally"
       - url: https://github.com/hdresearch/mcp-python
-        description: "A python repl for MCP"
+        description: "Runs Python in a persistent REPL session"
       - url: https://github.com/Tsuchijo/matlab-mcp
-        description: "Write and run MATLAB scripts"
+        description: "Writes and runs MATLAB scripts and functions"
       - url: https://github.com/54rt1n/container-mcp
-        description: "Containerized MCP server for files, shell and code execution"
+        description: "Runs code, shell, and files inside Podman or Docker"
       - url: https://github.com/Sowiedu/Edict
         description: "A programming language designed for AI agents"
       - url: https://github.com/rikarazome/prolog-reasoner
@@ -6806,19 +6807,19 @@ categories:
       - url: https://github.com/SalyyS1/omnivm
         description: "Scale-to-zero Linux Cloud Hypervisor microVM orchestrator"
       - url: https://github.com/maxim-saplin/mcp_safe_local_python_executor
-        description: Safe Python executor from smolagents
+        description: "Runs Python locally with no file access"
       - url: https://github.com/Wolido/OpenAaaS
-        description: "Agents that run next to the data, in a local Docker sandbox"
+        description: "Delegates tasks to remote agents that stay next to the data"
       - url: https://github.com/jamsocket/forevervm
-        description: Stateful AI code sandboxes
+        description: "Runs stateful Python on hosted machines"
       - url: https://github.com/endorhq/cli
-        description: Sandboxed environments for favorite services via MCP
+        description: "Starts throw-away databases and services in a local VM"
       - url: https://github.com/axliupore/mcp-code-runner
-        description: MCP server for executing code in Docker containers
+        description: "Runs code in Docker and returns the result"
       - url: https://github.com/omnirexflora-labs/omnicoreagent
-        description: "Agent runtime that checks actions and survives crashes"
+        description: "Checks agent actions and resumes a run after a crash"
       - url: https://github.com/CharlieDigital/runjs
-        description: "Let a model write JavaScript and run it, including HTTP calls"
+        description: "Runs sandboxed JavaScript, including HTTP calls"
   - name: Search & Extraction
     subcategories:
       - name: Academic Research
@@ -6832,7 +6833,7 @@ categories:
           - url: https://github.com/nickjlamb/pubcrawl
             description: "Reads PubMed, Europe PMC, drug labels, and trials"
           - url: https://github.com/blazickjp/arxiv-mcp-server
-            description: arXiv paper search and analysis
+            description: "Reads arXiv papers by LaTeX section and stores them"
           - url: https://github.com/gemy411/multi-agents-research
             description: Kotlin multi-agent research server on Ktor
           - url: https://github.com/hbg/mcp-paperswithcode
@@ -6875,7 +6876,7 @@ categories:
           - url: https://github.com/civai-technologies/research-agent-mcp-by-nova-civai
             description: "Hosted remote MCP for deep research"
           - url: https://github.com/iosifache/annas-mcp
-            description: "Search and download documents from Anna's Archive"
+            description: "Searches Anna's Archive and downloads books and articles"
           - url: https://github.com/kujenga/zotero-mcp
             description: "Search a Zotero library through the API"
           - url: https://github.com/afrise/academic-search-mcp-server
