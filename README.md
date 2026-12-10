@@ -1182,6 +1182,7 @@
 - Reads Azure DevOps work items, repos, and boards [RyanCardin15/AzureDevOps-MCP](https://github.com/RyanCardin15/AzureDevOps-MCP) ☆`60`
 - Manages Bitrise apps, builds, and artifacts [bitrise-io/bitrise-mcp](https://github.com/bitrise-io/bitrise-mcp) ☆`44`
 - Retired TeamCity server; JetBrains ships its own MCP [Daghis/teamcity-mcp](https://github.com/Daghis/teamcity-mcp) ☆`32`
+- Builds and deploys ServiceNow apps with the Fluent SDK [modesty/fluent-mcp](https://github.com/modesty/fluent-mcp) ☆`34`
 - Serves LaunchDarkly flags for EU and Federal hosts [launchdarkly/mcp-server](https://github.com/launchdarkly/mcp-server) ☆`27`
 - TypeScript feature-flag SDKs for web, mobile, Node, and OpenFeature [reflagcom/javascript](https://github.com/reflagcom/javascript) ☆`26`
 - Debugs Zuul failures, logs, and pipelines [imatza-rh/mcp-zuul](https://github.com/imatza-rh/mcp-zuul) ☆`22`
@@ -1594,6 +1595,7 @@
 - Evaluates a numeric expression [githejie/mcp-server-calculator](https://github.com/githejie/mcp-server-calculator) ☆`161`
 - Reads public RuFlo channels and marks them untrusted [ruvnet/federated-mcp](https://github.com/ruvnet/federated-mcp) ☆`67`
 - Orchestrates local services from a keyboard-first terminal [kranz-org/kranz](https://github.com/kranz-org/kranz) ☆`62`
+- Forwards MCP calls to a running Lisply service [gornskew/cyborg-whisperer](https://github.com/gornskew/cyborg-whisperer) ☆`54`
 - Rewrites AI-sounding text into more natural prose [Text2Go/ai-humanizer-mcp-server](https://github.com/Text2Go/ai-humanizer-mcp-server) ☆`66`
 - Routes Manus tasks so they spend fewer credits [rafsilva85/credit-optimizer-v5](https://github.com/rafsilva85/credit-optimizer-v5) ☆`56`
 - Tells the time, holidays, and gaps between dates [andybrandt/mcp-simple-timeserver](https://github.com/andybrandt/mcp-simple-timeserver) ☆`33`
@@ -2432,10 +2434,13 @@
 - Unmaintained; manages Unstructured sources and workflows [Unstructured-IO/UNS-MCP](https://github.com/Unstructured-IO/UNS-MCP) ☆`43`
 - Sends and edits eSignatures.com contracts [esignaturescom/mcp-server-esignatures](https://github.com/esignaturescom/mcp-server-esignatures) ☆`40`
 - Edits a self-hosted CMS through the admin UI, REST, and MCP [metavert-io/lightcms](https://github.com/metavert-io/lightcms) ☆`38`
+- Generates PowerPoint decks and adds voice narration [2slides/mcp-2slides](https://github.com/2slides/mcp-2slides) ☆`35`
+- Edits Word, PowerPoint, and Excel files from a plan [ilia-sokolov/OfficeAgent.NET](https://github.com/ilia-sokolov/OfficeAgent.NET) ☆`31`
 - Fetches a page and converts its HTML to Markdown [levz0r/html-to-markdown-mcp](https://github.com/levz0r/html-to-markdown-mcp) ☆`27`
 - Extracts text, images, and tables from a PDF [saury1120/pdf-mcp](https://github.com/saury1120/pdf-mcp) ☆`51`
 - Renders PDF pages and merges or snips them [danielkennedy1/pdf-tools-mcp](https://github.com/danielkennedy1/pdf-tools-mcp) ☆`32`
 - Reads PDF text, searches it, and returns metadata [gpetraroli/mcp_pdf_reader](https://github.com/gpetraroli/mcp_pdf_reader) ☆`32`
+- Drives PowerPoint and Excel through Windows COM [jenstangen1/pptx-xlsx-mcp](https://github.com/jenstangen1/pptx-xlsx-mcp) ☆`31`
 - Runs TextIn OCR and converts documents to Markdown [intsig-textin/textin-mcp](https://github.com/intsig-textin/textin-mcp) ☆`29`
 - Highlights a Zotero PDF and writes reading notes [dengls24/annota](https://github.com/dengls24/annota) ☆`21`
 - Merges, splits, encrypts, and compresses PDFs [Sohaib-2/pdf-mcp-server](https://github.com/Sohaib-2/pdf-mcp-server) ☆`16`
@@ -2450,74 +2455,69 @@
 - Searches and reads files in Google Drive [felores/gdrive-mcp-server](https://github.com/felores/gdrive-mcp-server) ☆`72`
 - Lists, creates, and finds free time on Google Calendar [v-3/google-calendar](https://github.com/v-3/google-calendar) ☆`72`
 - Reads and edits Gmail, Calendar, and Drive [giuseppe-coco/Google-Workspace-MCP-Server](https://github.com/giuseppe-coco/Google-Workspace-MCP-Server) ☆`30`
-- Gmail, Calendar, and other Google workspace tools [vakharwalad23/google-mcp](https://github.com/vakharwalad23/google-mcp) ☆`21`
+- Sends Gmail and manages Google Calendar events [vakharwalad23/google-mcp](https://github.com/vakharwalad23/google-mcp) ☆`21`
 
 <a id="productivity--helpdesk--support"></a>
 **Helpdesk & Support**
 
-- MCP Server for ServiceNow [echelon-ai-labs/servicenow-mcp](https://github.com/echelon-ai-labs/servicenow-mcp) ☆`306`
-- A Model Context Protocol server for Zendesk [reminia/zendesk-mcp-server](https://github.com/reminia/zendesk-mcp-server) ☆`126`
-- Freshdesk support ticket integration [effytech/freshdesk_mcp](https://github.com/effytech/freshdesk_mcp) ☆`70`
-- MCP server and AI skill suite for Fluent (ServiceNow SDK) [modesty/fluent-mcp](https://github.com/modesty/fluent-mcp) ☆`34`
-- Cluster support tickets and requests to see what to build [dkships/pm-copilot](https://github.com/dkships/pm-copilot) ☆`30`
-- The Quickchat AI MCP server [quickchatai/quickchat-ai-mcp](https://github.com/quickchatai/quickchat-ai-mcp) ☆`24`
+- Queries and edits ServiceNow records and its catalog [echelon-ai-labs/servicenow-mcp](https://github.com/echelon-ai-labs/servicenow-mcp) ☆`306`
+- Reads and updates Zendesk tickets and help articles [reminia/zendesk-mcp-server](https://github.com/reminia/zendesk-mcp-server) ☆`126`
+- Creates, updates, and searches Freshdesk tickets [effytech/freshdesk_mcp](https://github.com/effytech/freshdesk_mcp) ☆`70`
+- Clusters support tickets and requests into product themes [dkships/pm-copilot](https://github.com/dkships/pm-copilot) ☆`30`
+- Connects a hosted Quickchat agent to an MCP client [quickchatai/quickchat-ai-mcp](https://github.com/quickchatai/quickchat-ai-mcp) ☆`24`
 
 <a id="productivity--learning--flashcards"></a>
 **Learning & Flashcards**
 
-- MCP server for Anki spaced repetition flashcards [ankimcp/anki-mcp-server](https://github.com/ankimcp/anki-mcp-server) ☆`603`
-- MCP server for LeetCode problems and solutions [jinzcdev/leetcode-mcp-server](https://github.com/jinzcdev/leetcode-mcp-server) ☆`164`
-- An MCP server for Anki [scorzeth/anki-mcp-server](https://github.com/scorzeth/anki-mcp-server) ☆`186`
-- Read and review Anki decks through AnkiConnect [CamdenClark/anki-mcp-server](https://github.com/CamdenClark/anki-mcp-server) ☆`81`
-- An MCP server for connecting LLMs with Anki Flashcards. [jasperket/clanki](https://github.com/jasperket/clanki) ☆`45`
-- Quiz, retention and leeches in Anki, through AnkiConnect [nietus/anki-mcp](https://github.com/nietus/anki-mcp) ☆`44`
-- A Model Context Protocol (MCP) server for Rember. [rember/rember-mcp](https://github.com/rember/rember-mcp) ☆`63`
-- MCP implementation for Anki Web [spacholski1225/anki-connect-mcp](https://github.com/spacholski1225/anki-connect-mcp) ☆`27`
-- MCP server for LeetCode coding challenges [doggybee/mcp-server-leetcode](https://github.com/doggybee/mcp-server-leetcode) ☆`45`
+- Reviews due Anki cards and creates notes over stdio [ankimcp/anki-mcp-server](https://github.com/ankimcp/anki-mcp-server) ☆`603`
+- Searches LeetCode problems on the global and China sites [jinzcdev/leetcode-mcp-server](https://github.com/jinzcdev/leetcode-mcp-server) ☆`164`
+- Reviews due Anki cards and adds one basic card [scorzeth/anki-mcp-server](https://github.com/scorzeth/anki-mcp-server) ☆`186`
+- Lists Anki decks and adds notes through AnkiConnect [CamdenClark/anki-mcp-server](https://github.com/CamdenClark/anki-mcp-server) ☆`81`
+- Creates and searches Anki notes, including cloze cards [jasperket/clanki](https://github.com/jasperket/clanki) ☆`45`
+- Quizzes due Anki cards and finds leeches [nietus/anki-mcp](https://github.com/nietus/anki-mcp) ☆`44`
+- Creates Rember flashcards from notes you pass in [rember/rember-mcp](https://github.com/rember/rember-mcp) ☆`63`
+- Adds and searches Anki notes through AnkiConnect [spacholski1225/anki-connect-mcp](https://github.com/spacholski1225/anki-connect-mcp) ☆`27`
+- Reads LeetCode problems, profiles, and contests [doggybee/mcp-server-leetcode](https://github.com/doggybee/mcp-server-leetcode) ☆`45`
 
 <a id="productivity--microsoft-365"></a>
 **Microsoft 365**
 
-- Microsoft 365 and Office via Graph API [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) ☆`1,206`
-- MCP server for Microsoft Teams integration [InditexTech/mcp-teams-server](https://github.com/InditexTech/mcp-teams-server) ☆`472`
-- MCP for Microsoft 365 and Graph [merill/lokka](https://github.com/merill/lokka) ☆`319`
-- Manage Microsoft 365 using MCP server [pnp/cli-microsoft365-mcp-server](https://github.com/pnp/cli-microsoft365-mcp-server) ☆`141`
+- Calls Microsoft 365 mail, calendar, and files [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) ☆`1,206`
+- Reads and posts messages in a Microsoft Teams channel [InditexTech/mcp-teams-server](https://github.com/InditexTech/mcp-teams-server) ☆`472`
+- Queries Microsoft 365 and Azure through their APIs [merill/lokka](https://github.com/merill/lokka) ☆`319`
+- Runs Microsoft 365 CLI commands from a prompt [pnp/cli-microsoft365-mcp-server](https://github.com/pnp/cli-microsoft365-mcp-server) ☆`141`
 - Reads and sends Outlook mail and reads the calendar [XenoXilus/outlook-mcp](https://github.com/XenoXilus/outlook-mcp) ☆`33`
-- Word, PowerPoint and Excel automation for .NET [ilia-sokolov/OfficeAgent.NET](https://github.com/ilia-sokolov/OfficeAgent.NET) ☆`31`
-- Antrophics Model context protocol to edit powerpoint files [jenstangen1/pptx-xlsx-mcp](https://github.com/jenstangen1/pptx-xlsx-mcp) ☆`31`
-- MCP Server for msgraph - mail, calendar, files [Norcim133/OutlookMCPServer](https://github.com/Norcim133/OutlookMCPServer) ☆`16`
+- Reads Outlook mail and calendar and searches files [Norcim133/OutlookMCPServer](https://github.com/Norcim133/OutlookMCPServer) ☆`16`
 
 <a id="productivity--note-taking--docs"></a>
 **Note-taking & Docs**
 
-- RAG over Apple Notes for Claude [RafalWilinski/mcp-apple-notes](https://github.com/RafalWilinski/mcp-apple-notes) ☆`418`
-- Personal knowledge and daily notes management [lostintangent/gistpad-mcp](https://github.com/lostintangent/gistpad-mcp) ☆`209`
-- Notes in the Bear app [vasylenko/bear-notes-mcp](https://github.com/vasylenko/bear-notes-mcp) ☆`206`
-- MCP server implementing Zettelkasten knowledge management [entanglr/zettelkasten-mcp](https://github.com/entanglr/zettelkasten-mcp) ☆`168`
+- Searches Apple Notes with local embeddings [RafalWilinski/mcp-apple-notes](https://github.com/RafalWilinski/mcp-apple-notes) ☆`418`
+- Reads and edits GitHub Gists used as daily notes [lostintangent/gistpad-mcp](https://github.com/lostintangent/gistpad-mcp) ☆`209`
+- Searches a Bear library and edits notes in Bear [vasylenko/bear-notes-mcp](https://github.com/vasylenko/bear-notes-mcp) ☆`206`
+- Creates and links atomic Zettelkasten notes [entanglr/zettelkasten-mcp](https://github.com/entanglr/zettelkasten-mcp) ☆`168`
 - Deprecated; the hosted Readwise server replaces this one [readwiseio/readwise-mcp](https://github.com/readwiseio/readwise-mcp) ☆`152`
-- MCP server for Google Keep [feuerdev/keep-mcp](https://github.com/feuerdev/keep-mcp) ☆`120`
-- MCP Server and CLI tool for Roam Research Graph Integration [2b3pro/roam-research-mcp](https://github.com/2b3pro/roam-research-mcp) ☆`102`
-- Search and edit notes in Joplin [dweigend/joplin-mcp-server](https://github.com/dweigend/joplin-mcp-server) ☆`96`
-- Local MCP server for Koru, a local-first notes, docs and files app [koruworks/mono](https://github.com/koruworks/mono) ☆`74`
-- Local notes about the people in your life, for agents [JinyangWang27/people-context](https://github.com/JinyangWang27/people-context) ☆`61`
-- Search and read notes in Evernote [brentmid/evernote-mcp-server](https://github.com/brentmid/evernote-mcp-server) ☆`56`
-- HackMD note-taking integration [yuna0x0/hackmd-mcp](https://github.com/yuna0x0/hackmd-mcp) ☆`70`
-- Manage Lisply lisp-speaking backends [gornskew/cyborg-whisperer](https://github.com/gornskew/cyborg-whisperer) ☆`54`
-- Simple logseq mcp server [dailydaniel/logseq-mcp](https://github.com/dailydaniel/logseq-mcp) ☆`47`
-- Encrypted notes on iPhone and Mac that an assistant can edit [pinto-notes/pinto-notes](https://github.com/pinto-notes/pinto-notes) ☆`47`
-- Native Mac markdown preview, with Mermaid [paulhkang94/markview](https://github.com/paulhkang94/markview) ☆`39`
-- MCP Server for 2slides - AI agent for PPT generation [2slides/mcp-2slides](https://github.com/2slides/mcp-2slides) ☆`35`
-- DocSpace MCP Server [ONLYOFFICE/docspace-mcp](https://github.com/ONLYOFFICE/docspace-mcp) ☆`31`
-- Read and write Apple Notes on this Mac [henilcalagiya/mcp-apple-notes](https://github.com/henilcalagiya/mcp-apple-notes) ☆`53`
-- MCP server for apple notes [Siddhant-K-code/mcp-apple-notes](https://github.com/Siddhant-K-code/mcp-apple-notes) ☆`25`
-- Simple mcp server for interacting with local obsidian notes [Piotr1215/mcp-obsidian](https://github.com/Piotr1215/mcp-obsidian) ☆`25`
-- MCP Server integration for Bear note app [akseyh/bear-mcp-server](https://github.com/akseyh/bear-mcp-server) ☆`45`
-- Read and write Apple Notes [ailenshen/apple-notes-mcp](https://github.com/ailenshen/apple-notes-mcp) ☆`18`
-- Zettelkasten notes with search, links, CLI, API, and web [joshylchen/zettelkasten](https://github.com/joshylchen/zettelkasten) ☆`40`
-- Simple notes an assistant can record and look up [9Ninety/MCPNotes](https://github.com/9Ninety/MCPNotes) ☆`37`
-- An MCP server for workflowy [danield137/mcp-workflowy](https://github.com/danield137/mcp-workflowy) ☆`29`
-- Search and manage notes on a Memos server [RyoJerryYu/mcp-server-memos-py](https://github.com/RyoJerryYu/mcp-server-memos-py) ☆`21`
-- Wire your brain to AGI through the best obsidian MCP [louis030195/easy-obsidian-mcp](https://github.com/louis030195/easy-obsidian-mcp) ☆`19`
+- Searches and edits Google Keep notes and lists [feuerdev/keep-mcp](https://github.com/feuerdev/keep-mcp) ☆`120`
+- Searches and edits a Roam Research graph [2b3pro/roam-research-mcp](https://github.com/2b3pro/roam-research-mcp) ☆`102`
+- Searches and edits notes in Joplin [dweigend/joplin-mcp-server](https://github.com/dweigend/joplin-mcp-server) ☆`96`
+- Keeps notes, files, and tasks in a local workspace [koruworks/mono](https://github.com/koruworks/mono) ☆`74`
+- Stores local facts about people for an agent [JinyangWang27/people-context](https://github.com/JinyangWang27/people-context) ☆`61`
+- Searches and reads notes in Evernote [brentmid/evernote-mcp-server](https://github.com/brentmid/evernote-mcp-server) ☆`56`
+- Reads and edits HackMD notes and teams [yuna0x0/hackmd-mcp](https://github.com/yuna0x0/hackmd-mcp) ☆`70`
+- Reads a Logseq graph and writes under an agent prefix [dailydaniel/logseq-mcp](https://github.com/dailydaniel/logseq-mcp) ☆`47`
+- Edits encrypted notes shared between iPhone and Mac [pinto-notes/pinto-notes](https://github.com/pinto-notes/pinto-notes) ☆`47`
+- Previews Markdown live in a native Mac window [paulhkang94/markview](https://github.com/paulhkang94/markview) ☆`39`
+- Manages ONLYOFFICE rooms, files, and permissions [ONLYOFFICE/docspace-mcp](https://github.com/ONLYOFFICE/docspace-mcp) ☆`31`
+- Reads and edits Apple Notes through AppleScript [henilcalagiya/mcp-apple-notes](https://github.com/henilcalagiya/mcp-apple-notes) ☆`53`
+- Unmaintained; creates and searches Apple Notes [Siddhant-K-code/mcp-apple-notes](https://github.com/Siddhant-K-code/mcp-apple-notes) ☆`25`
+- Reads markdown notes on disk without opening Obsidian [Piotr1215/mcp-obsidian](https://github.com/Piotr1215/mcp-obsidian) ☆`25`
+- Reads and searches notes in the Bear database [akseyh/bear-mcp-server](https://github.com/akseyh/bear-mcp-server) ☆`45`
+- Edits Apple Notes and keeps their native formatting [ailenshen/apple-notes-mcp](https://github.com/ailenshen/apple-notes-mcp) ☆`18`
+- Writes atomic notes and searches their full text [joshylchen/zettelkasten](https://github.com/joshylchen/zettelkasten) ☆`40`
+- Records and looks up notes stored in DynamoDB [9Ninety/MCPNotes](https://github.com/9Ninety/MCPNotes) ☆`37`
+- Searches and edits lists in Workflowy [danield137/mcp-workflowy](https://github.com/danield137/mcp-workflowy) ☆`29`
+- Searches and creates notes on a Memos server [RyoJerryYu/mcp-server-memos-py](https://github.com/RyoJerryYu/mcp-server-memos-py) ☆`21`
+- Searches an Obsidian vault and reads notes [louis030195/easy-obsidian-mcp](https://github.com/louis030195/easy-obsidian-mcp) ☆`19`
 
 <a id="productivity--notion"></a>
 **Notion**
