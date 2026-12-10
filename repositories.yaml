@@ -5306,8 +5306,6 @@ categories:
       - url: https://github.com/hunter-io/hunter-mcp
         description: "Provides integration between the Hunter API and any LLM provider"
       - url: https://github.com/azerion/improvedigital-publisher-mcp-server
-      - url: https://github.com/iOSDevSK/mcp-for-woocommerce
-        description: "Reads a public WooCommerce catalog and its pages"
       - url: https://github.com/microsoft/clarity-mcp-server
         description: "Reads Clarity analytics, recordings, and AI citations"
       - url: https://github.com/PostIdentity/mcp-server
@@ -5422,8 +5420,6 @@ categories:
         description: "Reads ICTBroadcast voice, SMS, and fax campaigns"
       - url: https://github.com/isiahw1/mcp-server-bing-webmaster
         description: "Reads Bing Webmaster traffic and submits URLs"
-      - url: https://github.com/damionrashford/RivalSearchMCP
-        description: "Searches the web, social, news, and academic sources"
       - url: https://github.com/fortytwode/10xer
         description: "MCP server for Facebook Ads data, insights, and accounts"
       - url: https://github.com/proxy-intell/facebook-ads-library-mcp
@@ -5446,8 +5442,6 @@ categories:
     subcategories:
       - name: 3D & Animation
         repos:
-          - url: https://github.com/abhiemj/manim-mcp-server
-            description: "Runs Manim code and returns the rendered video"
           - url: https://github.com/jangtrinh/design-os-3d-blender
             description: "Models and checks Blender parts for 3D printing"
           - url: https://github.com/ahujasid/blender-mcp
@@ -5456,8 +5450,6 @@ categories:
             description: "Draws and animates pixel art in Aseprite"
           - url: https://github.com/PatrickPalmer/MayaMCP
             description: "Creates objects, materials, and scenes in Maya"
-          - url: https://github.com/AIDC-AI/Pixelle-MCP
-            description: "Turns ComfyUI workflows into image, audio, and video tools"
           - url: https://github.com/8beeeaaat/touchdesigner-mcp
             description: "Creates, edits, and queries nodes in TouchDesigner"
           - url: https://github.com/dylanroscover/Embody
@@ -5644,6 +5636,8 @@ categories:
             description: "Generate images from text through Replicate"
           - url: https://github.com/Comfy-Org/comfy-mcp
             description: "Runs a local ComfyUI instance from an AI agent"
+          - url: https://github.com/AIDC-AI/Pixelle-MCP
+            description: "Turns ComfyUI workflows into image, audio, and video tools"
       - name: Image Processing
         repos:
           - url: https://github.com/Siddhant-K-code/memory-journal-mcp-server
@@ -5755,6 +5749,8 @@ categories:
             description: "YouTube transcripts and video discovery for AI agents"
           - url: https://github.com/video-gen/videogen-mcp
             description: "Create editable videos from storyboards and scripts"
+          - url: https://github.com/abhiemj/manim-mcp-server
+            description: "Runs Manim code and returns the rendered video"
           - url: https://github.com/frankShan001/CutVoke
             description: "Local video editor whose shared timeline AI agents edit over MCP"
 
@@ -6968,6 +6964,8 @@ categories:
         repos:
           - url: https://github.com/Aas-ee/open-webSearch
             description: MCP server for open web search
+          - url: https://github.com/damionrashford/RivalSearchMCP
+            description: "Searches the web, social, news, and academic sources"
           - url: https://github.com/Mearman/mcp-wayback-machine
             description: "Searches the Wayback Machine and reads saved pages"
           - url: https://github.com/ac3xx/mcp-servers-kagi
@@ -8055,6 +8053,8 @@ categories:
         description: "Remote MCP server (no auth) that checks supplied vehicle"
       - url: https://github.com/GeLi2001/shopify-mcp
         description: Shopify API for Claude and Cursor
+      - url: https://github.com/iOSDevSK/mcp-for-woocommerce
+        description: "Reads a public WooCommerce catalog and its pages"
       - url: https://github.com/tomaspavlin/rohlik-mcp
         description: Shop groceries on Rohlik Group platforms
       - url: https://github.com/JordanDalton/DoorDash-MCP-Server
