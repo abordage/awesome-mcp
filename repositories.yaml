@@ -2540,6 +2540,8 @@ categories:
       - name: CI/CD & DevOps
         repos:
           - url: https://github.com/alexpota/deploy-mcp
+          - url: https://github.com/modesty/fluent-mcp
+            description: "Builds and deploys ServiceNow apps with the Fluent SDK"
           - url: https://github.com/avisangle/jenkins-mcp-server
           - url: https://github.com/bitrise-io/bitrise-mcp
             description: "Manages Bitrise apps, builds, and artifacts"
@@ -3524,6 +3526,8 @@ categories:
         repos:
           - url: https://github.com/knewstimek/agent-tool
             description: "Edits files without breaking their encoding"
+          - url: https://github.com/gornskew/lisply-mcp
+            description: "Forwards MCP calls to a running Lisply service"
           - url: https://github.com/rafsilva85/credit-optimizer-v5
             description: "Routes Manus tasks so they spend fewer credits"
           - url: https://github.com/tidybytetools/link-check-lite
@@ -6089,6 +6093,8 @@ categories:
             description: "Edits a self-hosted CMS through the admin UI, REST, and MCP"
           - url: https://github.com/PSPDFKit/nutrient-dws-mcp-server
             description: Nutrient Document Web Services
+          - url: https://github.com/2slides/mcp-2slides
+            description: "Generates PowerPoint decks and adds voice narration"
           - url: https://github.com/tfll37/CLDGeminiPDF-Analyzer
           - url: https://github.com/code4history/IIIF_MCP
           - url: https://github.com/protagolabs/Netmind-Parse-PDF-MCP
@@ -6134,6 +6140,10 @@ categories:
             description: "Reads and edits novels and screenplays in Scrivener"
           - url: https://github.com/SecurityRonin/docx-mcp
             description: "Creates and redlines Word files, with comments and notes"
+          - url: https://github.com/ilia-sokolov/OfficeAgent.NET
+            description: "Edits Word, PowerPoint, and Excel files from a plan"
+          - url: https://github.com/jenstangen1/pptx-xlsx-mcp
+            description: "Drives PowerPoint and Excel through Windows COM"
           - url: https://github.com/humanpen/humanpen-mcp
             description: "Rewrites .docx/.pptx in place (incl. Arabic), formatting intact"
           - url: https://github.com/benjammartin/formsdot-mcp
@@ -6192,8 +6202,6 @@ categories:
           - url: https://github.com/echelon-ai-labs/servicenow-mcp
             description: "Queries and edits ServiceNow records and its catalog"
           - url: https://github.com/devrev/mcp-server
-          - url: https://github.com/modesty/fluent-mcp
-            description: "Builds and deploys ServiceNow apps with the Fluent SDK"
           - url: https://github.com/LAHutchins91/desk-mcp
             description: "Desk by Ouroboros Apps - customer support answers, refund rules"
           - url: https://github.com/reminia/zendesk-mcp-server
@@ -6247,10 +6255,6 @@ categories:
             description: PowerPoint manipulation with python-pptx
           - url: https://github.com/GongRzhe/Office-Word-MCP-Server
             description: Create and manipulate Word documents
-          - url: https://github.com/ilia-sokolov/OfficeAgent.NET
-            description: "Edits Word, PowerPoint, and Excel files from a plan"
-          - url: https://github.com/jenstangen1/pptx-xlsx-mcp
-            description: "Drives PowerPoint and Excel through Windows COM"
       - name: Note-taking & Docs
         repos:
           - url: https://github.com/akseyh/bear-mcp-server
@@ -6270,8 +6274,6 @@ categories:
           - url: https://github.com/tubasasakunn/context-apps-mcp
           - url: https://github.com/SlideSpeak/slidespeak-mcp
             description: "Creates PowerPoint presentations through SlideSpeak."
-          - url: https://github.com/2slides/mcp-2slides
-            description: "Generates PowerPoint decks and adds voice narration"
           - url: https://github.com/Rajathbail/hillnote-mcp-server
             description: "Drives the running Hillnote app and its local workspaces."
           - url: https://github.com/ONLYOFFICE/docspace-mcp
@@ -6286,8 +6288,6 @@ categories:
             description: "Creates and links atomic Zettelkasten notes"
           - url: https://github.com/joshylchen/zettelkasten
             description: "Writes atomic notes and searches their full text"
-          - url: https://github.com/gornskew/lisply-mcp
-            description: "Forwards MCP calls to a running Lisply service"
           - url: https://github.com/LAHutchins91/continuity-mcp
             description: "Continuity by Ouroboros Apps - story continuity"
           - url: https://github.com/koruworks/mono
