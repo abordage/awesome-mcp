@@ -5876,6 +5876,7 @@ categories:
         description: "Shows MCP stdio traffic in a local web page"
       - url: https://github.com/inkbytefo/screenmonitormcp
       - url: https://github.com/iLert/mcp-ilert
+        description: "Reads ilert alerts and incidents"
       - url: https://github.com/Pratyay/mac-monitor-mcp
         description: "Finds heavy CPU, memory, and network use on macOS"
       - url: https://github.com/tgeselle/bugsnag-mcp
@@ -5950,7 +5951,7 @@ categories:
       - url: https://github.com/phuryn/staygreen
         description: "Checks app uptime, cron heartbeats, and incidents"
       - url: https://github.com/alilxxey/openobserve-community-mcp
-        description: "Read-only logs, traces and dashboards in OpenObserve"
+        description: "Reads OpenObserve logs, dashboards, and traces"
       - url: https://github.com/smigolsmigol/llmkit
         description: "Know what your AI agents cost"
       - url: https://github.com/enmanuelmag/heimdall-mcp
@@ -6012,26 +6013,28 @@ categories:
           - url: https://github.com/ahmetbarut/jira-mcp
           - url: https://github.com/HainanZhao/mcp-gitlab-jira
           - url: https://github.com/aashari/mcp-server-atlassian-confluence
-            description: Atlassian Confluence spaces and pages
+            description: "Reads and edits Confluence pages and spaces"
           - url: https://github.com/aashari/mcp-server-atlassian-jira
-            description: Atlassian Jira projects, issues and sprints
+            description: "Calls any Jira endpoint to read or edit issues"
           - url: https://github.com/KS-GEN-AI/jira-mcp-server
+            description: "Runs JQL and creates, edits, or deletes Jira issues"
           - url: https://github.com/nguyenvanduocit/jira-mcp
-            description: Jira issues and sprints via Go MCP
+            description: "Manages Jira issues, sprints, and linked pull requests"
           - url: https://github.com/sooperset/mcp-atlassian
+            description: "Searches and edits Jira and Confluence on Cloud or Server"
           - url: https://github.com/tom28881/mcp-jira-server
           - url: https://github.com/rahulthedevil/Jira-Context-MCP
-            description: Jira tickets info for AI coding agents
+            description: "Fetches Jira issues for an agent to work from"
           - url: https://github.com/phuc-nt/mcp-atlassian-server
-            description: Jira and Confluence integration
+            description: "Manages Jira issues and sprints plus Confluence pages"
           - url: https://github.com/KS-GEN-AI/confluence-mcp-server
           - url: https://github.com/masna-ai/mcp-confluence-server
           - url: https://github.com/GeiserX/atlassian-browser-mcp
             description: "Jira and Confluence Server/Data Center behind SSO"
           - url: https://github.com/atlassian/atlassian-mcp-server
-            description: "Official server for Jira, Confluence and Bitbucket"
+            description: "Searches and edits Jira, Confluence, and Bitbucket"
           - url: https://github.com/athapong/aio-mcp
-            description: "Search, RAG, GitLab, Jira, Confluence and YouTube in one server"
+            description: "Calls Jira, GitLab, YouTube, Gmail, and web search"
           - url: https://github.com/nguyenvanduocit/confluence-mcp
             description: "Read and update Confluence from an AI assistant"
           - url: https://github.com/raalarcon9705/jira-mcp
@@ -6043,18 +6046,20 @@ categories:
           - url: https://github.com/Fibery-inc/fibery-mcp-server
             description: MCP server for Fibery workspace integration
           - url: https://github.com/hiromitsusasaki/raindrop-io-mcp-server
-            description: Raindrop.io bookmark management
+            description: "Creates and searches Raindrop.io bookmarks"
           - url: https://github.com/orellazri/coda-mcp
+            description: "Reads and edits Coda pages, tables, and rows"
           - url: https://github.com/kintone/mcp-server
+            description: "Reads and edits kintone apps, records, and spaces"
           - url: https://github.com/syucream/holaspirit-mcp-server
           - url: https://github.com/macrat/mcp-server-kintone
           - url: https://github.com/adepanges/teamretro-mcp-server
           - url: https://github.com/tale-project/tale
-            description: "Org knowledge plus authoring of automations, tests and deploys"
+            description: "Assigns project tasks to teammates and agents"
           - url: https://github.com/CrossPaste/crosspaste-desktop
-            description: "Encrypted clipboard sync for Mac, Windows and Linux"
+            description: "Syncs an encrypted clipboard across devices"
           - url: https://github.com/lexmount/artifact-site
-            description: "Host AI-generated pages and documents as versioned links"
+            description: "Publishes HTML, PDFs, and Office files as versioned links"
           - url: https://github.com/yuvalsuede/claudia
             description: "CLI task manager for AI agents with MCP server support"
           - url: https://github.com/Martinqi826/dida-mcp
@@ -6088,64 +6093,67 @@ categories:
           - url: https://github.com/code4history/IIIF_MCP
           - url: https://github.com/protagolabs/Netmind-Parse-PDF-MCP
           - url: https://github.com/gpetraroli/mcp_pdf_reader
+            description: "Reads PDF text, searches it, and returns metadata"
           - url: https://github.com/Sohaib-2/pdf-mcp-server
-            description: "Merge, split, encrypt and optimize PDFs"
+            description: "Merges, splits, encrypts, and compresses PDFs"
           - url: https://github.com/intsig-textin/textin-mcp
-            description: OCR and document-to-Markdown conversion
+            description: "Runs TextIn OCR and converts documents to Markdown"
           - url: https://github.com/danielkennedy1/pdf-tools-mcp
-            description: MCP server for PDF manipulation (merge, extract, snippets)
+            description: "Renders PDF pages and merges or snips them"
           - url: https://github.com/zcaceres/markdownify-mcp
-            description: Convert almost anything to Markdown
+            description: "Converts files, web pages, and Git repos to Markdown"
           - url: https://github.com/Unstructured-IO/UNS-MCP
-            description: MCP server for Unstructured document processing
+            description: "Unmaintained; manages Unstructured sources and workflows"
           - url: https://github.com/vivekVells/mcp-pandoc
+            description: "Converts documents between formats with pandoc"
           - url: https://github.com/onebirdrocks/ebook-mcp
-            description: MCP server for ebook processing
+            description: "Reads EPUB and PDF metadata, contents, and chapters"
           - url: https://github.com/baruchiro/paperless-mcp
-            description: MCP server for Paperless-NGX document management
+            description: "Searches and files documents in Paperless-ngx"
           - url: https://github.com/esignaturescom/mcp-server-esignatures
-            description: eSignatures.com document signing
+            description: "Sends and edits eSignatures.com contracts"
           - url: https://github.com/vgnshiyer/apple-books-mcp
+            description: "Reads Apple Books progress, highlights, and chapter text"
           - url: https://github.com/PhononX/cv-mcp-server
           - url: https://github.com/theluckystrike/mcp-pdf
             description: Merge, split, extract, rotate, reorder and stamp PDF pages locally
           - url: https://github.com/theluckystrike/mcp-docx
             description: Create and read real Word .docx files locally
           - url: https://github.com/chrisryugj/kordoc
-            description: "Read and edit Korean HWP, HWPX, PDF and Office documents via MCP"
+            description: "Reads and writes Korean HWP, PDF, and Office files"
           - url: https://github.com/SylphxAI/anymd
-            description: "PDF, Office, EPUB, images and audio turned into markdown"
+            description: "Converts PDF, Office, EPUB, images, audio, and video to Markdown"
           - url: https://github.com/UseJunior/safe-docx
-            description: "Compare Word documents and edit them through a safer tool set"
+            description: "Reads, edits, and compares Word and OpenDocument files"
           - url: https://github.com/boldsign/boldsign-mcp
           - url: https://github.com/dealfluence/adeu
-            description: "Edit a Word file as markdown and write back tracked changes"
+            description: "Edits a Word file as Markdown and writes tracked changes"
           - url: https://github.com/hanweg/mcp-pdf-tools
-            description: "MCP server for working with PDF files"
+            description: "Merges PDFs, extracts pages, and searches the text"
           - url: https://github.com/writerslogic/scrivener-mcp
-            description: "Novels and screenplays in Scrivener"
+            description: "Reads and edits novels and screenplays in Scrivener"
           - url: https://github.com/SecurityRonin/docx-mcp
-            description: "Word documents with track changes, comments and footnotes"
+            description: "Creates and redlines Word files, with comments and notes"
           - url: https://github.com/humanpen/humanpen-mcp
             description: "Rewrites .docx/.pptx in place (incl. Arabic), formatting intact"
           - url: https://github.com/benjammartin/formsdot-mcp
             description: "Fills official IRS, USCIS and passport PDF forms (hosted)"
           - url: https://github.com/dengls24/annota
-            description: "Read a PDF, highlight findings and write structured notes"
+            description: "Highlights a Zotero PDF and writes reading notes"
           - url: https://github.com/johannesbrandenburger/typst-mcp
-            description: MCP server for Typst markup-based typesetting system
+            description: "Checks Typst, converts LaTeX, and renders a preview"
           - url: https://github.com/saury1120/pdf-mcp
-            description: "MCP server for analyzing PDF documents"
+            description: "Extracts text, images, and tables from a PDF"
           - url: https://github.com/ztxtxwd/open-feishu-mcp-server
-            description: Feishu/Lark OAuth and document management
+            description: "Searches and edits Feishu document blocks"
           - url: https://github.com/levz0r/html-to-markdown-mcp
-            description: HTML to Markdown converter using Turndown
+            description: "Fetches a page and converts its HTML to Markdown"
           - url: https://github.com/PSPDFKit/nutrient-document-engine-mcp-server
-            description: "Process documents in natural language"
+            description: "Extracts and redacts on-prem documents"
           - url: https://github.com/dejuknow/md-redline
-            description: "Inline review comments on markdown specs, handed to the agent"
+            description: "Anchors review comments in a Markdown file"
           - url: https://github.com/jkf87/hwp-mcp
-            description: "mcp for handling hwp"
+            description: "Drives Hangul to create and edit HWP documents"
           - url: https://github.com/AryanBV/pdf-toolkit-mcp
             description: "Read, create, and encrypt PDFs from any MCP client"
           - url: https://github.com/wilsonbright/ilolink-mcp
@@ -6153,27 +6161,28 @@ categories:
       - name: Google Workspace
         repos:
           - url: https://github.com/giuseppe-coco/Google-Workspace-MCP-Server
-            description: Gmail, Calendar, and Drive integration
+            description: "Reads and edits Gmail, Calendar, and Drive"
           - url: https://github.com/MarkusPfundstein/mcp-gsuite
+            description: "Reads Gmail and manages Calendar events"
           - url: https://github.com/taylorwilsdon/google_workspace_mcp
-            description: MCP server for Google Workspace integration
+            description: "Runs Gmail, Calendar, Drive, Docs, and Sheets"
           - url: https://github.com/vakharwalad23/google-mcp
             description: Gmail, Calendar, and other Google workspace tools
           - url: https://github.com/GongRzhe/Gmail-MCP-Server
             description: Gmail with auto authentication
           - url: https://github.com/Ayush-k-Shukla/gmail-mcp-server
           - url: https://github.com/v-3/google-calendar
-            description: Google Calendar events and scheduling
+            description: "Lists, creates, and finds free time on Google Calendar"
           - url: https://github.com/felores/gdrive-mcp-server
-            description: "Efficient implementation of the Google Drive MCP server"
+            description: "Searches and reads files in Google Drive"
           - url: https://github.com/conorbronsdon/gws-mcp-server
             description: "Curated MCP server for Google Workspace: Gmail, Calendar"
           - url: https://github.com/temporal-cortex/mcp
             description: "Calendar MCP server with atomic booking, conflict prevention"
           - url: https://github.com/isaacphi/mcp-gdrive
-            description: Google Drive file reading
+            description: "Searches Drive files and reads or edits Sheets"
           - url: https://github.com/tanaikech/ToolsForMCPServer
-            description: MCP server built with Google Apps Script for Gemini CLI
+            description: "Calls Google Workspace through an Apps Script server"
       - name: Helpdesk & Support
         repos:
           - url: https://github.com/effytech/freshdesk_mcp
