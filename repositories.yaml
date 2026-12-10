@@ -5748,11 +5748,11 @@ categories:
           - url: https://github.com/torrentclaw/torrentclaw-mcp
             description: "Searches movie and TV torrents and where they stream"
           - url: https://github.com/omergocmen/json2video-mcp-server
-            description: json2video API integration
+            description: "Renders a video from a json2video project"
           - url: https://github.com/sinjab/mcp_youtube_extract
-            description: YouTube clip information extraction
+            description: "Reads YouTube titles, stats, and transcripts"
           - url: https://github.com/13rac1/videocapture-mcp
-            description: MCP server to capture images from webcam or video source
+            description: "Captures stills from a webcam or video source"
           - url: https://github.com/AgentX-ai/youtube-dlp-server
           - url: https://github.com/aardeshir/youtube-mcp
           - url: https://github.com/tubeagentkit/youtube-mcp
@@ -5760,7 +5760,7 @@ categories:
           - url: https://github.com/eat-pray-ai/yutu
             description: "Uploads YouTube videos and manages playlists and comments"
           - url: https://github.com/TSavo/creatify-mcp
-            description: MCP server for AI video generation
+            description: "Makes avatar, URL, and short videos on Creatify"
           - url: https://github.com/kaltura/mcp-events
           - url: https://github.com/plainly-videos/mcp-server
             description: "Model Context Protocol (MCP) server"
@@ -5792,9 +5792,9 @@ categories:
           - url: https://github.com/Aditya2755/video-edit-mcp
             description: "Trims, merges, and converts video and can download it"
           - url: https://github.com/maoxiaoke/mcp-media-processor
-            description: "Process video and images from Node.js"
+            description: "Converts, trims, and compresses video and images"
           - url: https://github.com/ananddtyagi/gif-creator-mcp
-            description: "Turn a video into a GIF"
+            description: "Turns a video clip into a GIF"
           - url: https://github.com/mordor-forge/gemini-media-mcp
             description: "Unified Go MCP server for AI media generation via Google"
           - url: https://github.com/magichourhq/magic-hour-mcp
@@ -5834,31 +5834,37 @@ categories:
     repos:
       - url: https://github.com/edgedelta/edgedelta-mcp-server
       - url: https://github.com/grafana/mcp-grafana
+        description: "Queries Grafana dashboards, alerts, logs, and metrics"
       - url: https://github.com/inventer-dev/mcp-internet-speed-test
         description: "The MCP Internet Speed Test is a specialized Model"
       - url: https://github.com/last9/last9-mcp-server
+        description: "Reads Last9 logs, metrics, traces, and alerts"
       - url: https://github.com/LogBrewCo/mcp
         description: "Production errors with stack traces, logs, and traces for agents"
       - url: https://github.com/metoro-io/metoro-mcp-server
+        description: "Queries Kubernetes metrics and traces in Metoro"
       - url: https://github.com/MindscapeHQ/mcp-server-raygun
-        description: Raygun error investigation for AI
+        description: "Investigates Raygun crashes, performance, and sessions"
       - url: https://github.com/getrunheed/runheed-plugin
         description: "Remote MCP server that gives coding agents production errors"
       - url: https://github.com/getsentry/sentry-mcp
+        description: "Searches Sentry issues, traces, and logs"
       - url: https://github.com/prodbat/prodbat
         description: "Error tracking and uptime your coding agent runs, fixes re-checked live"
       - url: https://github.com/mpeirone/zabbix-mcp-server
-        description: MCP server for Zabbix monitoring with 40+ tools
+        description: "Calls any Zabbix API method through three tools"
       - url: https://github.com/pydantic/logfire-mcp
+        description: "Archived Logfire server; use the remote MCP"
       - url: https://github.com/seekrays/mcp-monitor
-        description: MCP server monitoring tool
+        description: "Reads CPU, memory, disk, and process stats"
       - url: https://github.com/tumf/grafana-loki-mcp
+        description: "Queries Loki logs through a Grafana API"
       - url: https://github.com/VictoriaMetrics-Community/mcp-victoriametrics
-        description: VictoriaMetrics monitoring integration
+        description: "Queries VictoriaMetrics metrics and alert rules"
       - url: https://github.com/imprvhub/mcp-status-observer
         description: "Model Context Protocol server"
       - url: https://github.com/inspektor-gadget/ig-mcp-server
-        description: Container and Kubernetes debugging with AI
+        description: "Runs Inspektor Gadget traces in Kubernetes"
       - url: https://github.com/yshngg/prometheus-mcp-server
       - url: https://github.com/firesh/sslmon-mcp
       - url: https://github.com/DrDroidLab/signoz-mcp-server
@@ -5867,32 +5873,36 @@ categories:
       - url: https://github.com/digma-ai/digma-mcp-server
       - url: https://github.com/ahnopologetic/canvas-lms-mcp
       - url: https://github.com/emicklei/mcp-log-proxy
+        description: "Shows MCP stdio traffic in a local web page"
       - url: https://github.com/inkbytefo/screenmonitormcp
       - url: https://github.com/iLert/mcp-ilert
       - url: https://github.com/Pratyay/mac-monitor-mcp
-        description: MCP server for macOS system monitoring
+        description: "Finds heavy CPU, memory, and network use on macOS"
       - url: https://github.com/tgeselle/bugsnag-mcp
-        description: MCP server for Bugsnag error monitoring
+        description: "Investigates Bugsnag errors and their stack traces"
       - url: https://github.com/Rootly-AI-Labs/Rootly-MCP-server
       - url: https://github.com/dynatrace-oss/dynatrace-mcp
       - url: https://github.com/AgentOps-AI/agentops-mcp
       - url: https://github.com/PagerDuty/pagerduty-mcp-server
         description: PagerDuty official MCP server
       - url: https://github.com/RedHatInsights/insights-mcp
-        description: Red Hat Insights AI connection
+        description: "Reads Red Hat Lightspeed inventory and advisories"
       - url: https://github.com/VictoriaMetrics-Community/mcp-victoriatraces
-        description: "Query traces stored in VictoriaTraces"
+        description: "Queries services and traces in VictoriaTraces"
       - url: https://github.com/GeLi2001/datadog-mcp-server
+        description: "Reads Datadog monitors, logs, metrics, and incidents"
       - url: https://github.com/domdomegg/downdetector-mcp
         description: "Allow AI systems to figure out when services are broken"
       - url: https://github.com/SimplyMinimal/fleet-mcp
       - url: https://github.com/vishnurudra-ai/KYC-mcp-server
       - url: https://github.com/mhajder/librenms-mcp
-        description: "Devices, alerts and graphs in LibreNMS"
+        description: "Queries LibreNMS devices, alerts, and graphs"
       - url: https://github.com/grafana/loki-mcp
       - url: https://github.com/mo-silent/loki-mcp-server
       - url: https://github.com/mcpcap/mcpcap
+        description: "Analyzes DNS, DHCP, TCP, and ICMP in a pcap"
       - url: https://github.com/tjhop/prometheus-mcp-server
+        description: "Runs PromQL and reads Prometheus config and docs"
       - url: https://github.com/yanmxa/prometheus-mcp-server
       - url: https://github.com/jkosik/mcp-server-splunk
       - url: https://github.com/Pranavj17/mcp-server-graylog
@@ -5906,39 +5916,39 @@ categories:
       - url: https://github.com/abuhamza/tideways-mcp-server
         description: "Read-only Tideways data for questions about slow requests"
       - url: https://github.com/comet-ml/opik-mcp
-        description: MCP server for Opik LLM evaluation platform
+        description: "Reads Opik traces and can log scores"
       - url: https://github.com/langfuse/mcp-server-langfuse
         description: MCP server for Langfuse LLM observability
       - url: https://github.com/Necmttn/ax
-        description: Local observability for agent sessions, tools, and costs
+        description: "Reviews local agent sessions and proposes fixes"
       - url: https://github.com/getlake/lake-meter
         description: "Per-run cost caps and per-step cost estimates for coding agents"
       - url: https://github.com/ntk148v/alertmanager-mcp-server
-        description: MCP server for Prometheus Alertmanager integration
+        description: "Lists Alertmanager alerts and can create silences"
       - url: https://github.com/fclairamb/solidping
-        description: "Self-hosted uptime checks, incidents and status pages"
+        description: "Runs uptime checks, incidents, and status pages"
       - url: https://github.com/0xKoda/WireMCP
-        description: "MCP server for Wireshark and tshark live packet analysis"
+        description: "Captures live packets and checks IPs for threats"
       - url: https://github.com/Higangssh/homebutler
-        description: "Tell you what changed on a server, without an agent on the host"
+        description: "Compares server snapshots and reports what changed"
       - url: https://github.com/initMAX/zabbix-mcp-server
-        description: "The Zabbix API, including alerts and PDF reports"
+        description: "Calls the Zabbix API, including alerts and PDF reports"
       - url: https://github.com/aliyun/alibabacloud-observability-mcp-server
-        description: "Alibaba Cloud logs and app monitoring"
+        description: "Reads Alibaba Cloud logs and metrics"
       - url: https://github.com/avivsinai/langfuse-mcp
-        description: "Query Langfuse traces for debugging"
+        description: "Debugs Langfuse traces, sessions, and exceptions"
       - url: https://github.com/ruslanlap/pagespeed-insights-mcp
-        description: "PageSpeed Insights and Chrome UX Report scores"
+        description: "Audits pages with PageSpeed Insights or Lighthouse"
       - url: https://github.com/8bitgentleman/activitywatch-mcp-server
-        description: "Read ActivityWatch time-tracking data"
+        description: "Queries ActivityWatch time-tracking data"
       - url: https://github.com/andreisirbu91-lab/MCPSpend
-        description: "Attribute MCP tool-call cost by tool, project and customer"
+        description: "Attributes MCP tool-call cost by tool and project"
       - url: https://github.com/mottibec/otelcol-mcp
-        description: "The OTEL MCP Server"
+        description: "Lists OpenTelemetry Collector components and schemas"
       - url: https://github.com/CaesarYangs/prometheus_mcp_server
-        description: "Query and inspect Prometheus"
+        description: "Queries Prometheus metrics over a time range"
       - url: https://github.com/phuryn/staygreen
-        description: "Uptime and incident monitoring for apps built with agents"
+        description: "Checks app uptime, cron heartbeats, and incidents"
       - url: https://github.com/alilxxey/openobserve-community-mcp
         description: "Read-only logs, traces and dashboards in OpenObserve"
       - url: https://github.com/smigolsmigol/llmkit
@@ -5972,23 +5982,23 @@ categories:
       - url: https://github.com/vdalhambra/siteaudit-mcp
         description: "Instant SEO, performance, and security audits for any URL - an MCP server for AI agents"
       - url: https://github.com/bx33661/Wireshark-MCP
-        description: "Ask questions about a pcap and get answers from tshark"
+        description: "Answers questions about a pcap using tshark"
       - url: https://github.com/traceloop/opentelemetry-mcp-server
-        description: "Query traces in Jaeger, Tempo and other backends"
+        description: "Queries traces in Jaeger, Tempo, and Traceloop"
       - url: https://github.com/serkanh/cloudwatch-logs-mcp
-        description: "List CloudWatch log groups and read filtered events"
+        description: "Lists CloudWatch log groups and reads matching events"
       - url: https://github.com/Jubstaaa/hono-telescope
-        description: "Live requests, exceptions and queries from a Hono app"
+        description: "Shows live Hono requests, exceptions, and queries"
       - url: https://github.com/buildepicshit/Wick
-        description: "C# exception telemetry from Godot, enriched by Roslyn"
+        description: "Enriches Godot C# exceptions with Roslyn source"
       - url: https://github.com/VictoriaMetrics-Community/mcp-victorialogs
-        description: VictoriaLogs log management integration
+        description: "Queries VictoriaLogs streams, fields, and docs"
       - url: https://github.com/tooluse-labs/perfetto-mcp-rs
-        description: "Perfetto traces, including Chrome jank"
+        description: "Queries Perfetto traces, including Chrome scroll jank"
       - url: https://github.com/datadog-labs/mcp-server
-        description: "Official Datadog MCP Server"
+        description: "Queries hosted Datadog logs, metrics, and traces"
       - url: https://github.com/dynatrace-oss/dynatrace-managed-mcp
-        description: "Query a self-hosted Dynatrace Managed instance"
+        description: "Queries problems and logs in Dynatrace Managed"
       - url: https://github.com/TocharianOU/mcp-server-kibana
         description: "Searches and manages a Kibana instance"
       - url: https://github.com/rootlyhq/rootly-mcp-server
