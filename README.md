@@ -2770,6 +2770,7 @@
 - Searches the Met collection and reads artwork details [mikechao/metmuseum-mcp](https://github.com/mikechao/metmuseum-mcp) ☆`36`
 - Searches Wikidata and runs SPARQL queries [zzaebok/mcp-wikidata](https://github.com/zzaebok/mcp-wikidata) ☆`50`
 - Searches and requests media in Overseerr or Seerr [jhomen368/overseerr-mcp](https://github.com/jhomen368/overseerr-mcp) ☆`28`
+- Checks domain names, prices, and social handles [dorukardahan/domain-search-mcp](https://github.com/dorukardahan/domain-search-mcp) ☆`28`
 - Searches many museums and returns rights-checked works [cfpramod/open-museum-mcp](https://github.com/cfpramod/open-museum-mcp) ☆`16`
 - Searches and posts messages in Google Chat [siva010928/multi-chat-mcp-server](https://github.com/siva010928/multi-chat-mcp-server) ☆`27`
 - Finds Ticketmaster events, venues, and attractions [delorenj/mcp-server-ticketmaster](https://github.com/delorenj/mcp-server-ticketmaster) ☆`24`
@@ -2781,64 +2782,63 @@
 
 - Tracks live news, geopolitics, and infrastructure [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ☆`91,868`
 - Scores Chinese AI news and writes a daily digest [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ☆`12,020`
-- Live news, ratings and trading signals from many sources [6551Team/opennews-mcp](https://github.com/6551Team/opennews-mcp) ☆`2,450`
+- Reads news with impact scores and trading signals [6551Team/opennews-mcp](https://github.com/6551Team/opennews-mcp) ☆`2,450`
 - Reports new AI model and product names before keyword tools [zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) ☆`2,276`
-- Extract what matters from any media source [lfnovo/content-core](https://github.com/lfnovo/content-core) ☆`191`
-- Trending topics on major Chinese platforms [wopal-cn/mcp-hotnews-server](https://github.com/wopal-cn/mcp-hotnews-server) ☆`202`
-- MCP server for Google News integration [ChanMeng666/server-google-news](https://github.com/ChanMeng666/server-google-news) ☆`133`
-- MCP Server for Hackernews [erithwik/mcp-hn](https://github.com/erithwik/mcp-hn) ☆`76`
-- RSS feed aggregation for Claude Desktop [imprvhub/mcp-rss-aggregator](https://github.com/imprvhub/mcp-rss-aggregator) ☆`27`
-- A feed of positive news stories [VectorInstitute/mcp-goodnews](https://github.com/VectorInstitute/mcp-goodnews) ☆`48`
-- Check a news source against a domain-credibility dataset [aloth/cred-1](https://github.com/aloth/cred-1) ☆`19`
+- Extracts text from pages, documents, and media [lfnovo/content-core](https://github.com/lfnovo/content-core) ☆`191`
+- Lists trending topics on Chinese platforms [wopal-cn/mcp-hotnews-server](https://github.com/wopal-cn/mcp-hotnews-server) ☆`202`
+- Searches Google News and sorts articles by topic [ChanMeng666/server-google-news](https://github.com/ChanMeng666/server-google-news) ☆`133`
+- Reads Hacker News stories, comments, and users [erithwik/mcp-hn](https://github.com/erithwik/mcp-hn) ☆`76`
+- Reads RSS feeds and groups them by category [imprvhub/mcp-rss-aggregator](https://github.com/imprvhub/mcp-rss-aggregator) ☆`27`
+- Ranks news stories by how positive they sound [VectorInstitute/mcp-goodnews](https://github.com/VectorInstitute/mcp-goodnews) ☆`48`
+- Scores a news domain against a credibility dataset [aloth/cred-1](https://github.com/aloth/cred-1) ☆`19`
 - Reads NewsNow headlines from many sources [ourongxing/newsnow-mcp-server](https://github.com/ourongxing/newsnow-mcp-server) ☆`35`
-- Hacker news MCP server [pskill9/hn-server](https://github.com/pskill9/hn-server) ☆`40`
-- MCP server for real-time world news - free, no API key required [pranciskus/newsmcp](https://github.com/pranciskus/newsmcp) ☆`34`
-- MCP server for New York Times article search [angheljf/nyt](https://github.com/angheljf/nyt) ☆`18`
-- GeekNews MCP Server [the0807/GeekNews-MCP-Server](https://github.com/the0807/GeekNews-MCP-Server) ☆`18`
+- Lists Hacker News stories from the site [pskill9/hn-server](https://github.com/pskill9/hn-server) ☆`40`
+- Clusters world news by topic and region [pranciskus/newsmcp](https://github.com/pranciskus/newsmcp) ☆`34`
+- Searches New York Times articles from the last 30 days [angheljf/nyt](https://github.com/angheljf/nyt) ☆`18`
+- Reads GeekNews articles and the weekly digest [the0807/GeekNews-MCP-Server](https://github.com/the0807/GeekNews-MCP-Server) ☆`18`
 
 <a id="search--extraction--web-search-engines"></a>
 **Web Search Engines**
 
-- Exa MCP for web search and web crawling! [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) ☆`5,312`
-- Real-time search, extract, map and crawl [tavily-ai/tavily-mcp](https://github.com/tavily-ai/tavily-mcp) ☆`2,512`
-- MCP server for open web search [Aas-ee/open-webSearch](https://github.com/Aas-ee/open-webSearch) ☆`1,946`
-- Brave Search with AI summarization [brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) ☆`1,623`
-- MCP server for DuckDuckGo search [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) ☆`1,601`
-- Private SearXNG web search for AI assistants [ihor-sokoliuk/mcp-searxng](https://github.com/ihor-sokoliuk/mcp-searxng) ☆`1,410`
-- Local web search for Claude Desktop [mrkrsl/web-search-mcp](https://github.com/mrkrsl/web-search-mcp) ☆`1,216`
-- Check GitHub, HN, npm and PyPI before building [mnemox-ai/idea-reality-mcp](https://github.com/mnemox-ai/idea-reality-mcp) ☆`839`
-- Official Kagi search MCP server [kagisearch/kagimcp](https://github.com/kagisearch/kagimcp) ☆`584`
-- Web search using free google search (NO API KEYS REQUIRED) [pskill9/web-search](https://github.com/pskill9/web-search) ☆`471`
-- Search via Tavily, Brave, Kagi and Exa [spences10/mcp-omnisearch](https://github.com/spences10/mcp-omnisearch) ☆`360`
-- Parallel Google search with summaries [jae-jae/g-search-mcp](https://github.com/jae-jae/g-search-mcp) ☆`274`
-- SerpApi MCP Server for Google and other search engine results [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp) ☆`194`
-- Self-hosted search and crawls of logged-in pages [DasDigitaleMomentum/searxNcrawl](https://github.com/DasDigitaleMomentum/searxNcrawl) ☆`198`
-- Web search, news, crawls and trends from Search1API [superagents-lab/search1api-mcp](https://github.com/superagents-lab/search1api-mcp) ☆`178`
-- RAG-like web search via MCP [nkapila6/mcpsurfr](https://github.com/nkapila6/mcpsurfr) ☆`152`
+- Searches the web and reads pages through Exa [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) ☆`5,312`
+- Searches the web and crawls sites through Tavily [tavily-ai/tavily-mcp](https://github.com/tavily-ai/tavily-mcp) ☆`2,512`
+- Searches several engines without an API key [Aas-ee/open-webSearch](https://github.com/Aas-ee/open-webSearch) ☆`1,946`
+- Searches Brave for web, news, images, and places [brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) ☆`1,623`
+- Searches DuckDuckGo and reads result pages [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) ☆`1,601`
+- Searches the web through your own SearXNG [ihor-sokoliuk/mcp-searxng](https://github.com/ihor-sokoliuk/mcp-searxng) ☆`1,410`
+- Searches the web locally and reads full pages [mrkrsl/web-search-mcp](https://github.com/mrkrsl/web-search-mcp) ☆`1,216`
+- Scans GitHub, Hacker News, npm, and PyPI for an idea [mnemox-ai/idea-reality-mcp](https://github.com/mnemox-ai/idea-reality-mcp) ☆`839`
+- Searches Kagi and reads pages as Markdown [kagisearch/kagimcp](https://github.com/kagisearch/kagimcp) ☆`584`
+- Searches Google and needs no API key [pskill9/web-search](https://github.com/pskill9/web-search) ☆`471`
+- Searches Tavily, Brave, Kagi, Exa, and Firecrawl [spences10/mcp-omnisearch](https://github.com/spences10/mcp-omnisearch) ☆`360`
+- Runs several Google searches in one browser [jae-jae/g-search-mcp](https://github.com/jae-jae/g-search-mcp) ☆`274`
+- Searches Google, Bing, and other engines through SerpApi [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp) ☆`194`
+- Searches, then crawls pages to Markdown [DasDigitaleMomentum/searxNcrawl](https://github.com/DasDigitaleMomentum/searxNcrawl) ☆`198`
+- Searches the web and news through Search1API [superagents-lab/search1api-mcp](https://github.com/superagents-lab/search1api-mcp) ☆`178`
+- Searches the web locally and ranks passages on device [nkapila6/mcpsurfr](https://github.com/nkapila6/mcpsurfr) ☆`152`
 - Searches the web, social, news, and academic sources [damionrashford/RivalSearchMCP](https://github.com/damionrashford/RivalSearchMCP) ☆`141`
-- MCP server for Brave Search with filtering options [mikechao/brave-search-mcp](https://github.com/mikechao/brave-search-mcp) ☆`133`
-- ScapeGraph MCP Server [ScrapeGraphAI/scrapegraph-mcp](https://github.com/ScrapeGraphAI/scrapegraph-mcp) ☆`127`
-- Chinese and English web search that needs no API key [lennney/agent-search-mcp](https://github.com/lennney/agent-search-mcp) ☆`114`
-- SearXNG search for agentic systems [SecretiveShell/MCP-searxng](https://github.com/SecretiveShell/MCP-searxng) ☆`131`
-- Search, read full pages and check each citation [zoharbabin/web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) ☆`106`
-- MCP server for Naver search integration [isnow890/naver-search-mcp](https://github.com/isnow890/naver-search-mcp) ☆`91`
-- Python MCP NAVER [pfldy2850/py-mcp-naver](https://github.com/pfldy2850/py-mcp-naver) ☆`115`
-- Perplexity API chat with citations [tanigami/mcp-server-perplexity](https://github.com/tanigami/mcp-server-perplexity) ☆`95`
-- Search Taobao, JD, Zhihu, Weibo, and Bilibili for an agent [goesByhc/cn-scraper-mcp](https://github.com/goesByhc/cn-scraper-mcp) ☆`91`
+- Searches Brave for web, news, images, and video [mikechao/brave-search-mcp](https://github.com/mikechao/brave-search-mcp) ☆`133`
+- Scrapes pages through the ScrapeGraph API [ScrapeGraphAI/scrapegraph-mcp](https://github.com/ScrapeGraphAI/scrapegraph-mcp) ☆`127`
+- Searches the English and Chinese web without an API key [lennney/agent-search-mcp](https://github.com/lennney/agent-search-mcp) ☆`114`
+- Searches the web through a SearXNG instance [SecretiveShell/MCP-searxng](https://github.com/SecretiveShell/MCP-searxng) ☆`131`
+- Searches the web, reads pages, and checks citations [zoharbabin/web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) ☆`106`
+- Searches Naver web, news, blogs, and shopping [isnow890/naver-search-mcp](https://github.com/isnow890/naver-search-mcp) ☆`91`
+- Searches Naver blogs, news, and books [pfldy2850/py-mcp-naver](https://github.com/pfldy2850/py-mcp-naver) ☆`115`
+- Asks Perplexity and returns an answer with citations [tanigami/mcp-server-perplexity](https://github.com/tanigami/mcp-server-perplexity) ☆`95`
+- Searches Taobao, JD, Xiaohongshu, Zhihu, and Weibo [goesByhc/cn-scraper-mcp](https://github.com/goesByhc/cn-scraper-mcp) ☆`91`
 - Searches the Wayback Machine and reads saved pages [Mearman/mcp-wayback-machine](https://github.com/Mearman/mcp-wayback-machine) ☆`71`
-- Openai websearch tool as mcp server [ConechoAI/openai-websearch-mcp](https://github.com/ConechoAI/openai-websearch-mcp) ☆`93`
-- MCP server for DuckDuckGo web search [zhsama/duckduckgo-mcp-server](https://github.com/zhsama/duckduckgo-mcp-server) ☆`87`
-- MCP Server for Bing Search API [leehanchung/bing-search-mcp](https://github.com/leehanchung/bing-search-mcp) ☆`82`
-- Google results through the Custom Search API [adenot/mcp-google-search](https://github.com/adenot/mcp-google-search) ☆`71`
-- A MCP server for Vertex AI Search [ubie-oss/mcp-vertexai-search](https://github.com/ubie-oss/mcp-vertexai-search) ☆`38`
-- SearXNG web search with category awareness [OvertliDS/mcp-searxng-enhanced](https://github.com/OvertliDS/mcp-searxng-enhanced) ☆`55`
-- Query public SearXNG instances [pwilkin/mcp-searxng-public](https://github.com/pwilkin/mcp-searxng-public) ☆`55`
-- Web search, page extraction and library docs, with no API key [n24q02m/wet](https://github.com/n24q02m/wet) ☆`29`
-- Local stdio bridge to the hosted You.com MCP server [youdotcom-oss/mcp](https://github.com/youdotcom-oss/mcp) ☆`29`
-- Check whether a domain is free, with live pricing [dorukardahan/domain-search-mcp](https://github.com/dorukardahan/domain-search-mcp) ☆`28`
-- MCP Server for Tavily API integration [Tomatio13/mcp-server-tavily](https://github.com/Tomatio13/mcp-server-tavily) ☆`50`
-- Local web search, image search and page-to-markdown, no API key [Role1776/mcp-retrieval](https://github.com/Role1776/mcp-retrieval) ☆`24`
-- Search and summarize Kagi with a session token, no API key [czottmann/kagi-ken-mcp](https://github.com/czottmann/kagi-ken-mcp) ☆`42`
+- Searches the web through OpenAI reasoning models [ConechoAI/openai-websearch-mcp](https://github.com/ConechoAI/openai-websearch-mcp) ☆`93`
+- Searches DuckDuckGo and returns Markdown results [zhsama/duckduckgo-mcp-server](https://github.com/zhsama/duckduckgo-mcp-server) ☆`87`
+- Searches Bing for web pages, news, and images [leehanchung/bing-search-mcp](https://github.com/leehanchung/bing-search-mcp) ☆`82`
+- Searches Google and reads the result pages [adenot/mcp-google-search](https://github.com/adenot/mcp-google-search) ☆`71`
+- Searches private documents through Vertex AI [ubie-oss/mcp-vertexai-search](https://github.com/ubie-oss/mcp-vertexai-search) ☆`38`
+- Searches SearXNG by category and reads pages [OvertliDS/mcp-searxng-enhanced](https://github.com/OvertliDS/mcp-searxng-enhanced) ☆`55`
+- Queries public SearXNG instances and parses HTML [pwilkin/mcp-searxng-public](https://github.com/pwilkin/mcp-searxng-public) ☆`55`
+- Searches the web, extracts pages, and reads library docs [n24q02m/wet](https://github.com/n24q02m/wet) ☆`29`
+- Forwards local MCP calls to the hosted You.com server [youdotcom-oss/mcp](https://github.com/youdotcom-oss/mcp) ☆`29`
+- Searches the web through the Tavily API [Tomatio13/mcp-server-tavily](https://github.com/Tomatio13/mcp-server-tavily) ☆`50`
+- Searches the web and images, and reads pages as Markdown [Role1776/mcp-retrieval](https://github.com/Role1776/mcp-retrieval) ☆`24`
+- Searches and summarizes Kagi with a session token [czottmann/kagi-ken-mcp](https://github.com/czottmann/kagi-ken-mcp) ☆`42`
 - Web search that returns citations and a confidence score [LastSearch-HQ/lastsearch](https://github.com/LastSearch-HQ/lastsearch) ☆`20`
 - A Model Context Protocol server implementation for Kagi's API [ac3xx/mcp-servers-kagi](https://github.com/ac3xx/mcp-servers-kagi) ☆`44`
 - Web search for agents, with no API key [wd041216-bit/zero-api-key-web-search](https://github.com/wd041216-bit/zero-api-key-web-search) ☆`20`
@@ -3322,7 +3322,7 @@
 1. MCP server for Lingo localization platform [lingodotdev/lingo.dev](https://github.com/lingodotdev/lingo.dev) ☆`5,397`
 1. Runs a desktop assistant with MCP tools and a local knowledge base [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) ☆`5,381`
 1. Workbench for evals, RAG, agents, and fine-tuning [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln) ☆`5,331`
-1. Exa MCP for web search and web crawling! [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) ☆`5,312`
+1. Searches the web and reads pages through Exa [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) ☆`5,312`
 1. Creates MCP app interfaces in TypeScript, Python, and Ruby [MCP-UI-Org/mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) ☆`5,292`
 1. Calls MCP servers from TypeScript or the command line [openclaw/mcporter](https://github.com/openclaw/mcporter) ☆`5,156`
 1. Gateway and registry in front of MCP, A2A and REST APIs [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) ☆`4,977`
