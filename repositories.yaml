@@ -4745,8 +4745,9 @@ categories:
       - url: https://github.com/IvanMurzak/Unreal-MCP
         description: "Edits actors, Blueprints, and C++ in Unreal Engine 5.5-5.9"
       - url: https://github.com/IvanMurzak/GameDev-MCP-Server
-        description: "Shared server behind the Unity, Godot and Unreal plugins"
+        description: "Hosts MCP for the Unity, Godot, and Unreal plugins"
       - url: https://github.com/jiayao/mcp-chess
+        description: "Plays chess against the connected language model"
       - url: https://github.com/kkjdaniel/bgg-mcp
         description: "Reads BoardGameGeek games, collections, prices, and rules"
       - url: https://github.com/opgginc/opgg-mcp
@@ -4754,6 +4755,7 @@ categories:
       - url: https://github.com/pab1it0/chess-mcp
         description: "Reads Chess.com profiles, games, clubs, and titled players"
       - url: https://github.com/sonirico/mcp-stockfish
+        description: "Sends positions to the Stockfish chess engine"
       - url: https://github.com/stjepko-xyz/mcp-server-runescape
       - url: https://github.com/tomholford/mcp-tic-tac-toe
       - url: https://github.com/codemaestroai/advanced-unity-mcp
@@ -4767,6 +4769,7 @@ categories:
         description: "Gives agents chess domain knowledge"
       - url: https://github.com/wilson-urdaneta/chesspal-mcp-engine
       - url: https://github.com/jifrozen0110/mcp-riot
+        description: "Reads League of Legends ranks, mastery, and matches"
       - url: https://github.com/quazaai/UnityMCPIntegration
         description: "Runs C# in Unity, reads the scene, and toggles play mode"
       - url: https://github.com/cr2007/mcp-wordle-python
@@ -4791,27 +4794,27 @@ categories:
       - url: https://github.com/Dokujaa/Godot-MCP
         description: "Lets Claude Desktop control the Godot editor and import Meshy meshes"
       - url: https://github.com/procload/dnd-mcp
-        description: "Dungeons and Dragons 5e rules, spells and monsters"
+        description: "Reads D&D 5e spells, monsters, classes, and equipment"
       - url: https://github.com/beckettlab/beckett-godot-mcp
         description: "Edits Godot 4 inside the editor and screenshots the game"
       - url: https://github.com/runeape-sats/unreal-mcp
-        description: "pure python Unreal Engine MCP server"
+        description: "Arranges Unreal 5.3 assets and creates primitive meshes"
       - url: https://github.com/cryppadotta/scryfall-mcp
-        description: "Look up Magic: The Gathering cards on Scryfall"
+        description: "Looks up Magic card details, rulings, and prices"
       - url: https://github.com/dearlordylord/5e-quint
-        description: "Quint definition of Dungeons and Dragons 5e core rules"
+        description: "Runs SRD 5.2.1 character creation, sheets, and battles"
       - url: https://github.com/kitao/pyxel-mcp
-        description: "MCP server for AI-assisted retro game development with Pyxel"
+        description: "Runs Pyxel games headlessly and returns screenshots and state"
       - url: https://github.com/german-krasnikov/unity-biome-mcp
-        description: "Unity scenes, assets, animation and playtests"
+        description: "Inspects and edits Unity scenes and runs playtests"
       - url: https://github.com/DiegoLopez0208/RpgMakerMVUltimate-MCP
-        description: "Debug events, edit maps and playtest RPG Maker MV"
+        description: "Debugs MV events, edits maps, and playtests"
       - url: https://github.com/tahooki/unreal-blender-mcp
-        description: "unreal-blender-mcp"
+        description: "Controls Blender and Unreal Engine from one server"
       - url: https://github.com/karayaman/lichess-mcp
-        description: "Play and analyze games on Lichess"
+        description: "Plays, analyzes, and joins tournaments on Lichess"
       - url: https://github.com/3aKHP/prts-mcp
-        description: "MCP Server for Arknights PRTS Wiki and local game data"
+        description: "Reads Arknights lore, operator files, and voice lines"
       - url: https://github.com/dmang-dev/mcp-ppsspp
         description: "Drive PSP games through the PPSSPP WebSocket debugger"
       - url: https://github.com/gregario/warhammer-oracle
@@ -4867,31 +4870,37 @@ categories:
       - url: https://github.com/costkits/costkits-mcp
         description: "Healthcare cost estimates, provider pricing"
       - url: https://github.com/genomoncology/biomcp
+        description: "Searches biomedical sources and analyzes local studies"
       - url: https://github.com/hlydecker/ucsc-genome-mcp
       - url: https://github.com/longevity-genie/biothings-mcp
+        description: "Reads biomedical records from BioThings.io"
       - url: https://github.com/longevity-genie/gget-mcp
-        description: Bioinformatic gget functions
+        description: "Runs gget searches for genes, sequences, and expression"
       - url: https://github.com/longevity-genie/opengenes-mcp
+        description: "Reads aging and longevity data from OpenGenes"
       - url: https://github.com/longevity-genie/synergy-age-mcp
       - url: https://github.com/the-momentum/fhir-mcp-server
+        description: "Creates, reads, and updates records on a FHIR server"
       - url: https://github.com/wso2/fhir-mcp-server
-        description: FHIR healthcare API integration
+        description: "Searches a FHIR server and filters results with FHIRPath"
       - url: https://github.com/JamesANZ/medical-mcp
-        description: MCP server for medical data processing
+        description: "Reads FDA, WHO, PubMed, and RxNorm without an API key"
       - url: https://github.com/the-momentum/apple-health-mcp-server
-        description: Apple Health data queries with DuckDB
+        description: "Superseded; Open Wearables syncs Apple Health"
       - url: https://github.com/OHNLP/omop_mcp
-        description: MCP server for OMOP medical data standard
+        description: "Maps clinical terms to OMOP concepts"
       - url: https://github.com/yumaheymans/carejobs-mcp
         description: "Remote MCP server for US healthcare jobs and posted pay by kind"
       - url: https://github.com/matthewdcage/pbs-mcp-server
       - url: https://github.com/fulcradynamics/fulcra-context-mcp
       - url: https://github.com/tomekkorbak/oura-mcp-server
+        description: "Reads Oura sleep, readiness, and resilience"
       - url: https://github.com/ChristianHinge/dicom-mcp
-        description: DICOM server (PACS) interaction
+        description: "Queries, reads, and moves studies on a DICOM server"
       - url: https://github.com/srijanshukla18/xray
-        description: MCP server for X-ray analysis
+        description: "Shows a codebase's layout, signatures, and references"
       - url: https://github.com/akutishevsky/withings-mcp
+        description: "Reads Withings sleep, weight, workouts, and heart data"
       - url: https://github.com/QuentinCody/dgidb-mcp-server
         description: "Query the Drug Gene Interaction Database in plain language"
       - url: https://github.com/QuentinCody/entrez-mcp-server
@@ -4905,25 +4914,25 @@ categories:
       - url: https://github.com/QuentinCody/uniprot-mcp-server
       - url: https://github.com/QuentinCody/zincbind-mcp-server
       - url: https://github.com/cafferychen777/ChatSpatial
-        description: Spatial transcriptomics via natural language (Python/R)
+        description: "Runs spatial transcriptomics analysis through named tools"
       - url: https://github.com/davidmosiah/google-health-mcp
-        description: "Google Health, Fitbit and Pixel Watch data"
+        description: "Reads Fitbit and Pixel Watch data through Google Health"
       - url: https://github.com/soma-intelligence/open-health-sync
-        description: "One API for Apple Health, Oura, WHOOP and Fitbit"
+        description: "Collects many wearables into one local health API"
       - url: https://github.com/OkGoDoIt/beemcp
-        description: "Unofficial bridge from a Bee wearable lifelog to an assistant"
+        description: "Reads unofficial Bee conversations, facts, and locations"
       - url: https://github.com/Sivan22/mcp-otzaria-server
-        description: "Jewish library texts for a model"
+        description: "Searches Jewish texts and literature"
       - url: https://github.com/ammawla/encode-toolkit
-        description: "Search and analyze ENCODE ChIP-seq, ATAC-seq and RNA-seq data"
+        description: "Searches ENCODE sequencing data and runs analysis pipelines"
       - url: https://github.com/Jezue/fitatu_library
-        description: "Unofficial Python client for the Fitatu food API"
+        description: "Unofficial client that reads and writes a Fitatu diary"
       - url: https://github.com/deak-ai/openehr-mcp-server
-        description: "Create and read openEHR health records"
+        description: "Creates openEHR compositions on an EHRbase server"
       - url: https://github.com/SidneyBissoli/medical-terminologies-mcp
-        description: "ICD-11, LOINC, RxNorm, MeSH and related codes"
+        description: "Looks up ICD-11, LOINC, RxNorm, MeSH, and ATC"
       - url: https://github.com/nickjlamb/pubcrawl
-        description: "MCP server giving AI assistants verifiable access to PubMed"
+        description: "Reads PubMed, Europe PMC, drug labels, and trials"
       - url: https://github.com/TakumiY235/uniprot-mcp-server
         description: "MCP server for UniProt protein data access"
       - url: https://github.com/davidmosiah/wellness-nourish
@@ -4937,7 +4946,7 @@ categories:
       - url: https://github.com/musharna/plant-genomics-mcp
         description: "Plant genomics MCP server"
       - url: https://github.com/Thecimal/quantified-self-mcp
-        description: "Local-first MCP server for personal health data (Apple"
+        description: "Reads local health exports and marks how strong a claim is"
       - url: https://github.com/salwks/mcp-techTrend
         description: "Academic, code and medical-regulatory trend monitoring across arXiv"
       - url: https://github.com/GBA-BI/bioos-mcp-server
@@ -4949,11 +4958,11 @@ categories:
       - url: https://github.com/andrewfinerx/finerx-mcp
         description: "Dated US prescription prices by pharmacy chain and a free card"
       - url: https://github.com/shkyyy18/mi_fitness_data_bridge
-        description: "Unofficial Mi Fitness export to SQLite, CSV and JSON"
+        description: "Exports Mi Fitness data to local SQLite, CSV, and JSON"
       - url: https://github.com/deadletterq/mcp-opennutrition
-        description: MCP server for nutrition data and analysis
+        description: "Reads OpenNutrition foods, nutrients, and barcodes"
       - url: https://github.com/acashmoney/bio-mcp
-        description: "BioMCP: Enabling agent-based biomedical R&D"
+        description: "Analyzes protein active sites and finds disease-related proteins"
       - url: https://github.com/chia-health/chia-mcp
         description: "Chia Health MCP Server - Patient workflow integration"
       - url: https://github.com/MarrowHealth/marrow-mcp
@@ -4961,11 +4970,11 @@ categories:
   - name: LLM Bridges
     repos:
       - url: https://github.com/perplexityai/modelcontextprotocol
-        description: Official Perplexity API MCP server
+        description: "Runs official Perplexity search and research"
       - url: https://github.com/jamubc/gemini-mcp-tool
-        description: MCP server for Gemini CLI with large file analysis
+        description: "Asks the Gemini CLI to analyze large files and codebases"
       - url: https://github.com/DMontgomery40/deepseek-mcp-server
-        description: MCP server for DeepSeek language models
+        description: "Calls DeepSeek chat, vision, files, and completions"
       - url: https://github.com/66julienmartin/MCP-server-Deepseek_R1
         description: Connect Claude Desktop with DeepSeek
       - url: https://github.com/PV-Bhat/gemsuite-mcp
@@ -4983,8 +4992,9 @@ categories:
       - url: https://github.com/andybrandt/mcp-simple-openai-assistant
         description: Use OpenAI GPTs assistants from Claude
       - url: https://github.com/pyroprompts/any-chat-completions-mcp
+        description: "Calls an OpenAI-compatible chat API as a tool"
       - url: https://github.com/nesquikm/mcp-rubber-duck
-        description: MCP bridge to query multiple OpenAI-compatible LLMs
+        description: "Asks several model APIs and coding-agent CLIs"
       - url: https://github.com/amidabuddha/unichat-mcp-server
         description: Unified chat across multiple LLM providers
       - url: https://github.com/deepfates/mcp-replicate
@@ -5004,9 +5014,9 @@ categories:
       - url: https://github.com/arikusi/deepseek-mcp-server
         description: "Chat, reasoning and tool calls on DeepSeek models"
       - url: https://github.com/stabgan/openrouter-mcp-multimodal
-        description: "Chat and media generation on OpenRouter"
+        description: "Chats and generates images, audio, and video"
       - url: https://github.com/SecretiveShell/MCP-Bridge
-        description: OpenAI-compatible endpoint calling MCP tools
+        description: "Deprecated; Open WebUI now calls MCP tools directly"
       - url: https://github.com/vrknetha/aisdk-mcp-bridge
         description: "Use MCP servers as tools in the Vercel AI SDK"
       - url: https://github.com/x51xxx/codex-mcp-tool
@@ -5014,9 +5024,10 @@ categories:
       - url: https://github.com/sshahzaiib/agy-bridge
         description: "Hand heavy tasks from Claude Code to the Antigravity CLI"
       - url: https://github.com/szeider/consult7
+        description: "Sends large file sets to a long-context model on OpenRouter"
       - url: https://github.com/adawalli/nexus
       - url: https://github.com/aliargun/mcp-server-gemini
-        description: "MCP server implementation for Google's Gemini API"
+        description: "Calls Gemini chat, vision, and embeddings"
       - url: https://github.com/heltonteixeira/openrouterai
         description: "MCP server for OpenRouter.ai integration"
       - url: https://github.com/HarshJ23/deepseek-claude-MCP-server
