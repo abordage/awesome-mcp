@@ -5452,6 +5452,8 @@ categories:
         description: Track US TikTok Shop competitor price changes
       - url: https://github.com/tekliner/improvado-mcp
         description: "Compare ad spend and conversions over hosted OAuth MCP."
+      - url: https://github.com/LinkedCamp/linkedcamp-mcp
+        description: "Runs LinkedIn and email outreach: campaigns, inbox and reports."
   - name: Media Processing
     subcategories:
       - name: 3D & Animation
