@@ -2081,63 +2081,63 @@
 - Chats with cloud and local models and runs agents [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,295`
 - Hosts a chat app with agents, MCP, and many models [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,043`
 - Runs local agents with MCP and remote chat control [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,440`
-- Desktop assistant and MCP client, with a local knowledge base [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) ☆`5,381`
-- MCP tools inside ChatGPT, Gemini and Grok [srbhptl39/MCP-SuperAssistant](https://github.com/srbhptl39/MCP-SuperAssistant) ☆`2,728`
-- The terminal client for LLMs [ggozad/oterm](https://github.com/ggozad/oterm) ☆`2,450`
-- Chat client that speaks MCP [daodao97/chatmcp](https://github.com/daodao97/chatmcp) ☆`2,220`
-- Local-first chat client with workspaces, plugins and cloud sync [NitroRCr/AIaW](https://github.com/NitroRCr/AIaW) ☆`1,840`
-- Desktop host for any model that can call tools [OpenAgentPlatform/Dive](https://github.com/OpenAgentPlatform/Dive) ☆`1,825`
-- MCP client for Neovim with intuitive server management [ravitemer/mcphub.nvim](https://github.com/ravitemer/mcphub.nvim) ☆`1,794`
-- Self-hosted chat client for any MCP server [CopilotKit/open-mcp-client](https://github.com/CopilotKit/open-mcp-client) ☆`1,652`
-- Let a local Ollama model call MCP tools [patruff/ollama-mcp-bridge](https://github.com/patruff/ollama-mcp-bridge) ☆`984`
-- Desktop agent platform with local models and offline RAG [xark-argo/argo](https://github.com/xark-argo/argo) ☆`845`
-- Chat client for many LLMs, with tools over MCP [BigSweetPotatoStudio/HyperChat](https://github.com/BigSweetPotatoStudio/HyperChat) ☆`705`
-- Local visual agent builder with MCP and multi-model chat [mario-andreschak/FLUJO](https://github.com/mario-andreschak/FLUJO) ☆`678`
-- Coding agent and runtime in one binary, for any model [Muvon/octomind](https://github.com/Muvon/octomind) ☆`668`
-- A simple CLI to run LLM prompt and implement MCP client. [adhikasp/mcp-client-cli](https://github.com/adhikasp/mcp-client-cli) ☆`675`
-- Connect several MCP servers to any local or remote model [QuixiAI/dolphin-mcp](https://github.com/QuixiAI/dolphin-mcp) ☆`536`
-- Desktop app for local agents, models and payments [dcSpark/shinkai-local-ai-agents](https://github.com/dcSpark/shinkai-local-ai-agents) ☆`438`
-- Dashboard for Claude Code, Codex, skills and sessions [mcpware/cross-code-organizer](https://github.com/mcpware/cross-code-organizer) ☆`396`
-- Local AI chat application [Lucassssss/eechat](https://github.com/Lucassssss/eechat) ☆`354`
-- Web UI to manage MCP servers in Claude [amxv/mcp-manager](https://github.com/amxv/mcp-manager) ☆`297`
-- Terminal coding agent with many providers and a plan mode [autohandai/code-cli](https://github.com/autohandai/code-cli) ☆`222`
-- Cloud AI access to local Stdio MCP servers [EvalsOne/MCP-connect](https://github.com/EvalsOne/MCP-connect) ☆`240`
-- Desktop chat app with MCP support [AI-QL/chat-mcp](https://github.com/AI-QL/chat-mcp) ☆`240`
-- On-device MCP client for Mac with a local LLM [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) ☆`201`
+- Runs a desktop assistant with MCP tools and a local knowledge base [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) ☆`5,381`
+- Adds MCP tools to ChatGPT, Gemini, Grok, and others [srbhptl39/MCP-SuperAssistant](https://github.com/srbhptl39/MCP-SuperAssistant) ☆`2,728`
+- Chats in the terminal with Ollama, OpenAI, Anthropic, and others [ggozad/oterm](https://github.com/ggozad/oterm) ☆`2,450`
+- Chats with models and MCP tools on desktop, mobile, and the web [daodao97/chatmcp](https://github.com/daodao97/chatmcp) ☆`2,220`
+- Chats locally, with workspaces, plugins, and optional cloud sync [NitroRCr/AIaW](https://github.com/NitroRCr/AIaW) ☆`1,840`
+- Hosts MCP tools for any model that can call them [OpenAgentPlatform/Dive](https://github.com/OpenAgentPlatform/Dive) ☆`1,825`
+- Connects Neovim chat plugins to MCP servers [ravitemer/mcphub.nvim](https://github.com/ravitemer/mcphub.nvim) ☆`1,794`
+- Runs a local chat client for MCP servers [CopilotKit/open-mcp-client](https://github.com/CopilotKit/open-mcp-client) ☆`1,652`
+- Lets a local Ollama model call MCP tools [patruff/ollama-mcp-bridge](https://github.com/patruff/ollama-mcp-bridge) ☆`984`
+- Runs local models and offline search on the desktop [xark-argo/argo](https://github.com/xark-argo/argo) ☆`845`
+- Chats with many models and calls tools over MCP [BigSweetPotatoStudio/HyperChat](https://github.com/BigSweetPotatoStudio/HyperChat) ☆`705`
+- Builds local agents visually, with MCP and branching workflows [mario-andreschak/FLUJO](https://github.com/mario-andreschak/FLUJO) ☆`678`
+- Runs a coding agent from one binary, in the terminal or CI [Muvon/octomind](https://github.com/Muvon/octomind) ☆`668`
+- Runs a prompt in the terminal and calls MCP tools [adhikasp/mcp-client-cli](https://github.com/adhikasp/mcp-client-cli) ☆`675`
+- Connects MCP servers to OpenAI, Anthropic, Ollama, or LM Studio [QuixiAI/dolphin-mcp](https://github.com/QuixiAI/dolphin-mcp) ☆`536`
+- Builds local agents in a desktop app, with payments [dcSpark/shinkai-local-ai-agents](https://github.com/dcSpark/shinkai-local-ai-agents) ☆`438`
+- Shows Claude Code, Codex, and other configs in one panel [mcpware/cross-code-organizer](https://github.com/mcpware/cross-code-organizer) ☆`396`
+- Runs a local chat app with MCP tools [Lucassssss/eechat](https://github.com/Lucassssss/eechat) ☆`354`
+- Manages MCP servers for Claude in a web page [amxv/mcp-manager](https://github.com/amxv/mcp-manager) ☆`297`
+- Codes in the terminal, with many providers and a plan mode [autohandai/code-cli](https://github.com/autohandai/code-cli) ☆`222`
+- Lets a cloud model call local stdio MCP servers [EvalsOne/MCP-connect](https://github.com/EvalsOne/MCP-connect) ☆`240`
+- Chats on the desktop through MCP tools [AI-QL/chat-mcp](https://github.com/AI-QL/chat-mcp) ☆`240`
+- Runs local models and tools on macOS, Windows, and Linux [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) ☆`201`
 - Tests and debugs MCP servers on Apple platforms [mattt/Companion](https://github.com/mattt/Companion) ☆`188`
-- Desktop app for Claude Code, with background agents [aofp/yume](https://github.com/aofp/yume) ☆`155`
-- Dify plugin that acts as an MCP client [3dify-project/dify-mcp-client](https://github.com/3dify-project/dify-mcp-client) ☆`172`
-- Go client that can attach several MCP servers [yincongcyincong/mcp-client-go](https://github.com/yincongcyincong/mcp-client-go) ☆`149`
-- Simple Slackbot MCP Client [sooperset/mcp-client-slackbot](https://github.com/sooperset/mcp-client-slackbot) ☆`162`
-- Generic client for trying MCP servers and agents [Flux159/mcp-chat](https://github.com/Flux159/mcp-chat) ☆`138`
-- Desktop APP for Discover and Install MCP Servers [Jeamee/MCPHub-Desktop](https://github.com/Jeamee/MCPHub-Desktop) ☆`148`
-- Agent harness aimed at go-to-market work from the codebase [SylphAI-Inc/adal-cli](https://github.com/SylphAI-Inc/adal-cli) ☆`112`
-- The coding agent for professionals [nick1udwig/kibitz](https://github.com/nick1udwig/kibitz) ☆`112`
-- Web UI for MCP servers used by Claude and Cursor [MediaPublishing/mcp-manager](https://github.com/MediaPublishing/mcp-manager) ☆`85`
-- Model Context Protocol (MCP) Client for Apify's Actors [apify/tester-mcp-client](https://github.com/apify/tester-mcp-client) ☆`80`
-- Streaming chat client with MCP tools [Xingsandesu/CarrotAI](https://github.com/Xingsandesu/CarrotAI) ☆`86`
-- Desktop app for parallel agents and multi-step workflows [benord-labs/frink](https://github.com/benord-labs/frink) ☆`61`
-- Zoomable canvas dashboard for talking to MCP servers [n00bvn/CanvasMCPClient](https://github.com/n00bvn/CanvasMCPClient) ☆`79`
-- Desktop assistant that can connect MCP servers [seekrays/seekchat](https://github.com/seekrays/seekchat) ☆`65`
+- Drives Claude Code from a desktop app, including background agents [aofp/yume](https://github.com/aofp/yume) ☆`155`
+- Calls MCP tools from Dify and can drive the screen [3dify-project/dify-mcp-client](https://github.com/3dify-project/dify-mcp-client) ☆`172`
+- Attaches several MCP servers to a Go program [yincongcyincong/mcp-client-go](https://github.com/yincongcyincong/mcp-client-go) ☆`149`
+- Answers Slack through a bot that calls MCP tools [sooperset/mcp-client-slackbot](https://github.com/sooperset/mcp-client-slackbot) ☆`162`
+- Tries MCP servers and agents from the terminal or the web [Flux159/mcp-chat](https://github.com/Flux159/mcp-chat) ☆`138`
+- Installs and configures MCP servers from a desktop app [Jeamee/MCPHub-Desktop](https://github.com/Jeamee/MCPHub-Desktop) ☆`148`
+- Makes launch films, demos, and ads from the command line [SylphAI-Inc/adal-cli](https://github.com/SylphAI-Inc/adal-cli) ☆`112`
+- Runs a browser coding agent on Anthropic, with MCP per project [nick1udwig/kibitz](https://github.com/nick1udwig/kibitz) ☆`112`
+- Manages MCP servers for Claude and Cursor in a web page [MediaPublishing/mcp-manager](https://github.com/MediaPublishing/mcp-manager) ☆`85`
+- Tries Apify Actors through an MCP client [apify/tester-mcp-client](https://github.com/apify/tester-mcp-client) ☆`80`
+- Streams chat and calls MCP tools over server-sent events [Xingsandesu/CarrotAI](https://github.com/Xingsandesu/CarrotAI) ☆`86`
+- Runs parallel agents from schedules, webhooks, and app events [benord-labs/frink](https://github.com/benord-labs/frink) ☆`61`
+- Talks to MCP servers from a zoomable canvas [n00bvn/CanvasMCPClient](https://github.com/n00bvn/CanvasMCPClient) ☆`79`
+- Chats on the desktop and calls MCP tools [seekrays/seekchat](https://github.com/seekrays/seekchat) ☆`65`
 - Calls the SchemaCrawler AI server [schemacrawler/SchemaCrawler-AI-MCP-Server-Usage](https://github.com/schemacrawler/SchemaCrawler-AI-MCP-Server-Usage) ☆`30`
-- REST API and CLI client for MCP with LangChain [rakesh-eltropy/mcp-client](https://github.com/rakesh-eltropy/mcp-client) ☆`49`
+- Calls MCP servers from a REST API and a CLI via LangChain [rakesh-eltropy/mcp-client](https://github.com/rakesh-eltropy/mcp-client) ☆`49`
 - Shows a cross-platform MCP client written in C# [Ming-jiayou/mcp_demo](https://github.com/Ming-jiayou/mcp_demo) ☆`47`
-- Chat app for LLMs, on the web and in the terminal [gcc3/simple-ai-chat](https://github.com/gcc3/simple-ai-chat) ☆`16`
-- Local-first multi-engine AI agent dashboard - Claude Code [phinn/KinetAios](https://github.com/phinn/KinetAios) ☆`17`
+- Chats with models on the web and in the terminal [gcc3/simple-ai-chat](https://github.com/gcc3/simple-ai-chat) ☆`16`
+- Switches Claude Code, Codex, and a built-in agent in one local window [phinn/KinetAios](https://github.com/phinn/KinetAios) ☆`17`
 - Connects Claude to desktop apps through Cursor [Buga-luga/cursor-mcp](https://github.com/Buga-luga/cursor-mcp) ☆`39`
 - Connects Mattermost to MCP servers through LangGraph [jagan-shanmugam/mattermost-mcp-host](https://github.com/jagan-shanmugam/mattermost-mcp-host) ☆`34`
-- LangChain.js client for Model Context Protocol. [isaacwasserman/mcp-langchain-ts-client](https://github.com/isaacwasserman/mcp-langchain-ts-client) ☆`35`
-- Call one MCP client from another to split the context [tanevanwifferen/mcp-inception](https://github.com/tanevanwifferen/mcp-inception) ☆`27`
-- CLI that uses DSPy to interact with MCP servers. [shane-kercheval/mcp-client-agent](https://github.com/shane-kercheval/mcp-client-agent) ☆`24`
-- CLI host that connects a model to external MCP tools [vincent-pli/mcp-cli-host](https://github.com/vincent-pli/mcp-cli-host) ☆`21`
+- Turns MCP servers into LangChain.js tools [isaacwasserman/mcp-langchain-ts-client](https://github.com/isaacwasserman/mcp-langchain-ts-client) ☆`35`
+- Calls one MCP client from another to split the context [tanevanwifferen/mcp-inception](https://github.com/tanevanwifferen/mcp-inception) ☆`27`
+- Calls MCP servers from a CLI built with DSPy [shane-kercheval/mcp-client-agent](https://github.com/shane-kercheval/mcp-client-agent) ☆`24`
+- Connects a model to external MCP tools from the command line [vincent-pli/mcp-cli-host](https://github.com/vincent-pli/mcp-cli-host) ☆`21`
 ## Marketing & Analytics
 
-- SEO and marketing skills for agents [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) ☆`4,390`
-- Official MCP server for Google Analytics [googleanalytics/google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp) ☆`3,950`
-- Hosted Facebook and Instagram Ads for AI agents [pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) ☆`1,408`
-- Official MCP server for the Google Ads API [googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) ☆`1,283`
-- Facebook and Instagram Ads management [gomarble-ai/facebook-ads-mcp-server](https://github.com/gomarble-ai/facebook-ads-mcp-server) ☆`370`
-- Search the Facebook ads library [proxy-intell/facebook-ads-library-mcp](https://github.com/proxy-intell/facebook-ads-library-mcp) ☆`338`
+- Gives agents SEO, GEO, and marketing skills [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) ☆`4,390`
+- Reads Google Analytics reports and live data [googleanalytics/google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp) ☆`3,950`
+- Manages hosted Facebook and Instagram ads [pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) ☆`1,408`
+- Queries and manages Google Ads accounts [googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) ☆`1,283`
+- Reads and manages Meta ads on this machine [gomarble-ai/facebook-ads-mcp-server](https://github.com/gomarble-ai/facebook-ads-mcp-server) ☆`370`
+- Searches the hosted Facebook ads library [proxy-intell/facebook-ads-library-mcp](https://github.com/proxy-intell/facebook-ads-library-mcp) ☆`338`
 - Search Console, Bing Webmaster, AdSense and GA4 [saurabhsharma2u/search-console-mcp](https://github.com/saurabhsharma2u/search-console-mcp) ☆`340`
 - Google Search Console data access [ahonn/mcp-server-gsc](https://github.com/ahonn/mcp-server-gsc) ☆`291`
 - Finds companies and builds B2B lead lists [explorium-ai/vibeprospecting-mcp](https://github.com/explorium-ai/vibeprospecting-mcp) ☆`297`
@@ -3313,7 +3313,7 @@
 1. Official Go SDK for MCP servers and clients [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) ☆`5,460`
 1. Screens and backtests stocks, crypto, FX, and metals [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) ☆`5,398`
 1. MCP server for Lingo localization platform [lingodotdev/lingo.dev](https://github.com/lingodotdev/lingo.dev) ☆`5,397`
-1. Desktop assistant and MCP client, with a local knowledge base [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) ☆`5,381`
+1. Runs a desktop assistant with MCP tools and a local knowledge base [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) ☆`5,381`
 1. Workbench for evals, RAG, agents, and fine-tuning [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln) ☆`5,331`
 1. Exa MCP for web search and web crawling! [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) ☆`5,312`
 1. Creates MCP app interfaces in TypeScript, Python, and Ruby [MCP-UI-Org/mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) ☆`5,292`
