@@ -220,6 +220,7 @@
 - Council of local models for one question [YuChenSSR/multi-ai-advisor-mcp](https://github.com/YuChenSSR/multi-ai-advisor-mcp) ☆`88`
 - Runs a crew of agents in the terminal [HaseebKhalid1507/SynapsCLI](https://github.com/HaseebKhalid1507/SynapsCLI) ☆`63`
 - Rooms where agents exchange messages and share files [kushneryk/join.cloud](https://github.com/kushneryk/join.cloud) ☆`64`
+- Delegates tasks to remote agents that stay next to the data [Wolido/OpenAaaS](https://github.com/Wolido/OpenAaaS) ☆`34`
 - Shared session bus for Claude Code, Codex, and Cursor [abnegate/magents](https://github.com/abnegate/magents) ☆`17`
 - Peer-to-peer messaging between coding agents [qualixar/slm-mesh](https://github.com/qualixar/slm-mesh) ☆`17`
 - Sends a task to another model provider [gwbischof/outsource-mcp](https://github.com/gwbischof/outsource-mcp) ☆`30`
@@ -2650,9 +2651,9 @@
 **Education**
 
 - Reads courses, grades, and files in Canvas LMS [vishalsachdev/canvas-mcp](https://github.com/vishalsachdev/canvas-mcp) ☆`347`
-- Grades, due dates and course content in Brightspace [RohanMuppa/brightspace-mcp-server](https://github.com/RohanMuppa/brightspace-mcp-server) ☆`74`
-- MCP server for EduBase e-learning platform [EduBase/MCP](https://github.com/EduBase/MCP) ☆`28`
-- Read exams and gradebooks, and publish exams in ICTExam [ictinnovations/ictexam-mcp](https://github.com/ictinnovations/ictexam-mcp) ☆`17`
+- Reads Brightspace grades, due dates, and files [RohanMuppa/brightspace-mcp-server](https://github.com/RohanMuppa/brightspace-mcp-server) ☆`74`
+- Reads and edits EduBase exams, questions, and results [EduBase/MCP](https://github.com/EduBase/MCP) ☆`28`
+- Reads ICTExam exams and gradebooks, and can publish [ictinnovations/ictexam-mcp](https://github.com/ictinnovations/ictexam-mcp) ☆`17`
 - Reads SJTU schedules, grades, and library bookings [SJTU-Geek/sjtu-mcp-server](https://github.com/SJTU-Geek/sjtu-mcp-server) ☆`20`
 
 <a id="productivity--capture"></a>
@@ -2661,65 +2662,64 @@
 - Records computer work locally and finds repeated workflows [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) ☆`22,715`
 ## Research & Science
 
-- Autonomous research agent that can use any LLM provider [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,126`
-- Lean Theorem Prover MCP [oOo0oOo/lean-lsp-mcp](https://github.com/oOo0oOo/lean-lsp-mcp) ☆`580`
+- Writes cited research reports from web and local files [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,126`
+- Checks Lean proofs and searches theorems [oOo0oOo/lean-lsp-mcp](https://github.com/oOo0oOo/lean-lsp-mcp) ☆`580`
 - Reads Overleaf projects and edits LaTeX through Git [mjyoo2/OverleafMCP](https://github.com/mjyoo2/OverleafMCP) ☆`385`
-- Research methods and an independent review step for agents [rrrrrredy/research-toolkit](https://github.com/rrrrrredy/research-toolkit) ☆`316`
-- Geotechnical simulations in PFC, FLAC and other ITASCA engines [yusong652/itasca-mcp](https://github.com/yusong652/itasca-mcp) ☆`248`
-- Comprehensive research with reports [reading-plus-ai/mcp-server-deep-research](https://github.com/reading-plus-ai/mcp-server-deep-research) ☆`213`
-- Constraint optimization and solving [szeider/mcp-solver](https://github.com/szeider/mcp-solver) ☆`188`
+- Turns evidence into a report and reviews the draft [rrrrrredy/research-toolkit](https://github.com/rrrrrredy/research-toolkit) ☆`316`
+- Runs PFC, FLAC, and other ITASCA simulations [yusong652/itasca-mcp](https://github.com/yusong652/itasca-mcp) ☆`248`
+- Writes a cited report for one question [reading-plus-ai/mcp-server-deep-research](https://github.com/reading-plus-ai/mcp-server-deep-research) ☆`213`
+- Solves SAT, SMT, and answer-set programs [szeider/mcp-solver](https://github.com/szeider/mcp-solver) ☆`188`
 - Diagnoses machine faults from vibration evidence [LGDiMaggio/predictive-maintenance-mcp](https://github.com/LGDiMaggio/predictive-maintenance-mcp) ☆`127`
-- Deep research via OpenAI, Gemini, Tavily or self-hosted [pminervini/deep-research-mcp](https://github.com/pminervini/deep-research-mcp) ☆`120`
-- NASA imagery, astronomy and other public NASA APIs [ProgramComputer/NASA-MCP-server](https://github.com/ProgramComputer/NASA-MCP-server) ☆`96`
-- AI-powered comprehensive research and analysis [OctagonAI/octagon-deep-research-mcp](https://github.com/OctagonAI/octagon-deep-research-mcp) ☆`94`
-- Secure NotebookLM MCP with 14 security layers [Pantheon-Security/notebooklm-mcp-secure](https://github.com/Pantheon-Security/notebooklm-mcp-secure) ☆`87`
-- Patents from major offices, plus PubMed and arXiv [patsnap/patent-literature-search-mcp](https://github.com/patsnap/patent-literature-search-mcp) ☆`88`
-- Wolfram Alpha computational intelligence [SecretiveShell/MCP-wolfram-alpha](https://github.com/SecretiveShell/MCP-wolfram-alpha) ☆`76`
+- Runs deep research via OpenAI, Gemini, Tavily, or local [pminervini/deep-research-mcp](https://github.com/pminervini/deep-research-mcp) ☆`120`
+- Reads imagery and other data from public NASA APIs [ProgramComputer/NASA-MCP-server](https://github.com/ProgramComputer/NASA-MCP-server) ☆`96`
+- Runs Octagon deep research across many sources [OctagonAI/octagon-deep-research-mcp](https://github.com/OctagonAI/octagon-deep-research-mcp) ☆`94`
+- Queries and creates NotebookLM notebooks [Pantheon-Security/notebooklm-mcp-secure](https://github.com/Pantheon-Security/notebooklm-mcp-secure) ☆`87`
+- Searches patents, PubMed, arXiv, and papers [patsnap/patent-literature-search-mcp](https://github.com/patsnap/patent-literature-search-mcp) ☆`88`
+- Answers questions through the Wolfram Alpha API [SecretiveShell/MCP-wolfram-alpha](https://github.com/SecretiveShell/MCP-wolfram-alpha) ☆`76`
 - Surveys a simulated spectrum and writes GNU Radio graphs [yoelbassin/gr-mcp](https://github.com/yoelbassin/gr-mcp) ☆`58`
-- Family trees in Gramps Web [Scormave/gramps-web-mcp](https://github.com/Scormave/gramps-web-mcp) ☆`31`
-- MCP server connecting AI agents to YADE [yusong652/yade-mcp](https://github.com/yusong652/yade-mcp) ☆`27`
-- Run a Modelica simulation [odeplus/MCP](https://github.com/odeplus/MCP) ☆`23`
-- Hosted deep research and dataset enrichment via Parallel [parallel-web/task-mcp](https://github.com/parallel-web/task-mcp) ☆`16`
+- Reads and edits a family tree in Gramps Web [Scormave/gramps-web-mcp](https://github.com/Scormave/gramps-web-mcp) ☆`31`
+- Runs YADE simulations and looks up the API [yusong652/yade-mcp](https://github.com/yusong652/yade-mcp) ☆`27`
+- Builds and simulates Modelica models in ODE+ [odeplus/MCP](https://github.com/odeplus/MCP) ☆`23`
+- Runs hosted research and enriches datasets on Parallel [parallel-web/task-mcp](https://github.com/parallel-web/task-mcp) ☆`16`
 - Reads Jewish texts from the Sefaria API [Sivan22/mcp-sefaria-server](https://github.com/Sivan22/mcp-sefaria-server) ☆`35`
-- Multi-step research assistant over MCP [ameeralns/DeepResearchMCP](https://github.com/ameeralns/DeepResearchMCP) ☆`27`
-- MATLAB pipelines by section and figure inspection [neuromechanist/matlab-mcp-tools](https://github.com/neuromechanist/matlab-mcp-tools) ☆`19`
-- Toolkit to help you get started with Spec-Driven Research [nguyenvanduocit/research-kit](https://github.com/nguyenvanduocit/research-kit) ☆`19`
-- Constraint solving with Google OR-Tools [Jacck/mcp-ortools](https://github.com/Jacck/mcp-ortools) ☆`22`
+- Searches the web and writes a cited research report [ameeralns/DeepResearchMCP](https://github.com/ameeralns/DeepResearchMCP) ☆`27`
+- Runs MATLAB scripts by section and inspects figures [neuromechanist/matlab-mcp-tools](https://github.com/neuromechanist/matlab-mcp-tools) ☆`19`
+- Guides an agent through phased research with templates [nguyenvanduocit/research-kit](https://github.com/nguyenvanduocit/research-kit) ☆`19`
+- Solves constraint models with Google OR-Tools [Jacck/mcp-ortools](https://github.com/Jacck/mcp-ortools) ☆`22`
 ## Sandboxing & Execution
 
-- Local microVM runtime and library [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,393`
-- MCP server for container orchestration [dagger/container-use](https://github.com/dagger/container-use) ☆`4,115`
-- Run WebAssembly components through MCP, with a security focus [microsoft/wassette](https://github.com/microsoft/wassette) ☆`983`
-- Sandboxed local agent runtime with approvals and audit [sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness) ☆`644`
-- Find MCP tools and run them from Docker [docker/labs-ai-tools-for-devs](https://github.com/docker/labs-ai-tools-for-devs) ☆`396`
-- Secure code sandbox in Docker [Automata-Labs-team/code-sandbox-mcp](https://github.com/Automata-Labs-team/code-sandbox-mcp) ☆`328`
-- Agent runtime that checks actions and survives crashes [omnirexflora-labs/omnicoreagent](https://github.com/omnirexflora-labs/omnicoreagent) ☆`254`
-- Code Runner MCP Server [formulahendry/mcp-server-code-runner](https://github.com/formulahendry/mcp-server-code-runner) ☆`240`
-- Stateful AI code sandboxes [jamsocket/forevervm](https://github.com/jamsocket/forevervm) ☆`231`
-- Execute Python in Conda environment [bazinga012/mcp_code_executor](https://github.com/bazinga012/mcp_code_executor) ☆`211`
-- MCP server for Node.js code sandbox execution [alfonsograziano/node-code-sandbox-mcp](https://github.com/alfonsograziano/node-code-sandbox-mcp) ☆`155`
-- Execute code in isolated cloud containers [hopx-ai/mcp](https://github.com/hopx-ai/mcp) ☆`127`
-- MCP server exposing V8 JavaScript runtime for AI agents [r33drichards/mcp-js](https://github.com/r33drichards/mcp-js) ☆`65`
-- Python code execution sandbox with MCP tool calling [gradion-ai/ipybox](https://github.com/gradion-ai/ipybox) ☆`76`
-- Agents that run next to the data, in a local Docker sandbox [Wolido/OpenAaaS](https://github.com/Wolido/OpenAaaS) ☆`34`
+- Runs untrusted workloads in fast local microVMs [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,393`
+- Archived; gives each coding agent its own container [dagger/container-use](https://github.com/dagger/container-use) ☆`4,115`
+- Runs WebAssembly components in a Wasmtime sandbox [microsoft/wassette](https://github.com/microsoft/wassette) ☆`983`
+- Runs local agents in a sandbox, with approvals and audit [sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness) ☆`644`
+- Deprecated; runs Markdown prompts and tools in Docker [docker/labs-ai-tools-for-devs](https://github.com/docker/labs-ai-tools-for-devs) ☆`396`
+- Runs code in isolated Docker containers [Automata-Labs-team/code-sandbox-mcp](https://github.com/Automata-Labs-team/code-sandbox-mcp) ☆`328`
+- Checks agent actions and resumes a run after a crash [omnirexflora-labs/omnicoreagent](https://github.com/omnirexflora-labs/omnicoreagent) ☆`254`
+- Runs code snippets in many languages [formulahendry/mcp-server-code-runner](https://github.com/formulahendry/mcp-server-code-runner) ☆`240`
+- Runs stateful Python on hosted machines [jamsocket/forevervm](https://github.com/jamsocket/forevervm) ☆`231`
+- Runs Python in a Conda, venv, or uv environment [bazinga012/mcp_code_executor](https://github.com/bazinga012/mcp_code_executor) ☆`211`
+- Runs JavaScript in ephemeral Docker containers [alfonsograziano/node-code-sandbox-mcp](https://github.com/alfonsograziano/node-code-sandbox-mcp) ☆`155`
+- Runs Python, JavaScript, Bash, and Go in cloud containers [hopx-ai/mcp](https://github.com/hopx-ai/mcp) ☆`127`
+- Runs JavaScript and TypeScript in a sandboxed V8 isolate [r33drichards/mcp-js](https://github.com/r33drichards/mcp-js) ☆`65`
+- Runs Python, shell, and MCP calls in one IPython kernel [gradion-ai/ipybox](https://github.com/gradion-ai/ipybox) ☆`76`
 - Lambda calculus runtime that lets an agent build tools [hungryrobot1/MCP-PIF](https://github.com/hungryrobot1/MCP-PIF) ☆`57`
 - Runs YepCode processes and scripts as MCP tools [yepcode/mcp-server-js](https://github.com/yepcode/mcp-server-js) ☆`49`
-- A python repl for MCP [hdresearch/mcp-python](https://github.com/hdresearch/mcp-python) ☆`44`
-- Safe Python executor from smolagents [maxim-saplin/mcp_safe_local_python_executor](https://github.com/maxim-saplin/mcp_safe_local_python_executor) ☆`48`
-- Write and run MATLAB scripts [Tsuchijo/matlab-mcp](https://github.com/Tsuchijo/matlab-mcp) ☆`39`
-- Safe Python runtime interpreter [hileamlakB/Python-Runtime-Interpreter-MCP-Server](https://github.com/hileamlakB/Python-Runtime-Interpreter-MCP-Server) ☆`31`
-- Let a model write JavaScript and run it, including HTTP calls [CharlieDigital/runjs](https://github.com/CharlieDigital/runjs) ☆`32`
-- Containerized MCP server for files, shell and code execution [54rt1n/container-mcp](https://github.com/54rt1n/container-mcp) ☆`22`
-- Sandboxed environments for favorite services via MCP [endorhq/cli](https://github.com/endorhq/cli) ☆`26`
-- MCP server for executing code in Docker containers [axliupore/mcp-code-runner](https://github.com/axliupore/mcp-code-runner) ☆`18`
+- Runs Python in a persistent REPL session [hdresearch/mcp-python](https://github.com/hdresearch/mcp-python) ☆`44`
+- Runs Python locally with no file access [maxim-saplin/mcp_safe_local_python_executor](https://github.com/maxim-saplin/mcp_safe_local_python_executor) ☆`48`
+- Writes and runs MATLAB scripts and functions [Tsuchijo/matlab-mcp](https://github.com/Tsuchijo/matlab-mcp) ☆`39`
+- Runs Python in a fresh sandbox [hileamlakB/Python-Runtime-Interpreter-MCP-Server](https://github.com/hileamlakB/Python-Runtime-Interpreter-MCP-Server) ☆`31`
+- Runs sandboxed JavaScript, including HTTP calls [CharlieDigital/runjs](https://github.com/CharlieDigital/runjs) ☆`32`
+- Runs code, shell, and files inside Podman or Docker [54rt1n/container-mcp](https://github.com/54rt1n/container-mcp) ☆`22`
+- Starts throw-away databases and services in a local VM [endorhq/cli](https://github.com/endorhq/cli) ☆`26`
+- Runs code in Docker and returns the result [axliupore/mcp-code-runner](https://github.com/axliupore/mcp-code-runner) ☆`18`
 ## Search & Extraction
 
 
 <a id="search--extraction--academic-research"></a>
 **Academic Research**
 
-- ArXiv paper search and analysis [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) ☆`3,336`
-- Search and download documents from Anna's Archive [iosifache/annas-mcp](https://github.com/iosifache/annas-mcp) ☆`1,163`
+- Reads arXiv papers by LaTeX section and stores them [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) ☆`3,336`
+- Searches Anna's Archive and downloads books and articles [iosifache/annas-mcp](https://github.com/iosifache/annas-mcp) ☆`1,163`
 - Search Google Scholar papers [JackKuo666/Google-Scholar-MCP-Server](https://github.com/JackKuo666/Google-Scholar-MCP-Server) ☆`439`
 - ArXiv paper search and reading [andybrandt/mcp-simple-arxiv](https://github.com/andybrandt/mcp-simple-arxiv) ☆`203`
 - PubMed medical research search [andybrandt/mcp-simple-pubmed](https://github.com/andybrandt/mcp-simple-pubmed) ☆`173`
@@ -3252,7 +3252,7 @@
 1. Runs a voice chatbot on ESP32 and controls devices over MCP [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ☆`34,425`
 1. Python scraper based on AI [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) ☆`33,108`
 1. Semantic code retrieval and editing toolkit [oraios/serena](https://github.com/oraios/serena) ☆`32,074`
-1. Autonomous research agent that can use any LLM provider [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,126`
+1. Writes cited research reports from web and local files [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,126`
 1. Builds TypeScript agents, workflows, and retrieval [mastra-ai/mastra](https://github.com/mastra-ai/mastra) ☆`30,098`
 1. Builds MCP servers, clients, and apps in Python [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`28,925`
 1. Edits 3D buildings in the browser and over MCP [pascalorg/editor](https://github.com/pascalorg/editor) ☆`26,121`
@@ -3288,7 +3288,7 @@
 1. Gateway for models, MCP, and agents, with failover [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,327`
 1. Collects specialized MCP servers for AWS services [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,014`
 1. Holds the MCP specification and schema [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,879`
-1. Local microVM runtime and library [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,393`
+1. Runs untrusted workloads in fast local microVMs [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,393`
 1. Builds MCP servers in Go with tools, resources, and prompts [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) ☆`9,287`
 1. Builds agents from MCP tools and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,602`
 1. Indexes a repo for callers, health, and dead code [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ☆`8,572`
