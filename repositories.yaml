@@ -157,6 +157,8 @@ categories:
             description: "Self-hosted MCP task queue, scheduler, and multi-agent orchestrator"
           - url: https://github.com/Wolido/OpenAaaS
             description: "Delegates tasks to remote agents that stay next to the data"
+          - url: https://github.com/gemy411/multi-agents-research
+            description: "Splits a research question across several agents"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/Rai220/think-mcp
@@ -6834,8 +6836,6 @@ categories:
             description: "Reads PubMed, Europe PMC, drug labels, and trials"
           - url: https://github.com/blazickjp/arxiv-mcp-server
             description: "Reads arXiv papers by LaTeX section and stores them"
-          - url: https://github.com/gemy411/multi-agents-research
-            description: "Splits a research question across several agents"
           - url: https://github.com/hbg/mcp-paperswithcode
             description: "Finds papers and the code repositories behind them"
           - url: https://github.com/mzxrai/mcp-webresearch
