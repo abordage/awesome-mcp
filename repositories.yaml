@@ -6649,6 +6649,8 @@ categories:
             description: "Higher-ed IR requests plus IPEDS and College Scorecard SQL"
           - url: https://github.com/vishalsachdev/canvas-mcp
             description: "Reads courses, grades, and files in Canvas LMS"
+          - url: https://github.com/ltvspot/library-of-alexandria-mcp
+            description: "Searches classic books and reads summaries and excerpts"
       - name: Capture
         repos:
           - url: https://github.com/screenpipe/screenpipe
