@@ -4511,81 +4511,84 @@ categories:
       - name: Trading & Exchanges
         repos:
           - url: https://github.com/ariadng/metatrader-mcp-server
-            description: MetaTrader trading platform for AI LLMs
+            description: "Lets an agent trade through the MetaTrader platform"
           - url: https://github.com/doggybee/mcp-server-ccxt
-            description: Cryptocurrency exchange integration via CCXT
+            description: "Reads crypto markets and places orders through CCXT"
           - url: https://github.com/lazy-dinosaur/ccxt-mcp
             description: "Trades on crypto exchanges through the CCXT library"
           - url: https://github.com/ferdousbhai/investor-agent
-            description: Investor agent building via MCP
+            description: "Researches stocks for a long-term investor"
           - url: https://github.com/ferdousbhai/tasty-agent
+            description: "Reads a tastytrade account and places orders"
           - url: https://github.com/ferdousbhai/wsb-analyst-mcp
+            description: "Reads WallStreetBets posts and their comments"
           - url: https://github.com/kukapay/binance-alpha-mcp
           - url: https://github.com/kukapay/freqtrade-mcp
-            description: Freqtrade crypto trading bot
+            description: "Controls a Freqtrade crypto bot over its API"
           - url: https://github.com/laukikk/alpaca-mcp
-            description: Alpaca stock and crypto trading
+            description: "Places stock and crypto orders on Alpaca"
           - url: https://github.com/QuantConnect/mcp-server
-            description: QuantConnect algo trading interaction
+            description: "Official hosted QuantConnect server for research and trading"
           - url: https://github.com/atilaahmettaner/tradingview-mcp
             description: "Screens and backtests stocks, crypto, FX, and metals"
           - url: https://github.com/trade-it-inc/trade-it-mcp
-            description: Trade It stocks and crypto trading
+            description: "Reviews brokerage accounts and drafts an order for approval"
           - url: https://github.com/alpacahq/alpaca-mcp-server
-            description: Trade stocks, ETFs, crypto, options
+            description: "Trades stocks, ETFs, crypto, and options on Alpaca"
           - url: https://github.com/coinexcom/coinex_mcp_server
           - url: https://github.com/paperinvest/mcp-server
-            description: Paper trading platform integration
+            description: "Official Paper server for quotes and simulated orders"
           - url: https://github.com/ethancod1ng/binance-mcp-server
-            description: Binance exchange API integration
+            description: "Trades Binance spot and reads the account"
           - url: https://github.com/ethancod1ng/bybit-mcp-server
           - url: https://github.com/mektigboy/server-hyperliquid
-            description: Hyperliquid DEX trading integration
+            description: "Reads Hyperliquid prices, candles, and the order book"
           - url: https://github.com/sv/mcp-paradex-py
           - url: https://github.com/taylorwilsdon/quantconnect-mcp
-            description: QuantConnect trading orchestration
+            description: "Writes, backtests, and deploys QuantConnect algorithms"
           - url: https://github.com/solangii/upbit-mcp-server
+            description: "Reads Upbit markets and places or cancels orders"
           - url: https://github.com/memetus/okx-mcp-playground
           - url: https://github.com/longbridge/longbridge-mcp
-            description: "Official Longbridge brokerage MCP"
+            description: "Official Longbridge server for quotes, options, and orders"
           - url: https://github.com/HKUDS/Vibe-Trading
             description: "Runs a trading agent for research, backtests, and orders"
           - url: https://github.com/mnemox-ai/tradememory-protocol
-            description: "Memory and audit trail for trading agents"
+            description: "Records trading fills and surfaces losing trades"
           - url: https://github.com/whchien/ai-trader
-            description: "Backtests with many strategies, plus an MCP server"
+            description: "Backtests strategies for stocks, crypto, and forex"
           - url: https://github.com/krakenfx/kraken-cli
-            description: "Trade on Kraken, including a paper account"
+            description: "Trades crypto, stocks, forex, and futures on Kraken"
           - url: https://github.com/dragon1086/prism-insight
-            description: "AI-based stock analysis and trading system"
+            description: "Runs agents that find surging stocks and place trades"
           - url: https://github.com/YoungCan-Wang/WyckoffTradingAgent
-            description: "Wyckoff trading agent and stock screener with MCP"
+            description: "Runs a Wyckoff screen for A-shares, HK, and US"
           - url: https://github.com/wshobson/maverick-mcp
-            description: "Yahoo Finance data, technicals and local Python backtests"
+            description: "Reads Yahoo Finance data and runs local backtests"
           - url: https://github.com/okx/agent-trade-kit
-            description: "Spot, swap, futures and grid bots on OKX"
+            description: "Trades spot, futures, options, and grids on OKX"
           - url: https://github.com/longbridge/openapi
-            description: "Longbridge OpenAPI SDK Base."
+            description: "Serves Longbridge quotes, orders, and positions"
           - url: https://github.com/koreal6803/finlab-ai
-            description: "Backtest Taiwan and US stocks on real market data"
+            description: "Backtests Taiwan and US stocks on FinLab market data"
           - url: https://github.com/staskh/trading_skills
-            description: "Claude powered advisor system for option traders"
+            description: "Analyzes option trades and can use Interactive Brokers"
           - url: https://github.com/aahl/mcp-aktools
-            description: "MCP server for stock and crypto data queries"
+            description: "Reads stock and crypto quotes, history, and A-share flows"
           - url: https://github.com/QuantMLResearch/AI-Kline
-            description: "Technical analysis and a forecast from stock candlesticks"
+            description: "Charts A-share candles and forecasts a stock"
           - url: https://github.com/guangxiangdebizi/TradingAgents-MCPmode
-            description: "Multi-agent stock analysis and trading"
+            description: "Runs several agents for stock analysis and risk"
           - url: https://github.com/Qoyyuum/mcp-metatrader5-server
-            description: "Market data and trading actions in MetaTrader 5"
+            description: "Reads MetaTrader 5 data and places trades"
           - url: https://github.com/dfkai/xtquantai
-            description: "Quant research skills for QMT backtests in coding agents"
+            description: "QMT research skills; the old MCP server is retired"
           - url: https://github.com/netanelavr/trading-mcp
-            description: "Stock screening, fundamentals, insider trades and news sentiment"
+            description: "Screens stocks and reads filings, sentiment, and news"
           - url: https://github.com/hypurrquant/perp-cli
-            description: "Perpetual futures on several DEXes"
+            description: "Trades perpetual futures on several decentralized exchanges"
           - url: https://github.com/saintdoresh/YFinance-Trader-MCP-ClaudeDesktop
-            description: "Stock data and trades through yfinance"
+            description: "Reads Yahoo prices, history, and insiders"
           - url: https://github.com/SidneyBissoli/bcb-br-mcp
             description: "MCP server for Brazil Central Bank (BCB) data - Selic, IPCA"
           - url: https://github.com/justadityaraj/amazon-in-mcp
@@ -4609,32 +4612,33 @@ categories:
           - url: https://github.com/koreainvestment/open-trading-api
             description: "Samples the Korea Investment Securities API"
           - url: https://github.com/trayders/trayd-mcp
-            description: "Trade Robinhood via Claude Code - MCP Server"
+            description: "Trades a Robinhood account and reads the portfolio"
           - url: https://github.com/tedlikeskix/alpaca-mcp-server
-            description: "Trading through the Alpaca API"
+            description: "Trades stocks and reads positions on Alpaca"
           - url: https://github.com/code-rabi/interactive-brokers-mcp
-            description: "Interactive Brokers MCP Server"
+            description: "Unofficial; reads an IB account and places trades"
           - url: https://github.com/rcontesti/IB_MCP
-            description: "Market data and orders through the Interactive Brokers API"
+            description: "Reads data and places orders through the IB Web API"
           - url: https://github.com/muranwirebaugh-cmyk/ours-mcp
             description: "BNB Chain perp DEX MCP for BTC, ETH, and 24/7 Gold"
           - url: https://github.com/zerodha/kite-mcp-server
+            description: "Official Zerodha Kite server for data, holdings, and orders"
       - name: Prediction Markets
         repos:
           - url: https://github.com/caiovicentino/polymarket-mcp-server
-            description: "Read and trade Polymarket prediction markets"
+            description: "Reads and trades Polymarket prediction markets"
           - url: https://github.com/agent-next/polymarket-paper-trader
-            description: "Paper trading simulator for Polymarket"
+            description: "Paper-trades Polymarket against live order books"
           - url: https://github.com/berlinbra/polymarket-mcp
-            description: "MCP Server for PolyMarket API"
+            description: "Reads Polymarket prices, details, and history"
           - url: https://github.com/ozgureyilmaz/polymarket-mcp
-            description: Polymarket prediction markets data
+            description: "Reads Polymarket prices and searches markets"
           - url: https://github.com/demwick/polymarket-agent-mcp
-            description: "Discover, trade and backtest Polymarket markets"
+            description: "Discovers, trades, and backtests Polymarket markets"
           - url: https://github.com/JamesANZ/prediction-market-mcp
-            description: Polymarket, PredictIt, Kalshi data
+            description: "Reads odds from Polymarket, PredictIt, and Kalshi"
           - url: https://github.com/9crusher/mcp-server-kalshi
-            description: "A MCP server to interact with Kalshi prediction markets"
+            description: "Reads Kalshi markets and places trades"
           - url: https://github.com/kukapay/polymarket-predictions-mcp
           - url: https://github.com/Liquidiction/liquidiction-mcp
             description: "MCP server for Hyperliquid HIP-4 prediction markets"
@@ -4671,14 +4675,14 @@ categories:
       - url: https://github.com/paulotaylor/voyp-mcp
         description: "Place and monitor phone calls through VOYP"
       - url: https://github.com/mastra-ai/mastra
-        description: TypeScript AI agent framework with RAG
+        description: "Builds TypeScript agents, workflows, and retrieval"
       - url: https://github.com/lastmile-ai/mcp-agent
-        description: Build agents with MCP and workflow patterns
+        description: "Builds agents from MCP tools and workflow patterns"
       - url: https://github.com/agentrpc/agentrpc
         description: Universal RPC layer for AI agents
       - url: https://github.com/i-am-bee/acp-mcp
       - url: https://github.com/mcp-use/mcp-use
-        description: "Framework for MCP apps and servers"
+        description: "Builds MCP apps and servers for agents"
       - url: https://github.com/afrise/MCPSharp
         description: ".NET library for building MCP servers and clients"
       - url: https://github.com/vinkius-labs/mcpfusion
@@ -4695,6 +4699,7 @@ categories:
         description: JavaScript MCP server framework by YepCode
       - url: https://github.com/ckanthony/gin-mcp
       - url: https://github.com/Upsonic/Upsonic
+        description: "Builds autonomous agents in Python"
       - url: https://github.com/truffle-ai/dexto
         description: "Harness, CLI and SDKs for building agents"
       - url: https://github.com/cuga-project/cuga-agent
