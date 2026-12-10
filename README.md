@@ -1777,77 +1777,77 @@
 - Calls the Etherscan API [xiaok/etherscan-mcp](https://github.com/xiaok/etherscan-mcp) ☆`18`
 - Reads cryptocurrency headlines from RSS feeds [kukapay/crypto-rss-mcp](https://github.com/kukapay/crypto-rss-mcp) ☆`17`
 - Creates Stellar accounts and calls Soroban contracts [syronlabs/stellar-mcp](https://github.com/syronlabs/stellar-mcp) ☆`18`
-- DeFi yield opportunities powered by DefiLlama [kukapay/defi-yields-mcp](https://github.com/kukapay/defi-yields-mcp) ☆`16`
-- Order-book depth and imbalance on major crypto exchanges [kukapay/crypto-orderbook-mcp](https://github.com/kukapay/crypto-orderbook-mcp) ☆`16`
+- Lists DeFi yield pools from DefiLlama [kukapay/defi-yields-mcp](https://github.com/kukapay/defi-yields-mcp) ☆`16`
+- Measures order-book depth and imbalance across exchanges [kukapay/crypto-orderbook-mcp](https://github.com/kukapay/crypto-orderbook-mcp) ☆`16`
 
 <a id="finance--payments--banking"></a>
 **Payments & Banking**
 
-- One-stop shop for building AI-powered products and businesses with Stripe. [stripe/ai](https://github.com/stripe/ai) ☆`2,126`
-- Razorpay's Official MCP Server [razorpay/razorpay-mcp-server](https://github.com/razorpay/razorpay-mcp-server) ☆`233`
-- PayPal Agent [paypal/agent-toolkit](https://github.com/paypal/agent-toolkit) ☆`204`
+- Stripe plugins and skills; local MCP packages are deprecated [stripe/ai](https://github.com/stripe/ai) ☆`2,126`
+- Official Razorpay server for payment operations [razorpay/razorpay-mcp-server](https://github.com/razorpay/razorpay-mcp-server) ☆`233`
+- Creates PayPal invoices, orders, and subscriptions [paypal/agent-toolkit](https://github.com/paypal/agent-toolkit) ☆`204`
 - Payment links and checkout for AI agents [yolfinance/yolfi-agent](https://github.com/yolfinance/yolfi-agent) ☆`169`
-- A Model Context Protocol (MCP) server for square [square/square-mcp-server](https://github.com/square/square-mcp-server) ☆`113`
-- MCP server for Antom global payments [ant-intl/global-antom-mcp](https://github.com/ant-intl/global-antom-mcp) ☆`90`
-- T-Bank accounts, cards, transfers and bill pay [icyberdeveloper/tbank-mcp](https://github.com/icyberdeveloper/tbank-mcp) ☆`65`
-- Local agent payments on Apple silicon, with approval [nuanu-ai/agent-payment-node](https://github.com/nuanu-ai/agent-payment-node) ☆`41`
+- Calls the Square API from a hosted or local server [square/square-mcp-server](https://github.com/square/square-mcp-server) ☆`113`
+- Handles Antom payments and refunds [ant-intl/global-antom-mcp](https://github.com/ant-intl/global-antom-mcp) ☆`90`
+- Uses T-Bank accounts, transfers, tickets, and travel [icyberdeveloper/tbank-mcp](https://github.com/icyberdeveloper/tbank-mcp) ☆`65`
+- Runs local agent payments on Apple silicon, with approval [nuanu-ai/agent-payment-node](https://github.com/nuanu-ai/agent-payment-node) ☆`41`
 - Gives an agent a wallet, email, and paid tools [atxp-dev/atxp](https://github.com/atxp-dev/atxp) ☆`49`
 - Answers PortOne integration questions from the official docs [portone-io/mcp-server](https://github.com/portone-io/mcp-server) ☆`30`
-- Qonto MCP Server [qonto/qonto-mcp-server](https://github.com/qonto/qonto-mcp-server) ☆`42`
-- Stripe payments, customers, and refunds [atharvagupta2003/mcp-stripe](https://github.com/atharvagupta2003/mcp-stripe) ☆`43`
-- Fewsats MCP server [Fewsats/fewsats-mcp](https://github.com/Fewsats/fewsats-mcp) ☆`21`
+- Unmaintained; Qonto hosts the supported server [qonto/qonto-mcp-server](https://github.com/qonto/qonto-mcp-server) ☆`42`
+- Handles Stripe payments, customers, and refunds [atharvagupta2003/mcp-stripe](https://github.com/atharvagupta2003/mcp-stripe) ☆`43`
+- Lets an agent pay for a purchase through Fewsats [Fewsats/fewsats-mcp](https://github.com/Fewsats/fewsats-mcp) ☆`21`
 
 <a id="finance--stock-data--analytics"></a>
 **Stock Data & Analytics**
 
-- Financial Datasets stock market API [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) ☆`2,332`
-- Zero-dependency JavaScript SDK for fetching stock data [chengzuopeng/stock-sdk](https://github.com/chengzuopeng/stock-sdk) ☆`2,020`
-- Local data lake for China A-share research, with an MCP server [rootSunc/CNEquity](https://github.com/rootSunc/CNEquity) ☆`1,164`
-- Financial data MCP for stocks, funds, bonds, macro [guangxiangdebizi/FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) ☆`877`
-- Read-only MCP server for multi-market stock screening [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) ☆`722`
-- MCP Server for Turkish & American Stock Exchange and Fund Data [saidsurucu/borsa-mcp](https://github.com/saidsurucu/borsa-mcp) ☆`718`
+- Reads income statements, prices, and market news [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) ☆`2,332`
+- Reads A-share, Hong Kong, and US market data [chengzuopeng/stock-sdk](https://github.com/chengzuopeng/stock-sdk) ☆`2,020`
+- Stores a local China A-share data lake for research [rootSunc/CNEquity](https://github.com/rootSunc/CNEquity) ☆`1,164`
+- Reads stocks, funds, bonds, and crypto from Tushare [guangxiangdebizi/FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) ☆`877`
+- Screens stocks in seven markets and checks red flags [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) ☆`722`
+- Reads BIST and US stocks, funds, crypto, and FX [saidsurucu/borsa-mcp](https://github.com/saidsurucu/borsa-mcp) ☆`718`
 - Designs, backtests, and submits factors to WorldQuant BRAIN [Miasyster/QuantGPT](https://github.com/Miasyster/QuantGPT) ☆`533`
-- MCP server for China A-share market data [elsejj/mcp-cn-a-stock](https://github.com/elsejj/mcp-cn-a-stock) ☆`462`
-- An MCP server for Massive.com Financial Market Data [massive-com/mcp_massive](https://github.com/massive-com/mcp_massive) ☆`405`
-- A SEC EDGAR MCP (Model Context Protocol) Server [stefanoamorelli/sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp) ☆`393`
-- Quotes, fundamentals and history from Yahoo Finance [Alex2Yang97/yahoo-finance-mcp](https://github.com/Alex2Yang97/yahoo-finance-mcp) ☆`376`
-- SEC filings, fundamentals, transcripts, 13F and insider data [daniel3303/Equibles](https://github.com/daniel3303/Equibles) ☆`258`
-- Chinese stock data through akshare-one [zwldarren/akshare-one-mcp](https://github.com/zwldarren/akshare-one-mcp) ☆`247`
-- Stock prices, scores and technical reports over MCP [wbsu2003/stock-scanner-mcp](https://github.com/wbsu2003/stock-scanner-mcp) ☆`244`
-- MCP server for Yahoo Finance stock data and news [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) ☆`214`
-- MCP Server for Korean stock analysis [jjlabsio/korea-stock-mcp](https://github.com/jjlabsio/korea-stock-mcp) ☆`198`
-- NSE and BSE prices, flows and filings [Tapetide-hq/nse-bse-indian-stock-market-data-mcp](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) ☆`154`
-- Market data from Financial Modeling Prep [imbenrabi/Financial-Modeling-Prep-MCP-Server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) ☆`149`
-- Public filings, earnings, financial analysis [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) ☆`149`
+- Reads China A-share quotes, basics, and financials [elsejj/mcp-cn-a-stock](https://github.com/elsejj/mcp-cn-a-stock) ☆`462`
+- Calls the Massive.com market-data API [massive-com/mcp_massive](https://github.com/massive-com/mcp_massive) ☆`405`
+- Reads SEC filings, statements, and insider trades [stefanoamorelli/sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp) ☆`393`
+- Reads Yahoo Finance quotes, fundamentals, and history [Alex2Yang97/yahoo-finance-mcp](https://github.com/Alex2Yang97/yahoo-finance-mcp) ☆`376`
+- Reads SEC filings, 13F holdings, and daily prices [daniel3303/Equibles](https://github.com/daniel3303/Equibles) ☆`258`
+- Reads Chinese stock data through akshare-one [zwldarren/akshare-one-mcp](https://github.com/zwldarren/akshare-one-mcp) ☆`247`
+- Reads stock prices, scores, and technical reports [wbsu2003/stock-scanner-mcp](https://github.com/wbsu2003/stock-scanner-mcp) ☆`244`
+- Reads Yahoo Finance financials, targets, and news [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) ☆`214`
+- Reads Korean prices and filings from DART and KRX [jjlabsio/korea-stock-mcp](https://github.com/jjlabsio/korea-stock-mcp) ☆`198`
+- Reads NSE and BSE prices and filings [Tapetide-hq/nse-bse-indian-stock-market-data-mcp](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) ☆`154`
+- Reads Financial Modeling Prep market data [imbenrabi/Financial-Modeling-Prep-MCP-Server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) ☆`149`
+- Answers questions on filings, earnings, and markets [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) ☆`149`
 - Reads economic series from FRED [stefanoamorelli/fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) ☆`135`
-- MCP server for BaoStock Chinese stock market data [HuggingAGI/mcp-baostock-server](https://github.com/HuggingAGI/mcp-baostock-server) ☆`118`
-- Trending China A-share concepts, sectors and tickers [dustinliang666-blip/lava-mcp](https://github.com/dustinliang666-blip/lava-mcp) ☆`100`
-- Official MCP server for Unusual Whales [unusual-whales/unusual-whales-official-mcp](https://github.com/unusual-whales/unusual-whales-official-mcp) ☆`95`
+- Reads Chinese stock basics, candles, and industries [HuggingAGI/mcp-baostock-server](https://github.com/HuggingAGI/mcp-baostock-server) ☆`118`
+- Tracks A-share news heat for stocks and sectors [dustinliang666-blip/lava-mcp](https://github.com/dustinliang666-blip/lava-mcp) ☆`100`
+- Reads Unusual Whales options flow [unusual-whales/unusual-whales-official-mcp](https://github.com/unusual-whales/unusual-whales-official-mcp) ☆`95`
 - Streams market prices, fundamentals, and indicators [twelvedata/mcp](https://github.com/twelvedata/mcp) ☆`92`
-- MCP Server for Alpha Advantage API [berlinbra/alpha-vantage-mcp](https://github.com/berlinbra/alpha-vantage-mcp) ☆`104`
-- KOSPI and KOSDAQ stock data [dragon1086/kospi-kosdaq-stock-server](https://github.com/dragon1086/kospi-kosdaq-stock-server) ☆`75`
-- A MCP server for the stock market data API, Alphavantage API. [calvernaz/alphavantage](https://github.com/calvernaz/alphavantage) ☆`74`
+- Reads Alpha Vantage quotes, profiles, and crypto rates [berlinbra/alpha-vantage-mcp](https://github.com/berlinbra/alpha-vantage-mcp) ☆`104`
+- Reads KOSPI and KOSDAQ prices from KRX [dragon1086/kospi-kosdaq-stock-server](https://github.com/dragon1086/kospi-kosdaq-stock-server) ☆`75`
+- Serves Alpha Vantage market data from the hosted endpoint [calvernaz/alphavantage](https://github.com/calvernaz/alphavantage) ☆`74`
 - Serves LLMQuant finance datasets to an agent [LLMQuant/data-mcp](https://github.com/LLMQuant/data-mcp) ☆`91`
-- Datasets from Nasdaq Data Link [stefanoamorelli/nasdaq-data-link-mcp](https://github.com/stefanoamorelli/nasdaq-data-link-mcp) ☆`68`
-- Stock screening provider for Claude Desktop using MCP [twolven/mcp-stockscreen](https://github.com/twolven/mcp-stockscreen) ☆`49`
-- Real-time stock data with yfinance [Adity-star/mcp-yfinance-server](https://github.com/Adity-star/mcp-yfinance-server) ☆`54`
-- Yahoo Finance stock data and news [AgentX-ai/yahoo-finance-server](https://github.com/AgentX-ai/yahoo-finance-server) ☆`54`
-- Financial data from Tushare, Wind, DataYes [zlinzzzz/finData-mcp-server](https://github.com/zlinzzzz/finData-mcp-server) ☆`57`
-- Quotes, charts and financials from Yahoo Finance [danishashko/yahoo-finance-mcp](https://github.com/danishashko/yahoo-finance-mcp) ☆`28`
-- Options greeks and strategies from Yahoo Finance [twolven/mcp-optionsflow](https://github.com/twolven/mcp-optionsflow) ☆`41`
-- Korean stocks from DART filings and KRX quotes [Mrbaeksang/korea-stock-analyzer-mcp](https://github.com/Mrbaeksang/korea-stock-analyzer-mcp) ☆`26`
+- Reads datasets from Nasdaq Data Link [stefanoamorelli/nasdaq-data-link-mcp](https://github.com/stefanoamorelli/nasdaq-data-link-mcp) ☆`68`
+- Screens Yahoo Finance stocks with saved watchlists [twolven/mcp-stockscreen](https://github.com/twolven/mcp-stockscreen) ☆`49`
+- Reads live Yahoo Finance prices and keeps a watchlist [Adity-star/mcp-yfinance-server](https://github.com/Adity-star/mcp-yfinance-server) ☆`54`
+- Reads Yahoo Finance quotes, news, and search results [AgentX-ai/yahoo-finance-server](https://github.com/AgentX-ai/yahoo-finance-server) ☆`54`
+- Reads financial data from Tushare, Wind, and DataYes [zlinzzzz/finData-mcp-server](https://github.com/zlinzzzz/finData-mcp-server) ☆`57`
+- Reads Yahoo Finance quotes, history, and options [danishashko/yahoo-finance-mcp](https://github.com/danishashko/yahoo-finance-mcp) ☆`28`
+- Analyzes option strategies from Yahoo Finance [twolven/mcp-optionsflow](https://github.com/twolven/mcp-optionsflow) ☆`41`
+- Reads Korean filings and quotes, without a buy call [Mrbaeksang/korea-stock-analyzer-mcp](https://github.com/Mrbaeksang/korea-stock-analyzer-mcp) ☆`26`
 - Draws charts for crypto, stocks, and forex [Kernel-Hunter/kandle](https://github.com/Kernel-Hunter/kandle) ☆`61`
-- Find past stock charts that resemble this one [grahammccain/chart-library-mcp](https://github.com/grahammccain/chart-library-mcp) ☆`24`
-- Stock market data provider for Claude Desktop using MCP [twolven/mcp-stockflow](https://github.com/twolven/mcp-stockflow) ☆`27`
-- AI-driven venture capitalist agents [OctagonAI/octagon-vc-agents](https://github.com/OctagonAI/octagon-vc-agents) ☆`34`
-- East Money MCP for A-share quotes, fund flow, sectors and candles [27dream/mcp-eastmoney](https://github.com/27dream/mcp-eastmoney) ☆`21`
+- Finds past stock charts that resemble the current one [grahammccain/chart-library-mcp](https://github.com/grahammccain/chart-library-mcp) ☆`24`
+- Reads Yahoo Finance prices, statements, and options [twolven/mcp-stockflow](https://github.com/twolven/mcp-stockflow) ☆`27`
+- Runs venture-capital agents on private-market data [OctagonAI/octagon-vc-agents](https://github.com/OctagonAI/octagon-vc-agents) ☆`34`
+- Reads A-share quotes, fund flow, and candles [27dream/mcp-eastmoney](https://github.com/27dream/mcp-eastmoney) ☆`21`
 
 <a id="finance--trading--exchanges"></a>
 **Trading & Exchanges**
 
-- "Vibe-Trading: Your Personal Trading Agent" [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`39,892`
+- Runs a trading agent for research, backtests, and orders [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`39,892`
 - Screens and backtests stocks, crypto, FX, and metals [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) ☆`5,398`
-- Korea Investment & Securities Open API Github [koreainvestment/open-trading-api](https://github.com/koreainvestment/open-trading-api) ☆`1,697`
+- Samples the Korea Investment Securities API [koreainvestment/open-trading-api](https://github.com/koreainvestment/open-trading-api) ☆`1,697`
 - Memory and audit trail for trading agents [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) ☆`1,461`
 - Trade stocks, ETFs, crypto, options [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) ☆`1,168`
 - Backtests with many strategies, plus an MCP server [whchien/ai-trader](https://github.com/whchien/ai-trader) ☆`1,148`
@@ -3238,7 +3238,7 @@
 1. Chat app with agents, MCP and many model providers [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,043`
 1. Lets an agent drive pages through accessibility snapshots [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`40,803`
 1. Runs an agent workspace for research, writing, and coding [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,913`
-1. "Vibe-Trading: Your Personal Trading Agent" [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`39,892`
+1. Runs a trading agent for research, backtests, and orders [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`39,892`
 1. Draws and edits draw.io diagrams from chat [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,476`
 1. Gives agents desktop drivers, sandboxes, and computer-use benchmarks [trycua/cua](https://github.com/trycua/cua) ☆`35,176`
 1. Manages GitHub repositories, issues, and pull requests [github/github-mcp-server](https://github.com/github/github-mcp-server) ☆`35,088`
