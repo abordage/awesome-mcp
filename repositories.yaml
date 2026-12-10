@@ -6583,6 +6583,8 @@ categories:
             description: "Reads TickTick, Notion, GitHub, and Obsidian tasks"
           - url: https://github.com/shadowfax92/apple-reminders-mcp
             description: "Lists, creates, and completes Apple reminders"
+          - url: https://github.com/KishSiva/luma-events-mcp
+            description: "Searches upcoming San Francisco tech events from Luma"
       - name: Wiki & Collaboration
         repos:
           - url: https://github.com/brianxiadong/ones-wiki-mcp-server
