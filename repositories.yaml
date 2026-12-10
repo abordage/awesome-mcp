@@ -6329,24 +6329,25 @@ categories:
       - name: Notion
         repos:
           - url: https://github.com/Badhansen/notion-mcp
-            description: Notion workspace management
+            description: "Lists, adds, and updates tasks on a Notion page"
           - url: https://github.com/danhilse/notion_mcp
-            description: Notion integration with advanced formatting
+            description: "Adds, lists, and completes items in a fixed Notion list"
           - url: https://github.com/makenotion/notion-mcp-server
+            description: "Unmaintained; searches and edits Notion via its API"
           - url: https://github.com/suekou/mcp-notion-server
-            description: MCP server for Notion API with Markdown conversion
+            description: "Reads and edits Notion pages as compact Markdown"
           - url: https://github.com/awkoy/notion-mcp-server
-            description: "Notion pages, databases, comments and files"
+            description: "Edits Notion pages, databases, comments, and files"
           - url: https://github.com/v-3/notion-server
-            description: "Search, read and create Notion pages"
+            description: "Searches and updates Notion pages, databases, and comments"
           - url: https://github.com/Grey-Iris/easy-notion-mcp
-            description: "Notion access that returns markdown and uses fewer tokens"
+            description: "Reads and writes Notion as Markdown, with fewer tokens"
           - url: https://github.com/pbohannon/notion-api-mcp
-            description: "Expose Notion to a model from Python"
+            description: "Manages Notion tasks, subtasks, and databases"
           - url: https://github.com/Ejb503/systemprompt-mcp-notion
-            description: "Read and update Notion from an agent workflow"
+            description: "Creates and updates Notion pages through Systemprompt"
           - url: https://github.com/orbit-logistics/notion-mcp-server
-            description: "MCP server for Notion integration"
+            description: "Calls the Notion API to read and edit pages"
           - url: https://github.com/seonglae/mcp-notion
             description: "Global Notion workspace-accessible MCP server for all Notion pages within the workspace"
           - url: https://github.com/Aident-AI/aident-skill
@@ -6354,40 +6355,42 @@ categories:
           - url: https://github.com/ankitmalik84/Agentic_Longterm_Memory
             description: "Chatbot with long-term memory and Notion"
           - url: https://github.com/Harry-027/JotDown
+            description: "Creates Notion pages and builds mdBooks"
       - name: Obsidian
         repos:
           - url: https://github.com/bitbonsai/mcp-obsidian
-            description: Lightweight Obsidian vault access
+            description: "Reads and edits Obsidian notes, keeping unchanged frontmatter"
           - url: https://github.com/MarkusPfundstein/mcp-obsidian
-            description: Obsidian integration via REST API plugin
+            description: "Reads and edits Obsidian notes via its REST plugin"
           - url: https://github.com/smithery-ai/mcp-obsidian
             description: Obsidian vault read and search for Claude
           - url: https://github.com/StevenStavrakis/obsidian-mcp
+            description: "Reads and edits Obsidian notes and updates backlinks"
           - url: https://github.com/mattjoyce/mcp-construe
           - url: https://github.com/cyanheads/obsidian-mcp-server
-            description: "Read, search and edit Obsidian notes"
+            description: "Edits one Obsidian section through the REST plugin"
           - url: https://github.com/shaqmughal/seekstone
-            description: "Search Obsidian from disk, with no plugin running"
+            description: "Searches and edits Obsidian notes on disk, with no plugin"
           - url: https://github.com/aliasunder/vault-cortex
-            description: "Obsidian server with hybrid search, tasks and OAuth"
+            description: "Searches and edits an Obsidian vault, with tasks and OAuth"
           - url: https://github.com/oomkapwn/enquire-mcp
-            description: "Read-only Obsidian search that cites notes and watches freshness"
+            description: "Searches Obsidian read-only and cites paths and note age"
           - url: https://github.com/rps321321/obsidian-mcp-pro
-            description: "Search, tags, links and canvas in an Obsidian vault"
+            description: "Reads and edits Obsidian notes, tags, links, and canvases"
           - url: https://github.com/anpigon/mcp-server-obsidian-omnisearch
-            description: "Search Obsidian through the Omnisearch plugin"
+            description: "Searches Obsidian via the Omnisearch plugin"
           - url: https://github.com/Semiotronika/NOUZ-MCP
-            description: "Local semantic graph of Markdown and Obsidian notes"
+            description: "Builds a semantic graph over Markdown, Obsidian, and Logseq"
           - url: https://github.com/smith-and-web/obsidian-mcp-server
-            description: "Read, write, search and organize an Obsidian vault"
+            description: "Reads and edits Obsidian notes on disk, by section"
           - url: https://github.com/maxkuminov/obsidian-mcp
-            description: "Self-hosted Obsidian search, graph and note editing, with OAuth"
+            description: "Searches and edits an Obsidian vault, with a change feed"
           - url: https://github.com/aka-kika/kika-obsidian-mcp
-            description: "Local Obsidian access, including Bases, with no plugin"
+            description: "Reads and edits Obsidian notes and Bases, with no plugin"
           - url: https://github.com/junnnnnw00/obsidian-everywhere
-            description: "Obsidian graph and search, with guarded remote edits"
+            description: "Searches an Obsidian graph and guards remote edits"
           - url: https://github.com/The-40-Thieves/obsidian-tc
-            description: "Governed Obsidian MCP server for agents, locally"
+            description: "Gates Obsidian tools with auth, ACLs, and an audit log"
           - url: https://github.com/mlorentedev/hive
             description: "Context infrastructure for AI-assisted development"
           - url: https://github.com/Hint-Services/obsidian-github-mcp
@@ -6398,39 +6401,43 @@ categories:
         repos:
           - url: https://github.com/AgileLuminary/mcp-agile-luminary
           - url: https://github.com/aikts/yandex-tracker-mcp
+            description: "Reads and updates Yandex Tracker issues and queues"
           - url: https://github.com/bivex/kanboard-mcp
             description: MCP server for Kanboard project management integration
           - url: https://github.com/blackopsrepl/yuga-planner
           - url: https://github.com/croffasia/mcp-project-manager
           - url: https://github.com/its-dart/dart-mcp-server
+            description: "Deprecated; the hosted Dart server replaces this one"
           - url: https://github.com/kelvin6365/plane-mcp-server
-            description: MCP server for Plane.so project management
+            description: "Lists Plane projects and creates or updates issues"
           - url: https://github.com/khaoss85/mcp-orchestro
             description: Task breakdown, dependencies, and progress for AI teams
           - url: https://github.com/kocakli/Trello-Desktop-MCP
-            description: Trello integration for Claude Desktop via MCP
+            description: "Searches and edits Trello boards, cards, and lists"
           - url: https://github.com/m0xai/trello-mcp-server
           - url: https://github.com/makeplane/plane-mcp-server
+            description: "Reads and manages Plane projects, cycles, and work items"
           - url: https://github.com/offorte/offorte-mcp-server
             description: "MCP server for the Offorte API"
           - url: https://github.com/routineco/mcp-server
           - url: https://github.com/roychri/mcp-server-asana
-            description: MCP server for Asana task and project management
+            description: "Searches and updates Asana tasks, projects, and tags"
           - url: https://github.com/tacticlaunch/mcp-linear
-            description: MCP server for Linear project management
+            description: "Reads and updates Linear issues, projects, and cycles"
           - url: https://github.com/taskade/mcp
-            description: MCP server for Taskade project management
+            description: "Runs Taskade projects, agents, automations, and apps"
           - url: https://github.com/teamwork/mcp
+            description: "Reads and updates Teamwork.com projects, tasks, and chat"
           - url: https://github.com/jerhadf/linear-mcp-server
-            description: MCP server for Linear issue tracking
+            description: "Deprecated; reads and updates Linear issues"
           - url: https://github.com/georgeantonopoulos/Basecamp-MCP-Server
-            description: Basecamp 3+ project management
+            description: "Edits Basecamp projects, to-dos, and messages"
           - url: https://github.com/mattjegan/swarmia-mcp
           - url: https://github.com/mondaycom/mcp
-            description: AI agents with secure data access
+            description: "Reads and updates monday.com boards and items"
           - url: https://github.com/boostspace/boostspace-mcp-server
           - url: https://github.com/TaazKareem/clickup-mcp-server
-            description: ClickUp MCP Server - project management with AI
+            description: "Manages ClickUp tasks, docs, sprints, and time"
           - url: https://github.com/redducklabs/github-projects-mcp
           - url: https://github.com/anoncam/linear-mcp
           - url: https://github.com/Prat011/mcp-server-monday
@@ -6438,7 +6445,7 @@ categories:
           - url: https://github.com/useshortcut/mcp-server-shortcut
           - url: https://github.com/boma086/mcp-openproject
           - url: https://github.com/tonyzorin/youtrack-mcp
-            description: YouTrack server, ARM64 and AMD64
+            description: "Searches and updates YouTrack issues on Server and Cloud"
           - url: https://github.com/boma086/mcp-pm-openproject
           - url: https://github.com/lioarce01/trello-mcp-server
           - url: https://github.com/namar0x0309/wekan-mcp
@@ -6447,25 +6454,25 @@ categories:
           - url: https://github.com/LAHutchins91/milestone-mcp
             description: "Milestone by Ouroboros Apps"
           - url: https://github.com/TylerIlunga/procore-mcp-server
-            description: "The Procore REST API"
+            description: "Discovers and calls Procore REST API endpoints"
           - url: https://github.com/devemberx/mcp-server-polarion
-            description: "Documents, work items and test runs in Polarion ALM"
+            description: "Manages Polarion documents, work items, and test runs"
           - url: https://github.com/KyaniteLabs/Epoch
             description: "Estimates how long a task will take"
           - url: https://github.com/dearlordylord/huly-mcp
-            description: "Work items and documents on the Huly platform"
+            description: "Manages Huly work items and documents"
           - url: https://github.com/spranab/saga-mcp
-            description: "SQLite tracker for projects, epics, tasks and dependencies"
+            description: "Tracks projects, epics, and tasks in a local SQLite file"
           - url: https://github.com/jtauschl/openproject-ce-mcp
-            description: "Projects, work packages and time entries in OpenProject"
+            description: "Reads and updates OpenProject projects and work packages"
           - url: https://github.com/cyanheads/atlas-mcp-server
-            description: "Projects, tasks and notes for agents, stored in Neo4j"
+            description: "Tracks agent projects, tasks, and notes in Neo4j"
           - url: https://github.com/JoxoAI/joxo
-            description: "Shared project and task board for coding agents, on desktop and iPhone"
+            description: "Puts teammates and their coding agents on one project"
           - url: https://github.com/delorenj/mcp-server-trello
-            description: "Boards, lists and cards in Trello"
+            description: "Reads and edits Trello cards, lists, and checklists"
           - url: https://github.com/nsxdavid/clickup-mcp-server
-            description: "ClickUp tasks, docs and checklists from the conversation"
+            description: "Reads and edits ClickUp tasks, docs, and checklists"
           - url: https://github.com/Nazruden/clickup-mcp-server
             description: "Tasks and workspaces in ClickUp"
           - url: https://github.com/geropl/linear-mcp-go
@@ -6473,7 +6480,7 @@ categories:
           - url: https://github.com/3KniGHtcZ/codebeamer-mcp
             description: "Codebeamer ALM: read and write work items, trackers, projects, associations, references, comments and risk management data via the REST API."
           - url: https://github.com/nulab/backlog-mcp-server
-            description: "Official MCP server for Nulab Backlog"
+            description: "Manages Backlog projects, issues, wiki, and Git"
       - name: Jobs
         repos:
           - url: https://github.com/workopia/workopia-mcp
