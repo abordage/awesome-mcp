@@ -2324,61 +2324,61 @@
 - Searches movie and TV torrents and where they stream [torrentclaw/torrentclaw-mcp](https://github.com/torrentclaw/torrentclaw-mcp) ☆`19`
 - Trims, merges, and converts video and can download it [Aditya2755/video-edit-mcp](https://github.com/Aditya2755/video-edit-mcp) ☆`31`
 - Transcribes YouTube videos with an OpenAI key [format37/youtube_mcp](https://github.com/format37/youtube_mcp) ☆`32`
-- Process video and images from Node.js [maoxiaoke/mcp-media-processor](https://github.com/maoxiaoke/mcp-media-processor) ☆`29`
-- Json2video API integration [omergocmen/json2video-mcp-server](https://github.com/omergocmen/json2video-mcp-server) ☆`27`
-- YouTube clip information extraction [sinjab/mcp_youtube_extract](https://github.com/sinjab/mcp_youtube_extract) ☆`19`
-- MCP server for AI video generation [TSavo/creatify-mcp](https://github.com/TSavo/creatify-mcp) ☆`23`
-- MCP server to capture images from webcam or video source [13rac1/videocapture-mcp](https://github.com/13rac1/videocapture-mcp) ☆`20`
-- Turn a video into a GIF [ananddtyagi/gif-creator-mcp](https://github.com/ananddtyagi/gif-creator-mcp) ☆`18`
+- Converts, trims, and compresses video and images [maoxiaoke/mcp-media-processor](https://github.com/maoxiaoke/mcp-media-processor) ☆`29`
+- Renders a video from a json2video project [omergocmen/json2video-mcp-server](https://github.com/omergocmen/json2video-mcp-server) ☆`27`
+- Reads YouTube titles, stats, and transcripts [sinjab/mcp_youtube_extract](https://github.com/sinjab/mcp_youtube_extract) ☆`19`
+- Makes avatar, URL, and short videos on Creatify [TSavo/creatify-mcp](https://github.com/TSavo/creatify-mcp) ☆`23`
+- Captures stills from a webcam or video source [13rac1/videocapture-mcp](https://github.com/13rac1/videocapture-mcp) ☆`20`
+- Turns a video clip into a GIF [ananddtyagi/gif-creator-mcp](https://github.com/ananddtyagi/gif-creator-mcp) ☆`18`
 ## Monitoring & Observability
 
-- MCP server for Grafana [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ☆`3,744`
-- Agentic tooling for Sentry [getsentry/toolkit](https://github.com/getsentry/toolkit) ☆`989`
-- MCP server for Wireshark and tshark live packet analysis [0xKoda/WireMCP](https://github.com/0xKoda/WireMCP) ☆`610`
-- Ask questions about a pcap and get answers from tshark [bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) ☆`440`
-- Tell you what changed on a server, without an agent on the host [Higangssh/homebutler](https://github.com/Higangssh/homebutler) ☆`419`
-- The Zabbix API, including alerts and PDF reports [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) ☆`261`
-- MCP server for Zabbix monitoring with 40+ tools [mpeirone/zabbix-mcp-server](https://github.com/mpeirone/zabbix-mcp-server) ☆`269`
-- VictoriaMetrics monitoring integration [VictoriaMetrics/mcp-victoriametrics](https://github.com/VictoriaMetrics/mcp-victoriametrics) ☆`251`
-- MCP server for Opik LLM evaluation platform [comet-ml/opik-mcp](https://github.com/comet-ml/opik-mcp) ☆`226`
-- Query traces in Jaeger, Tempo and other backends [traceloop/opentelemetry-mcp-server](https://github.com/traceloop/opentelemetry-mcp-server) ☆`207`
-- Alibaba Cloud logs and app monitoring [aliyun/alibabacloud-observability-mcp-server](https://github.com/aliyun/alibabacloud-observability-mcp-server) ☆`175`
-- MCP server for LLMs to interact with Prometheus [prometheus/prometheus-mcp](https://github.com/prometheus/prometheus-mcp) ☆`155`
-- The Logfire MCP Server is here! [pydantic/logfire-mcp](https://github.com/pydantic/logfire-mcp) ☆`161`
-- Local observability for agent sessions, tools, and costs [Necmttn/ax](https://github.com/Necmttn/ax) ☆`124`
-- VictoriaLogs log management integration [VictoriaMetrics/mcp-victorialogs](https://github.com/VictoriaMetrics/mcp-victorialogs) ☆`115`
-- Query Langfuse traces for debugging [avivsinai/langfuse-mcp](https://github.com/avivsinai/langfuse-mcp) ☆`112`
+- Queries Grafana dashboards, alerts, logs, and metrics [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ☆`3,744`
+- Searches Sentry issues, traces, and logs [getsentry/toolkit](https://github.com/getsentry/toolkit) ☆`989`
+- Captures live packets and checks IPs for threats [0xKoda/WireMCP](https://github.com/0xKoda/WireMCP) ☆`610`
+- Answers questions about a pcap using tshark [bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) ☆`440`
+- Compares server snapshots and reports what changed [Higangssh/homebutler](https://github.com/Higangssh/homebutler) ☆`419`
+- Calls the Zabbix API, including alerts and PDF reports [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) ☆`261`
+- Calls any Zabbix API method through three tools [mpeirone/zabbix-mcp-server](https://github.com/mpeirone/zabbix-mcp-server) ☆`269`
+- Queries VictoriaMetrics metrics and alert rules [VictoriaMetrics/mcp-victoriametrics](https://github.com/VictoriaMetrics/mcp-victoriametrics) ☆`251`
+- Reads Opik traces and can log scores [comet-ml/opik-mcp](https://github.com/comet-ml/opik-mcp) ☆`226`
+- Queries traces in Jaeger, Tempo, and Traceloop [traceloop/opentelemetry-mcp-server](https://github.com/traceloop/opentelemetry-mcp-server) ☆`207`
+- Reads Alibaba Cloud logs and metrics [aliyun/alibabacloud-observability-mcp-server](https://github.com/aliyun/alibabacloud-observability-mcp-server) ☆`175`
+- Runs PromQL and reads Prometheus config and docs [prometheus/prometheus-mcp](https://github.com/prometheus/prometheus-mcp) ☆`155`
+- Archived Logfire server; use the remote MCP [pydantic/logfire-mcp](https://github.com/pydantic/logfire-mcp) ☆`161`
+- Reviews local agent sessions and proposes fixes [Necmttn/ax](https://github.com/Necmttn/ax) ☆`124`
+- Queries VictoriaLogs streams, fields, and docs [VictoriaMetrics/mcp-victorialogs](https://github.com/VictoriaMetrics/mcp-victorialogs) ☆`115`
+- Debugs Langfuse traces, sessions, and exceptions [avivsinai/langfuse-mcp](https://github.com/avivsinai/langfuse-mcp) ☆`112`
 - Searches and manages a Kibana instance [TocharianOU/mcp-server-kibana](https://github.com/TocharianOU/mcp-server-kibana) ☆`89`
-- PageSpeed Insights and Chrome UX Report scores [ruslanlap/pagespeed-insights-mcp](https://github.com/ruslanlap/pagespeed-insights-mcp) ☆`88`
-- Self-hosted uptime checks, incidents and status pages [fclairamb/solidping](https://github.com/fclairamb/solidping) ☆`81`
+- Audits pages with PageSpeed Insights or Lighthouse [ruslanlap/pagespeed-insights-mcp](https://github.com/ruslanlap/pagespeed-insights-mcp) ☆`88`
+- Runs uptime checks, incidents, and status pages [fclairamb/solidping](https://github.com/fclairamb/solidping) ☆`81`
 - Inspects a live JVM with jps, jstack, and jmap [xzq-xu/jvm-mcp-server](https://github.com/xzq-xu/jvm-mcp-server) ☆`91`
-- MCP server monitoring tool [seekrays/mcp-monitor](https://github.com/seekrays/mcp-monitor) ☆`91`
-- Last9 MCP Server [last9/last9-mcp-server](https://github.com/last9/last9-mcp-server) ☆`63`
-- Read ActivityWatch time-tracking data [8bitgentleman/activitywatch-mcp-server](https://github.com/8bitgentleman/activitywatch-mcp-server) ☆`75`
-- Network analysis for the AI age [mcpcap/mcpcap](https://github.com/mcpcap/mcpcap) ☆`54`
-- MCP server interacts with the official Datadog API [GeLi2001/datadog-mcp-server](https://github.com/GeLi2001/datadog-mcp-server) ☆`70`
+- Reads CPU, memory, disk, and process stats [seekrays/mcp-monitor](https://github.com/seekrays/mcp-monitor) ☆`91`
+- Reads Last9 logs, metrics, traces, and alerts [last9/last9-mcp-server](https://github.com/last9/last9-mcp-server) ☆`63`
+- Queries ActivityWatch time-tracking data [8bitgentleman/activitywatch-mcp-server](https://github.com/8bitgentleman/activitywatch-mcp-server) ☆`75`
+- Analyzes DNS, DHCP, TCP, and ICMP in a pcap [mcpcap/mcpcap](https://github.com/mcpcap/mcpcap) ☆`54`
+- Reads Datadog monitors, logs, metrics, and incidents [GeLi2001/datadog-mcp-server](https://github.com/GeLi2001/datadog-mcp-server) ☆`70`
 - Calls the Rootly API from an agent [rootlyhq/rootly-mcp-server](https://github.com/rootlyhq/rootly-mcp-server) ☆`45`
-- Official Datadog MCP Server [datadog-labs/mcp-server](https://github.com/datadog-labs/mcp-server) ☆`50`
-- Devices, alerts and graphs in LibreNMS [mhajder/librenms-mcp](https://github.com/mhajder/librenms-mcp) ☆`47`
-- Attribute MCP tool-call cost by tool, project and customer [andreisirbu91-lab/MCPSpend](https://github.com/andreisirbu91-lab/MCPSpend) ☆`57`
-- Query a self-hosted Dynatrace Managed instance [dynatrace-oss/dynatrace-managed-mcp](https://github.com/dynatrace-oss/dynatrace-managed-mcp) ☆`36`
-- Red Hat Insights AI connection [RedHatInsights/insights-mcp](https://github.com/RedHatInsights/insights-mcp) ☆`27`
-- Uptime and incident monitoring for apps built with agents [phuryn/staygreen](https://github.com/phuryn/staygreen) ☆`34`
-- Metoro MCP Server [metoro-io/metoro-mcp-server](https://github.com/metoro-io/metoro-mcp-server) ☆`50`
-- MCP server for Prometheus Alertmanager integration [ntk148v/alertmanager-mcp-server](https://github.com/ntk148v/alertmanager-mcp-server) ☆`26`
-- Live requests, exceptions and queries from a Hono app [Jubstaaa/hono-telescope](https://github.com/Jubstaaa/hono-telescope) ☆`28`
-- The OTEL MCP Server [mottibec/otelcol-mcp](https://github.com/mottibec/otelcol-mcp) ☆`51`
-- Query traces stored in VictoriaTraces [VictoriaMetrics/mcp-victoriatraces](https://github.com/VictoriaMetrics/mcp-victoriatraces) ☆`20`
-- Raygun error investigation for AI [MindscapeHQ/mcp-server-raygun](https://github.com/MindscapeHQ/mcp-server-raygun) ☆`31`
-- Container and Kubernetes debugging with AI [inspektor-gadget/ig-mcp-server](https://github.com/inspektor-gadget/ig-mcp-server) ☆`29`
-- A web logging proxy for MCP client-server communication [emicklei/mcp-log-proxy](https://github.com/emicklei/mcp-log-proxy) ☆`32`
-- Grafana Loki MCP Repository [tumf/grafana-loki-mcp](https://github.com/tumf/grafana-loki-mcp) ☆`29`
-- Perfetto traces, including Chrome jank [tooluse-labs/perfetto-mcp-rs](https://github.com/tooluse-labs/perfetto-mcp-rs) ☆`24`
-- Query and inspect Prometheus [CaesarYangs/prometheus_mcp_server](https://github.com/CaesarYangs/prometheus_mcp_server) ☆`33`
-- C# exception telemetry from Godot, enriched by Roslyn [buildepicshit/Wick](https://github.com/buildepicshit/Wick) ☆`23`
-- MCP server for Bugsnag error monitoring [tgeselle/bugsnag-mcp](https://github.com/tgeselle/bugsnag-mcp) ☆`24`
-- MCP server for macOS system monitoring [Pratyay/mac-monitor-mcp](https://github.com/Pratyay/mac-monitor-mcp) ☆`23`
-- List CloudWatch log groups and read filtered events [serkanh/cloudwatch-logs-mcp](https://github.com/serkanh/cloudwatch-logs-mcp) ☆`27`
+- Queries hosted Datadog logs, metrics, and traces [datadog-labs/mcp-server](https://github.com/datadog-labs/mcp-server) ☆`50`
+- Queries LibreNMS devices, alerts, and graphs [mhajder/librenms-mcp](https://github.com/mhajder/librenms-mcp) ☆`47`
+- Attributes MCP tool-call cost by tool and project [andreisirbu91-lab/MCPSpend](https://github.com/andreisirbu91-lab/MCPSpend) ☆`57`
+- Queries problems and logs in Dynatrace Managed [dynatrace-oss/dynatrace-managed-mcp](https://github.com/dynatrace-oss/dynatrace-managed-mcp) ☆`36`
+- Reads Red Hat Lightspeed inventory and advisories [RedHatInsights/insights-mcp](https://github.com/RedHatInsights/insights-mcp) ☆`27`
+- Checks app uptime, cron heartbeats, and incidents [phuryn/staygreen](https://github.com/phuryn/staygreen) ☆`34`
+- Queries Kubernetes metrics and traces in Metoro [metoro-io/metoro-mcp-server](https://github.com/metoro-io/metoro-mcp-server) ☆`50`
+- Lists Alertmanager alerts and can create silences [ntk148v/alertmanager-mcp-server](https://github.com/ntk148v/alertmanager-mcp-server) ☆`26`
+- Shows live Hono requests, exceptions, and queries [Jubstaaa/hono-telescope](https://github.com/Jubstaaa/hono-telescope) ☆`28`
+- Lists OpenTelemetry Collector components and schemas [mottibec/otelcol-mcp](https://github.com/mottibec/otelcol-mcp) ☆`51`
+- Queries services and traces in VictoriaTraces [VictoriaMetrics/mcp-victoriatraces](https://github.com/VictoriaMetrics/mcp-victoriatraces) ☆`20`
+- Investigates Raygun crashes, performance, and sessions [MindscapeHQ/mcp-server-raygun](https://github.com/MindscapeHQ/mcp-server-raygun) ☆`31`
+- Runs Inspektor Gadget traces in Kubernetes [inspektor-gadget/ig-mcp-server](https://github.com/inspektor-gadget/ig-mcp-server) ☆`29`
+- Shows MCP stdio traffic in a local web page [emicklei/mcp-log-proxy](https://github.com/emicklei/mcp-log-proxy) ☆`32`
+- Queries Loki logs through a Grafana API [tumf/grafana-loki-mcp](https://github.com/tumf/grafana-loki-mcp) ☆`29`
+- Queries Perfetto traces, including Chrome scroll jank [tooluse-labs/perfetto-mcp-rs](https://github.com/tooluse-labs/perfetto-mcp-rs) ☆`24`
+- Queries Prometheus metrics over a time range [CaesarYangs/prometheus_mcp_server](https://github.com/CaesarYangs/prometheus_mcp_server) ☆`33`
+- Enriches Godot C# exceptions with Roslyn source [buildepicshit/Wick](https://github.com/buildepicshit/Wick) ☆`23`
+- Investigates Bugsnag errors and their stack traces [tgeselle/bugsnag-mcp](https://github.com/tgeselle/bugsnag-mcp) ☆`24`
+- Finds heavy CPU, memory, and network use on macOS [Pratyay/mac-monitor-mcp](https://github.com/Pratyay/mac-monitor-mcp) ☆`23`
+- Lists CloudWatch log groups and reads matching events [serkanh/cloudwatch-logs-mcp](https://github.com/serkanh/cloudwatch-logs-mcp) ☆`27`
 - Read-only logs, traces and dashboards in OpenObserve [alilxxey/openobserve-community-mcp](https://github.com/alilxxey/openobserve-community-mcp) ☆`16`
 - MCP server for ilert [iLert/mcp-ilert](https://github.com/iLert/mcp-ilert) ☆`17`
 ## Productivity
