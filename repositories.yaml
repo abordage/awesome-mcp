@@ -5750,6 +5750,8 @@ categories:
             description: "Paid media tasks, status polling and usage via Kunavo."
       - name: Video
         repos:
+          - url: https://github.com/liufeng124lwx-ux/video2mp4-mcp
+            description: "Turns a public video link into an MP4 or MP3 download"
           - url: https://github.com/klingai-tech/claude-plugin
             description: "Claude Code plugin client for Kling hosted image"
           - url: https://github.com/bogdanminko/zapcap-mcp-server
