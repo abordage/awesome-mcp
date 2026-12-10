@@ -6509,6 +6509,8 @@ categories:
             description: "Higher-ed IR requests plus IPEDS and College Scorecard SQL"
           - url: https://github.com/vishalsachdev/canvas-mcp
             description: "Reads courses, grades, and files in Canvas LMS"
+          - url: https://github.com/ltvspot/library-of-alexandria-mcp
+            description: "Search 200,000+ classic books in 25 languages; free preview of every book"
   - name: Research & Science
     repos:
       - url: https://github.com/haoming-luo/agentfem-mcp
