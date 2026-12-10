@@ -1728,57 +1728,55 @@
 - Reads a Binance account and places trades [TermiX-official/binance-mcp](https://github.com/TermiX-official/binance-mcp) ☆`97`
 - Reads crypto prices and assets from CoinCap [QuantGeekDev/coincap-mcp](https://github.com/QuantGeekDev/coincap-mcp) ☆`94`
 - Reads balances and sends transfers on several chains [amygdala-labs/web3-mcp](https://github.com/amygdala-labs/web3-mcp) ☆`93`
-- Bitcoin Lightning wallet via Nostr [getAlby/mcp](https://github.com/getAlby/mcp) ☆`66`
-- BNB Chain, BSC, opBNB, Greenfield [bnb-chain/bnbchain-mcp](https://github.com/bnb-chain/bnbchain-mcp) ☆`61`
-- Cryptocurrency Market Data MCP Server [Nayshins/mcp-server-ccxt](https://github.com/Nayshins/mcp-server-ccxt) ☆`84`
-- Bringing the bankless onchain API to MCP [Bankless/onchain-mcp](https://github.com/Bankless/onchain-mcp) ☆`79`
-- Provide latest cryptocurrency news to AI agents. [kukapay/cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) ☆`74`
-- Bitcoin & Lightning Network MCP Server. [AbdelStark/bitcoin-mcp](https://github.com/AbdelStark/bitcoin-mcp) ☆`77`
-- Blockchain and web3 via Heurist Mesh [heurist-network/heurist-mesh-mcp-server](https://github.com/heurist-network/heurist-mesh-mcp-server) ☆`67`
-- Algorand Local Model Context Protocol (Server & Client) [GoPlausible/algorand-mcp](https://github.com/GoPlausible/algorand-mcp) ☆`44`
+- Pays through a Lightning wallet over Nostr [getAlby/mcp](https://github.com/getAlby/mcp) ☆`66`
+- Queries BNB Chain, BSC, opBNB, and Greenfield [bnb-chain/bnbchain-mcp](https://github.com/bnb-chain/bnbchain-mcp) ☆`61`
+- Reads crypto prices and market summaries from exchanges [Nayshins/mcp-server-ccxt](https://github.com/Nayshins/mcp-server-ccxt) ☆`84`
+- Unmaintained; reads on-chain data through the Bankless API [Bankless/onchain-mcp](https://github.com/Bankless/onchain-mcp) ☆`79`
+- Reads the latest cryptocurrency headlines [kukapay/cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) ☆`74`
+- Generates Bitcoin keys and reads chain data [AbdelStark/bitcoin-mcp](https://github.com/AbdelStark/bitcoin-mcp) ☆`77`
+- Calls Heurist Mesh crypto analytics agents [heurist-network/heurist-mesh-mcp-server](https://github.com/heurist-network/heurist-mesh-mcp-server) ☆`67`
+- Reads Algorand and signs with a local wallet [GoPlausible/algorand-mcp](https://github.com/GoPlausible/algorand-mcp) ☆`44`
 - Lets agents lend, borrow, and add liquidity across chains [edwin-finance/edwin](https://github.com/edwin-finance/edwin) ☆`66`
-- Crypto prices and analysis from CoinCap [truss44/mcp-crypto-price](https://github.com/truss44/mcp-crypto-price) ☆`42`
-- DeFi protocol data from DefiLlama [demcp/demcp-defillama-mcp](https://github.com/demcp/demcp-defillama-mcp) ☆`63`
-- A mcp server for tracking cryptocurrency whale transactions. [kukapay/whale-tracker-mcp](https://github.com/kukapay/whale-tracker-mcp) ☆`59`
-- Cross-chain swaps and transfers through deBridge [debridge-finance/debridge-mcp](https://github.com/debridge-finance/debridge-mcp) ☆`31`
-- Wallet, email, phone and paid tools for search, media and SMS [atxp-dev/atxp](https://github.com/atxp-dev/atxp) ☆`49`
-- Crypto Fear & Greed Index data [kukapay/crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp) ☆`52`
-- Prices, tickers and exchanges from CoinPaprika [coinpaprika/coinpaprika-mcp](https://github.com/coinpaprika/coinpaprika-mcp) ☆`30`
-- MCP Implementation for CoinMarketCap [shinzo-labs/coinmarketcap-mcp](https://github.com/shinzo-labs/coinmarketcap-mcp) ☆`51`
-- Solana transaction queries [wowinter13/solscan-mcp](https://github.com/wowinter13/solscan-mcp) ☆`49`
-- Cryptocurrency sentiment analysis [kukapay/crypto-sentiment-mcp](https://github.com/kukapay/crypto-sentiment-mcp) ☆`48`
-- Agent marketplace [t2000-afi/t2000](https://github.com/t2000-afi/t2000) ☆`25`
-- MCP server for CoinMarketCap cryptocurrency data [anjor/coinmarket-mcp-server](https://github.com/anjor/coinmarket-mcp-server) ☆`49`
-- Free, open-source charts for crypto [Kernel-Hunter/kandle](https://github.com/Kernel-Hunter/kandle) ☆`61`
-- Blockchain data via Nodit Web3 API [noditlabs/nodit-mcp-server](https://github.com/noditlabs/nodit-mcp-server) ☆`23`
-- An MCP Server for Bitcoin SV [opldotdev/bsv-mcp](https://github.com/opldotdev/bsv-mcp) ☆`22`
-- Crypto intel for markets, DeFi, wallets, NFTs, and Solana [hive-intel/hive-sdk](https://github.com/hive-intel/hive-sdk) ☆`22`
-- Crypto prices, portfolios, and wallets via CoinStats [CoinStatsHQ/coinstats-mcp](https://github.com/CoinStatsHQ/coinstats-mcp) ☆`17`
-- Uniswap token swaps for AI agents [kukapay/uniswap-trader-mcp](https://github.com/kukapay/uniswap-trader-mcp) ☆`40`
-- A mcp server that bridges Dune Analytics data to AI agents. [kukapay/dune-analytics-mcp](https://github.com/kukapay/dune-analytics-mcp) ☆`40`
-- TON balances, account state and transactions over ADNL [tonnode/mcp](https://github.com/tonnode/mcp) ☆`17`
-- CoinMarketCap cryptocurrency data [longmans/coin_api_mcp](https://github.com/longmans/coin_api_mcp) ☆`37`
-- Suite of MCP servers from Kukapay [kukapay/kukapay-mcp-servers](https://github.com/kukapay/kukapay-mcp-servers) ☆`32`
-- MCP server for Klever blockchain smart contract development [klever-io/mcp-klever-vm](https://github.com/klever-io/mcp-klever-vm) ☆`31`
-- An MCP server for the NEAR blockchain [nearai/near-mcp](https://github.com/nearai/near-mcp) ☆`32`
-- ETH balances and transactions from Etherscan [crazyrabbitLTC/mcp-etherscan-server](https://github.com/crazyrabbitLTC/mcp-etherscan-server) ☆`30`
-- MCP server for Hyperliquid DEX data [kukapay/hyperliquid-info-mcp](https://github.com/kukapay/hyperliquid-info-mcp) ☆`30`
-- Jupiter DEX token swaps on Solana [kukapay/jupiter-mcp](https://github.com/kukapay/jupiter-mcp) ☆`29`
-- Generate Arbitrum Stylus contracts and Orbit chain code [Quantum3-Labs/ARBuilder](https://github.com/Quantum3-Labs/ARBuilder) ☆`24`
-- TON blockchain interaction [devonmojito/ton-blockchain-mcp](https://github.com/devonmojito/ton-blockchain-mcp) ☆`27`
-- Cryptocurrency info via Bitget API [pwh-pwh/coin-mcp-server](https://github.com/pwh-pwh/coin-mcp-server) ☆`26`
-- An MCP server that detects potential risks in Solana meme tokens. [kukapay/rug-check-mcp](https://github.com/kukapay/rug-check-mcp) ☆`26`
-- DEX pairs, tokens and markets from DexScreener [openSVM/dexscreener-mcp-server](https://github.com/openSVM/dexscreener-mcp-server) ☆`25`
-- Solana mcp sever to enable solana rpc methods [aldrin-labs/solana-mcp-server](https://github.com/aldrin-labs/solana-mcp-server) ☆`25`
-- A Model Context Protocol server for the Codex API [Codex-Data/codex-mcp](https://github.com/Codex-Data/codex-mcp) ☆`25`
-- ERC-20 token minting for AI agents [kukapay/token-minter-mcp](https://github.com/kukapay/token-minter-mcp) ☆`22`
-- BICScan MCP Server [ahnlabio/bicscan-mcp](https://github.com/ahnlabio/bicscan-mcp) ☆`16`
-- Crypto prices from CoinGecko [saintdoresh/Crypto-Trader-MCP-ClaudeDesktop](https://github.com/saintdoresh/Crypto-Trader-MCP-ClaudeDesktop) ☆`21`
-- Free USDC transfer via Coinbase CDP [magnetai/mcp-free-usdc-transfer](https://github.com/magnetai/mcp-free-usdc-transfer) ☆`21`
-- Dexscreener on-chain price checking [janswist/mcp-dexscreener](https://github.com/janswist/mcp-dexscreener) ☆`19`
-- Model Context Protocol (MCP) Server for Etherscan [xiaok/etherscan-mcp](https://github.com/xiaok/etherscan-mcp) ☆`18`
-- Real-time cryptocurrency news from multiple RSS feeds [kukapay/crypto-rss-mcp](https://github.com/kukapay/crypto-rss-mcp) ☆`17`
-- A Stellar MCP to interact with Horizon API and Soroban [syronlabs/stellar-mcp](https://github.com/syronlabs/stellar-mcp) ☆`18`
+- Reads crypto prices and history from CoinCap [truss44/mcp-crypto-price](https://github.com/truss44/mcp-crypto-price) ☆`42`
+- Reads DeFi protocol and chain totals from DefiLlama [demcp/demcp-defillama-mcp](https://github.com/demcp/demcp-defillama-mcp) ☆`63`
+- Tracks large cryptocurrency transfers [kukapay/whale-tracker-mcp](https://github.com/kukapay/whale-tracker-mcp) ☆`59`
+- Swaps and transfers tokens across chains with deBridge [debridge-finance/debridge-mcp](https://github.com/debridge-finance/debridge-mcp) ☆`31`
+- Reads the crypto Fear and Greed index [kukapay/crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp) ☆`52`
+- Reads CoinPaprika prices, tickers, and exchanges [coinpaprika/coinpaprika-mcp](https://github.com/coinpaprika/coinpaprika-mcp) ☆`30`
+- Reads CoinMarketCap trends, metrics, and candles [shinzo-labs/coinmarketcap-mcp](https://github.com/shinzo-labs/coinmarketcap-mcp) ☆`51`
+- Reads Solana tokens, accounts, and transactions [wowinter13/solscan-mcp](https://github.com/wowinter13/solscan-mcp) ☆`49`
+- Reads crypto sentiment from social and news data [kukapay/crypto-sentiment-mcp](https://github.com/kukapay/crypto-sentiment-mcp) ☆`48`
+- Runs a labor market where work is paid in USDC [t2000-afi/t2000](https://github.com/t2000-afi/t2000) ☆`25`
+- Reads selected CoinMarketCap endpoints [anjor/coinmarket-mcp-server](https://github.com/anjor/coinmarket-mcp-server) ☆`49`
+- Reads multi-chain data from the Nodit API [noditlabs/nodit-mcp-server](https://github.com/noditlabs/nodit-mcp-server) ☆`23`
+- Reads Bitcoin SV data and sends payments [opldotdev/bsv-mcp](https://github.com/opldotdev/bsv-mcp) ☆`22`
+- Reads markets, wallets, DeFi, and NFT data from Hive [hive-intel/hive-sdk](https://github.com/hive-intel/hive-sdk) ☆`22`
+- Reads CoinStats prices, wallets, and portfolios [CoinStatsHQ/coinstats-mcp](https://github.com/CoinStatsHQ/coinstats-mcp) ☆`17`
+- Quotes and swaps tokens on Uniswap [kukapay/uniswap-trader-mcp](https://github.com/kukapay/uniswap-trader-mcp) ☆`40`
+- Runs saved Dune queries and returns the rows [kukapay/dune-analytics-mcp](https://github.com/kukapay/dune-analytics-mcp) ☆`40`
+- Reads TON balances and transactions from a liteserver [tonnode/mcp](https://github.com/tonnode/mcp) ☆`17`
+- Reads CoinMarketCap listings and quotes [longmans/coin_api_mcp](https://github.com/longmans/coin_api_mcp) ☆`37`
+- Lists Kukapay crypto and Web3 servers [kukapay/kukapay-mcp-servers](https://github.com/kukapay/kukapay-mcp-servers) ☆`32`
+- Serves Klever contract patterns and examples [klever-io/mcp-klever-vm](https://github.com/klever-io/mcp-klever-vm) ☆`31`
+- Calls the NEAR blockchain from an agent [nearai/near-mcp](https://github.com/nearai/near-mcp) ☆`32`
+- Reads ETH balances, transactions, and transfers [crazyrabbitLTC/mcp-etherscan-server](https://github.com/crazyrabbitLTC/mcp-etherscan-server) ☆`30`
+- Reads Hyperliquid positions, orders, and trades [kukapay/hyperliquid-info-mcp](https://github.com/kukapay/hyperliquid-info-mcp) ☆`30`
+- Swaps Solana tokens through Jupiter [kukapay/jupiter-mcp](https://github.com/kukapay/jupiter-mcp) ☆`29`
+- Writes Arbitrum Stylus contracts and Orbit chain code [Quantum3-Labs/ARBuilder](https://github.com/Quantum3-Labs/ARBuilder) ☆`24`
+- Reads TON trades, trends, and account activity [devonmojito/ton-blockchain-mcp](https://github.com/devonmojito/ton-blockchain-mcp) ☆`27`
+- Checks a Solana token for rug-pull risks [kukapay/rug-check-mcp](https://github.com/kukapay/rug-check-mcp) ☆`26`
+- Reads a token price in USDT from Bitget [pwh-pwh/coin-mcp-server](https://github.com/pwh-pwh/coin-mcp-server) ☆`26`
+- Reads DEX pairs, tokens, and markets from DexScreener [openSVM/dexscreener-mcp-server](https://github.com/openSVM/dexscreener-mcp-server) ☆`25`
+- Calls Solana RPC methods for accounts and balances [aldrin-labs/solana-mcp-server](https://github.com/aldrin-labs/solana-mcp-server) ☆`25`
+- Reads blockchain data from the Codex API [Codex-Data/codex-mcp](https://github.com/Codex-Data/codex-mcp) ☆`25`
+- Deploys ERC-20 tokens and reads their metadata [kukapay/token-minter-mcp](https://github.com/kukapay/token-minter-mcp) ☆`22`
+- Scores blockchain addresses and domains for risk [ahnlabio/bicscan-mcp](https://github.com/ahnlabio/bicscan-mcp) ☆`16`
+- Reads crypto prices from CoinGecko [saintdoresh/Crypto-Trader-MCP-ClaudeDesktop](https://github.com/saintdoresh/Crypto-Trader-MCP-ClaudeDesktop) ☆`21`
+- Sends USDC on Base through a Coinbase wallet [magnetai/mcp-free-usdc-transfer](https://github.com/magnetai/mcp-free-usdc-transfer) ☆`21`
+- Reads on-chain token prices from Dexscreener [janswist/mcp-dexscreener](https://github.com/janswist/mcp-dexscreener) ☆`19`
+- Calls the Etherscan API [xiaok/etherscan-mcp](https://github.com/xiaok/etherscan-mcp) ☆`18`
+- Reads cryptocurrency headlines from RSS feeds [kukapay/crypto-rss-mcp](https://github.com/kukapay/crypto-rss-mcp) ☆`17`
+- Creates Stellar accounts and calls Soroban contracts [syronlabs/stellar-mcp](https://github.com/syronlabs/stellar-mcp) ☆`18`
 - DeFi yield opportunities powered by DefiLlama [kukapay/defi-yields-mcp](https://github.com/kukapay/defi-yields-mcp) ☆`16`
 - Order-book depth and imbalance on major crypto exchanges [kukapay/crypto-orderbook-mcp](https://github.com/kukapay/crypto-orderbook-mcp) ☆`16`
 
@@ -1793,6 +1791,7 @@
 - MCP server for Antom global payments [ant-intl/global-antom-mcp](https://github.com/ant-intl/global-antom-mcp) ☆`90`
 - T-Bank accounts, cards, transfers and bill pay [icyberdeveloper/tbank-mcp](https://github.com/icyberdeveloper/tbank-mcp) ☆`65`
 - Local agent payments on Apple silicon, with approval [nuanu-ai/agent-payment-node](https://github.com/nuanu-ai/agent-payment-node) ☆`41`
+- Gives an agent a wallet, email, and paid tools [atxp-dev/atxp](https://github.com/atxp-dev/atxp) ☆`49`
 - Answers PortOne integration questions from the official docs [portone-io/mcp-server](https://github.com/portone-io/mcp-server) ☆`30`
 - Qonto MCP Server [qonto/qonto-mcp-server](https://github.com/qonto/qonto-mcp-server) ☆`42`
 - Stripe payments, customers, and refunds [atharvagupta2003/mcp-stripe](https://github.com/atharvagupta2003/mcp-stripe) ☆`43`
@@ -1837,6 +1836,7 @@
 - Quotes, charts and financials from Yahoo Finance [danishashko/yahoo-finance-mcp](https://github.com/danishashko/yahoo-finance-mcp) ☆`28`
 - Options greeks and strategies from Yahoo Finance [twolven/mcp-optionsflow](https://github.com/twolven/mcp-optionsflow) ☆`41`
 - Korean stocks from DART filings and KRX quotes [Mrbaeksang/korea-stock-analyzer-mcp](https://github.com/Mrbaeksang/korea-stock-analyzer-mcp) ☆`26`
+- Draws charts for crypto, stocks, and forex [Kernel-Hunter/kandle](https://github.com/Kernel-Hunter/kandle) ☆`61`
 - Find past stock charts that resemble this one [grahammccain/chart-library-mcp](https://github.com/grahammccain/chart-library-mcp) ☆`24`
 - Stock market data provider for Claude Desktop using MCP [twolven/mcp-stockflow](https://github.com/twolven/mcp-stockflow) ☆`27`
 - AI-driven venture capitalist agents [OctagonAI/octagon-vc-agents](https://github.com/OctagonAI/octagon-vc-agents) ☆`34`
