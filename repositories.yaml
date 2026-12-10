@@ -4091,39 +4091,43 @@ categories:
           - url: https://github.com/aaronjmars/web3-research-mcp
             description: "Researches crypto tokens from CoinGecko and DeFiLlama"
           - url: https://github.com/AbdelStark/bitcoin-mcp
+            description: "Generates Bitcoin keys and reads chain data"
           - url: https://github.com/ahnlabio/bicscan-mcp
+            description: "Scores blockchain addresses and domains for risk"
           - url: https://github.com/alchemyplatform/alchemy-mcp-server
             description: "Calls the hosted Alchemy blockchain API"
           - url: https://github.com/anjor/coinmarket-mcp-server
-            description: MCP server for CoinMarketCap cryptocurrency data
+            description: "Reads selected CoinMarketCap endpoints"
           - url: https://github.com/araa47/jupiter-mcp
             description: "Swap and place limit orders on Solana through Jupiter"
           - url: https://github.com/armorwallet/armor-crypto-mcp
             description: "Swaps tokens and manages wallets in Armor Crypto"
           - url: https://github.com/Bankless/onchain-mcp
+            description: "Unmaintained; reads on-chain data through the Bankless API"
           - url: https://github.com/base/base-mcp
             description: MCP server for Base blockchain integration
           - url: https://github.com/BitteProtocol/mcp
           - url: https://github.com/carsol/monarch-mcp-server
           - url: https://github.com/chargebee/agentkit
           - url: https://github.com/Codex-Data/codex-mcp
+            description: "Reads blockchain data from the Codex API"
           - url: https://github.com/coinpaprika/dexpaprika-mcp
             description: "Reads DEX pools, tokens, and trading activity"
           - url: https://github.com/CryptoRadi/schemaflow-mcp-server
           - url: https://github.com/finmap-org/mcp-server
             description: "The finmap.org MCP server provides comprehensive historical data"
           - url: https://github.com/getAlby/mcp
-            description: Bitcoin Lightning wallet via Nostr
+            description: "Pays through a Lightning wallet over Nostr"
           - url: https://github.com/getalby/nwc-mcp-server
           - url: https://github.com/heurist-network/heurist-mesh-mcp-server
-            description: Blockchain and web3 via Heurist Mesh
+            description: "Calls Heurist Mesh crypto analytics agents"
           - url: https://github.com/hive-intel/hive-sdk
-            description: Crypto intel for markets, DeFi, wallets, NFTs, and Solana
+            description: "Reads markets, wallets, DeFi, and NFT data from Hive"
           - url: https://github.com/JamesANZ/bitcoin-mcp
           - url: https://github.com/JamesANZ/evm-mcp
             description: "An MCP server that provides complete access to Ethereum Virtual Machine"
           - url: https://github.com/janswist/mcp-dexscreener
-            description: Dexscreener on-chain price checking
+            description: "Reads on-chain token prices from Dexscreener"
           - url: https://github.com/kukapay/bitcoin-utxo-mcp
           - url: https://github.com/kukapay/blockbeats-mcp
           - url: https://github.com/kukapay/blocknative-mcp
@@ -4133,7 +4137,7 @@ categories:
           - url: https://github.com/kukapay/chainlist-mcp
           - url: https://github.com/kukapay/cointelegraph-mcp
           - url: https://github.com/kukapay/crypto-feargreed-mcp
-            description: Crypto Fear & Greed Index data
+            description: "Reads the crypto Fear and Greed index"
           - url: https://github.com/kukapay/crypto-funds-mcp
           - url: https://github.com/kukapay/crypto-indicators-mcp
             description: "Computes crypto indicators and trading signals"
@@ -4145,46 +4149,50 @@ categories:
           - url: https://github.com/kukapay/crypto-portfolio-mcp
           - url: https://github.com/kukapay/crypto-projects-mcp
           - url: https://github.com/kukapay/crypto-rss-mcp
-            description: Real-time cryptocurrency news from multiple RSS feeds
+            description: "Reads cryptocurrency headlines from RSS feeds"
           - url: https://github.com/kukapay/crypto-sentiment-mcp
-            description: Cryptocurrency sentiment analysis
+            description: "Reads crypto sentiment from social and news data"
           - url: https://github.com/kukapay/crypto-trending-mcp
           - url: https://github.com/kukapay/crypto-whitepapers-mcp
           - url: https://github.com/kukapay/cryptopanic-mcp-server
+            description: "Reads the latest cryptocurrency headlines"
           - url: https://github.com/kukapay/dao-proposals-mcp
           - url: https://github.com/kukapay/defi-yields-mcp
             description: DeFi yield opportunities powered by DefiLlama
           - url: https://github.com/kukapay/dex-pools-mcp
           - url: https://github.com/kukapay/dune-analytics-mcp
+            description: "Runs saved Dune queries and returns the rows"
           - url: https://github.com/kukapay/ethereum-validator-queue-mcp
           - url: https://github.com/kukapay/funding-rates-mcp
           - url: https://github.com/kukapay/hyperliquid-info-mcp
-            description: MCP server for Hyperliquid DEX data
+            description: "Reads Hyperliquid positions, orders, and trades"
           - url: https://github.com/kukapay/hyperliquid-whalealert-mcp
           - url: https://github.com/kukapay/jupiter-mcp
-            description: Jupiter DEX token swaps on Solana
+            description: "Swaps Solana tokens through Jupiter"
           - url: https://github.com/kukapay/pancakeswap-poolspy-mcp
           - url: https://github.com/kukapay/pumpswap-mcp
           - url: https://github.com/kukapay/raydium-launchlab-mcp
           - url: https://github.com/kukapay/rug-check-mcp
+            description: "Checks a Solana token for rug-pull risks"
           - url: https://github.com/kukapay/stargate-bridge-mcp
           - url: https://github.com/kukapay/sui-trader-mcp
           - url: https://github.com/kukapay/thegraph-mcp
           - url: https://github.com/kukapay/token-minter-mcp
-            description: ERC-20 token minting for AI agents
+            description: "Deploys ERC-20 tokens and reads their metadata"
           - url: https://github.com/kukapay/token-revoke-mcp
           - url: https://github.com/kukapay/uniswap-poolspy-mcp
           - url: https://github.com/kukapay/uniswap-price-mcp
           - url: https://github.com/kukapay/uniswap-trader-mcp
-            description: Uniswap token swaps for AI agents
+            description: "Quotes and swaps tokens on Uniswap"
           - url: https://github.com/kukapay/wallet-inspector-mcp
           - url: https://github.com/kukapay/web3-jobs-mcp
           - url: https://github.com/kukapay/whale-tracker-mcp
+            description: "Tracks large cryptocurrency transfers"
           - url: https://github.com/mcpdotdirect/evm-mcp-server
             description: "Calls many Ethereum-compatible networks from an agent"
           - url: https://github.com/mcpdotdirect/starknet-mcp-server
           - url: https://github.com/pwh-pwh/coin-mcp-server
-            description: Cryptocurrency info via Bitget API
+            description: "Reads a token price in USDT from Bitget"
           - url: https://github.com/QuantGeekDev/coincap-mcp
             description: "Reads crypto prices and assets from CoinCap"
           - url: https://github.com/Regenerating-World/pix-mcp
@@ -4198,37 +4206,40 @@ categories:
             description: MCP server for cryptocurrency data, analytics and trading signals
           - url: https://github.com/tumf/web3-mcp
           - url: https://github.com/wowinter13/solscan-mcp
-            description: Solana transaction queries
+            description: "Reads Solana tokens, accounts, and transactions"
           - url: https://github.com/wuye-ai/mcp-server-wuye-ai
           - url: https://github.com/Zolo-Ryan/MarketAuxMcpServer
           - url: https://github.com/thirdweb-dev/ai
             description: Blockchain data, wallet, and smart contracts
           - url: https://github.com/tipdotmd/tip-md-x402-mcp-server
           - url: https://github.com/GoPlausible/algorand-mcp
+            description: "Reads Algorand and signs with a local wallet"
           - url: https://github.com/bitnovo/mcp-bitnovo-pay
           - url: https://github.com/ChainAware/behavioral-prediction-mcp
             description: "AI-powered tools to analyze wallet behaviour"
           - url: https://github.com/CoinStatsHQ/coinstats-mcp
-            description: Crypto prices, portfolios, and wallets via CoinStats
+            description: "Reads CoinStats prices, wallets, and portfolios"
           - url: https://github.com/noditlabs/nodit-mcp-server
-            description: Blockchain data via Nodit Web3 API
+            description: "Reads multi-chain data from the Nodit API"
           - url: https://github.com/verbwire/verbwire-mcp-server
           - url: https://github.com/magnetai/mcp-free-usdc-transfer
-            description: Free USDC transfer via Coinbase CDP
+            description: "Sends USDC on Base through a Coinbase wallet"
           - url: https://github.com/bnb-chain/bnbchain-mcp
-            description: BNB Chain, BSC, opBNB, Greenfield
+            description: "Queries BNB Chain, BSC, opBNB, and Greenfield"
           - url: https://github.com/longmans/coin_api_mcp
-            description: CoinMarketCap cryptocurrency data
+            description: "Reads CoinMarketCap listings and quotes"
           - url: https://github.com/shinzo-labs/coinmarketcap-mcp
+            description: "Reads CoinMarketCap trends, metrics, and candles"
           - url: https://github.com/qingfeng/defi-rates-mcp
           - url: https://github.com/kukapay/kukapay-mcp-servers
-            description: Suite of MCP servers from Kukapay
+            description: "Lists Kukapay crypto and Web3 servers"
           - url: https://github.com/lunarcrush/mcp-server
           - url: https://github.com/maestro-org/maestro-mcp-server
           - url: https://github.com/padmarajkore/hlf-fabric-agent
           - url: https://github.com/syronlabs/stellar-mcp
+            description: "Creates Stellar accounts and calls Soroban contracts"
           - url: https://github.com/devonmojito/ton-blockchain-mcp
-            description: TON blockchain interaction
+            description: "Reads TON trades, trends, and account activity"
           - url: https://github.com/marctheshark3/ergo-mcp
           - url: https://github.com/sendaifun/solana-mcp
             description: "Runs Solana transactions and reads account data"
@@ -4237,29 +4248,29 @@ categories:
           - url: https://github.com/amygdala-labs/web3-mcp
             description: "Reads balances and sends transfers on several chains"
           - url: https://github.com/Nayshins/mcp-server-ccxt
-            description: "Cryptocurrency Market Data MCP Server"
+            description: "Reads crypto prices and market summaries from exchanges"
           - url: https://github.com/atxp-dev/atxp
-            description: "Wallet, email, phone and paid tools for search, media and SMS"
+            description: "Gives an agent a wallet, email, and paid tools"
           - url: https://github.com/truss44/mcp-crypto-price
-            description: "Crypto prices and analysis from CoinCap"
+            description: "Reads crypto prices and history from CoinCap"
           - url: https://github.com/debridge-finance/debridge-mcp
-            description: "Cross-chain swaps and transfers through deBridge"
+            description: "Swaps and transfers tokens across chains with deBridge"
           - url: https://github.com/klever-io/mcp-klever-vm
-            description: "MCP server for Klever blockchain smart contract development"
+            description: "Serves Klever contract patterns and examples"
           - url: https://github.com/nearai/near-mcp
-            description: "An MCP server for the NEAR blockchain"
+            description: "Calls the NEAR blockchain from an agent"
           - url: https://github.com/crazyrabbitLTC/mcp-etherscan-server
-            description: "ETH balances and transactions from Etherscan"
+            description: "Reads ETH balances, transactions, and transfers"
           - url: https://github.com/aldrin-labs/solana-mcp-server
-            description: "solana mcp sever to enable solana rpc methods"
+            description: "Calls Solana RPC methods for accounts and balances"
           - url: https://github.com/t2000-afi/t2000
-            description: "Agent marketplace"
+            description: "Runs a labor market where work is paid in USDC"
           - url: https://github.com/opldotdev/bsv-mcp
-            description: "An MCP Server for Bitcoin SV"
+            description: "Reads Bitcoin SV data and sends payments"
           - url: https://github.com/saintdoresh/Crypto-Trader-MCP-ClaudeDesktop
-            description: "Crypto prices from CoinGecko"
+            description: "Reads crypto prices from CoinGecko"
           - url: https://github.com/xiaok/etherscan-mcp
-            description: "Model Context Protocol (MCP) Server for Etherscan"
+            description: "Calls the Etherscan API"
           - url: https://github.com/0xArchiveIO/0xarchive-mcp
             description: "Hosted MCP for Hyperliquid and Lighter market data"
           - url: https://github.com/kilkelly/nano-currency-mcp-server
@@ -4275,7 +4286,7 @@ categories:
           - url: https://github.com/vdalhambra/financekit-mcp
             description: "Financial Market Intelligence MCP Server - stock quotes, technical analysis, crypto data, and portfolio insights for AI agents"
           - url: https://github.com/Kernel-Hunter/kandle
-            description: "Free, open-source charts for crypto"
+            description: "Draws charts for crypto, stocks, and forex"
           - url: https://github.com/lnbits/LNbits-MCP-Server
             description: "An MCP server for LNbits"
           - url: https://github.com/tamasPetki/HeadlessTracker
@@ -4283,17 +4294,17 @@ categories:
           - url: https://github.com/dan1d/dolar-mcp
             description: "Argentine exchange rates MCP server"
           - url: https://github.com/tonnode/mcp
-            description: "TON balances, account state and transactions over ADNL"
+            description: "Reads TON balances and transactions from a liteserver"
           - url: https://github.com/Quantum3-Labs/ARBuilder
-            description: "Generate Arbitrum Stylus contracts and Orbit chain code"
+            description: "Writes Arbitrum Stylus contracts and Orbit chain code"
           - url: https://github.com/coinpaprika/coinpaprika-mcp
-            description: "Prices, tickers and exchanges from CoinPaprika"
+            description: "Reads CoinPaprika prices, tickers, and exchanges"
           - url: https://github.com/openSVM/dexscreener-mcp-server
-            description: "DEX pairs, tokens and markets from DexScreener"
+            description: "Reads DEX pairs, tokens, and markets from DexScreener"
           - url: https://github.com/TermiX-official/bsc-mcp
             description: "Sends BNB, moves BEP-20 tokens, and calls contracts"
           - url: https://github.com/demcp/demcp-defillama-mcp
-            description: "DeFi protocol data from DefiLlama"
+            description: "Reads DeFi protocol and chain totals from DefiLlama"
           - url: https://github.com/edwin-finance/edwin
             description: "Lets agents lend, borrow, and add liquidity across chains"
           - url: https://github.com/TermiX-official/binance-mcp
