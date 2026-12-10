@@ -1346,6 +1346,8 @@ categories:
             description: "Manages storacha.network spaces and uploads through w3"
           - url: https://github.com/aliyun/alibaba-cloud-ops-mcp-server
             description: "Manages ECS, RDS, OSS, and VPC on Alibaba Cloud"
+          - url: https://github.com/HyperbolicLabs/hyperbolic-mcp
+            description: "Lists and rents Hyperbolic GPU instances"
           - url: https://github.com/cloudflare/mcp-server-cloudflare
             description: "Exposes separate MCP servers for Cloudflare products"
           - url: https://github.com/cohesivity-org/cohesivity-plugin
@@ -4996,8 +4998,6 @@ categories:
       - url: https://github.com/amidabuddha/unichat-mcp-server
         description: Unified chat across multiple LLM providers
       - url: https://github.com/deepfates/mcp-replicate
-      - url: https://github.com/HyperbolicLabs/hyperbolic-mcp
-        description: "Lists and rents Hyperbolic GPU instances"
       - url: https://github.com/JamesANZ/cross-llm-mcp
         description: "Calls ChatGPT, Claude, Gemini, Grok, and other models"
       - url: https://github.com/Poll-The-People/customgpt-mcp
