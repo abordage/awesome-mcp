@@ -2639,6 +2639,8 @@ categories:
         repos:
           - url: https://github.com/drhalto/agentmako
             description: "Indexes a repo and answers from local code facts"
+          - url: https://github.com/srijanshukla18/xray
+            description: "Shows a codebase's layout, signatures, and references"
           - url: https://github.com/panbanda/omen
             description: "Reports complexity, hotspots, and blast radius in a codebase"
           - url: https://github.com/willibrandon/NetContextServer
@@ -4897,8 +4899,6 @@ categories:
         description: "Reads Oura sleep, readiness, and resilience"
       - url: https://github.com/ChristianHinge/dicom-mcp
         description: "Queries, reads, and moves studies on a DICOM server"
-      - url: https://github.com/srijanshukla18/xray
-        description: "Shows a codebase's layout, signatures, and references"
       - url: https://github.com/akutishevsky/withings-mcp
         description: "Reads Withings sleep, weight, workouts, and heart data"
       - url: https://github.com/QuentinCody/dgidb-mcp-server
@@ -4921,8 +4921,6 @@ categories:
         description: "Collects many wearables into one local health API"
       - url: https://github.com/OkGoDoIt/beemcp
         description: "Reads unofficial Bee conversations, facts, and locations"
-      - url: https://github.com/Sivan22/mcp-otzaria-server
-        description: "Searches Jewish texts and literature"
       - url: https://github.com/ammawla/encode-toolkit
         description: "Searches ENCODE sequencing data and runs analysis pipelines"
       - url: https://github.com/Jezue/fitatu_library
@@ -4931,8 +4929,6 @@ categories:
         description: "Creates openEHR compositions on an EHRbase server"
       - url: https://github.com/SidneyBissoli/medical-terminologies-mcp
         description: "Looks up ICD-11, LOINC, RxNorm, MeSH, and ATC"
-      - url: https://github.com/nickjlamb/pubcrawl
-        description: "Reads PubMed, Europe PMC, drug labels, and trials"
       - url: https://github.com/TakumiY235/uniprot-mcp-server
         description: "MCP server for UniProt protein data access"
       - url: https://github.com/davidmosiah/wellness-nourish
@@ -6749,6 +6745,8 @@ categories:
             description: arXiv paper search and reading
           - url: https://github.com/andybrandt/mcp-simple-pubmed
             description: PubMed medical research search
+          - url: https://github.com/nickjlamb/pubcrawl
+            description: "Reads PubMed, Europe PMC, drug labels, and trials"
           - url: https://github.com/blazickjp/arxiv-mcp-server
             description: arXiv paper search and analysis
           - url: https://github.com/gemy411/multi-agents-research
@@ -6892,6 +6890,8 @@ categories:
             description: "Query clinical interpretations of cancer variants"
           - url: https://github.com/cameronrye/openzim-mcp
             description: MCP server for OpenZIM archive access
+          - url: https://github.com/Sivan22/mcp-otzaria-server
+            description: "Searches Jewish texts and literature"
           - url: https://github.com/deshabhishek007/domain-tools-mcp-server
             description: "A Model Context Protocol (MCP) server"
           - url: https://github.com/alice51849/lumi-mcp
