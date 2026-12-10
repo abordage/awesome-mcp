@@ -515,6 +515,8 @@ categories:
             description: "Shares a team's fixes and decisions with every AI coding tool"
           - url: https://github.com/StitchAI/stitch-ai-mcp
             description: "Creates and retrieves agent memories in named spaces"
+          - url: https://github.com/ultramcp/ultra-plugins
+            description: "Team knowledge, shared skills, and work cards."
       - name: RAG
         repos:
 
