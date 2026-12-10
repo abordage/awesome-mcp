@@ -7000,6 +7000,8 @@ categories:
             description: "Plans movies and TV and checks where they stream"
           - url: https://github.com/cfpramod/open-museum-mcp
             description: "Searches many museums and returns rights-checked works"
+          - url: https://github.com/dorukardahan/domain-search-mcp
+            description: "Checks domain names, prices, and social handles"
       - name: News & Content
         repos:
           - url: https://github.com/zhuyansen/new-term-radar
@@ -7141,8 +7143,6 @@ categories:
             description: "Searches Taobao, JD, Xiaohongshu, Zhihu, and Weibo"
           - url: https://github.com/czottmann/kagi-ken-mcp
             description: "Searches and summarizes Kagi with a session token"
-          - url: https://github.com/dorukardahan/domain-search-mcp
-            description: "Checks domain names, prices, and social handles"
           - url: https://github.com/youdotcom-oss/mcp
             description: "Forwards local MCP calls to the hosted You.com server"
           - url: https://github.com/n24q02m/wet
