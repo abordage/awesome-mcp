@@ -3186,6 +3186,8 @@ categories:
             description: "Discovers TypeScript MCP tools, prompts, and resources"
           - url: https://github.com/stephencme/create-mcp-ts
             description: "Scaffolds a TypeScript MCP server and registers it in editors"
+          - url: https://github.com/mcpdotdirect/template-mcp-server
+            description: "Scaffolds a FastMCP server from the command line"
           - url: https://github.com/super-i-tech/mcp_plexus
             description: "Hosts multi-tenant MCP servers on FastMCP, with OAuth"
           - url: https://github.com/mumez/pharo-smalltalk-interop-mcp-server
@@ -3253,6 +3255,8 @@ categories:
           - url: https://github.com/abap-ai/mcp
           - url: https://github.com/tadata-org/fastapi_mcp
             description: "Exposes FastAPI endpoints as MCP tools, with auth and schemas"
+          - url: https://github.com/ckanthony/gin-mcp
+            description: "Exposes existing Gin routes as MCP tools"
           - url: https://github.com/cyanheads/mcp-ts-core
             description: "TypeScript framework for MCP servers on Node, Bun, and Workers"
           - url: https://github.com/leehack/mcp_dart
@@ -3263,6 +3267,8 @@ categories:
             description: "Python library and CLI that calls MCP tools and local functions"
           - url: https://github.com/quarkiverse/quarkus-mcp-server
             description: "Adds MCP tools, resources, and prompts to a Quarkus app"
+          - url: https://github.com/quarkiverse/quarkus-mcp-servers
+            description: "Ships Quarkus MCP demos, not for production"
           - url: https://github.com/theronic/modex
             description: "Clojure library for MCP tools, resources and prompts"
       - name: Mobile Development
@@ -3794,6 +3800,8 @@ categories:
             description: "Setup kit (Agent Skill, Claude Code plugin, .mcp.json)"
           - url: https://github.com/netboxlabs/netbox-mcp-server
             description: "Reads NetBox inventory for an agent"
+          - url: https://github.com/mcpx-dev/mcp-badges
+            description: "Provides badges for MCP servers, clients, and developers"
       - name: Version Control
         repos:
           - url: https://github.com/adhikasp/mcp-git-ingest
@@ -4653,10 +4661,6 @@ categories:
       - url: https://github.com/juspay/neurolink
         description: "Routes generate, stream, and decide calls across model providers"
       - url: https://github.com/SerhatUzbas/mcp-server-generator
-      - url: https://github.com/quarkiverse/quarkus-mcp-servers
-        description: "Ships Quarkus MCP demos, not for production"
-      - url: https://github.com/mcpdotdirect/template-mcp-server
-        description: "Scaffolds a FastMCP server from the command line"
       - url: https://github.com/domdomegg/time-mcp-nuget
       - url: https://github.com/domdomegg/time-mcp-pypi
       - url: https://github.com/foobara/mcp-connector
@@ -4664,8 +4668,6 @@ categories:
         description: "Builds Go MCP servers for tools, resources, and prompts"
       - url: https://github.com/vishalmysore/a2ajava
         description: "Builds Spring A2A agents and exposes them as MCP tools"
-      - url: https://github.com/mcpx-dev/mcp-badges
-        description: "Provides badges for MCP servers, clients, and developers"
       - url: https://github.com/domdomegg/programmatic-mcp-prototype
         description: "Runs an agent that composes MCP tools in TypeScript"
       - url: https://github.com/boost-community/boost-mcp
@@ -4698,10 +4700,6 @@ categories:
         description: "Runs a mesh of Python, Java, and TypeScript agents on Kubernetes"
       - url: https://github.com/vercel-labs/mcp-handler
         description: "Mounts an MCP server in Next.js, Nuxt, SvelteKit, and Hono"
-      - url: https://github.com/yepcode/mcp-server-js
-        description: "Runs YepCode processes and scripts as MCP tools"
-      - url: https://github.com/ckanthony/gin-mcp
-        description: "Exposes existing Gin routes as MCP tools"
       - url: https://github.com/Upsonic/Upsonic
         description: "Builds autonomous agents in Python"
       - url: https://github.com/truffle-ai/dexto
@@ -6669,6 +6667,8 @@ categories:
         description: "Local microVM runtime and library"
       - url: https://github.com/e2b-dev/mcp-server
         description: E2B code execution for Claude
+      - url: https://github.com/yepcode/mcp-server-js
+        description: "Runs YepCode processes and scripts as MCP tools"
       - url: https://github.com/riza-io/riza-mcp
       - url: https://github.com/kimtth/mcp-remote-call-ping-pong
       - url: https://github.com/spacecode-ai/SpaceBridge-MCP
