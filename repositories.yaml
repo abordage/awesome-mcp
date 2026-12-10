@@ -5151,24 +5151,24 @@ categories:
       - url: https://github.com/Mubboo-Ai/mubboo-flights-mcp
         description: "MIT client examples and connection configs"
       - url: https://github.com/mario-andreschak/FLUJO
-        description: Local visual agent builder with MCP and multi-model chat
+        description: "Builds local agents visually, with MCP and branching workflows"
       - url: https://github.com/rakesh-eltropy/mcp-client
-        description: REST API and CLI client for MCP with LangChain
+        description: "Calls MCP servers from a REST API and a CLI via LangChain"
       - url: https://github.com/3choff/mcp-chatbot
         description: CLI chatbot with MCP integration demo
       - url: https://github.com/EvalsOne/mcp-connect
-        description: Cloud AI access to local Stdio MCP servers
+        description: "Lets a cloud model call local stdio MCP servers"
       - url: https://github.com/ravitemer/mcphub.nvim
-        description: MCP client for Neovim with intuitive server management
+        description: "Connects Neovim chat plugins to MCP servers"
       - url: https://github.com/evilsocket/nerve
       - url: https://github.com/AI-QL/chat-mcp
-        description: Desktop chat app with MCP support
+        description: "Chats on the desktop through MCP tools"
       - url: https://github.com/Lucassssss/eechat
-        description: Local AI chat application
+        description: "Runs a local chat app with MCP tools"
       - url: https://github.com/off-grid-ai/off-grid-ai-desktop
-        description: On-device MCP client for Mac with a local LLM
+        description: "Runs local models and tools on macOS, Windows, and Linux"
       - url: https://github.com/benord-labs/frink
-        description: "Desktop app for parallel agents and multi-step workflows"
+        description: "Runs parallel agents from schedules, webhooks, and app events"
       - url: https://github.com/lobehub/lobehub
         description: "Adds agents to existing team chats and schedules their work"
       - url: https://github.com/aaif-goose/goose
@@ -5178,80 +5178,81 @@ categories:
       - url: https://github.com/ThinkInAIXYZ/deepchat
         description: "Runs local agents with MCP and remote chat control"
       - url: https://github.com/nanbingxyz/5ire
-        description: "Desktop assistant and MCP client, with a local knowledge base"
+        description: "Runs a desktop assistant with MCP tools and a local knowledge base"
       - url: https://github.com/srbhptl39/MCP-SuperAssistant
-        description: "MCP tools inside ChatGPT, Gemini and Grok"
+        description: "Adds MCP tools to ChatGPT, Gemini, Grok, and others"
       - url: https://github.com/daodao97/chatmcp
-        description: "Chat client that speaks MCP"
+        description: "Chats with models and MCP tools on desktop, mobile, and the web"
       - url: https://github.com/NitroRCr/AIaW
-        description: "Local-first chat client with workspaces, plugins and cloud sync"
+        description: "Chats locally, with workspaces, plugins, and optional cloud sync"
       - url: https://github.com/CopilotKit/open-mcp-client
-        description: "Self-hosted chat client for any MCP server"
+        description: "Runs a local chat client for MCP servers"
       - url: https://github.com/xark-argo/argo
-        description: "Desktop agent platform with local models and offline RAG"
+        description: "Runs local models and offline search on the desktop"
       - url: https://github.com/BigSweetPotatoStudio/HyperChat
-        description: "Chat client for many LLMs, with tools over MCP"
+        description: "Chats with many models and calls tools over MCP"
       - url: https://github.com/adhikasp/mcp-client-cli
-        description: "A simple CLI to run LLM prompt and implement MCP client."
+        description: "Runs a prompt in the terminal and calls MCP tools"
       - url: https://github.com/QuixiAI/dolphin-mcp
-        description: "Connect several MCP servers to any local or remote model"
+        description: "Connects MCP servers to OpenAI, Anthropic, Ollama, or LM Studio"
       - url: https://github.com/Muvon/octomind
-        description: "Coding agent and runtime in one binary, for any model"
+        description: "Runs a coding agent from one binary, in the terminal or CI"
       - url: https://github.com/autohandai/code-cli
-        description: "Terminal coding agent with many providers and a plan mode"
+        description: "Codes in the terminal, with many providers and a plan mode"
       - url: https://github.com/3dify-project/dify-mcp-client
-        description: "Dify plugin that acts as an MCP client"
+        description: "Calls MCP tools from Dify and can drive the screen"
       - url: https://github.com/sooperset/mcp-client-slackbot
-        description: "Simple Slackbot MCP Client"
+        description: "Answers Slack through a bot that calls MCP tools"
       - url: https://github.com/aofp/yume
-        description: "Desktop app for Claude Code, with background agents"
+        description: "Drives Claude Code from a desktop app, including background agents"
       - url: https://github.com/yincongcyincong/mcp-client-go
-        description: "Go client that can attach several MCP servers"
+        description: "Attaches several MCP servers to a Go program"
       - url: https://github.com/nick1udwig/kibitz
-        description: "The coding agent for professionals"
+        description: "Runs a browser coding agent on Anthropic, with MCP per project"
       - url: https://github.com/SylphAI-Inc/adal-cli
-        description: "Agent harness aimed at go-to-market work from the codebase"
+        description: "Makes launch films, demos, and ads from the command line"
       - url: https://github.com/Xingsandesu/CarrotAI
-        description: "Streaming chat client with MCP tools"
+        description: "Streams chat and calls MCP tools over server-sent events"
       - url: https://github.com/apify/tester-mcp-client
-        description: "Model Context Protocol (MCP) Client for Apify's Actors"
+        description: "Tries Apify Actors through an MCP client"
       - url: https://github.com/n00bvn/CanvasMCPClient
-        description: "Zoomable canvas dashboard for talking to MCP servers"
+        description: "Talks to MCP servers from a zoomable canvas"
       - url: https://github.com/seekrays/seekchat
-        description: "Desktop assistant that can connect MCP servers"
+        description: "Chats on the desktop and calls MCP tools"
       - url: https://github.com/shane-kercheval/mcp-client-agent
-        description: "CLI that uses DSPy to interact with MCP servers."
+        description: "Calls MCP servers from a CLI built with DSPy"
       - url: https://github.com/vincent-pli/mcp-cli-host
-        description: "CLI host that connects a model to external MCP tools"
+        description: "Connects a model to external MCP tools from the command line"
       - url: https://github.com/gcc3/simple-ai-chat
-        description: "Chat app for LLMs, on the web and in the terminal"
+        description: "Chats with models on the web and in the terminal"
       - url: https://github.com/eyalzh/context-kit
         description: "Write spec files for coding agents with the context included"
       - url: https://github.com/CherryHQ/cherry-studio
         description: "Chats with cloud and local models and runs agents"
       - url: https://github.com/OpenAgentPlatform/Dive
-        description: "Desktop host for any model that can call tools"
+        description: "Hosts MCP tools for any model that can call them"
       - url: https://github.com/ggozad/oterm
-        description: "the terminal client for LLMs"
+        description: "Chats in the terminal with Ollama, OpenAI, Anthropic, and others"
       - url: https://github.com/MediaPublishing/mcp-manager
-        description: "Web UI for MCP servers used by Claude and Cursor"
+        description: "Manages MCP servers for Claude and Cursor in a web page"
       - url: https://github.com/phinn/KinetAios
-        description: "Local-first multi-engine AI agent dashboard - Claude Code"
+        description: "Switches Claude Code, Codex, and a built-in agent in one local window"
       - url: https://github.com/Jeamee/MCPHub-Desktop
+        description: "Installs and configures MCP servers from a desktop app"
       - url: https://github.com/tanevanwifferen/mcp-inception
-        description: "Call one MCP client from another to split the context"
+        description: "Calls one MCP client from another to split the context"
       - url: https://github.com/patruff/ollama-mcp-bridge
-        description: "Let a local Ollama model call MCP tools"
+        description: "Lets a local Ollama model call MCP tools"
       - url: https://github.com/dcSpark/shinkai-local-ai-agents
-        description: "Desktop app for local agents, models and payments"
+        description: "Builds local agents in a desktop app, with payments"
       - url: https://github.com/Flux159/mcp-chat
-        description: "Generic client for trying MCP servers and agents"
+        description: "Tries MCP servers and agents from the terminal or the web"
       - url: https://github.com/isaacwasserman/mcp-langchain-ts-client
-        description: "LangChain.js client for Model Context Protocol."
+        description: "Turns MCP servers into LangChain.js tools"
       - url: https://github.com/zueai/mcp-manager
-        description: Web UI to manage MCP servers in Claude
+        description: "Manages MCP servers for Claude in a web page"
       - url: https://github.com/mcpware/cross-code-organizer
-        description: "Dashboard for Claude Code, Codex, skills and sessions"
+        description: "Shows Claude Code, Codex, and other configs in one panel"
   - name: Marketing & Analytics
     repos:
       - url: https://github.com/explorium-ai/vibeprospecting-mcp
@@ -5260,7 +5261,7 @@ categories:
         description: TikTok Ads Marketing API integration via MCP
       - url: https://github.com/louis030195/apollo-io-mcp
       - url: https://github.com/gomarble-ai/facebook-ads-mcp-server
-        description: Facebook and Instagram Ads management
+        description: "Reads and manages Meta ads on this machine"
       - url: https://github.com/gomarble-ai/google-ads-mcp-server
         description: Google Ads performance data analysis
       - url: https://github.com/MarketplaceAdPros/amazon-ads-mcp-server
@@ -5269,7 +5270,7 @@ categories:
       - url: https://github.com/Parsegl/parse-mcp
         description: Look up how any brand surfaces in ChatGPT and Google AI Overviews
       - url: https://github.com/pipeboard-co/meta-ads-mcp
-        description: Hosted Facebook and Instagram Ads for AI agents
+        description: "Manages hosted Facebook and Instagram ads"
       - url: https://github.com/get-mcp-ads/meta-ads-mcp-server
         description: "Meta Ads: 42 read tools, 24 opt-in previewed writes"
       - url: https://github.com/stape-io/stape-mcp-server
@@ -5353,7 +5354,7 @@ categories:
       - url: https://github.com/GeminiGeorge22/google-ads-transparency-mcp
         description: "Competitor Google ads: new, running, stopped"
       - url: https://github.com/nowork-studio/notfair-plugin
-        description: "SEO and marketing skills for agents"
+        description: "Gives agents SEO, GEO, and marketing skills"
       - url: https://github.com/burmanharry/spillmark-mcp
         description: "Amazon ads calculators and supplement listing checks over MCP."
       - url: https://github.com/bzsasson/screaming-frog-mcp
@@ -5423,15 +5424,15 @@ categories:
       - url: https://github.com/fortytwode/10xer
         description: "MCP server for Facebook Ads data, insights, and accounts"
       - url: https://github.com/proxy-intell/facebook-ads-library-mcp
-        description: "Search the Facebook ads library"
+        description: "Searches the hosted Facebook ads library"
       - url: https://github.com/akii-technologies/revenue-scout-plugins
         description: "Review social leads and draft sales replies"
       - url: https://github.com/sprites-ai/ads-mcp-servers
         description: Hosted ads and SEO agent where you approve every change.
       - url: https://github.com/googleads/google-ads-mcp
-        description: "Official MCP server for the Google Ads API"
+        description: "Queries and manages Google Ads accounts"
       - url: https://github.com/googleanalytics/google-analytics-mcp
-        description: "Official MCP server for Google Analytics"
+        description: "Reads Google Analytics reports and live data"
       - url: https://github.com/dataforseo/mcp-server-typescript
       - url: https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts
         description: Track US TikTok Shop competitor price changes
