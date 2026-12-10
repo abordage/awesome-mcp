@@ -1751,6 +1751,7 @@
 - Reads multi-chain data from the Nodit API [noditlabs/nodit-mcp-server](https://github.com/noditlabs/nodit-mcp-server) ☆`23`
 - Reads Bitcoin SV data and sends payments [opldotdev/bsv-mcp](https://github.com/opldotdev/bsv-mcp) ☆`22`
 - Reads markets, wallets, DeFi, and NFT data from Hive [hive-intel/hive-sdk](https://github.com/hive-intel/hive-sdk) ☆`22`
+- Reads Hyperliquid prices, candles, and the order book [mektigboy/server-hyperliquid](https://github.com/mektigboy/server-hyperliquid) ☆`44`
 - Reads CoinStats prices, wallets, and portfolios [CoinStatsHQ/coinstats-mcp](https://github.com/CoinStatsHQ/coinstats-mcp) ☆`17`
 - Quotes and swaps tokens on Uniswap [kukapay/uniswap-trader-mcp](https://github.com/kukapay/uniswap-trader-mcp) ☆`40`
 - Runs saved Dune queries and returns the rows [kukapay/dune-analytics-mcp](https://github.com/kukapay/dune-analytics-mcp) ☆`40`
@@ -1771,12 +1772,12 @@
 - Reads blockchain data from the Codex API [Codex-Data/codex-mcp](https://github.com/Codex-Data/codex-mcp) ☆`25`
 - Deploys ERC-20 tokens and reads their metadata [kukapay/token-minter-mcp](https://github.com/kukapay/token-minter-mcp) ☆`22`
 - Scores blockchain addresses and domains for risk [ahnlabio/bicscan-mcp](https://github.com/ahnlabio/bicscan-mcp) ☆`16`
-- Reads crypto prices from CoinGecko [saintdoresh/Crypto-Trader-MCP-ClaudeDesktop](https://github.com/saintdoresh/Crypto-Trader-MCP-ClaudeDesktop) ☆`21`
 - Sends USDC on Base through a Coinbase wallet [magnetai/mcp-free-usdc-transfer](https://github.com/magnetai/mcp-free-usdc-transfer) ☆`21`
+- Reads crypto prices from CoinGecko [saintdoresh/Crypto-Trader-MCP-ClaudeDesktop](https://github.com/saintdoresh/Crypto-Trader-MCP-ClaudeDesktop) ☆`21`
 - Reads on-chain token prices from Dexscreener [janswist/mcp-dexscreener](https://github.com/janswist/mcp-dexscreener) ☆`19`
 - Calls the Etherscan API [xiaok/etherscan-mcp](https://github.com/xiaok/etherscan-mcp) ☆`18`
-- Reads cryptocurrency headlines from RSS feeds [kukapay/crypto-rss-mcp](https://github.com/kukapay/crypto-rss-mcp) ☆`17`
 - Creates Stellar accounts and calls Soroban contracts [syronlabs/stellar-mcp](https://github.com/syronlabs/stellar-mcp) ☆`18`
+- Reads cryptocurrency headlines from RSS feeds [kukapay/crypto-rss-mcp](https://github.com/kukapay/crypto-rss-mcp) ☆`17`
 - Lists DeFi yield pools from DefiLlama [kukapay/defi-yields-mcp](https://github.com/kukapay/defi-yields-mcp) ☆`16`
 - Measures order-book depth and imbalance across exchanges [kukapay/crypto-orderbook-mcp](https://github.com/kukapay/crypto-orderbook-mcp) ☆`16`
 
@@ -1811,6 +1812,9 @@
 - Calls the Massive.com market-data API [massive-com/mcp_massive](https://github.com/massive-com/mcp_massive) ☆`405`
 - Reads SEC filings, statements, and insider trades [stefanoamorelli/sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp) ☆`393`
 - Reads Yahoo Finance quotes, fundamentals, and history [Alex2Yang97/yahoo-finance-mcp](https://github.com/Alex2Yang97/yahoo-finance-mcp) ☆`376`
+- Reads stock and crypto quotes, history, and A-share flows [aahl/mcp-aktools](https://github.com/aahl/mcp-aktools) ☆`392`
+- Researches stocks for a long-term investor [ferdousbhai/investor-agent](https://github.com/ferdousbhai/investor-agent) ☆`350`
+- Charts A-share candles and forecasts a stock [QuantMLResearch/AI-Kline](https://github.com/QuantMLResearch/AI-Kline) ☆`345`
 - Reads SEC filings, 13F holdings, and daily prices [daniel3303/Equibles](https://github.com/daniel3303/Equibles) ☆`258`
 - Reads Chinese stock data through akshare-one [zwldarren/akshare-one-mcp](https://github.com/zwldarren/akshare-one-mcp) ☆`247`
 - Reads stock prices, scores, and technical reports [wbsu2003/stock-scanner-mcp](https://github.com/wbsu2003/stock-scanner-mcp) ☆`244`
@@ -1829,15 +1833,18 @@
 - Serves Alpha Vantage market data from the hosted endpoint [calvernaz/alphavantage](https://github.com/calvernaz/alphavantage) ☆`74`
 - Serves LLMQuant finance datasets to an agent [LLMQuant/data-mcp](https://github.com/LLMQuant/data-mcp) ☆`91`
 - Reads datasets from Nasdaq Data Link [stefanoamorelli/nasdaq-data-link-mcp](https://github.com/stefanoamorelli/nasdaq-data-link-mcp) ☆`68`
+- Screens stocks and reads filings, sentiment, and news [netanelavr/trading-mcp](https://github.com/netanelavr/trading-mcp) ☆`75`
 - Screens Yahoo Finance stocks with saved watchlists [twolven/mcp-stockscreen](https://github.com/twolven/mcp-stockscreen) ☆`49`
 - Reads live Yahoo Finance prices and keeps a watchlist [Adity-star/mcp-yfinance-server](https://github.com/Adity-star/mcp-yfinance-server) ☆`54`
 - Reads Yahoo Finance quotes, news, and search results [AgentX-ai/yahoo-finance-server](https://github.com/AgentX-ai/yahoo-finance-server) ☆`54`
 - Reads financial data from Tushare, Wind, and DataYes [zlinzzzz/finData-mcp-server](https://github.com/zlinzzzz/finData-mcp-server) ☆`57`
+- Reads WallStreetBets posts and their comments [ferdousbhai/wsb-analyst-mcp](https://github.com/ferdousbhai/wsb-analyst-mcp) ☆`32`
 - Reads Yahoo Finance quotes, history, and options [danishashko/yahoo-finance-mcp](https://github.com/danishashko/yahoo-finance-mcp) ☆`28`
 - Analyzes option strategies from Yahoo Finance [twolven/mcp-optionsflow](https://github.com/twolven/mcp-optionsflow) ☆`41`
 - Reads Korean filings and quotes, without a buy call [Mrbaeksang/korea-stock-analyzer-mcp](https://github.com/Mrbaeksang/korea-stock-analyzer-mcp) ☆`26`
 - Draws charts for crypto, stocks, and forex [Kernel-Hunter/kandle](https://github.com/Kernel-Hunter/kandle) ☆`61`
 - Finds past stock charts that resemble the current one [grahammccain/chart-library-mcp](https://github.com/grahammccain/chart-library-mcp) ☆`24`
+- Reads Yahoo prices, history, and insiders [saintdoresh/YFinance-Trader-MCP-ClaudeDesktop](https://github.com/saintdoresh/YFinance-Trader-MCP-ClaudeDesktop) ☆`37`
 - Reads Yahoo Finance prices, statements, and options [twolven/mcp-stockflow](https://github.com/twolven/mcp-stockflow) ☆`27`
 - Runs venture-capital agents on private-market data [OctagonAI/octagon-vc-agents](https://github.com/OctagonAI/octagon-vc-agents) ☆`34`
 - Reads A-share quotes, fund flow, and candles [27dream/mcp-eastmoney](https://github.com/27dream/mcp-eastmoney) ☆`21`
@@ -1848,63 +1855,56 @@
 - Runs a trading agent for research, backtests, and orders [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`39,892`
 - Screens and backtests stocks, crypto, FX, and metals [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) ☆`5,398`
 - Samples the Korea Investment Securities API [koreainvestment/open-trading-api](https://github.com/koreainvestment/open-trading-api) ☆`1,697`
-- Memory and audit trail for trading agents [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) ☆`1,461`
-- Trade stocks, ETFs, crypto, options [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) ☆`1,168`
-- Backtests with many strategies, plus an MCP server [whchien/ai-trader](https://github.com/whchien/ai-trader) ☆`1,148`
-- Trade on Kraken, including a paper account [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) ☆`923`
-- MetaTrader trading platform for AI LLMs [ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) ☆`871`
-- AI-based stock analysis and trading system [dragon1086/prism-insight](https://github.com/dragon1086/prism-insight) ☆`819`
-- Wyckoff trading agent and stock screener with MCP [YoungCan-Wang/WyckoffTradingAgent](https://github.com/YoungCan-Wang/WyckoffTradingAgent) ☆`790`
-- Yahoo Finance data, technicals and local Python backtests [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) ☆`742`
-- Spot, swap, futures and grid bots on OKX [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) ☆`535`
-- Longbridge OpenAPI SDK Base. [longbridge/openapi](https://github.com/longbridge/openapi) ☆`479`
-- Claude powered advisor system for option traders [staskh/trading_skills](https://github.com/staskh/trading_skills) ☆`430`
-- Backtest Taiwan and US stocks on real market data [koreal6803/finlab-ai](https://github.com/koreal6803/finlab-ai) ☆`428`
-- MCP server for stock and crypto data queries [aahl/mcp-aktools](https://github.com/aahl/mcp-aktools) ☆`392`
-- Zerodha Kite MCP server [zerodha/kite-mcp-server](https://github.com/zerodha/kite-mcp-server) ☆`341`
-- Investor agent building via MCP [ferdousbhai/investor-agent](https://github.com/ferdousbhai/investor-agent) ☆`350`
-- Technical analysis and a forecast from stock candlesticks [QuantMLResearch/AI-Kline](https://github.com/QuantMLResearch/AI-Kline) ☆`345`
-- Multi-agent stock analysis and trading [guangxiangdebizi/TradingAgents-MCPmode](https://github.com/guangxiangdebizi/TradingAgents-MCPmode) ☆`344`
-- Market data and trading actions in MetaTrader 5 [Qoyyuum/mcp-metatrader5-server](https://github.com/Qoyyuum/mcp-metatrader5-server) ☆`253`
-- Interactive Brokers MCP Server [code-rabi/interactive-brokers-mcp](https://github.com/code-rabi/interactive-brokers-mcp) ☆`230`
-- Quant research skills for QMT backtests in coding agents [dfkai/xtquantai](https://github.com/dfkai/xtquantai) ☆`174`
-- Freqtrade crypto trading bot [kukapay/freqtrade-mcp](https://github.com/kukapay/freqtrade-mcp) ☆`152`
-- QuantConnect trading orchestration [taylorwilsdon/quantconnect-mcp](https://github.com/taylorwilsdon/quantconnect-mcp) ☆`127`
-- Cryptocurrency exchange integration via CCXT [doggybee/mcp-server-ccxt](https://github.com/doggybee/mcp-server-ccxt) ☆`145`
-- Market data and orders through the Interactive Brokers API [rcontesti/IB_MCP](https://github.com/rcontesti/IB_MCP) ☆`141`
-- QuantConnect algo trading interaction [QuantConnect/mcp-server](https://github.com/QuantConnect/mcp-server) ☆`90`
-- Let Claude manage your tastytrade portfolio. [ferdousbhai/tasty-agent](https://github.com/ferdousbhai/tasty-agent) ☆`90`
+- Records trading fills and surfaces losing trades [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) ☆`1,461`
+- Trades stocks, ETFs, crypto, and options on Alpaca [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) ☆`1,168`
+- Backtests strategies for stocks, crypto, and forex [whchien/ai-trader](https://github.com/whchien/ai-trader) ☆`1,148`
+- Trades crypto, stocks, forex, and futures on Kraken [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) ☆`923`
+- Lets an agent trade through the MetaTrader platform [ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) ☆`871`
+- Runs agents that find surging stocks and place trades [dragon1086/prism-insight](https://github.com/dragon1086/prism-insight) ☆`819`
+- Runs a Wyckoff screen for A-shares, HK, and US [YoungCan-Wang/WyckoffTradingAgent](https://github.com/YoungCan-Wang/WyckoffTradingAgent) ☆`790`
+- Reads Yahoo Finance data and runs local backtests [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) ☆`742`
+- Trades spot, futures, options, and grids on OKX [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) ☆`535`
+- Serves Longbridge quotes, orders, and positions [longbridge/openapi](https://github.com/longbridge/openapi) ☆`479`
+- Analyzes option trades and can use Interactive Brokers [staskh/trading_skills](https://github.com/staskh/trading_skills) ☆`430`
+- Backtests Taiwan and US stocks on FinLab market data [koreal6803/finlab-ai](https://github.com/koreal6803/finlab-ai) ☆`428`
+- Official Zerodha Kite server for data, holdings, and orders [zerodha/kite-mcp-server](https://github.com/zerodha/kite-mcp-server) ☆`341`
+- Runs several agents for stock analysis and risk [guangxiangdebizi/TradingAgents-MCPmode](https://github.com/guangxiangdebizi/TradingAgents-MCPmode) ☆`344`
+- Reads MetaTrader 5 data and places trades [Qoyyuum/mcp-metatrader5-server](https://github.com/Qoyyuum/mcp-metatrader5-server) ☆`253`
+- Unofficial; reads an IB account and places trades [code-rabi/interactive-brokers-mcp](https://github.com/code-rabi/interactive-brokers-mcp) ☆`230`
+- QMT research skills; the old MCP server is retired [dfkai/xtquantai](https://github.com/dfkai/xtquantai) ☆`174`
+- Controls a Freqtrade crypto bot over its API [kukapay/freqtrade-mcp](https://github.com/kukapay/freqtrade-mcp) ☆`152`
+- Writes, backtests, and deploys QuantConnect algorithms [taylorwilsdon/quantconnect-mcp](https://github.com/taylorwilsdon/quantconnect-mcp) ☆`127`
+- Reads crypto markets and places orders through CCXT [doggybee/mcp-server-ccxt](https://github.com/doggybee/mcp-server-ccxt) ☆`145`
+- Reads data and places orders through the IB Web API [rcontesti/IB_MCP](https://github.com/rcontesti/IB_MCP) ☆`141`
+- Official hosted QuantConnect server for research and trading [QuantConnect/mcp-server](https://github.com/QuantConnect/mcp-server) ☆`90`
+- Reads a tastytrade account and places orders [ferdousbhai/tasty-agent](https://github.com/ferdousbhai/tasty-agent) ☆`90`
 - Trades on crypto exchanges through the CCXT library [lazy-dinosaur/ccxt-mcp](https://github.com/lazy-dinosaur/ccxt-mcp) ☆`95`
-- Trade It stocks and crypto trading [trade-it-inc/trade-it-mcp](https://github.com/trade-it-inc/trade-it-mcp) ☆`62`
-- Stock screening, fundamentals, insider trades and news sentiment [netanelavr/trading-mcp](https://github.com/netanelavr/trading-mcp) ☆`75`
-- Perpetual futures on several DEXes [hypurrquant/perp-cli](https://github.com/hypurrquant/perp-cli) ☆`46`
-- Binance exchange API integration [ethancod1ng/binance-mcp-server](https://github.com/ethancod1ng/binance-mcp-server) ☆`34`
-- MCP server for analyzing WallStreetBets [ferdousbhai/wsb-analyst-mcp](https://github.com/ferdousbhai/wsb-analyst-mcp) ☆`32`
-- Trade Robinhood via Claude Code - MCP Server [trayders/trayd-mcp](https://github.com/trayders/trayd-mcp) ☆`42`
-- Hyperliquid DEX trading integration [mektigboy/server-hyperliquid](https://github.com/mektigboy/server-hyperliquid) ☆`44`
-- Official Longbridge brokerage MCP [longbridge/longbridge-mcp](https://github.com/longbridge/longbridge-mcp) ☆`18`
-- Stock data and trades through yfinance [saintdoresh/YFinance-Trader-MCP-ClaudeDesktop](https://github.com/saintdoresh/YFinance-Trader-MCP-ClaudeDesktop) ☆`37`
-- Alpaca stock and crypto trading [laukikk/alpaca-mcp](https://github.com/laukikk/alpaca-mcp) ☆`35`
-- Trading through the Alpaca API [tedlikeskix/alpaca-mcp-server](https://github.com/tedlikeskix/alpaca-mcp-server) ☆`28`
-- Paper trading platform integration [paperinvest/mcp-server](https://github.com/paperinvest/mcp-server) ☆`24`
-- MCP(Model Context Protocol) server for Upbit [solangii/upbit-mcp-server](https://github.com/solangii/upbit-mcp-server) ☆`17`
+- Reviews brokerage accounts and drafts an order for approval [trade-it-inc/trade-it-mcp](https://github.com/trade-it-inc/trade-it-mcp) ☆`62`
+- Trades perpetual futures on several decentralized exchanges [hypurrquant/perp-cli](https://github.com/hypurrquant/perp-cli) ☆`46`
+- Trades Binance spot and reads the account [ethancod1ng/binance-mcp-server](https://github.com/ethancod1ng/binance-mcp-server) ☆`34`
+- Trades a Robinhood account and reads the portfolio [trayders/trayd-mcp](https://github.com/trayders/trayd-mcp) ☆`42`
+- Official Longbridge server for quotes, options, and orders [longbridge/longbridge-mcp](https://github.com/longbridge/longbridge-mcp) ☆`18`
+- Places stock and crypto orders on Alpaca [laukikk/alpaca-mcp](https://github.com/laukikk/alpaca-mcp) ☆`35`
+- Trades stocks and reads positions on Alpaca [tedlikeskix/alpaca-mcp-server](https://github.com/tedlikeskix/alpaca-mcp-server) ☆`28`
+- Official Paper server for quotes and simulated orders [paperinvest/mcp-server](https://github.com/paperinvest/mcp-server) ☆`24`
+- Reads Upbit markets and places or cancels orders [solangii/upbit-mcp-server](https://github.com/solangii/upbit-mcp-server) ☆`17`
 
 <a id="finance--prediction-markets"></a>
 **Prediction Markets**
 
-- Read and trade Polymarket prediction markets [caiovicentino/polymarket-mcp-server](https://github.com/caiovicentino/polymarket-mcp-server) ☆`770`
-- Paper trading simulator for Polymarket [agent-next/polymarket-paper-trader](https://github.com/agent-next/polymarket-paper-trader) ☆`508`
-- MCP Server for PolyMarket API [berlinbra/polymarket-mcp](https://github.com/berlinbra/polymarket-mcp) ☆`143`
-- Polymarket, PredictIt, Kalshi data [JamesANZ/prediction-market-mcp](https://github.com/JamesANZ/prediction-market-mcp) ☆`38`
-- A MCP server to interact with Kalshi prediction markets [9crusher/mcp-server-kalshi](https://github.com/9crusher/mcp-server-kalshi) ☆`34`
-- Polymarket prediction markets data [ozgureyilmaz/polymarket-mcp](https://github.com/ozgureyilmaz/polymarket-mcp) ☆`49`
-- Discover, trade and backtest Polymarket markets [demwick/polymarket-agent-mcp](https://github.com/demwick/polymarket-agent-mcp) ☆`20`
+- Reads and trades Polymarket prediction markets [caiovicentino/polymarket-mcp-server](https://github.com/caiovicentino/polymarket-mcp-server) ☆`770`
+- Paper-trades Polymarket against live order books [agent-next/polymarket-paper-trader](https://github.com/agent-next/polymarket-paper-trader) ☆`508`
+- Reads Polymarket prices, details, and history [berlinbra/polymarket-mcp](https://github.com/berlinbra/polymarket-mcp) ☆`143`
+- Reads odds from Polymarket, PredictIt, and Kalshi [JamesANZ/prediction-market-mcp](https://github.com/JamesANZ/prediction-market-mcp) ☆`38`
+- Reads Kalshi markets and places trades [9crusher/mcp-server-kalshi](https://github.com/9crusher/mcp-server-kalshi) ☆`34`
+- Reads Polymarket prices and searches markets [ozgureyilmaz/polymarket-mcp](https://github.com/ozgureyilmaz/polymarket-mcp) ☆`49`
+- Discovers, trades, and backtests Polymarket markets [demwick/polymarket-agent-mcp](https://github.com/demwick/polymarket-agent-mcp) ☆`20`
 ## Frameworks & SDKs
 
-- TypeScript AI agent framework with RAG [mastra-ai/mastra](https://github.com/mastra-ai/mastra) ☆`30,098`
-- Framework for MCP apps and servers [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) ☆`11,065`
-- Build agents with MCP and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,602`
-- Build autonomous AI agents in Python. [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) ☆`7,973`
+- Builds TypeScript agents, workflows, and retrieval [mastra-ai/mastra](https://github.com/mastra-ai/mastra) ☆`30,098`
+- Builds MCP apps and servers for agents [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) ☆`11,065`
+- Builds agents from MCP tools and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,602`
+- Builds autonomous agents in Python [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) ☆`7,973`
 - AI app framework for JavaScript and Go [genkit-ai/genkit](https://github.com/genkit-ai/genkit) ☆`6,715`
 - SDK for building user interfaces over MCP [MCP-UI-Org/mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) ☆`5,292`
 - TypeScript framework for building MCP servers. [xmcp](https://github.com/basementstudio/xmcp) ☆`1,359`
@@ -3246,7 +3246,7 @@
 1. Python scraper based on AI [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) ☆`33,108`
 1. Semantic code retrieval and editing toolkit [oraios/serena](https://github.com/oraios/serena) ☆`32,074`
 1. Autonomous research agent that can use any LLM provider [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,126`
-1. TypeScript AI agent framework with RAG [mastra-ai/mastra](https://github.com/mastra-ai/mastra) ☆`30,098`
+1. Builds TypeScript agents, workflows, and retrieval [mastra-ai/mastra](https://github.com/mastra-ai/mastra) ☆`30,098`
 1. Builds MCP servers, clients, and apps in Python [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`28,908`
 1. 3D architecture editor that agents drive over MCP [pascalorg/editor](https://github.com/pascalorg/editor) ☆`26,121`
 1. Official Python SDK for MCP servers and clients [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ☆`25,111`
@@ -3274,7 +3274,7 @@
 1. Free, open-source MCP server for Chinese-language AI news [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ☆`11,976`
 1. Inspects MCP servers in a browser, CLI, or TUI [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) ☆`11,459`
 1. Drives iOS and Android apps on virtual and real devices [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) ☆`11,221`
-1. Framework for MCP apps and servers [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) ☆`11,065`
+1. Builds MCP apps and servers for agents [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) ☆`11,065`
 1. API gateway for REST, GraphQL, gRPC, and MCP [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) ☆`10,910`
 1. Provides a realtime database, auth, storage, and presence [instantdb/instant](https://github.com/instantdb/instant) ☆`10,589`
 1. Searches files, edits them, and runs commands [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,580`
@@ -3283,12 +3283,12 @@
 1. Holds the MCP specification and schema [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,879`
 1. Local microVM runtime and library [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,393`
 1. Builds MCP servers in Go with tools, resources, and prompts [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) ☆`9,287`
-1. Build agents with MCP and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,602`
+1. Builds agents from MCP tools and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,602`
 1. Indexes a repo for callers, health, and dead code [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ☆`8,572`
 1. Serves documentation for any GitHub project [idosal/git-mcp](https://github.com/idosal/git-mcp) ☆`8,543`
 1. Manages a Home Assistant instance from an agent [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,372`
 1. Web scraping and search for LLM clients [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) ☆`8,025`
-1. Build autonomous AI agents in Python. [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) ☆`7,973`
+1. Builds autonomous agents in Python [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) ☆`7,973`
 1. Red-team scans of agents, MCP servers and jailbreaks [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) ☆`7,922`
 1. Community registry of MCP servers [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) ☆`7,547`
 1. Lets an AI app drive the signed-in Chrome on this computer [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) ☆`7,467`
