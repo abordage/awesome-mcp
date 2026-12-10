@@ -4972,21 +4972,23 @@ categories:
       - url: https://github.com/DMontgomery40/deepseek-mcp-server
         description: "Calls DeepSeek chat, vision, files, and completions"
       - url: https://github.com/66julienmartin/MCP-server-Deepseek_R1
-        description: Connect Claude Desktop with DeepSeek
+        description: "Calls DeepSeek R1 and V3 from Claude Desktop"
       - url: https://github.com/PV-Bhat/gemsuite-mcp
         description: "Calls Gemini from any MCP host and picks the model"
       - url: https://github.com/ruixingshi/deepseek-thinker-mcp
-        description: DeepSeek reasoning for MCP-enabled clients
+        description: "Returns DeepSeek reasoning from the API or from Ollama"
       - url: https://github.com/choplin/mcp-gemini-cli
-        description: MCP server for Gemini CLI integration
+        description: "Asks the Gemini CLI to chat and search the web"
       - url: https://github.com/eLyiN/gemini-bridge
-        description: Bridge AI agents to Google Gemini via CLI
+        description: "Asks Gemini through the official CLI"
       - url: https://github.com/66julienmartin/MCP-server-Qwen_Max
+        description: "Calls Qwen Max, Plus, and Turbo"
       - url: https://github.com/mzxrai/mcp-openai
+        description: "Chats with OpenAI models from another assistant"
       - url: https://github.com/pierrebrunelle/mcp-server-openai
         description: Query OpenAI models from Claude via MCP
       - url: https://github.com/andybrandt/mcp-simple-openai-assistant
-        description: Use OpenAI GPTs assistants from Claude
+        description: "Runs OpenAI assistants and their saved threads"
       - url: https://github.com/pyroprompts/any-chat-completions-mcp
         description: "Calls an OpenAI-compatible chat API as a tool"
       - url: https://github.com/nesquikm/mcp-rubber-duck
@@ -4995,85 +4997,91 @@ categories:
         description: Unified chat across multiple LLM providers
       - url: https://github.com/deepfates/mcp-replicate
       - url: https://github.com/HyperbolicLabs/hyperbolic-mcp
+        description: "Lists and rents Hyperbolic GPU instances"
       - url: https://github.com/JamesANZ/cross-llm-mcp
-        description: ChatGPT, Claude, Gemini, Mistral, Kimi, and DeepSeek APIs
+        description: "Calls ChatGPT, Claude, Gemini, Grok, and other models"
       - url: https://github.com/Poll-The-People/customgpt-mcp
       - url: https://github.com/billster45/mcp-chatgpt-responses
-        description: MCP server for OpenAI ChatGPT API with Responses API
+        description: "Calls the ChatGPT Responses API, including web search"
       - url: https://github.com/phimage/mcp-foundation-models
       - url: https://github.com/merterbak/Grok-MCP
-        description: MCP server for xAI Grok API with tool calling and vision
+        description: "Calls Grok for chat, search, vision, and generated media"
       - url: https://github.com/emgeee/mcp-ollama
-        description: "Ask a model that is running in Ollama"
+        description: "Asks a model running in Ollama"
       - url: https://github.com/carrasquelalex1/hipocampo
         description: "Sistema de Memoria Dual MCP con Búsqueda Híbrida (SSC/BIRE)"
       - url: https://github.com/arikusi/deepseek-mcp-server
-        description: "Chat, reasoning and tool calls on DeepSeek models"
+        description: "Calls DeepSeek V4 for chat, thinking, and tool use"
       - url: https://github.com/stabgan/openrouter-mcp-multimodal
         description: "Chats and generates images, audio, and video"
       - url: https://github.com/SecretiveShell/MCP-Bridge
         description: "Deprecated; Open WebUI now calls MCP tools directly"
       - url: https://github.com/vrknetha/aisdk-mcp-bridge
-        description: "Use MCP servers as tools in the Vercel AI SDK"
+        description: "Uses MCP servers as tools in the Vercel AI SDK"
       - url: https://github.com/x51xxx/codex-mcp-tool
-        description: Claude/Cursor to Codex CLI bridge with multi-turn sessions
+        description: "Asks the Codex CLI to edit, review, and resume work"
       - url: https://github.com/sshahzaiib/agy-bridge
-        description: "Hand heavy tasks from Claude Code to the Antigravity CLI"
+        description: "Hands heavy Claude Code tasks to the Antigravity CLI"
       - url: https://github.com/szeider/consult7
         description: "Sends large file sets to a long-context model on OpenRouter"
       - url: https://github.com/adawalli/nexus
+        description: "Searches the web and models through OpenRouter"
       - url: https://github.com/aliargun/mcp-server-gemini
         description: "Calls Gemini chat, vision, and embeddings"
       - url: https://github.com/heltonteixeira/openrouterai
-        description: "MCP server for OpenRouter.ai integration"
+        description: "Runs chat completions and lists models on OpenRouter"
       - url: https://github.com/HarshJ23/deepseek-claude-MCP-server
-        description: "DeepSeek R1 reasoning inside Claude Desktop"
+        description: "Adds DeepSeek R1 reasoning inside Claude Desktop"
       - url: https://github.com/mlobo2012/Claude_Desktop_API_USE_VIA_MCP
-        description: "Call the Claude API from Claude Desktop"
+        description: "Calls the Claude API from Claude Desktop"
   - name: Location & Maps
     subcategories:
       - name: GIS
         repos:
           - url: https://github.com/mahdin75/geoserver-mcp
-            description: GeoServer geospatial integration
+            description: "Queries GeoServer layers and draws maps"
           - url: https://github.com/mahdin75/gis-mcp
-            description: MCP server connecting LLMs to GIS capabilities
+            description: "Measures, transforms, and overlays vectors and rasters"
           - url: https://github.com/jjsantos01/qgis_mcp
-            description: QGIS Desktop control for language models
+            description: "Creates QGIS projects and layers and runs processing tools"
           - url: https://github.com/matbel91765/gis-mcp-server
           - url: https://github.com/Wayfinder-Foundry/gdal-mcp
-            description: Geospatial analysis with epistemic reasoning
+            description: "Converts, reprojects, and clips rasters and vectors"
           - url: https://github.com/MeasureSpace/measure-space-mcp-server
           - url: https://github.com/Wayfinder-Foundry/stac-mcp
+            description: "Searches STAC catalogs for imagery and other datasets"
           - url: https://github.com/Knight60/ArcGIS-Pro-MCP
-            description: "Drive an open ArcGIS Pro project, including geoprocessing"
+            description: "Drives an open ArcGIS Pro project and its geoprocessing tools"
           - url: https://github.com/muend/arcgis-mcp-bridge
-            description: "Local access to ArcGIS Pro through ArcPy"
+            description: "Calls local ArcGIS Pro through ArcPy"
       - name: IP Geolocation
         repos:
           - url: https://github.com/briandconnelly/mcp-server-ipinfo
           - url: https://github.com/ip2location/mcp-ip2location-io
+            description: "Looks up an IP address on IP2Location.io"
           - url: https://github.com/ipfind/ipfind-mcp-server
           - url: https://github.com/ipfred/aiwen-mcp-server-geoip
           - url: https://github.com/iplocate/mcp-server-iplocate
-            description: IP geolocation, proxy detection via IPLocate.io API
+            description: "Looks up IP location, proxies, and abuse contacts"
           - url: https://github.com/jackyang25/geolocation-mcp-server
           - url: https://github.com/IPGeolocation/ipgeolocation-io-mcp
             description: "Official IPGeolocation.io MCP server"
       - name: Maps & Navigation
         repos:
           - url: https://github.com/jagan-shanmugam/open-streetmap-mcp
-            description: MCP server for OpenStreetMap data
+            description: "Geocodes places and finds nearby points"
           - url: https://github.com/kukapay/nearby-search-mcp
-            description: Nearby place search with IP-based location
+            description: "Finds nearby Google Places from the current IP location"
           - url: https://github.com/stadiamaps/stadiamaps-mcp-server-ts
-            description: Stadia Maps API integration in TypeScript
+            description: "Geocodes, routes, and draws maps on Stadia Maps"
           - url: https://github.com/mapbox/mcp-server
+            description: "Geocodes, searches places, and routes on Mapbox"
           - url: https://github.com/baidu-maps/mcp
+            description: "Searches Baidu places, routes, traffic, and weather"
           - url: https://github.com/PinMeTo/pinmeto-location-mcp
             description: "PinMeTo MCP server that enables users"
           - url: https://github.com/tomtom-international/tomtom-mcp
-            description: TomTom location, search, routing
+            description: "Reads TomTom places, routes, and traffic"
           - url: https://github.com/uberall/uberall-mcp-server
           - url: https://github.com/foursquare/foursquare-places-mcp
           - url: https://github.com/Mastan1301/google_maps_mcp
@@ -5081,9 +5089,9 @@ categories:
           - url: https://github.com/GeiserX/pumperly-mcp
             description: Fuel prices, station search and route planning via Pumperly
           - url: https://github.com/cablate/mcp-google-map
-            description: "Places, routes and local SEO from Google Maps"
+            description: "Searches places, routes, and local SEO data on Google Maps"
           - url: https://github.com/gaopengbin/cesium-mcp
-            description: "Drive a CesiumJS scene from an agent or the browser"
+            description: "Drives a CesiumJS scene from an agent or the browser"
           - url: https://github.com/HasData/google-maps-mcp
             description: "Hosted Google Maps MCP server from HasData"
           - url: https://github.com/HasData/yelp-mcp
@@ -5099,22 +5107,25 @@ categories:
           - url: https://github.com/burmanharry/openmapp
             description: "Hosted MCP server for searching US BJJ gyms"
           - url: https://github.com/webcoderz/MCP-Geo
+            description: "Geocodes addresses and coordinates with GeoPy"
       - name: Weather
         repos:
           - url: https://github.com/sjanaX01/weather-mcp-server
+            description: "Reads WeatherAPI conditions, forecasts, and air quality"
           - url: https://github.com/isdaniel/mcp_weather_server
-            description: Weather info via Open-Meteo API
+            description: "Reads weather and air quality from Open-Meteo"
           - url: https://github.com/TimLukaHorstmann/mcp-weather
-            description: AccuWeather hourly and daily forecasts
+            description: "Reads hourly and daily AccuWeather forecasts"
           - url: https://github.com/mschneider82/mcp-openweather
+            description: "Reads current weather and a five-day OpenWeather forecast"
           - url: https://github.com/shuowang-ai/Weather-MCP
           - url: https://github.com/louiscklaw/mcp-hko
           - url: https://github.com/caiyunapp/mcp-caiyun-weather
-            description: "Forecasts from Caiyun Weather"
+            description: "Reads forecasts from Caiyun Weather"
           - url: https://github.com/adhikasp/mcp-weather
-            description: "Hourly forecasts from AccuWeather"
+            description: "Reads hourly AccuWeather forecasts"
           - url: https://github.com/vikramgorla/mcp-swiss
-            description: "Swiss open data: transport, weather, maps and companies"
+            description: "Reads Swiss transport, weather, maps, and company data"
           - url: https://github.com/rossshannon/weekly-weather-mcp
             description: "Weather MCP server which returns 7 days of detailed weather forecasts anywhere in the world"
           - url: https://github.com/VirajMishra1/wander-agent
@@ -5159,13 +5170,13 @@ categories:
       - url: https://github.com/benord-labs/frink
         description: "Desktop app for parallel agents and multi-step workflows"
       - url: https://github.com/lobehub/lobehub
-        description: "Hire, schedule and report on a team of agents"
+        description: "Adds agents to existing team chats and schedules their work"
       - url: https://github.com/aaif-goose/goose
-        description: "Agent that installs, edits, runs and tests code with any LLM"
+        description: "Runs a desktop and CLI agent and ships the oi-kit runtime"
       - url: https://github.com/LibreChat-AI/LibreChat
-        description: "Chat app with agents, MCP and many model providers"
+        description: "Hosts a chat app with agents, MCP, and many models"
       - url: https://github.com/ThinkInAIXYZ/deepchat
-        description: "Desktop assistant that connects models to personal tools"
+        description: "Runs local agents with MCP and remote chat control"
       - url: https://github.com/nanbingxyz/5ire
         description: "Desktop assistant and MCP client, with a local knowledge base"
       - url: https://github.com/srbhptl39/MCP-SuperAssistant
@@ -5217,7 +5228,7 @@ categories:
       - url: https://github.com/eyalzh/context-kit
         description: "Write spec files for coding agents with the context included"
       - url: https://github.com/CherryHQ/cherry-studio
-        description: "Your AI workspace for models, agents, and productivity."
+        description: "Chats with cloud and local models and runs agents"
       - url: https://github.com/OpenAgentPlatform/Dive
         description: "Desktop host for any model that can call tools"
       - url: https://github.com/ggozad/oterm
