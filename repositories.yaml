@@ -4249,8 +4249,6 @@ categories:
             description: "Reads balances and sends transfers on several chains"
           - url: https://github.com/Nayshins/mcp-server-ccxt
             description: "Reads crypto prices and market summaries from exchanges"
-          - url: https://github.com/atxp-dev/atxp
-            description: "Gives an agent a wallet, email, and paid tools"
           - url: https://github.com/truss44/mcp-crypto-price
             description: "Reads crypto prices and history from CoinCap"
           - url: https://github.com/debridge-finance/debridge-mcp
@@ -4285,8 +4283,6 @@ categories:
             description: "MCP server enabling AI agents"
           - url: https://github.com/vdalhambra/financekit-mcp
             description: "Financial Market Intelligence MCP Server - stock quotes, technical analysis, crypto data, and portfolio insights for AI agents"
-          - url: https://github.com/Kernel-Hunter/kandle
-            description: "Draws charts for crypto, stocks, and forex"
           - url: https://github.com/lnbits/LNbits-MCP-Server
             description: "An MCP server for LNbits"
           - url: https://github.com/tamasPetki/HeadlessTracker
@@ -4317,6 +4313,8 @@ categories:
         repos:
           - url: https://github.com/nuanu-ai/agent-payment-node
             description: "Local agent payments on Apple silicon, with approval"
+          - url: https://github.com/atxp-dev/atxp
+            description: "Gives an agent a wallet, email, and paid tools"
           - url: https://github.com/portone-io/mcp-server
             description: "Answers PortOne integration questions from the official docs"
           - url: https://github.com/paypal/agent-toolkit
@@ -4382,6 +4380,8 @@ categories:
             description: MCP server for Yahoo Finance stock data and news
           - url: https://github.com/twelvedata/mcp
             description: "Streams market prices, fundamentals, and indicators"
+          - url: https://github.com/Kernel-Hunter/kandle
+            description: "Draws charts for crypto, stocks, and forex"
           - url: https://github.com/OctagonAI/octagon-mcp-server
             description: Public filings, earnings, financial analysis
           - url: https://github.com/massive-com/mcp_massive
