@@ -4166,6 +4166,8 @@ categories:
           - url: https://github.com/kukapay/funding-rates-mcp
           - url: https://github.com/kukapay/hyperliquid-info-mcp
             description: "Reads Hyperliquid positions, orders, and trades"
+          - url: https://github.com/mektigboy/server-hyperliquid
+            description: "Reads Hyperliquid prices, candles, and the order book"
           - url: https://github.com/kukapay/hyperliquid-whalealert-mcp
           - url: https://github.com/kukapay/jupiter-mcp
             description: "Swaps Solana tokens through Jupiter"
@@ -4391,6 +4393,8 @@ categories:
             description: "Draws charts for crypto, stocks, and forex"
           - url: https://github.com/OctagonAI/octagon-mcp-server
             description: "Answers questions on filings, earnings, and markets"
+          - url: https://github.com/ferdousbhai/wsb-analyst-mcp
+            description: "Reads WallStreetBets posts and their comments"
           - url: https://github.com/massive-com/mcp_massive
             description: "Calls the Massive.com market-data API"
           - url: https://github.com/shareseer/shareseer-mcp-server
@@ -4399,8 +4403,12 @@ categories:
             description: "Reads financial data from Tushare, Wind, and DataYes"
           - url: https://github.com/financial-datasets/mcp-server
             description: "Reads income statements, prices, and market news"
+          - url: https://github.com/ferdousbhai/investor-agent
+            description: "Researches stocks for a long-term investor"
           - url: https://github.com/stefanoamorelli/sec-edgar-mcp
             description: "Reads SEC filings, statements, and insider trades"
+          - url: https://github.com/netanelavr/trading-mcp
+            description: "Screens stocks and reads filings, sentiment, and news"
           - url: https://github.com/daniel3303/Equibles
             description: "Reads SEC filings, 13F holdings, and daily prices"
           - url: https://github.com/shenqingtech/deepq-financial-toolkit-mcp-server
@@ -4484,10 +4492,16 @@ categories:
             description: "Reads China A-share quotes, basics, and financials"
           - url: https://github.com/Alex2Yang97/yahoo-finance-mcp
             description: "Reads Yahoo Finance quotes, fundamentals, and history"
+          - url: https://github.com/saintdoresh/YFinance-Trader-MCP-ClaudeDesktop
+            description: "Reads Yahoo prices, history, and insiders"
           - url: https://github.com/wbsu2003/stock-scanner-mcp
             description: "Reads stock prices, scores, and technical reports"
+          - url: https://github.com/QuantMLResearch/AI-Kline
+            description: "Charts A-share candles and forecasts a stock"
           - url: https://github.com/zwldarren/akshare-one-mcp
             description: "Reads Chinese stock data through akshare-one"
+          - url: https://github.com/aahl/mcp-aktools
+            description: "Reads stock and crypto quotes, history, and A-share flows"
           - url: https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server
             description: "Reads Financial Modeling Prep market data"
           - url: https://github.com/dragon1086/kospi-kosdaq-stock-server
@@ -4516,12 +4530,8 @@ categories:
             description: "Reads crypto markets and places orders through CCXT"
           - url: https://github.com/lazy-dinosaur/ccxt-mcp
             description: "Trades on crypto exchanges through the CCXT library"
-          - url: https://github.com/ferdousbhai/investor-agent
-            description: "Researches stocks for a long-term investor"
           - url: https://github.com/ferdousbhai/tasty-agent
             description: "Reads a tastytrade account and places orders"
-          - url: https://github.com/ferdousbhai/wsb-analyst-mcp
-            description: "Reads WallStreetBets posts and their comments"
           - url: https://github.com/kukapay/binance-alpha-mcp
           - url: https://github.com/kukapay/freqtrade-mcp
             description: "Controls a Freqtrade crypto bot over its API"
@@ -4541,8 +4551,6 @@ categories:
           - url: https://github.com/ethancod1ng/binance-mcp-server
             description: "Trades Binance spot and reads the account"
           - url: https://github.com/ethancod1ng/bybit-mcp-server
-          - url: https://github.com/mektigboy/server-hyperliquid
-            description: "Reads Hyperliquid prices, candles, and the order book"
           - url: https://github.com/sv/mcp-paradex-py
           - url: https://github.com/taylorwilsdon/quantconnect-mcp
             description: "Writes, backtests, and deploys QuantConnect algorithms"
@@ -4573,22 +4581,14 @@ categories:
             description: "Backtests Taiwan and US stocks on FinLab market data"
           - url: https://github.com/staskh/trading_skills
             description: "Analyzes option trades and can use Interactive Brokers"
-          - url: https://github.com/aahl/mcp-aktools
-            description: "Reads stock and crypto quotes, history, and A-share flows"
-          - url: https://github.com/QuantMLResearch/AI-Kline
-            description: "Charts A-share candles and forecasts a stock"
           - url: https://github.com/guangxiangdebizi/TradingAgents-MCPmode
             description: "Runs several agents for stock analysis and risk"
           - url: https://github.com/Qoyyuum/mcp-metatrader5-server
             description: "Reads MetaTrader 5 data and places trades"
           - url: https://github.com/dfkai/xtquantai
             description: "QMT research skills; the old MCP server is retired"
-          - url: https://github.com/netanelavr/trading-mcp
-            description: "Screens stocks and reads filings, sentiment, and news"
           - url: https://github.com/hypurrquant/perp-cli
             description: "Trades perpetual futures on several decentralized exchanges"
-          - url: https://github.com/saintdoresh/YFinance-Trader-MCP-ClaudeDesktop
-            description: "Reads Yahoo prices, history, and insiders"
           - url: https://github.com/SidneyBissoli/bcb-br-mcp
             description: "MCP server for Brazil Central Bank (BCB) data - Selic, IPCA"
           - url: https://github.com/justadityaraj/amazon-in-mcp
