@@ -1228,6 +1228,7 @@
 - Searches code, call graphs, and git hotspots [srclight/srclight](https://github.com/srclight/srclight) ☆`61`
 - Reads Codacy quality, coverage, and security [codacy/codacy-mcp-server](https://github.com/codacy/codacy-mcp-server) ☆`58`
 - Packs a repository with RepoMix for an agent to read [DeDeveloper23/codebase-mcp](https://github.com/DeDeveloper23/codebase-mcp) ☆`84`
+- Shows a codebase's layout, signatures, and references [srijanshukla18/xray](https://github.com/srijanshukla18/xray) ☆`52`
 - Scans generated code locally, then rescans after fixes [Synvoya/codeinspectus](https://github.com/Synvoya/codeinspectus) ☆`51`
 - Looks up package vulnerabilities in OSV [StacklokLabs/osv-mcp](https://github.com/StacklokLabs/osv-mcp) ☆`46`
 - Maps a codebase so the agent opens fewer files [James-Chahwan/repo-graph](https://github.com/James-Chahwan/repo-graph) ☆`46`
@@ -1958,61 +1959,58 @@
 - Reads and changes VRChat friends, avatars, worlds, and groups [sawa-zen/vrchat-mcp](https://github.com/sawa-zen/vrchat-mcp) ☆`72`
 - Lets Claude Desktop control the Godot editor and import Meshy meshes [Dokujaa/Godot-MCP](https://github.com/Dokujaa/Godot-MCP) ☆`55`
 - Gives agents chess domain knowledge [jalpp/chessagine-mcp](https://github.com/jalpp/chessagine-mcp) ☆`36`
-- Unity scenes, assets, animation and playtests [german-krasnikov/unity-biome-mcp](https://github.com/german-krasnikov/unity-biome-mcp) ☆`34`
-- Debug events, edit maps and playtest RPG Maker MV [DiegoLopez0208/RpgMakerMVUltimate-MCP](https://github.com/DiegoLopez0208/RpgMakerMVUltimate-MCP) ☆`34`
-- Dungeons and Dragons 5e rules, spells and monsters [procload/dnd-mcp](https://github.com/procload/dnd-mcp) ☆`56`
-- MCP server for AI-assisted retro game development with Pyxel [kitao/pyxel-mcp](https://github.com/kitao/pyxel-mcp) ☆`33`
-- Quint definition of Dungeons and Dragons 5e core rules [dearlordylord/5e-quint](https://github.com/dearlordylord/5e-quint) ☆`33`
-- Pure python Unreal Engine MCP server [runeape-sats/unreal-mcp](https://github.com/runeape-sats/unreal-mcp) ☆`47`
-- Shared server behind the Unity, Godot and Unreal plugins [IvanMurzak/GameDev-MCP-Server](https://github.com/IvanMurzak/GameDev-MCP-Server) ☆`24`
-- Play and analyze games on Lichess [karayaman/lichess-mcp](https://github.com/karayaman/lichess-mcp) ☆`21`
-- MCP Server for Arknights PRTS Wiki and local game data [3aKHP/prts-mcp](https://github.com/3aKHP/prts-mcp) ☆`16`
-- Look up Magic: The Gathering cards on Scryfall [cryppadotta/scryfall-mcp](https://github.com/cryppadotta/scryfall-mcp) ☆`37`
-- League of Legends MCP Server [jifrozen0110/mcp-riot](https://github.com/jifrozen0110/mcp-riot) ☆`27`
-- MCP server for playing chess against AI [jiayao/mcp-chess](https://github.com/jiayao/mcp-chess) ☆`23`
-- Unreal-blender-mcp [tahooki/unreal-blender-mcp](https://github.com/tahooki/unreal-blender-mcp) ☆`22`
-- MCP server connecting AI systems to Stockfish chess engine [sonirico/mcp-stockfish](https://github.com/sonirico/mcp-stockfish) ☆`16`
+- Inspects and edits Unity scenes and runs playtests [german-krasnikov/unity-biome-mcp](https://github.com/german-krasnikov/unity-biome-mcp) ☆`34`
+- Debugs MV events, edits maps, and playtests [DiegoLopez0208/RpgMakerMVUltimate-MCP](https://github.com/DiegoLopez0208/RpgMakerMVUltimate-MCP) ☆`34`
+- Reads D&D 5e spells, monsters, classes, and equipment [procload/dnd-mcp](https://github.com/procload/dnd-mcp) ☆`56`
+- Runs Pyxel games headlessly and returns screenshots and state [kitao/pyxel-mcp](https://github.com/kitao/pyxel-mcp) ☆`33`
+- Runs SRD 5.2.1 character creation, sheets, and battles [dearlordylord/5e-quint](https://github.com/dearlordylord/5e-quint) ☆`33`
+- Arranges Unreal 5.3 assets and creates primitive meshes [runeape-sats/unreal-mcp](https://github.com/runeape-sats/unreal-mcp) ☆`47`
+- Hosts MCP for the Unity, Godot, and Unreal plugins [IvanMurzak/GameDev-MCP-Server](https://github.com/IvanMurzak/GameDev-MCP-Server) ☆`24`
+- Plays, analyzes, and joins tournaments on Lichess [karayaman/lichess-mcp](https://github.com/karayaman/lichess-mcp) ☆`21`
+- Reads Arknights lore, operator files, and voice lines [3aKHP/prts-mcp](https://github.com/3aKHP/prts-mcp) ☆`16`
+- Looks up Magic card details, rulings, and prices [cryppadotta/scryfall-mcp](https://github.com/cryppadotta/scryfall-mcp) ☆`37`
+- Reads League of Legends ranks, mastery, and matches [jifrozen0110/mcp-riot](https://github.com/jifrozen0110/mcp-riot) ☆`27`
+- Plays chess against the connected language model [jiayao/mcp-chess](https://github.com/jiayao/mcp-chess) ☆`23`
+- Controls Blender and Unreal Engine from one server [tahooki/unreal-blender-mcp](https://github.com/tahooki/unreal-blender-mcp) ☆`22`
+- Sends positions to the Stockfish chess engine [sonirico/mcp-stockfish](https://github.com/sonirico/mcp-stockfish) ☆`16`
 ## Healthcare & Bioinformatics
 
-- BioMCP: Biomedical Model Context Protocol [genomoncology/biomcp](https://github.com/genomoncology/biomcp) ☆`692`
-- Apple Health data queries with DuckDB [the-momentum/apple-health-mcp-server](https://github.com/the-momentum/apple-health-mcp-server) ☆`292`
-- MCP server for nutrition data and analysis [deadletterq/mcp-opennutrition](https://github.com/deadletterq/mcp-opennutrition) ☆`217`
-- FHIR healthcare API integration [wso2/fhir-mcp-server](https://github.com/wso2/fhir-mcp-server) ☆`139`
-- MCP server for medical data processing [JamesANZ/medical-mcp](https://github.com/JamesANZ/medical-mcp) ☆`124`
-- DICOM server (PACS) interaction [ChristianHinge/dicom-mcp](https://github.com/ChristianHinge/dicom-mcp) ☆`109`
-- Google Health, Fitbit and Pixel Watch data [davidmosiah/google-health-mcp](https://github.com/davidmosiah/google-health-mcp) ☆`91`
-- Unofficial Mi Fitness export to SQLite, CSV and JSON [shkyyy18/mi_fitness_data_bridge](https://github.com/shkyyy18/mi_fitness_data_bridge) ☆`90`
-- One API for Apple Health, Oura, WHOOP and Fitbit [soma-intelligence/open-health-sync](https://github.com/soma-intelligence/open-health-sync) ☆`88`
-- FHIR MCP Server for handling medical data standard. [the-momentum/fhir-mcp-server](https://github.com/the-momentum/fhir-mcp-server) ☆`102`
-- MCP server for X-ray analysis [srijanshukla18/xray](https://github.com/srijanshukla18/xray) ☆`52`
-- Spatial transcriptomics via natural language (Python/R) [cafferychen777/ChatSpatial](https://github.com/cafferychen777/ChatSpatial) ☆`51`
-- MCP server for Withings health data integration [akutishevsky/withings-mcp](https://github.com/akutishevsky/withings-mcp) ☆`49`
+- Searches biomedical sources and analyzes local studies [genomoncology/biomcp](https://github.com/genomoncology/biomcp) ☆`692`
+- Superseded; Open Wearables syncs Apple Health [the-momentum/apple-health-mcp-server](https://github.com/the-momentum/apple-health-mcp-server) ☆`292`
+- Reads OpenNutrition foods, nutrients, and barcodes [deadletterq/mcp-opennutrition](https://github.com/deadletterq/mcp-opennutrition) ☆`217`
+- Searches a FHIR server and filters results with FHIRPath [wso2/fhir-mcp-server](https://github.com/wso2/fhir-mcp-server) ☆`139`
+- Reads FDA, WHO, PubMed, and RxNorm without an API key [JamesANZ/medical-mcp](https://github.com/JamesANZ/medical-mcp) ☆`124`
+- Queries, reads, and moves studies on a DICOM server [ChristianHinge/dicom-mcp](https://github.com/ChristianHinge/dicom-mcp) ☆`109`
+- Reads Fitbit and Pixel Watch data through Google Health [davidmosiah/google-health-mcp](https://github.com/davidmosiah/google-health-mcp) ☆`91`
+- Exports Mi Fitness data to local SQLite, CSV, and JSON [shkyyy18/mi_fitness_data_bridge](https://github.com/shkyyy18/mi_fitness_data_bridge) ☆`90`
+- Collects many wearables into one local health API [soma-intelligence/open-health-sync](https://github.com/soma-intelligence/open-health-sync) ☆`88`
+- Creates, reads, and updates records on a FHIR server [the-momentum/fhir-mcp-server](https://github.com/the-momentum/fhir-mcp-server) ☆`102`
+- Runs spatial transcriptomics analysis through named tools [cafferychen777/ChatSpatial](https://github.com/cafferychen777/ChatSpatial) ☆`51`
+- Reads Withings sleep, weight, workouts, and heart data [akutishevsky/withings-mcp](https://github.com/akutishevsky/withings-mcp) ☆`49`
 - Drives 3D Slicer from an agent [zhaoyouj/mcp-slicer](https://github.com/zhaoyouj/mcp-slicer) ☆`48`
-- Unofficial Python client for the Fitatu food API [Jezue/fitatu_library](https://github.com/Jezue/fitatu_library) ☆`29`
-- Unofficial bridge from a Bee wearable lifelog to an assistant [OkGoDoIt/beemcp](https://github.com/OkGoDoIt/beemcp) ☆`51`
-- MCP server for OMOP medical data standard [OHNLP/omop_mcp](https://github.com/OHNLP/omop_mcp) ☆`44`
-- Local-first MCP server for personal health data (Apple [Thecimal/quantified-self-mcp](https://github.com/Thecimal/quantified-self-mcp) ☆`23`
-- Search and analyze ENCODE ChIP-seq, ATAC-seq and RNA-seq data [ammawla/encode-toolkit](https://github.com/ammawla/encode-toolkit) ☆`20`
-- ICD-11, LOINC, RxNorm, MeSH and related codes [SidneyBissoli/medical-terminologies-mcp](https://github.com/SidneyBissoli/medical-terminologies-mcp) ☆`18`
-- MCP server giving AI assistants verifiable access to PubMed [nickjlamb/pubcrawl](https://github.com/nickjlamb/pubcrawl) ☆`16`
-- MCP server for Oura API integration [tomekkorbak/oura-mcp-server](https://github.com/tomekkorbak/oura-mcp-server) ☆`38`
-- MCP (Model Context Protocol) server for biothings [longevity-genie/biothings-mcp](https://github.com/longevity-genie/biothings-mcp) ☆`37`
-- Bioinformatic gget functions [longevity-genie/gget-mcp](https://github.com/longevity-genie/gget-mcp) ☆`32`
-- Jewish library texts for a model [Sivan22/mcp-otzaria-server](https://github.com/Sivan22/mcp-otzaria-server) ☆`23`
-- MCP for the open-genes [longevity-genie/opengenes-mcp](https://github.com/longevity-genie/opengenes-mcp) ☆`21`
-- BioMCP: Enabling agent-based biomedical R&D [acashmoney/bio-mcp](https://github.com/acashmoney/bio-mcp) ☆`20`
-- Create and read openEHR health records [deak-ai/openehr-mcp-server](https://github.com/deak-ai/openehr-mcp-server) ☆`18`
+- Unofficial client that reads and writes a Fitatu diary [Jezue/fitatu_library](https://github.com/Jezue/fitatu_library) ☆`29`
+- Reads unofficial Bee conversations, facts, and locations [OkGoDoIt/beemcp](https://github.com/OkGoDoIt/beemcp) ☆`51`
+- Maps clinical terms to OMOP concepts [OHNLP/omop_mcp](https://github.com/OHNLP/omop_mcp) ☆`44`
+- Reads local health exports and marks how strong a claim is [Thecimal/quantified-self-mcp](https://github.com/Thecimal/quantified-self-mcp) ☆`23`
+- Searches ENCODE sequencing data and runs analysis pipelines [ammawla/encode-toolkit](https://github.com/ammawla/encode-toolkit) ☆`20`
+- Looks up ICD-11, LOINC, RxNorm, MeSH, and ATC [SidneyBissoli/medical-terminologies-mcp](https://github.com/SidneyBissoli/medical-terminologies-mcp) ☆`18`
+- Reads Oura sleep, readiness, and resilience [tomekkorbak/oura-mcp-server](https://github.com/tomekkorbak/oura-mcp-server) ☆`38`
+- Reads biomedical records from BioThings.io [longevity-genie/biothings-mcp](https://github.com/longevity-genie/biothings-mcp) ☆`37`
+- Runs gget searches for genes, sequences, and expression [longevity-genie/gget-mcp](https://github.com/longevity-genie/gget-mcp) ☆`32`
+- Reads aging and longevity data from OpenGenes [longevity-genie/opengenes-mcp](https://github.com/longevity-genie/opengenes-mcp) ☆`21`
+- Analyzes protein active sites and finds disease-related proteins [acashmoney/bio-mcp](https://github.com/acashmoney/bio-mcp) ☆`20`
+- Creates openEHR compositions on an EHRbase server [deak-ai/openehr-mcp-server](https://github.com/deak-ai/openehr-mcp-server) ☆`18`
 ## LLM Bridges
 
-- Official Perplexity API MCP server [perplexityai/modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) ☆`2,691`
-- MCP server for Gemini CLI with large file analysis [jamubc/gemini-mcp-tool](https://github.com/jamubc/gemini-mcp-tool) ☆`2,326`
-- OpenAI-compatible endpoint calling MCP tools [SecretiveShell/MCP-Bridge](https://github.com/SecretiveShell/MCP-Bridge) ☆`921`
-- MCP server for DeepSeek language models [DMontgomery40/deepseek-mcp-server](https://github.com/DMontgomery40/deepseek-mcp-server) ☆`366`
-- MCP server to consult a language model with large context size [szeider/consult7](https://github.com/szeider/consult7) ☆`294`
-- MCP server implementation for Google's Gemini API [aliargun/mcp-server-gemini](https://github.com/aliargun/mcp-server-gemini) ☆`266`
-- MCP bridge to query multiple OpenAI-compatible LLMs [nesquikm/mcp-rubber-duck](https://github.com/nesquikm/mcp-rubber-duck) ☆`184`
-- MCP Server for using any LLM as a Tool [pyroprompts/any-chat-completions-mcp](https://github.com/pyroprompts/any-chat-completions-mcp) ☆`166`
-- Chat and media generation on OpenRouter [stabgan/openrouter-mcp-multimodal](https://github.com/stabgan/openrouter-mcp-multimodal) ☆`105`
+- Runs official Perplexity search and research [perplexityai/modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) ☆`2,691`
+- Asks the Gemini CLI to analyze large files and codebases [jamubc/gemini-mcp-tool](https://github.com/jamubc/gemini-mcp-tool) ☆`2,326`
+- Deprecated; Open WebUI now calls MCP tools directly [SecretiveShell/MCP-Bridge](https://github.com/SecretiveShell/MCP-Bridge) ☆`921`
+- Calls DeepSeek chat, vision, files, and completions [DMontgomery40/deepseek-mcp-server](https://github.com/DMontgomery40/deepseek-mcp-server) ☆`366`
+- Sends large file sets to a long-context model on OpenRouter [szeider/consult7](https://github.com/szeider/consult7) ☆`294`
+- Calls Gemini chat, vision, and embeddings [aliargun/mcp-server-gemini](https://github.com/aliargun/mcp-server-gemini) ☆`266`
+- Asks several model APIs and coding-agent CLIs [nesquikm/mcp-rubber-duck](https://github.com/nesquikm/mcp-rubber-duck) ☆`184`
+- Calls an OpenAI-compatible chat API as a tool [pyroprompts/any-chat-completions-mcp](https://github.com/pyroprompts/any-chat-completions-mcp) ☆`166`
+- Chats and generates images, audio, and video [stabgan/openrouter-mcp-multimodal](https://github.com/stabgan/openrouter-mcp-multimodal) ☆`105`
 - Bridge AI agents to Google Gemini via CLI [eLyiN/gemini-bridge](https://github.com/eLyiN/gemini-bridge) ☆`102`
 - MCP server for Gemini CLI integration [choplin/mcp-gemini-cli](https://github.com/choplin/mcp-gemini-cli) ☆`100`
 - Hand heavy tasks from Claude Code to the Antigravity CLI [sshahzaiib/agy-bridge](https://github.com/sshahzaiib/agy-bridge) ☆`74`
@@ -2730,8 +2728,8 @@
 - A MCP server for PubMed data [grll/pubmedmcp](https://github.com/grll/pubmedmcp) ☆`123`
 - Search papers on Semantic Scholar and Crossref [afrise/academic-search-mcp-server](https://github.com/afrise/academic-search-mcp-server) ☆`119`
 - Research workspace over Zotero, Obsidian and NotebookLM [WenyuChiou/research-hub](https://github.com/WenyuChiou/research-hub) ☆`75`
-- Search Zotero, add by DOI and pull PDF page images [oscardvs/zoteus](https://github.com/oscardvs/zoteus) ☆`70`
 - Wolfram Alpha integration for Python [akalaric/mcp-wolframalpha](https://github.com/akalaric/mcp-wolframalpha) ☆`88`
+- Search Zotero, add by DOI and pull PDF page images [oscardvs/zoteus](https://github.com/oscardvs/zoteus) ☆`70`
 - Search and manage a Mendeley library [pallaprolus/mendeley-mcp](https://github.com/pallaprolus/mendeley-mcp) ☆`56`
 - Parse and format academic references [HzaCode/OneCite](https://github.com/HzaCode/OneCite) ☆`68`
 - Access DBLP computer science bibliography [szeider/mcp-dblp](https://github.com/szeider/mcp-dblp) ☆`48`
@@ -2740,6 +2738,7 @@
 - Papers, citations and authors on Semantic Scholar [smaniches/semantic-scholar-mcp](https://github.com/smaniches/semantic-scholar-mcp) ☆`30`
 - MCP PubMed Search Server [wavelovey/pubmed_search](https://github.com/wavelovey/pubmed_search) ☆`46`
 - ArXiv API via natural language [prashalruchiranga/arxiv-mcp-server](https://github.com/prashalruchiranga/arxiv-mcp-server) ☆`41`
+- Reads PubMed, Europe PMC, drug labels, and trials [nickjlamb/pubcrawl](https://github.com/nickjlamb/pubcrawl) ☆`16`
 - MCP server for Zotero 10+ [dvdsosa/zotero-native-mcp](https://github.com/dvdsosa/zotero-native-mcp) ☆`17`
 - Access bioRxiv papers [JackKuo666/bioRxiv-MCP-Server](https://github.com/JackKuo666/bioRxiv-MCP-Server) ☆`27`
 - MCP interface for PapersWithCode API [hbg/mcp-paperswithcode](https://github.com/hbg/mcp-paperswithcode) ☆`26`
@@ -2771,6 +2770,7 @@
 - One MCP search across open-access museum collections (The Met [cfpramod/open-museum-mcp](https://github.com/cfpramod/open-museum-mcp) ☆`16`
 - MCP server for multi-chat capabilities [siva010928/multi-chat-mcp-server](https://github.com/siva010928/multi-chat-mcp-server) ☆`27`
 - Ticketmaster Discovery API [delorenj/mcp-server-ticketmaster](https://github.com/delorenj/mcp-server-ticketmaster) ☆`24`
+- Searches Jewish texts and literature [Sivan22/mcp-otzaria-server](https://github.com/Sivan22/mcp-otzaria-server) ☆`23`
 - Add biblical context to your generative AI applications [Trevato/bible-mcp](https://github.com/Trevato/bible-mcp) ☆`17`
 
 <a id="search--extraction--news--content"></a>
