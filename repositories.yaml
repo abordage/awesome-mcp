@@ -5515,7 +5515,7 @@ categories:
       - name: Video
         repos:
           - url: https://github.com/liufeng124lwx-ux/video2mp4-mcp
-            description: "Hosted Streamable HTTP server (OAuth 2.1/API key) to resolve public video URLs and issue MP4/MP3 links (video2mp4.com)"
+            description: "Turns a public video link into an MP4 or MP3 download"
           - url: https://github.com/klingai-tech/claude-plugin
             description: "Claude Code plugin client for Kling hosted image"
           - url: https://github.com/bogdanminko/zapcap-mcp-server
