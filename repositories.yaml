@@ -5258,15 +5258,16 @@ categories:
       - url: https://github.com/explorium-ai/vibeprospecting-mcp
         description: "Finds companies and builds B2B lead lists"
       - url: https://github.com/AdsMCP/tiktok-ads-mcp-server
-        description: TikTok Ads Marketing API integration via MCP
+        description: "Reads TikTok Ads campaigns, audiences, and spend"
       - url: https://github.com/louis030195/apollo-io-mcp
       - url: https://github.com/gomarble-ai/facebook-ads-mcp-server
         description: "Reads and manages Meta ads on this machine"
       - url: https://github.com/gomarble-ai/google-ads-mcp-server
-        description: Google Ads performance data analysis
+        description: "Queries Google Ads with GAQL and keyword ideas"
       - url: https://github.com/MarketplaceAdPros/amazon-ads-mcp-server
+        description: "Reads Amazon Ads, sellers, vendors, and AMC"
       - url: https://github.com/open-strategy-partners/osp_marketing_tools
-        description: MCP server for marketing automation tools
+        description: "Builds value maps and edits marketing copy"
       - url: https://github.com/Parsegl/parse-mcp
         description: Look up how any brand surfaces in ChatGPT and Google AI Overviews
       - url: https://github.com/pipeboard-co/meta-ads-mcp
@@ -5274,8 +5275,9 @@ categories:
       - url: https://github.com/get-mcp-ads/meta-ads-mcp-server
         description: "Meta Ads: 42 read tools, 24 opt-in previewed writes"
       - url: https://github.com/stape-io/stape-mcp-server
-        description: Stape API for Claude, Cursor, and other AI clients
+        description: "Sets up Stape server-side tagging containers"
       - url: https://github.com/stape-io/google-tag-manager-mcp-server
+        description: "Manages Google Tag Manager containers"
       - url: https://github.com/tomba-io/tomba-mcp-server
       - url: https://github.com/mackenly/mcp-fathom-analytics
       - url: https://github.com/AudienseCo/mcp-audiense-insights
@@ -5287,7 +5289,7 @@ categories:
       - url: https://github.com/kontent-ai/mcp-server
       - url: https://github.com/plainsignal/plainsignal-mcp
       - url: https://github.com/Kiran1689/storyblok-mcp-server
-        description: MCP server for Storyblok CMS management
+        description: "Manages Storyblok stories, components, and assets"
       - url: https://github.com/louis030195/gptzero-mcp
       - url: https://github.com/posthog/mcp
       - url: https://github.com/andreycretsu/cueston-mcp
@@ -5295,18 +5297,19 @@ categories:
       - url: https://github.com/talknerdytome-labs/facebook-ads-library-mcp
         description: Facebook Ads Library search and access
       - url: https://github.com/surendranb/google-analytics-mcp
-        description: Google Analytics 4 data access
+        description: "Queries GA4 reports with schema lookup and totals"
       - url: https://github.com/cnych/seo-mcp
-        description: SEO tool based on Ahrefs data
+        description: "Reads Ahrefs backlinks, keywords, and traffic"
       - url: https://github.com/builtwith/mcp
+        description: "Looks up the technologies a website uses"
       - url: https://github.com/commercelayer/mcp-server-metrics
       - url: https://github.com/hunter-io/hunter-mcp
         description: "Provides integration between the Hunter API and any LLM provider"
       - url: https://github.com/azerion/improvedigital-publisher-mcp-server
       - url: https://github.com/iOSDevSK/mcp-for-woocommerce
-        description: "WooCommerce MCP Server — WordPress community plugin"
+        description: "Reads a public WooCommerce catalog and its pages"
       - url: https://github.com/microsoft/clarity-mcp-server
-        description: Microsoft Clarity integration
+        description: "Reads Clarity analytics, recordings, and AI citations"
       - url: https://github.com/PostIdentity/mcp-server
       - url: https://github.com/semilattice-research/mcp
         description: "Tests content, personalizes features, and A/B decisions."
@@ -5316,11 +5319,11 @@ categories:
       - url: https://github.com/metricool/mcp-metricool
         description: Metricool API integration
       - url: https://github.com/jonathan-politzki/smartlead-mcp-server
-        description: Smartlead MCP deployment
+        description: "Manages Smartlead campaigns, leads, and stats"
       - url: https://github.com/gvaibhav/TAM-MCP-Server
-        description: Market sizing and TAM/SAM analysis
+        description: "Estimates TAM and SAM from public economic data"
       - url: https://github.com/amekala/ads-mcp
-        description: Google, Meta, LinkedIn, and TikTok campaign management
+        description: "Manages Google, Meta, Amazon, LinkedIn, TikTok, and ChatGPT ads"
       - url: https://github.com/nowork-studio/toprank
         description: Google Ads diagnosis, recommendations, and edits
       - url: https://github.com/nowork-studio/NotFair
@@ -5358,25 +5361,25 @@ categories:
       - url: https://github.com/burmanharry/spillmark-mcp
         description: "Amazon ads calculators and supplement listing checks over MCP."
       - url: https://github.com/bzsasson/screaming-frog-mcp
-        description: "Run Screaming Frog crawls and read the exports"
+        description: "Runs headless Screaming Frog crawls and reads exports"
       - url: https://github.com/mikusnuz/meta-ads-mcp
-        description: "Facebook and Instagram ad campaigns through the Marketing API"
+        description: "Manages Facebook and Instagram campaigns, ads, and audiences"
       - url: https://github.com/brandu-mos/konquest-meta-ads-mcp
-        description: "Create and review Meta ads, with a safety check"
+        description: "Creates and reviews Meta ads behind a safety check"
       - url: https://github.com/AKzar1el/mcp-geo
-        description: "Track how AI search engines cite a brand"
+        description: "Tracks brand mentions and citations in AI answers"
       - url: https://github.com/damientilman/mailchimp-mcp-server
-        description: "Campaigns, audiences and reports in Mailchimp"
+        description: "Manages Mailchimp campaigns, audiences, and reports"
       - url: https://github.com/Synter-Media-AI/mcp-server
-        description: "Read many ad platforms, and write to a smaller verified set"
+        description: "Reads dozens of ad platforms and can edit campaigns"
       - url: https://github.com/MatiousCorp/google-ad-manager-mcp
-        description: "Campaigns, orders and creatives in Google Ad Manager"
+        description: "Manages orders and creatives in Google Ad Manager"
       - url: https://github.com/Himanshu-Sangshetti/posy
         description: "A link-in-bio page that looks hand-made"
       - url: https://github.com/AppVisionOS/apple-search-ads-mcp
         description: "MCP server exposing the full Apple Ads (Search Ads) Campaign Management API v5 - 74 typed tools"
       - url: https://github.com/askads/mcp-vk-ads
-        description: "MCP server for the VK Ads API: manage campaigns, ad groups, ads"
+        description: "Manages VK Ads campaigns, bids, and statistics"
       - url: https://github.com/sharozdawa/ai-visibility
         description: "Track your brand visibility across ChatGPT, Perplexity, Claude, and Gemini. Open source alternative to Otterly/AthenaHQ."
       - url: https://github.com/acamolese/google-search-console-mcp
@@ -5408,19 +5411,19 @@ categories:
       - url: https://github.com/nar-vardanyan/frank-mcp
         description: "Hosted MCP for AI-moderated voice interviews"
       - url: https://github.com/saurabhsharma2u/search-console-mcp
-        description: "Search Console, Bing Webmaster, AdSense and GA4"
+        description: "Reads Search Console, Bing, AdSense, and GA4"
       - url: https://github.com/needle-ai/needle-mcp
-        description: "Find perfect leads and run outreach campaigns on Linkedin, email"
+        description: "Builds leads and runs LinkedIn, Instagram, and email outreach"
       - url: https://github.com/ahonn/mcp-server-gsc
-        description: Google Search Console data access
+        description: "Queries and diagnoses Google Search Console data"
       - url: https://github.com/sensai-academy/sensai-gsc
         description: "Read-only Google Search Console MCP server and CLI by SensAI"
       - url: https://github.com/ictinnovations/ictbroadcast-mcp
-        description: "Start, stop and watch ICTBroadcast campaigns"
+        description: "Reads ICTBroadcast voice, SMS, and fax campaigns"
       - url: https://github.com/isiahw1/mcp-server-bing-webmaster
-        description: Bing Webmaster Tools for SEO and analytics
+        description: "Reads Bing Webmaster traffic and submits URLs"
       - url: https://github.com/damionrashford/RivalSearchMCP
-        description: MCP server for competitive search analysis
+        description: "Searches the web, social, news, and academic sources"
       - url: https://github.com/fortytwode/10xer
         description: "MCP server for Facebook Ads data, insights, and accounts"
       - url: https://github.com/proxy-intell/facebook-ads-library-mcp
@@ -5434,6 +5437,7 @@ categories:
       - url: https://github.com/googleanalytics/google-analytics-mcp
         description: "Reads Google Analytics reports and live data"
       - url: https://github.com/dataforseo/mcp-server-typescript
+        description: "Calls the DataForSEO API and reads its docs"
       - url: https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts
         description: Track US TikTok Shop competitor price changes
       - url: https://github.com/tekliner/improvado-mcp
@@ -5443,52 +5447,54 @@ categories:
       - name: 3D & Animation
         repos:
           - url: https://github.com/abhiemj/manim-mcp-server
-            description: Manim animation code execution
+            description: "Runs Manim code and returns the rendered video"
           - url: https://github.com/jangtrinh/design-os-3d-blender
             description: "Models and checks Blender parts for 3D printing"
           - url: https://github.com/ahujasid/blender-mcp
             description: Blender 3D modeling with Claude AI
           - url: https://github.com/diivi/aseprite-mcp
+            description: "Draws and animates pixel art in Aseprite"
           - url: https://github.com/PatrickPalmer/MayaMCP
-            description: Autodesk Maya 3D integration
+            description: "Creates objects, materials, and scenes in Maya"
           - url: https://github.com/AIDC-AI/Pixelle-MCP
-            description: Multimodal AIGC with ComfyUI + MCP
+            description: "Turns ComfyUI workflows into image, audio, and video tools"
           - url: https://github.com/8beeeaaat/touchdesigner-mcp
+            description: "Creates, edits, and queries nodes in TouchDesigner"
           - url: https://github.com/dylanroscover/Embody
-            description: "Inspect and edit a TouchDesigner network"
+            description: "Builds and versions a live TouchDesigner network"
           - url: https://github.com/DeemosTech/rodin-api-mcp
           - url: https://github.com/pranav-deshmukh/blender-mcp
-            description: Blender 3D modeling integration
+            description: "Controls a live Blender scene over JSON and TCP"
           - url: https://github.com/junmer/mcp-server-lottiefiles
-            description: Search and retrieve Lottie animations from LottieFiles
+            description: "Searches LottieFiles and returns animation details"
           - url: https://github.com/wilsonchenghy/ShaderToy-MCP
-            description: Create and explore GLSL shaders on ShaderToy
+            description: "Searches ShaderToy and reads shader source"
           - url: https://github.com/mhyrr/sketchup-mcp
-            description: "Sketchup Model Context Protocol"
+            description: "Creates and edits components in a live SketchUp model"
           - url: https://github.com/FishWoWater/trellis_blender
-            description: "Blender plugin for TRELLIS text-to-3D and image-to-3D"
+            description: "Generates Blender meshes from text or an image"
           - url: https://github.com/BearNetwork-BRNKC/SketchUp-MCP
-            description: "SketchUp-MCP For AI"
+            description: "Drives SketchUp in Traditional Chinese"
           - url: https://github.com/mordor-forge/trident-mcp
             description: "Unofficial MCP server for the Tripo 3D API (v3)"
           - url: https://github.com/dhakalnirajan/blender-open-mcp
-            description: "MCP for Blender Using Open Weights Models"
+            description: "Drives Blender and can switch Ollama or other models"
           - url: https://github.com/Pantani/tdmcp
-            description: "Build a playable TouchDesigner network from a description"
+            description: "Builds a playable TouchDesigner network from a description"
           - url: https://github.com/mintdotgg/mint-threejs-skills
-            description: "Three.js agent skills using the hosted Mint MCP for 3D"
+            description: "Helps agents build Three.js apps with Mint 3D models"
           - url: https://github.com/ThreeNativeHQ/threenative-sculpt-mcp
             description: "Gated reference-image to Three.js workflow"
       - name: 3D Printing
         repos:
           - url: https://github.com/DMontgomery40/mcp-3D-printer-server
-            description: "Start and watch prints on common printer APIs"
+            description: "Starts prints and slices on common printer APIs"
           - url: https://github.com/MaxEllis/orcaslicer-mcp
-            description: "Load a model in OrcaSlicer, tune settings and slice it"
+            description: "Loads a model in OrcaSlicer, tunes settings, and slices"
           - url: https://github.com/codeofaxel/Kiln
-            description: "3D-printing workflow an agent can drive"
+            description: "Designs, slices, prints, and versions each 3D model"
           - url: https://github.com/OctoEverywhere/mcp
-            description: 3D printing live status and control
+            description: "Reads hosted printer status and can pause or cancel"
       - name: CAD & Electronics
         repos:
           - url: https://github.com/NonicaTeam/AI-Connector-for-Revit
@@ -5531,7 +5537,7 @@ categories:
           - url: https://github.com/hjbaard/SolidWorks-MCP
             description: "Build and measure parts in a running SolidWorks session"
           - url: https://github.com/pascalorg/editor
-            description: "3D architecture editor that agents drive over MCP"
+            description: "Edits 3D buildings in the browser and over MCP"
           - url: https://github.com/faust-machines/fusion360-mcp-server
       - name: Audio & Music
         repos:
