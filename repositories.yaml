@@ -7321,6 +7321,8 @@ categories:
           - url: https://github.com/cmpxchg16/mcp-ethical-hacking
             description: "Shows sample MCP security flaws for teaching"
           - url: https://github.com/makalin/SecureMCP
+          - url: https://github.com/Marouane2005/AgentTaint
+            description: "Provenance-aware firewall for MCP tool calls"
             description: "Scans MCP apps for token leaks, injection, and rogue servers"
           - url: https://github.com/postralai/masquerade
           - url: https://github.com/moxno/privacyscrubber-mcp
