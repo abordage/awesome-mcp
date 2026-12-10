@@ -509,6 +509,8 @@ categories:
             description: "Working memory and Neo4j GraphRAG FastMCP gateway"
           - url: https://github.com/cachly-dev/cachly-mcp
             description: "Shares a team's fixes and decisions with every AI coding tool"
+          - url: https://github.com/StitchAI/stitch-ai-mcp
+            description: "Creates and retrieves agent memories in named spaces"
       - name: RAG
         repos:
 
@@ -4696,6 +4698,8 @@ categories:
       - url: https://github.com/i-am-bee/acp-mcp
       - url: https://github.com/mcp-use/mcp-use
         description: "Builds MCP apps and servers for agents"
+      - url: https://github.com/2nd1st/open-mcp-apps
+        description: "Saves interactive MCP apps and the data behind them"
       - url: https://github.com/afrise/MCPSharp
         description: "Builds MCP servers and clients in .NET"
       - url: https://github.com/vinkius-labs/mcpfusion
@@ -6531,8 +6535,6 @@ categories:
             description: "Filters and edits TickTick tasks, projects, and tags"
           - url: https://github.com/jimfilippou/things-mcp
           - url: https://github.com/louis030195/toggl-mcp
-          - url: https://github.com/screenpipe/screenpipe
-            description: "Records computer work locally and finds repeated workflows"
           - url: https://github.com/movstox/lazy-toggl-mcp
           - url: https://github.com/stanislavlysenko0912/todoist-mcp-server
             description: "Edits Todoist tasks, projects, and labels"
@@ -6563,8 +6565,6 @@ categories:
           - url: https://github.com/tomelliot/todos-mcp
           - url: https://github.com/hichana/goalstory-mcp
             description: "Guides one GoalMochi goal and writes a story around it"
-          - url: https://github.com/2nd1st/open-mcp-apps
-            description: "Saves interactive MCP apps and the data behind them"
           - url: https://github.com/bit2beat/bitrix24-mcp
             description: "Bitrix24 CRM, tasks, and calendar for Claude"
           - url: https://github.com/gettaskhold/taskhold-plugin
@@ -6609,8 +6609,6 @@ categories:
             description: "Writes and searches notes for people and agents"
           - url: https://github.com/lethain/library-mcp
             description: "Searches a folder of Markdown posts by tag and text"
-          - url: https://github.com/StitchAI/stitch-ai-mcp
-            description: "Creates and retrieves agent memories in named spaces"
           - url: https://github.com/knaisoma/data-olympus
             description: "Stores agent decisions as Markdown and queues edits"
           - url: https://github.com/Destrayon/Connapse
@@ -6639,6 +6637,10 @@ categories:
             description: "Higher-ed IR requests plus IPEDS and College Scorecard SQL"
           - url: https://github.com/vishalsachdev/canvas-mcp
             description: "Reads courses, grades, and files in Canvas LMS"
+      - name: Capture
+        repos:
+          - url: https://github.com/screenpipe/screenpipe
+            description: "Records computer work locally and finds repeated workflows"
   - name: Research & Science
     repos:
       - url: https://github.com/haoming-luo/agentfem-mcp
