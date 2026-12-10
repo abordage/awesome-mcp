@@ -6650,7 +6650,7 @@ categories:
           - url: https://github.com/vishalsachdev/canvas-mcp
             description: "Reads courses, grades, and files in Canvas LMS"
           - url: https://github.com/ltvspot/library-of-alexandria-mcp
-            description: "Search 200,000+ classic books in 25 languages; free preview of every book"
+            description: "Searches classic books and reads summaries and excerpts"
       - name: Capture
         repos:
           - url: https://github.com/screenpipe/screenpipe
