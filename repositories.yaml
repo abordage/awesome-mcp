@@ -6167,7 +6167,7 @@ categories:
           - url: https://github.com/taylorwilsdon/google_workspace_mcp
             description: "Runs Gmail, Calendar, Drive, Docs, and Sheets"
           - url: https://github.com/vakharwalad23/google-mcp
-            description: Gmail, Calendar, and other Google workspace tools
+            description: "Sends Gmail and manages Google Calendar events"
           - url: https://github.com/GongRzhe/Gmail-MCP-Server
             description: Gmail with auto authentication
           - url: https://github.com/Ayush-k-Shukla/gmail-mcp-server
@@ -6186,134 +6186,146 @@ categories:
       - name: Helpdesk & Support
         repos:
           - url: https://github.com/effytech/freshdesk_mcp
-            description: Freshdesk support ticket integration
+            description: "Creates, updates, and searches Freshdesk tickets"
           - url: https://github.com/quickchatai/quickchat-ai-mcp
+            description: "Connects a hosted Quickchat agent to an MCP client"
           - url: https://github.com/echelon-ai-labs/servicenow-mcp
+            description: "Queries and edits ServiceNow records and its catalog"
           - url: https://github.com/devrev/mcp-server
           - url: https://github.com/modesty/fluent-mcp
+            description: "Builds and deploys ServiceNow apps with the Fluent SDK"
           - url: https://github.com/LAHutchins91/desk-mcp
             description: "Desk by Ouroboros Apps - customer support answers, refund rules"
           - url: https://github.com/reminia/zendesk-mcp-server
-            description: "A Model Context Protocol server for Zendesk"
+            description: "Reads and updates Zendesk tickets and help articles"
           - url: https://github.com/michaelrice/zendesk-mcp
             description: "Zendesk MCP server for Claude Code and other MCP clients"
           - url: https://github.com/dkships/pm-copilot
-            description: "Cluster support tickets and requests to see what to build"
+            description: "Clusters support tickets and requests into product themes"
           - url: https://github.com/dbsanfte/topdesk-mcp
             description: "An MCP server for the TopDesk ticketing system"
       - name: Learning & Flashcards
         repos:
           - url: https://github.com/ankimcp/anki-mcp-server
-            description: MCP server for Anki spaced repetition flashcards
+            description: "Reviews due Anki cards and creates notes over stdio"
           - url: https://github.com/rember/rember-mcp
+            description: "Creates Rember flashcards from notes you pass in"
           - url: https://github.com/spacholski1225/anki-connect-mcp
-            description: MCP implementation for Anki Web
+            description: "Adds and searches Anki notes through AnkiConnect"
           - url: https://github.com/ujisati/anki-mcp
           - url: https://github.com/scorzeth/anki-mcp-server
+            description: "Reviews due Anki cards and adds one basic card"
           - url: https://github.com/nietus/anki-mcp
-            description: "Quiz, retention and leeches in Anki, through AnkiConnect"
+            description: "Quizzes due Anki cards and finds leeches"
           - url: https://github.com/jinzcdev/leetcode-mcp-server
-            description: MCP server for LeetCode problems and solutions
+            description: "Searches LeetCode problems on the global and China sites"
           - url: https://github.com/doggybee/mcp-server-leetcode
-            description: MCP server for LeetCode coding challenges
+            description: "Reads LeetCode problems, profiles, and contests"
           - url: https://github.com/CamdenClark/anki-mcp-server
-            description: "Read and review Anki decks through AnkiConnect"
+            description: "Lists Anki decks and adds notes through AnkiConnect"
           - url: https://github.com/jasperket/clanki
-            description: "An MCP server for connecting LLMs with Anki Flashcards."
+            description: "Creates and searches Anki notes, including cloze cards"
       - name: Microsoft 365
         repos:
           - url: https://github.com/InditexTech/mcp-teams-server
-            description: MCP server for Microsoft Teams integration
+            description: "Reads and posts messages in a Microsoft Teams channel"
           - url: https://github.com/XenoXilus/outlook-mcp
             description: "Reads and sends Outlook mail and reads the calendar"
           - url: https://github.com/softeria/ms-365-mcp-server
-            description: Microsoft 365 and Office via Graph API
+            description: "Calls Microsoft 365 mail, calendar, and files"
           - url: https://github.com/Norcim133/OutlookMCPServer
-            description: MCP Server for msgraph - mail, calendar, files
+            description: "Reads Outlook mail and calendar and searches files"
           - url: https://github.com/he-yang/excel-to-json-mcp
           - url: https://github.com/he-yang/json-to-excel-mcp
           - url: https://github.com/GongRzhe/Office-Visio-MCP-Server
             description: Create and edit Microsoft Visio diagrams
           - url: https://github.com/merill/lokka
-            description: MCP for Microsoft 365 and Graph
+            description: "Queries Microsoft 365 and Azure through their APIs"
           - url: https://github.com/pnp/cli-microsoft365-mcp-server
+            description: "Runs Microsoft 365 CLI commands from a prompt"
           - url: https://github.com/GongRzhe/Office-PowerPoint-MCP-Server
             description: PowerPoint manipulation with python-pptx
           - url: https://github.com/GongRzhe/Office-Word-MCP-Server
             description: Create and manipulate Word documents
           - url: https://github.com/ilia-sokolov/OfficeAgent.NET
-            description: "Word, PowerPoint and Excel automation for .NET"
+            description: "Edits Word, PowerPoint, and Excel files from a plan"
           - url: https://github.com/jenstangen1/pptx-xlsx-mcp
-            description: "Antrophics Model context protocol to edit powerpoint files"
+            description: "Drives PowerPoint and Excel through Windows COM"
       - name: Note-taking & Docs
         repos:
           - url: https://github.com/akseyh/bear-mcp-server
+            description: "Reads and searches notes in the Bear database"
           - url: https://github.com/readwiseio/readwise-mcp
             description: "Deprecated; the hosted Readwise server replaces this one"
           - url: https://github.com/bart6114/my-bear-mcp-server
           - url: https://github.com/devroopsaha744/TexMCP
           - url: https://github.com/fajarmf/slite-mcp
           - url: https://github.com/lostintangent/gistpad-mcp
-            description: Personal knowledge and daily notes management
+            description: "Reads and edits GitHub Gists used as daily notes"
           - url: https://github.com/louis030195/easy-obsidian-mcp
+            description: "Searches an Obsidian vault and reads notes"
           - url: https://github.com/RafalWilinski/mcp-apple-notes
-            description: RAG over Apple Notes for Claude
+            description: "Searches Apple Notes with local embeddings"
           - url: https://github.com/sirmews/apple-notes-mcp
           - url: https://github.com/tubasasakunn/context-apps-mcp
           - url: https://github.com/SlideSpeak/slidespeak-mcp
             description: "Creates PowerPoint presentations through SlideSpeak."
           - url: https://github.com/2slides/mcp-2slides
-            description: MCP Server for 2slides - AI agent for PPT generation
+            description: "Generates PowerPoint decks and adds voice narration"
           - url: https://github.com/Rajathbail/hillnote-mcp-server
             description: "Drives the running Hillnote app and its local workspaces."
           - url: https://github.com/ONLYOFFICE/docspace-mcp
+            description: "Manages ONLYOFFICE rooms, files, and permissions"
           - url: https://github.com/joshylchen/zettelkasten_space
           - url: https://github.com/MemTensor/memos-api-mcp
           - url: https://github.com/Piotr1215/mcp-obsidian
+            description: "Reads markdown notes on disk without opening Obsidian"
           - url: https://github.com/danield137/mcp-workflowy
+            description: "Searches and edits lists in Workflowy"
           - url: https://github.com/entanglr/zettelkasten-mcp
-            description: MCP server implementing Zettelkasten knowledge management
+            description: "Creates and links atomic Zettelkasten notes"
           - url: https://github.com/joshylchen/zettelkasten
-            description: Zettelkasten notes with search, links, CLI, API, and web
+            description: "Writes atomic notes and searches their full text"
           - url: https://github.com/gornskew/lisply-mcp
-            description: Manage Lisply lisp-speaking backends
+            description: "Forwards MCP calls to a running Lisply service"
           - url: https://github.com/LAHutchins91/continuity-mcp
             description: "Continuity by Ouroboros Apps - story continuity"
           - url: https://github.com/koruworks/mono
-            description: Local MCP server for Koru, a local-first notes, docs and files app
+            description: "Keeps notes, files, and tasks in a local workspace"
           - url: https://github.com/vasylenko/bear-notes-mcp
-            description: "Notes in the Bear app"
+            description: "Searches a Bear library and edits notes in Bear"
           - url: https://github.com/pinto-notes/pinto-notes
-            description: "Encrypted notes on iPhone and Mac that an assistant can edit"
+            description: "Edits encrypted notes shared between iPhone and Mac"
           - url: https://github.com/Dan8Oren/mcp-apple-notes
             description: "MCP server for Apple Notes - semantic search, folder browsing"
           - url: https://github.com/2b3pro/roam-research-mcp
-            description: "MCP Server and CLI tool for Roam Research Graph Integration"
+            description: "Searches and edits a Roam Research graph"
           - url: https://github.com/dweigend/joplin-mcp-server
-            description: "Search and edit notes in Joplin"
+            description: "Searches and edits notes in Joplin"
           - url: https://github.com/dailydaniel/logseq-mcp
-            description: "simple logseq mcp server"
+            description: "Reads a Logseq graph and writes under an agent prefix"
           - url: https://github.com/Siddhant-K-code/mcp-apple-notes
-            description: "MCP server for apple notes"
+            description: "Unmaintained; creates and searches Apple Notes"
           - url: https://github.com/ailenshen/apple-notes-mcp
-            description: "Read and write Apple Notes"
+            description: "Edits Apple Notes and keeps their native formatting"
           - url: https://github.com/RyoJerryYu/mcp-server-memos-py
-            description: "Search and manage notes on a Memos server"
+            description: "Searches and creates notes on a Memos server"
           - url: https://github.com/9Ninety/MCPNotes
-            description: "Simple notes an assistant can record and look up"
+            description: "Records and looks up notes stored in DynamoDB"
           - url: https://github.com/feuerdev/keep-mcp
+            description: "Searches and edits Google Keep notes and lists"
           - url: https://github.com/yuna0x0/hackmd-mcp
-            description: HackMD note-taking integration
+            description: "Reads and edits HackMD notes and teams"
           - url: https://github.com/paulhkang94/markview
-            description: "Native Mac markdown preview, with Mermaid"
+            description: "Previews Markdown live in a native Mac window"
           - url: https://github.com/JinyangWang27/people-context
-            description: "Local notes about the people in your life, for agents"
+            description: "Stores local facts about people for an agent"
           - url: https://github.com/henilcalagiya/mcp-apple-notes
-            description: "Read and write Apple Notes on this Mac"
+            description: "Reads and edits Apple Notes through AppleScript"
           - url: https://github.com/disco-trooper/apple-notes-mcp
             description: "MCP server for Apple Notes"
           - url: https://github.com/brentmid/evernote-mcp-server
-            description: "Search and read notes in Evernote"
+            description: "Searches and reads notes in Evernote"
       - name: Notion
         repos:
           - url: https://github.com/Badhansen/notion-mcp
