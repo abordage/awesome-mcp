@@ -3926,6 +3926,7 @@ categories:
       - url: https://github.com/AliKarami/MikroMCP
         description: "Operates MikroTik RouterOS routers and SwOS switches"
       - url: https://github.com/espressif/esp-rainmaker-mcp
+        description: "Controls ESP RainMaker devices through the official CLI"
       - url: https://github.com/dvcrn/mcp-server-siri-shortcuts
         description: "Lists, opens, and runs Siri Shortcuts on macOS"
       - url: https://github.com/cobanov/teslamate-mcp
@@ -3964,36 +3965,40 @@ categories:
       - url: https://github.com/tidybytetools/doc2md-lite
         description: "Convert local text PDFs and HTML into clean Markdown"
       - url: https://github.com/8b-is/smart-tree
-        description: Context-aware AI-crafted replacement for tree command
+        description: "Lists a directory tree and searches it for an agent"
       - url: https://github.com/box/mcp-server-box-remote
       - url: https://github.com/exoticknight/mcp-file-merger
+        description: "Merges several files into one"
       - url: https://github.com/hmk/box-mcp-server
       - url: https://github.com/willianpinho/large-file-mcp
-        description: Chunk, search, navigate, and stream large files
+        description: "Chunks, searches, and streams large files"
       - url: https://github.com/mamertofabian/mcp-everything-search
         description: Fast file search across Windows, macOS, Linux
       - url: https://github.com/mark3labs/mcp-filesystem-server
-        description: Go filesystem operations via MCP
+        description: "Reads and writes files on the local filesystem"
       - url: https://github.com/Xuanwo/mcp-server-opendal
+        description: "Lists and reads files through Apache OpenDAL"
       - url: https://github.com/hexitex/MCP-Backup-Server
       - url: https://github.com/efforthye/fast-filesystem-mcp
-        description: High-performance MCP server for file operations
+        description: "Reads and edits local files, including large ones"
       - url: https://github.com/rust-mcp-stack/rust-mcp-filesystem
-        description: Fast async filesystem operations
+        description: "Reads and writes files through an async Rust server"
       - url: https://github.com/ctera/mcp-ctera-edge
       - url: https://github.com/ctera/mcp-ctera-core
       - url: https://github.com/kiteworks/mcp
       - url: https://github.com/NetApp/mcp
+        description: "Connects an agent to NetApp docs, storage, and telemetry"
       - url: https://github.com/putdotio/putio-mcp-server
       - url: https://github.com/vespo92/TrueNasCoreMCP
+        description: "Manages TrueNAS users, storage, and file shares"
       - url: https://github.com/CyberhavenInc/filesystem-mcpignore
       - url: https://github.com/flesler/mcp-files
       - url: https://github.com/kochetkov-ma/brewpage-openapi
         description: "Free HTML/Markdown/KV/JSON/file hosting at brewpage.app"
       - url: https://github.com/j0hanz/filesystem-mcp
-        description: "Search, read and edit files in directories you choose"
+        description: "Searches, reads, and edits files in chosen directories"
       - url: https://github.com/dimitar-grigorov/mcp-file-tools
-        description: "Read and write text files that are not UTF-8"
+        description: "Reads and writes text files in their original encoding"
       - url: https://github.com/drolosoft/go-docs-mcp
         description: "Go MCP server for multi-format document access - PDF, TXT, MD"
       - url: https://github.com/MarceauSolutions/md-to-pdf-mcp
@@ -4007,15 +4012,15 @@ categories:
       - url: https://github.com/Synexiom-Labs/nodiom-mcp
         description: "Let AI agents edit one section of a Markdown file"
       - url: https://github.com/cyanheads/filesystem-mcp-server
-        description: "Search, read and edit files, including directory trees"
+        description: "Searches, reads, and edits files and directory trees"
       - url: https://github.com/alxspiker/mcp-server-ftp
-        description: "Model Context Protocol server for FTP access"
+        description: "Manages files over FTP, FTPS, and SFTP"
       - url: https://github.com/oakenai/mcp-edit-file-lines
-        description: "MCP Server to make line-based edits to a file."
+        description: "Edits a text file by replacing matching lines"
       - url: https://github.com/TexasFortress-AI/rs_filesystem
-        description: "MCP Filesystem tools written in Rust"
+        description: "Lists, reads, and writes files from a Rust server"
       - url: https://github.com/MarcusJellinghaus/mcp-workspace
-        description: "Files, git and GitHub inside a project sandbox"
+        description: "Edits project files and works with git and GitHub"
       - url: https://github.com/gomcpgo/filesys
         description: "Enhanced FileSystem MCP server"
       - url: https://github.com/atom2ueki/mcp-server-synology
@@ -4027,17 +4032,19 @@ categories:
           - url: https://github.com/IMBAwallet/agent-mcp
             description: "Keyless docs & Ed25519 spend MCP for cards, eSIM, gift cards"
           - url: https://github.com/akutishevsky/lunchmoney-mcp
-            description: MCP server for Lunch Money budgeting app
+            description: "Reads Lunch Money accounts, transactions, and budgets"
           - url: https://github.com/iiAtlas/hledger-mcp
+            description: "Queries a local hledger journal, with a read-only mode"
           - url: https://github.com/minhyeoky/mcp-server-ledger
-            description: MCP server for Ledger CLI double-entry accounting
+            description: "Queries a Ledger CLI journal"
           - url: https://github.com/openMF/mcp-mifosx
+            description: "Calls the Mifos X API from an agent"
           - url: https://github.com/openMF/mcp-mifosx-self-service
           - url: https://github.com/XeroAPI/xero-mcp-server
-            description: Xero accounting API integration
+            description: "Manages Xero contacts, accounts, and invoices"
           - url: https://github.com/steuerboard/steuerboard-mcp-typescript
           - url: https://github.com/john-zhang-dev/xero-mcp
-            description: Interact with Xero accounting
+            description: "Connects an agent to a Xero company"
           - url: https://github.com/ChuckBryan/ynabmcpserver
           - url: https://github.com/theluckystrike/mcp-invoice
             description: "Local PDF invoices with sequential numbers and VAT rates"
@@ -4050,45 +4057,45 @@ categories:
           - url: https://github.com/LAHutchins91/deposit-mcp
             description: "Deposit by Ouroboros Apps"
           - url: https://github.com/openaccountants/openaccountants
-            description: "Tax figures for many countries, cited to the statute"
+            description: "Serves tax figures for many countries, cited to law"
           - url: https://github.com/intuit/quickbooks-online-mcp-server
-            description: "Read and update QuickBooks Online"
+            description: "Reads and updates QuickBooks Online"
           - url: https://github.com/ignaciohermosillacornejo/copilot-money-mcp
-            description: "Questions over local Copilot Money data"
+            description: "Queries and edits local Copilot Money data"
           - url: https://github.com/finlynq/finlynq
-            description: "Personal finance app whose data an assistant can query"
+            description: "Queries and updates personal finances in Finlynq"
           - url: https://github.com/henfrydls/actual-budget-mcp
-            description: "Query and update a budget in Actual Budget"
+            description: "Queries and updates an Actual Budget book"
           - url: https://github.com/mathbeal/avenir-mcp
             description: "An unofficial MCP server for YNAB, built for agents"
           - url: https://github.com/ninetails-io/gnucash-mcp
-            description: "Read and write a GnuCash book"
+            description: "Reads and writes a local GnuCash book"
           - url: https://github.com/s-stefanov/actual-mcp
-            description: "Model Context Protocol for Actual Budget API"
+            description: "Reads Actual Budget accounts and transactions"
           - url: https://github.com/calebl/ynab-mcp-server
-            description: "Model Context Protocol for YNAB (you need a budget)"
+            description: "Reads a YNAB plan, and edits it when write mode is on"
           - url: https://github.com/vanto/beanquery-mcp
-            description: "Query a Beancount ledger"
+            description: "Queries a Beancount ledger with BQL"
           - url: https://github.com/norman-finance/norman-mcp-server
-            description: AI-powered bookkeeping and tax automation via MCP
+            description: "Creates Norman invoices and prepares tax returns"
           - url: https://github.com/vanderheijden86/moneybird-mcp-server
-            description: "Moneybird MCP Server - AI-powered bookkeeping"
+            description: "Manages Moneybird contacts, invoices, and payments"
           - url: https://github.com/ComplyEaze/bridge
-            description: "Read a local TallyPrime company and prepare vouchers"
+            description: "Reads a local TallyPrime company and prepares vouchers"
       - name: Crypto & Blockchain
         repos:
           - url: https://github.com/aaronjmars/web3-research-mcp
-            description: "Local crypto token research via CoinGecko and DeFiLlama"
+            description: "Researches crypto tokens from CoinGecko and DeFiLlama"
           - url: https://github.com/AbdelStark/bitcoin-mcp
           - url: https://github.com/ahnlabio/bicscan-mcp
           - url: https://github.com/alchemyplatform/alchemy-mcp-server
-            description: Alchemy blockchain API for AI agents
+            description: "Calls the hosted Alchemy blockchain API"
           - url: https://github.com/anjor/coinmarket-mcp-server
             description: MCP server for CoinMarketCap cryptocurrency data
           - url: https://github.com/araa47/jupiter-mcp
             description: "Swap and place limit orders on Solana through Jupiter"
           - url: https://github.com/armorwallet/armor-crypto-mcp
-            description: Blockchain swaps and strategic planning
+            description: "Swaps tokens and manages wallets in Armor Crypto"
           - url: https://github.com/Bankless/onchain-mcp
           - url: https://github.com/base/base-mcp
             description: MCP server for Base blockchain integration
@@ -4097,7 +4104,7 @@ categories:
           - url: https://github.com/chargebee/agentkit
           - url: https://github.com/Codex-Data/codex-mcp
           - url: https://github.com/coinpaprika/dexpaprika-mcp
-            description: MCP server for DEX trading data and crypto token analytics
+            description: "Reads DEX pools, tokens, and trading activity"
           - url: https://github.com/CryptoRadi/schemaflow-mcp-server
           - url: https://github.com/finmap-org/mcp-server
             description: "The finmap.org MCP server provides comprehensive historical data"
@@ -4125,7 +4132,7 @@ categories:
             description: Crypto Fear & Greed Index data
           - url: https://github.com/kukapay/crypto-funds-mcp
           - url: https://github.com/kukapay/crypto-indicators-mcp
-            description: Cryptocurrency technical analysis indicators
+            description: "Computes crypto indicators and trading signals"
           - url: https://github.com/kukapay/crypto-liquidations-mcp
           - url: https://github.com/kukapay/crypto-news-mcp
           - url: https://github.com/kukapay/crypto-orderbook-mcp
@@ -4170,11 +4177,12 @@ categories:
           - url: https://github.com/kukapay/web3-jobs-mcp
           - url: https://github.com/kukapay/whale-tracker-mcp
           - url: https://github.com/mcpdotdirect/evm-mcp-server
-            description: EVM network interaction for LLMs
+            description: "Calls many Ethereum-compatible networks from an agent"
           - url: https://github.com/mcpdotdirect/starknet-mcp-server
           - url: https://github.com/pwh-pwh/coin-mcp-server
             description: Cryptocurrency info via Bitget API
           - url: https://github.com/QuantGeekDev/coincap-mcp
+            description: "Reads crypto prices and assets from CoinCap"
           - url: https://github.com/Regenerating-World/pix-mcp
           - url: https://github.com/RomThpt/mcp-xrpl
             description: "MCP server for the XRP Ledger on MainNet, TestNet, and DevNet"
@@ -4186,7 +4194,7 @@ categories:
             description: MCP server for cryptocurrency data, analytics and trading signals
           - url: https://github.com/tumf/web3-mcp
           - url: https://github.com/twelvedata/mcp
-            description: MCP server for real-time financial market data access
+            description: "Streams market prices, fundamentals, and indicators"
           - url: https://github.com/wowinter13/solscan-mcp
             description: Solana transaction queries
           - url: https://github.com/wuye-ai/mcp-server-wuye-ai
@@ -4221,15 +4229,15 @@ categories:
             description: TON blockchain interaction
           - url: https://github.com/marctheshark3/ergo-mcp
           - url: https://github.com/atilaahmettaner/tradingview-mcp
-            description: "Screeners and backtests for crypto, stocks and forex"
+            description: "Screens and backtests stocks, crypto, FX, and metals"
           - url: https://github.com/sendaifun/solana-mcp
-            description: "Solana actions through the Solana Agent Kit"
+            description: "Runs Solana transactions and reads account data"
           - url: https://github.com/Scottcjn/rustchain-mcp
-            description: "Wallets, bounties and agent messages in the RustChain network"
+            description: "Runs RustChain wallets, bounties, video, and agent messages"
           - url: https://github.com/lazy-dinosaur/ccxt-mcp
-            description: "Crypto exchange trading through the CCXT library"
+            description: "Trades on crypto exchanges through the CCXT library"
           - url: https://github.com/amygdala-labs/web3-mcp
-            description: "1 MCP to rule all them chains"
+            description: "Reads balances and sends transfers on several chains"
           - url: https://github.com/Nayshins/mcp-server-ccxt
             description: "Cryptocurrency Market Data MCP Server"
           - url: https://github.com/atxp-dev/atxp
@@ -4285,7 +4293,7 @@ categories:
           - url: https://github.com/openSVM/dexscreener-mcp-server
             description: "DEX pairs, tokens and markets from DexScreener"
           - url: https://github.com/TermiX-official/bsc-mcp
-            description: "Send BNB, move BEP-20 tokens and call contracts on BSC"
+            description: "Sends BNB, moves BEP-20 tokens, and calls contracts"
           - url: https://github.com/demcp/demcp-defillama-mcp
             description: "DeFi protocol data from DefiLlama"
           - url: https://github.com/edwin-finance/edwin
