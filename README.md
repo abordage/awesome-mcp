@@ -677,6 +677,7 @@
 - Runs Azure Resource Graph queries [hardik-id/azure-resource-graph-mcp-server](https://github.com/hardik-id/azure-resource-graph-mcp-server) ☆`18`
 - Collects Azure samples for hosting and calling MCP servers [Azure-Samples/mcp](https://github.com/Azure-Samples/mcp) ☆`42`
 - Uploads, lists, and processes files in Tencent COS [Tencent/cos-mcp](https://github.com/Tencent/cos-mcp) ☆`41`
+- Lists and rents Hyperbolic GPU instances [HyperbolicLabs/hyperbolic-mcp](https://github.com/HyperbolicLabs/hyperbolic-mcp) ☆`17`
 - Manages local and remote Docker daemons with typed tools [L337-org/docker-mcp](https://github.com/L337-org/docker-mcp) ☆`17`
 - Manages Qiniu storage, CDN, images, and live streams [qiniu/qiniu-mcp-server](https://github.com/qiniu/qiniu-mcp-server) ☆`39`
 - Runs flyctl commands for Fly.io apps [superfly/flymcp](https://github.com/superfly/flymcp) ☆`34`
@@ -2011,76 +2012,75 @@
 - Asks several model APIs and coding-agent CLIs [nesquikm/mcp-rubber-duck](https://github.com/nesquikm/mcp-rubber-duck) ☆`184`
 - Calls an OpenAI-compatible chat API as a tool [pyroprompts/any-chat-completions-mcp](https://github.com/pyroprompts/any-chat-completions-mcp) ☆`166`
 - Chats and generates images, audio, and video [stabgan/openrouter-mcp-multimodal](https://github.com/stabgan/openrouter-mcp-multimodal) ☆`105`
-- Bridge AI agents to Google Gemini via CLI [eLyiN/gemini-bridge](https://github.com/eLyiN/gemini-bridge) ☆`102`
-- MCP server for Gemini CLI integration [choplin/mcp-gemini-cli](https://github.com/choplin/mcp-gemini-cli) ☆`100`
-- Hand heavy tasks from Claude Code to the Antigravity CLI [sshahzaiib/agy-bridge](https://github.com/sshahzaiib/agy-bridge) ☆`74`
-- MCP server for xAI Grok API with tool calling and vision [merterbak/Grok-MCP](https://github.com/merterbak/Grok-MCP) ☆`57`
-- DeepSeek reasoning for MCP-enabled clients [ruixingshi/deepseek-thinker-mcp](https://github.com/ruixingshi/deepseek-thinker-mcp) ☆`68`
-- Connect Claude Desktop with DeepSeek [kamelirzouni/MCP-server-Deepseek_R1](https://github.com/kamelirzouni/MCP-server-Deepseek_R1) ☆`69`
-- MCP server for OpenRouter.ai integration [heltonteixeira/openrouterai](https://github.com/heltonteixeira/openrouterai) ☆`64`
-- Chat, reasoning and tool calls on DeepSeek models [arikusi/deepseek-mcp-server](https://github.com/arikusi/deepseek-mcp-server) ☆`28`
-- DeepSeek R1 reasoning inside Claude Desktop [HarshJ23/deepseek-claude-MCP-server](https://github.com/HarshJ23/deepseek-claude-MCP-server) ☆`51`
-- Claude/Cursor to Codex CLI bridge with multi-turn sessions [x51xxx/codex-mcp-tool](https://github.com/x51xxx/codex-mcp-tool) ☆`24`
-- MCP Server to make searching openrouter easy [adawalli/nexus](https://github.com/adawalli/nexus) ☆`21`
-- ChatGPT, Claude, Gemini, Mistral, Kimi, and DeepSeek APIs [JamesANZ/cross-llm-mcp](https://github.com/JamesANZ/cross-llm-mcp) ☆`18`
-- MCP Server for Claude [HyperbolicLabs/hyperbolic-mcp](https://github.com/HyperbolicLabs/hyperbolic-mcp) ☆`17`
-- Use OpenAI GPTs assistants from Claude [andybrandt/mcp-simple-openai-assistant](https://github.com/andybrandt/mcp-simple-openai-assistant) ☆`39`
-- Ask a model that is running in Ollama [emgeee/mcp-ollama](https://github.com/emgeee/mcp-ollama) ☆`34`
-- Call the Claude API from Claude Desktop [mlobo2012/Claude_Desktop_API_USE_VIA_MCP](https://github.com/mlobo2012/Claude_Desktop_API_USE_VIA_MCP) ☆`34`
+- Asks Gemini through the official CLI [eLyiN/gemini-bridge](https://github.com/eLyiN/gemini-bridge) ☆`102`
+- Hands heavy Claude Code tasks to the Antigravity CLI [sshahzaiib/agy-bridge](https://github.com/sshahzaiib/agy-bridge) ☆`74`
+- Asks the Gemini CLI to chat and search the web [choplin/mcp-gemini-cli](https://github.com/choplin/mcp-gemini-cli) ☆`100`
+- Calls Grok for chat, search, vision, and generated media [merterbak/Grok-MCP](https://github.com/merterbak/Grok-MCP) ☆`57`
+- Returns DeepSeek reasoning from the API or from Ollama [ruixingshi/deepseek-thinker-mcp](https://github.com/ruixingshi/deepseek-thinker-mcp) ☆`68`
+- Calls DeepSeek R1 and V3 from Claude Desktop [kamelirzouni/MCP-server-Deepseek_R1](https://github.com/kamelirzouni/MCP-server-Deepseek_R1) ☆`69`
+- Runs chat completions and lists models on OpenRouter [heltonteixeira/openrouterai](https://github.com/heltonteixeira/openrouterai) ☆`64`
+- Calls DeepSeek V4 for chat, thinking, and tool use [arikusi/deepseek-mcp-server](https://github.com/arikusi/deepseek-mcp-server) ☆`28`
+- Adds DeepSeek R1 reasoning inside Claude Desktop [HarshJ23/deepseek-claude-MCP-server](https://github.com/HarshJ23/deepseek-claude-MCP-server) ☆`51`
+- Asks the Codex CLI to edit, review, and resume work [x51xxx/codex-mcp-tool](https://github.com/x51xxx/codex-mcp-tool) ☆`24`
+- Searches the web and models through OpenRouter [adawalli/nexus](https://github.com/adawalli/nexus) ☆`21`
+- Calls ChatGPT, Claude, Gemini, Grok, and other models [JamesANZ/cross-llm-mcp](https://github.com/JamesANZ/cross-llm-mcp) ☆`18`
+- Runs OpenAI assistants and their saved threads [andybrandt/mcp-simple-openai-assistant](https://github.com/andybrandt/mcp-simple-openai-assistant) ☆`39`
+- Asks a model running in Ollama [emgeee/mcp-ollama](https://github.com/emgeee/mcp-ollama) ☆`34`
+- Calls the Claude API from Claude Desktop [mlobo2012/Claude_Desktop_API_USE_VIA_MCP](https://github.com/mlobo2012/Claude_Desktop_API_USE_VIA_MCP) ☆`34`
 - Calls Gemini from any MCP host and picks the model [PV-Bhat/gemsuite-mcp](https://github.com/PV-Bhat/gemsuite-mcp) ☆`31`
-- MCP server for OpenAI ChatGPT API with Responses API [billster45/mcp-chatgpt-responses](https://github.com/billster45/mcp-chatgpt-responses) ☆`25`
-- MCP server for Qwen Max model [kamelirzouni/MCP-server-Qwen_Max](https://github.com/kamelirzouni/MCP-server-Qwen_Max) ☆`24`
-- Use MCP servers as tools in the Vercel AI SDK [vrknetha/aisdk-mcp-bridge](https://github.com/vrknetha/aisdk-mcp-bridge) ☆`23`
+- Calls the ChatGPT Responses API, including web search [billster45/mcp-chatgpt-responses](https://github.com/billster45/mcp-chatgpt-responses) ☆`25`
+- Calls Qwen Max, Plus, and Turbo [kamelirzouni/MCP-server-Qwen_Max](https://github.com/kamelirzouni/MCP-server-Qwen_Max) ☆`24`
+- Uses MCP servers as tools in the Vercel AI SDK [vrknetha/aisdk-mcp-bridge](https://github.com/vrknetha/aisdk-mcp-bridge) ☆`23`
 ## Location & Maps
 
 
 <a id="location--maps--gis"></a>
 **GIS**
 
-- QGIS Desktop control for language models [jjsantos01/qgis_mcp](https://github.com/jjsantos01/qgis_mcp) ☆`1,180`
-- MCP server connecting LLMs to GIS capabilities [mahdin75/gis-mcp](https://github.com/mahdin75/gis-mcp) ☆`211`
-- Drive an open ArcGIS Pro project, including geoprocessing [Knight60/ArcGIS-Pro-MCP](https://github.com/Knight60/ArcGIS-Pro-MCP) ☆`102`
-- GeoServer geospatial integration [mahdin75/geoserver-mcp](https://github.com/mahdin75/geoserver-mcp) ☆`96`
-- Geospatial analysis with epistemic reasoning [JordanGunn/gdal-mcp](https://github.com/JordanGunn/gdal-mcp) ☆`87`
-- Local access to ArcGIS Pro through ArcPy [muend/arcgis-mcp-bridge](https://github.com/muend/arcgis-mcp-bridge) ☆`28`
-- An MCP Server for STAC requests [BnJam/stac-mcp](https://github.com/BnJam/stac-mcp) ☆`20`
+- Creates QGIS projects and layers and runs processing tools [jjsantos01/qgis_mcp](https://github.com/jjsantos01/qgis_mcp) ☆`1,180`
+- Measures, transforms, and overlays vectors and rasters [mahdin75/gis-mcp](https://github.com/mahdin75/gis-mcp) ☆`211`
+- Drives an open ArcGIS Pro project and its geoprocessing tools [Knight60/ArcGIS-Pro-MCP](https://github.com/Knight60/ArcGIS-Pro-MCP) ☆`102`
+- Queries GeoServer layers and draws maps [mahdin75/geoserver-mcp](https://github.com/mahdin75/geoserver-mcp) ☆`96`
+- Converts, reprojects, and clips rasters and vectors [JordanGunn/gdal-mcp](https://github.com/JordanGunn/gdal-mcp) ☆`87`
+- Calls local ArcGIS Pro through ArcPy [muend/arcgis-mcp-bridge](https://github.com/muend/arcgis-mcp-bridge) ☆`28`
+- Searches STAC catalogs for imagery and other datasets [BnJam/stac-mcp](https://github.com/BnJam/stac-mcp) ☆`20`
 
 <a id="location--maps--ip-geolocation"></a>
 **IP Geolocation**
 
-- IP Geolocation MCP server using IP2Location.io API [ip2location/mcp-ip2location-io](https://github.com/ip2location/mcp-ip2location-io) ☆`19`
-- IP geolocation, proxy detection via IPLocate.io API [iplocate/mcp-server-iplocate](https://github.com/iplocate/mcp-server-iplocate) ☆`20`
+- Looks up an IP address on IP2Location.io [ip2location/mcp-ip2location-io](https://github.com/ip2location/mcp-ip2location-io) ☆`19`
+- Looks up IP location, proxies, and abuse contacts [iplocate/mcp-server-iplocate](https://github.com/iplocate/mcp-server-iplocate) ☆`20`
 
 <a id="location--maps--maps--navigation"></a>
 **Maps & Navigation**
 
-- Places, routes and local SEO from Google Maps [cablate/mcp-google-map](https://github.com/cablate/mcp-google-map) ☆`511`
-- Baidu Map MCP Server [baidu-maps/mcp](https://github.com/baidu-maps/mcp) ☆`454`
-- Mapbox Model Context Protocol (MCP) server [mapbox/mcp-server](https://github.com/mapbox/mcp-server) ☆`378`
-- MCP server for OpenStreetMap data [jagan-shanmugam/open-streetmap-mcp](https://github.com/jagan-shanmugam/open-streetmap-mcp) ☆`237`
-- Drive a CesiumJS scene from an agent or the browser [gaopengbin/cesium-mcp](https://github.com/gaopengbin/cesium-mcp) ☆`156`
-- TomTom location, search, routing [tomtom-international/tomtom-maps-mcp](https://github.com/tomtom-international/tomtom-maps-mcp) ☆`63`
-- Geocoding MCP server with GeoPY! [webcoderz/MCP-Geo](https://github.com/webcoderz/MCP-Geo) ☆`34`
-- Stadia Maps API integration in TypeScript [stadiamaps/stadiamaps-mcp-server-ts](https://github.com/stadiamaps/stadiamaps-mcp-server-ts) ☆`26`
-- Nearby place search with IP-based location [kukapay/nearby-search-mcp](https://github.com/kukapay/nearby-search-mcp) ☆`22`
+- Searches places, routes, and local SEO data on Google Maps [cablate/mcp-google-map](https://github.com/cablate/mcp-google-map) ☆`511`
+- Searches Baidu places, routes, traffic, and weather [baidu-maps/mcp](https://github.com/baidu-maps/mcp) ☆`454`
+- Geocodes, searches places, and routes on Mapbox [mapbox/mcp-server](https://github.com/mapbox/mcp-server) ☆`378`
+- Geocodes places and finds nearby points [jagan-shanmugam/open-streetmap-mcp](https://github.com/jagan-shanmugam/open-streetmap-mcp) ☆`237`
+- Drives a CesiumJS scene from an agent or the browser [gaopengbin/cesium-mcp](https://github.com/gaopengbin/cesium-mcp) ☆`156`
+- Reads TomTom places, routes, and traffic [tomtom-international/tomtom-maps-mcp](https://github.com/tomtom-international/tomtom-maps-mcp) ☆`63`
+- Geocodes addresses and coordinates with GeoPy [webcoderz/MCP-Geo](https://github.com/webcoderz/MCP-Geo) ☆`34`
+- Geocodes, routes, and draws maps on Stadia Maps [stadiamaps/stadiamaps-mcp-server-ts](https://github.com/stadiamaps/stadiamaps-mcp-server-ts) ☆`26`
+- Finds nearby Google Places from the current IP location [kukapay/nearby-search-mcp](https://github.com/kukapay/nearby-search-mcp) ☆`22`
 
 <a id="location--maps--weather"></a>
 **Weather**
 
-- Weather info via Open-Meteo API [isdaniel/mcp_weather_server](https://github.com/isdaniel/mcp_weather_server) ☆`61`
-- Forecasts from Caiyun Weather [caiyunapp/mcp-caiyun-weather](https://github.com/caiyunapp/mcp-caiyun-weather) ☆`49`
-- Swiss open data: transport, weather, maps and companies [vikramgorla/mcp-swiss](https://github.com/vikramgorla/mcp-swiss) ☆`28`
-- Hourly forecasts from AccuWeather [adhikasp/mcp-weather](https://github.com/adhikasp/mcp-weather) ☆`39`
-- AccuWeather hourly and daily forecasts [TimLukaHorstmann/mcp-weather](https://github.com/TimLukaHorstmann/mcp-weather) ☆`34`
-- A simple minimal weather mcp server :) [sjanaX01/weather-mcp-server](https://github.com/sjanaX01/weather-mcp-server) ☆`24`
-- Mcp server for openweather free api [mschneider82/mcp-openweather](https://github.com/mschneider82/mcp-openweather) ☆`21`
+- Reads weather and air quality from Open-Meteo [isdaniel/mcp_weather_server](https://github.com/isdaniel/mcp_weather_server) ☆`61`
+- Reads forecasts from Caiyun Weather [caiyunapp/mcp-caiyun-weather](https://github.com/caiyunapp/mcp-caiyun-weather) ☆`49`
+- Reads Swiss transport, weather, maps, and company data [vikramgorla/mcp-swiss](https://github.com/vikramgorla/mcp-swiss) ☆`28`
+- Reads hourly AccuWeather forecasts [adhikasp/mcp-weather](https://github.com/adhikasp/mcp-weather) ☆`39`
+- Reads hourly and daily AccuWeather forecasts [TimLukaHorstmann/mcp-weather](https://github.com/TimLukaHorstmann/mcp-weather) ☆`34`
+- Reads WeatherAPI conditions, forecasts, and air quality [sjanaX01/weather-mcp-server](https://github.com/sjanaX01/weather-mcp-server) ☆`24`
+- Reads current weather and a five-day OpenWeather forecast [mschneider82/mcp-openweather](https://github.com/mschneider82/mcp-openweather) ☆`21`
 ## MCP Clients
 
-- Hire, schedule and report on a team of agents [lobehub/lobehub](https://github.com/lobehub/lobehub) ☆`86,566`
-- Agent that installs, edits, runs and tests code with any LLM [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,492`
-- Your AI workspace for models, agents, and productivity. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,295`
-- Chat app with agents, MCP and many model providers [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,043`
-- Desktop assistant that connects models to personal tools [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,440`
+- Adds agents to existing team chats and schedules their work [lobehub/lobehub](https://github.com/lobehub/lobehub) ☆`86,566`
+- Runs a desktop and CLI agent and ships the oi-kit runtime [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,492`
+- Chats with cloud and local models and runs agents [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,295`
+- Hosts a chat app with agents, MCP, and many models [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,043`
+- Runs local agents with MCP and remote chat control [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,440`
 - Desktop assistant and MCP client, with a local knowledge base [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) ☆`5,381`
 - MCP tools inside ChatGPT, Gemini and Grok [srbhptl39/MCP-SuperAssistant](https://github.com/srbhptl39/MCP-SuperAssistant) ☆`2,728`
 - The terminal client for LLMs [ggozad/oterm](https://github.com/ggozad/oterm) ☆`2,450`
@@ -3228,14 +3228,14 @@
 
 1. Local CLI and MCP server for agent-assisted reverse engineering. [morluto/rea](https://github.com/morluto/rea) ☆`493,985`
 1. News, geopolitics and infrastructure on one dashboard [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ☆`91,868`
-1. Hire, schedule and report on a team of agents [lobehub/lobehub](https://github.com/lobehub/lobehub) ☆`86,566`
+1. Adds agents to existing team chats and schedules their work [lobehub/lobehub](https://github.com/lobehub/lobehub) ☆`86,566`
 1. Memory that learns, rather than only storing chats [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ☆`66,891`
 1. Fetches current library docs and code examples [upstash/context7](https://github.com/upstash/context7) ☆`66,143`
 1. Lets a coding agent inspect and drive live Chrome [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`63,102`
-1. Agent that installs, edits, runs and tests code with any LLM [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,492`
-1. Your AI workspace for models, agents, and productivity. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,295`
+1. Runs a desktop and CLI agent and ships the oi-kit runtime [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,492`
+1. Chats with cloud and local models and runs agents [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,295`
 1. Indexes code, docs, and infrastructure in one graph [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ☆`49,868`
-1. Chat app with agents, MCP and many model providers [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,043`
+1. Hosts a chat app with agents, MCP, and many models [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,043`
 1. Lets an agent drive pages through accessibility snapshots [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`40,803`
 1. Runs an agent workspace for research, writing, and coding [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,913`
 1. Runs a trading agent for research, backtests, and orders [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`39,892`
@@ -3303,7 +3303,7 @@
 1. Finds duplicated code across more than 200 languages [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ☆`6,676`
 1. Builds and tests iOS and macOS apps and captures their logs [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) ☆`6,640`
 1. Builds no-code databases, apps, and agents on shared data [baserow/baserow](https://github.com/baserow/baserow) ☆`6,462`
-1. Desktop assistant that connects models to personal tools [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,440`
+1. Runs local agents with MCP and remote chat control [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,440`
 1. Asks until the goal is a spec, then checks the agent's work [Q00/ouroboros](https://github.com/Q00/ouroboros) ☆`6,427`
 1. MCP server for Atlassian tools (Confluence, Jira) [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,198`
 1. Drives pages with Playwright and can emit test code [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) ☆`5,686`
