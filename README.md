@@ -2260,70 +2260,70 @@
 - Generates and edits images, video, and audio on Fal [luminarylane/fal-mcp-server](https://github.com/luminarylane/fal-mcp-server) ☆`65`
 - Runs image, video, audio, and 3D models on WaveSpeed [WaveSpeedAI/mcp-server](https://github.com/WaveSpeedAI/mcp-server) ☆`40`
 - Builds icons, logos, and favicons from one brief [MohamedAbdallah-14/prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) ☆`25`
-- MCP server that turns AI into an SVG artist [arikusi/nakkas](https://github.com/arikusi/nakkas) ☆`32`
-- Amazon Bedrock Nova Canvas image generation [zxkane/mcp-server-amazon-bedrock](https://github.com/zxkane/mcp-server-amazon-bedrock) ☆`25`
+- Renders animated SVG logos, icons, and banners [arikusi/nakkas](https://github.com/arikusi/nakkas) ☆`32`
+- Generates images with Amazon Bedrock Nova Canvas [zxkane/mcp-server-amazon-bedrock](https://github.com/zxkane/mcp-server-amazon-bedrock) ☆`25`
 
 <a id="media-processing--image-processing"></a>
 **Image Processing**
 
-- MacOS screenshot and window capture MCP server [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) ☆`5,591`
-- Local canvas and timeline that any MCP agent can drive [BeatAPI/BeatDesign](https://github.com/BeatAPI/BeatDesign) ☆`395`
-- GIMP MCP server [gimp-mcp/gimp-mcp](https://github.com/gimp-mcp/gimp-mcp) ☆`335`
-- Image processing operations [sunriseapps/imagesorcery-mcp](https://github.com/sunriseapps/imagesorcery-mcp) ☆`340`
-- MCP server for DINO-X vision model [IDEA-Research/DINO-X-MCP](https://github.com/IDEA-Research/DINO-X-MCP) ☆`115`
-- Search and organize a self-hosted Immich photo library [drolosoft/immich-photo-manager](https://github.com/drolosoft/immich-photo-manager) ☆`71`
-- Image and video analysis capabilities [tan-yong-sheng/ai-vision-mcp](https://github.com/tan-yong-sheng/ai-vision-mcp) ☆`79`
-- MCP server for AI-driven image editing with Photopea [attalla1/photopea-mcp-server](https://github.com/attalla1/photopea-mcp-server) ☆`57`
-- Website screenshot capture and optimization [upnorthmedia/ScreenshotMCP](https://github.com/upnorthmedia/ScreenshotMCP) ☆`63`
-- Computer vision models as MCP servers [groundlight/mcp-vision](https://github.com/groundlight/mcp-vision) ☆`64`
-- A CLI version of an MCP server for the ScreenshotOne API [screenshotone/mcp](https://github.com/screenshotone/mcp) ☆`38`
-- Edit photos in Photoshop with natural-language instructions [editmamei/editmamei](https://github.com/editmamei/editmamei) ☆`27`
+- Captures the macOS screen and drives clicks and typing [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) ☆`5,591`
+- Builds image and video work on a local canvas and timeline [BeatAPI/BeatDesign](https://github.com/BeatAPI/BeatDesign) ☆`395`
+- Edits a live GIMP image and checks each step [gimp-mcp/gimp-mcp](https://github.com/gimp-mcp/gimp-mcp) ☆`335`
+- Crops, draws, detects, and OCRs images locally [sunriseapps/imagesorcery-mcp](https://github.com/sunriseapps/imagesorcery-mcp) ☆`340`
+- Detects objects in an image and describes regions [IDEA-Research/DINO-X-MCP](https://github.com/IDEA-Research/DINO-X-MCP) ☆`115`
+- Searches a self-hosted Immich library and builds albums [drolosoft/immich-photo-manager](https://github.com/drolosoft/immich-photo-manager) ☆`71`
+- Analyzes images and video with Gemini or Vertex AI [tan-yong-sheng/ai-vision-mcp](https://github.com/tan-yong-sheng/ai-vision-mcp) ☆`79`
+- Edits photos and posters in Photopea in the browser [attalla1/photopea-mcp-server](https://github.com/attalla1/photopea-mcp-server) ☆`57`
+- Captures full-page and element screenshots of a site [upnorthmedia/ScreenshotMCP](https://github.com/upnorthmedia/ScreenshotMCP) ☆`63`
+- Finds objects in an image with a Hugging Face model [groundlight/mcp-vision](https://github.com/groundlight/mcp-vision) ☆`64`
+- Renders site screenshots and can return page Markdown [screenshotone/mcp](https://github.com/screenshotone/mcp) ☆`38`
+- Edits layered photos in Photoshop or GIMP [editmamei/editmamei](https://github.com/editmamei/editmamei) ☆`27`
 - Searches an iCloud Photos library [Siddhant-K-code/memory-journal-mcp-server](https://github.com/Siddhant-K-code/memory-journal-mcp-server) ☆`25`
-- Generate code screenshots [MoussaabBadla/code-screenshot-mcp](https://github.com/MoussaabBadla/code-screenshot-mcp) ☆`43`
-- The official MCP by TorrentClaw.com [torrentclaw/torrentclaw-mcp](https://github.com/torrentclaw/torrentclaw-mcp) ☆`19`
-- MCP server to extract image metadata (EXIF, XMP, etc) [stass/exif-mcp](https://github.com/stass/exif-mcp) ☆`41`
-- High-performance image compression service [InhiblabCore/mcp-image-compression](https://github.com/InhiblabCore/mcp-image-compression) ☆`34`
-- Repository for MCP screenshot functionality [kazuph/mcp-screenshot](https://github.com/kazuph/mcp-screenshot) ☆`23`
-- A MCP server for image edition [flowy11/imagician](https://github.com/flowy11/imagician) ☆`18`
+- Renders themed screenshots of source code and diffs [MoussaabBadla/code-screenshot-mcp](https://github.com/MoussaabBadla/code-screenshot-mcp) ☆`43`
+- Reads EXIF, GPS, XMP, and IPTC from local images [stass/exif-mcp](https://github.com/stass/exif-mcp) ☆`41`
+- Compresses JPEG, PNG, WebP, and AVIF images [InhiblabCore/mcp-image-compression](https://github.com/InhiblabCore/mcp-image-compression) ☆`34`
+- Captures the screen and reads Japanese or English text [kazuph/mcp-screenshot](https://github.com/kazuph/mcp-screenshot) ☆`23`
+- Resizes, crops, converts, and compresses images [flowy11/imagician](https://github.com/flowy11/imagician) ☆`18`
 
 <a id="media-processing--media-services"></a>
 **Media Services**
 
-- A MCP server for Unsplash image search. [hellokaton/unsplash-mcp-server](https://github.com/hellokaton/unsplash-mcp-server) ☆`240`
-- An MCP server for searching and downloading stock photography. [joelio/stocky](https://github.com/joelio/stocky) ☆`29`
-- Search Unsplash photos and get ready-to-use attribution [cevatkerim/unsplash-mcp](https://github.com/cevatkerim/unsplash-mcp) ☆`40`
-- A Pexels MCP Server for Images and Videos searching [garylab/pexels-mcp-server](https://github.com/garylab/pexels-mcp-server) ☆`35`
+- Searches Unsplash by keyword, color, and orientation [hellokaton/unsplash-mcp-server](https://github.com/hellokaton/unsplash-mcp-server) ☆`240`
+- Searches Pexels and Unsplash and downloads the photo [joelio/stocky](https://github.com/joelio/stocky) ☆`29`
+- Searches Unsplash and returns ready-made attribution [cevatkerim/unsplash-mcp](https://github.com/cevatkerim/unsplash-mcp) ☆`40`
+- Searches Pexels photos, videos, and collections [garylab/pexels-mcp-server](https://github.com/garylab/pexels-mcp-server) ☆`35`
 
 <a id="media-processing--video"></a>
 **Video**
 
-- MCP server integration for DaVinci Resolve Studio [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,687`
-- Generate Veo video and Imagen images from Google Flow [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli) ☆`1,912`
+- Edits and grades a DaVinci Resolve Studio project [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,687`
+- Generates Veo video and Imagen images in Google Flow [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli) ☆`1,912`
 - Edits a Premiere Pro timeline from an agent [hetpatel-11/Adobe_Premiere_Pro_MCP](https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP) ☆`1,031`
-- Browser video editor an agent can drive from a JSON timeline [ronak-create/FableCut](https://github.com/ronak-create/FableCut) ☆`848`
-- CLI, MCP server, and AI agent to automate YouTube workflows [eat-pray-ai/yutu](https://github.com/eat-pray-ai/yutu) ☆`746`
+- Edits browser video from one JSON timeline [ronak-create/FableCut](https://github.com/ronak-create/FableCut) ☆`848`
+- Uploads YouTube videos and manages playlists and comments [eat-pray-ai/yutu](https://github.com/eat-pray-ai/yutu) ☆`746`
 - Runs Manim code and returns the rendered video [abhiemj/manim-mcp-server](https://github.com/abhiemj/manim-mcp-server) ☆`668`
-- YouTube API and video management [ZubeidHendricks/youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server) ☆`620`
-- Video editor whose timeline any MCP client can drive [WeftCut/WeftCut](https://github.com/WeftCut/WeftCut) ☆`671`
-- Describe a video; the agent writes and renders it [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) ☆`607`
-- A Model-Context Protocol Server for YouTube [anaisbetts/mcp-youtube](https://github.com/anaisbetts/mcp-youtube) ☆`555`
-- Guardrailed video editing with FFmpeg and Hyperframes [KyaniteLabs/kinocut](https://github.com/KyaniteLabs/kinocut) ☆`306`
-- MCP Interface for Video Jungle [burningion/video-editing-mcp](https://github.com/burningion/video-editing-mcp) ☆`297`
-- Pocket AI co-editor and MCP server for video montage [Cassette-Editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) ☆`218`
-- Mux Video and Data API wrapper [muxinc/mux-ts](https://github.com/muxinc/mux-ts) ☆`183`
-- Read and edit Final Cut Pro timelines from XML [DareDev256/fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server) ☆`182`
-- An MCP server for OBS [royshil/obs-mcp](https://github.com/royshil/obs-mcp) ☆`180`
-- Search, cut, join and overlay local video with ffmpeg [video-creator/ffmpeg-mcp](https://github.com/video-creator/ffmpeg-mcp) ☆`159`
-- Upload, update, and schedule YouTube videos [anwerj/youtube-uploader-mcp](https://github.com/anwerj/youtube-uploader-mcp) ☆`78`
-- Cut and grade a DaVinci Resolve timeline [flamexnreal/davinci-resolve-ai-bridge-mcp](https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp) ☆`78`
-- Fast and free zeroshot lipsync MCP server [Flyworks-AI/flyworks-mcp](https://github.com/Flyworks-AI/flyworks-mcp) ☆`94`
-- Local video editor whose shared timeline AI agents edit over MCP [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) ☆`66`
-- Model list, prices, media tasks and balance on RunAPI [runapi-ai/mcp](https://github.com/runapi-ai/mcp) ☆`58`
-- MCP toolkit for video database operations [video-db/agent-toolkit](https://github.com/video-db/agent-toolkit) ☆`50`
-- Run scripts, render and inspect After Effects projects [a-y-ibrahim/after-effects-mcp](https://github.com/a-y-ibrahim/after-effects-mcp) ☆`36`
-- Clipy is the first agent-readable screen recorder - free [clipy-recorder/clipy-mcp](https://github.com/clipy-recorder/clipy-mcp) ☆`26`
-- Trim, merge and convert video and audio, including YouTube [Aditya2755/video-edit-mcp](https://github.com/Aditya2755/video-edit-mcp) ☆`31`
-- Youtube transcriber mcp server [format37/youtube_mcp](https://github.com/format37/youtube_mcp) ☆`32`
+- Searches YouTube videos, channels, and transcripts [ZubeidHendricks/youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server) ☆`620`
+- Edits a local timeline and writes motion graphics in code [WeftCut/WeftCut](https://github.com/WeftCut/WeftCut) ☆`671`
+- Cuts footage and motion graphics into a checked MP4 [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) ☆`607`
+- Downloads YouTube subtitles with yt-dlp [anaisbetts/mcp-youtube](https://github.com/anaisbetts/mcp-youtube) ☆`555`
+- Checks each FFmpeg edit, then writes a new file [KyaniteLabs/kinocut](https://github.com/KyaniteLabs/kinocut) ☆`306`
+- Searches Video Jungle clips and builds an edit [burningion/video-editing-mcp](https://github.com/burningion/video-editing-mcp) ☆`297`
+- Asks Cassette to cut a montage and export an MP4 [Cassette-Editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) ☆`218`
+- Calls the Mux Video and Data APIs from TypeScript [muxinc/mux-ts](https://github.com/muxinc/mux-ts) ☆`183`
+- Reads and edits Final Cut Pro timelines as FCPXML [DareDev256/fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server) ☆`182`
+- Switches OBS scenes and starts streams or recordings [royshil/obs-mcp](https://github.com/royshil/obs-mcp) ☆`180`
+- Finds, trims, joins, and overlays local video with FFmpeg [video-creator/ffmpeg-mcp](https://github.com/video-creator/ffmpeg-mcp) ☆`159`
+- Uploads, updates, and schedules YouTube videos [anwerj/youtube-uploader-mcp](https://github.com/anwerj/youtube-uploader-mcp) ☆`78`
+- Cuts and grades a DaVinci Resolve timeline [flamexnreal/davinci-resolve-ai-bridge-mcp](https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp) ☆`78`
+- Makes lipsync video from avatar footage and audio [Flyworks-AI/flyworks-mcp](https://github.com/Flyworks-AI/flyworks-mcp) ☆`94`
+- Cuts and captions a shared local multi-track timeline [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) ☆`66`
+- Lists RunAPI models and starts image, video, and audio tasks [runapi-ai/mcp](https://github.com/runapi-ai/mcp) ☆`58`
+- Earlier VideoDB toolkit; new work is in video-db/skills [video-db/agent-toolkit](https://github.com/video-db/agent-toolkit) ☆`50`
+- Runs After Effects scripts and renders a preview frame [a-y-ibrahim/after-effects-mcp](https://github.com/a-y-ibrahim/after-effects-mcp) ☆`36`
+- Reads Clipy screen recordings, transcripts, and clicks [clipy-recorder/clipy-mcp](https://github.com/clipy-recorder/clipy-mcp) ☆`26`
+- Searches movie and TV torrents and where they stream [torrentclaw/torrentclaw-mcp](https://github.com/torrentclaw/torrentclaw-mcp) ☆`19`
+- Trims, merges, and converts video and can download it [Aditya2755/video-edit-mcp](https://github.com/Aditya2755/video-edit-mcp) ☆`31`
+- Transcribes YouTube videos with an OpenAI key [format37/youtube_mcp](https://github.com/format37/youtube_mcp) ☆`32`
 - Process video and images from Node.js [maoxiaoke/mcp-media-processor](https://github.com/maoxiaoke/mcp-media-processor) ☆`29`
 - Json2video API integration [omergocmen/json2video-mcp-server](https://github.com/omergocmen/json2video-mcp-server) ☆`27`
 - YouTube clip information extraction [sinjab/mcp_youtube_extract](https://github.com/sinjab/mcp_youtube_extract) ☆`19`
@@ -3308,7 +3308,7 @@
 1. MCP server for Atlassian tools (Confluence, Jira) [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,198`
 1. Drives pages with Playwright and can emit test code [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) ☆`5,686`
 1. Controls mobile, web, TV, and desktop apps locally or remotely [callstack/agent-device](https://github.com/callstack/agent-device) ☆`5,683`
-1. MacOS screenshot and window capture MCP server [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) ☆`5,591`
+1. Captures the macOS screen and drives clicks and typing [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) ☆`5,591`
 1. Local web search, fetch and crawl, with no API key [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) ☆`5,581`
 1. Official Go SDK for MCP servers and clients [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) ☆`5,460`
 1. Screens and backtests stocks, crypto, FX, and metals [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) ☆`5,398`
@@ -3323,7 +3323,7 @@
 1. Edits Unity scenes and C#, runs tests, and takes screenshots [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) ☆`4,821`
 1. Lists Google's official MCP servers and Cloud examples [google/mcp](https://github.com/google/mcp) ☆`4,764`
 1. Official Notion MCP Server [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) ☆`4,744`
-1. MCP server integration for DaVinci Resolve Studio [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,687`
+1. Edits and grades a DaVinci Resolve Studio project [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,687`
 1. Official C# SDK for MCP servers and clients [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) ☆`4,682`
 1. Serves REST and MCP on an existing Postgres or MySQL [prest/prest](https://github.com/prest/prest) ☆`4,641`
 
