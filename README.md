@@ -2522,64 +2522,64 @@
 <a id="productivity--notion"></a>
 **Notion**
 
-- Official Notion MCP Server [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) ☆`4,744`
-- MCP server for Notion API with Markdown conversion [suekou/mcp-notion-server](https://github.com/suekou/mcp-notion-server) ☆`926`
-- Notion integration with advanced formatting [danhilse/notion_mcp](https://github.com/danhilse/notion_mcp) ☆`210`
-- Notion pages, databases, comments and files [awkoy/notion-mcp-server](https://github.com/awkoy/notion-mcp-server) ☆`185`
-- Search, read and create Notion pages [v-3/notion-server](https://github.com/v-3/notion-server) ☆`117`
-- Notion access that returns markdown and uses fewer tokens [Grey-Iris/easy-notion-mcp](https://github.com/Grey-Iris/easy-notion-mcp) ☆`56`
-- Notion workspace management [Badhansen/notion-mcp](https://github.com/Badhansen/notion-mcp) ☆`31`
-- Expose Notion to a model from Python [pbohannon/notion-api-mcp](https://github.com/pbohannon/notion-api-mcp) ☆`29`
-- An MCP Server in Rust for creating Notion pages & mdBooks with LLMs [Harry-027/JotDown](https://github.com/Harry-027/JotDown) ☆`24`
-- Read and update Notion from an agent workflow [Ejb503/systemprompt-mcp-notion](https://github.com/Ejb503/systemprompt-mcp-notion) ☆`26`
-- MCP server for Notion integration [orbit-logistics/notion-mcp-server](https://github.com/orbit-logistics/notion-mcp-server) ☆`21`
+- Unmaintained; searches and edits Notion via its API [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) ☆`4,744`
+- Reads and edits Notion pages as compact Markdown [suekou/mcp-notion-server](https://github.com/suekou/mcp-notion-server) ☆`926`
+- Adds, lists, and completes items in a fixed Notion list [danhilse/notion_mcp](https://github.com/danhilse/notion_mcp) ☆`210`
+- Edits Notion pages, databases, comments, and files [awkoy/notion-mcp-server](https://github.com/awkoy/notion-mcp-server) ☆`185`
+- Searches and updates Notion pages, databases, and comments [v-3/notion-server](https://github.com/v-3/notion-server) ☆`117`
+- Reads and writes Notion as Markdown, with fewer tokens [Grey-Iris/easy-notion-mcp](https://github.com/Grey-Iris/easy-notion-mcp) ☆`56`
+- Lists, adds, and updates tasks on a Notion page [Badhansen/notion-mcp](https://github.com/Badhansen/notion-mcp) ☆`31`
+- Manages Notion tasks, subtasks, and databases [pbohannon/notion-api-mcp](https://github.com/pbohannon/notion-api-mcp) ☆`29`
+- Creates Notion pages and builds mdBooks [Harry-027/JotDown](https://github.com/Harry-027/JotDown) ☆`24`
+- Creates and updates Notion pages through Systemprompt [Ejb503/systemprompt-mcp-notion](https://github.com/Ejb503/systemprompt-mcp-notion) ☆`26`
+- Calls the Notion API to read and edit pages [orbit-logistics/notion-mcp-server](https://github.com/orbit-logistics/notion-mcp-server) ☆`21`
 
 <a id="productivity--obsidian"></a>
 **Obsidian**
 
-- Obsidian integration via REST API plugin [MarkusPfundstein/mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) ☆`4,572`
-- Lightweight Obsidian vault access [bitbonsai/mcpvault](https://github.com/bitbonsai/mcpvault) ☆`1,746`
-- A simple MCP server for Obsidian [StevenStavrakis/obsidian-mcp](https://github.com/StevenStavrakis/obsidian-mcp) ☆`755`
-- Read, search and edit Obsidian notes [cyanheads/obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) ☆`727`
-- Obsidian server with hybrid search, tasks and OAuth [aliasunder/vault-cortex](https://github.com/aliasunder/vault-cortex) ☆`45`
-- Search Obsidian from disk, with no plugin running [shaqmughal/seekstone](https://github.com/shaqmughal/seekstone) ☆`41`
-- Read-only Obsidian search that cites notes and watches freshness [oomkapwn/enquire-mcp](https://github.com/oomkapwn/enquire-mcp) ☆`38`
-- Search, tags, links and canvas in an Obsidian vault [rps321321/obsidian-mcp-pro](https://github.com/rps321321/obsidian-mcp-pro) ☆`34`
-- Local semantic graph of Markdown and Obsidian notes [Semiotronika/NOUZ-MCP](https://github.com/Semiotronika/NOUZ-MCP) ☆`25`
-- Self-hosted Obsidian search, graph and note editing, with OAuth [maxkuminov/obsidian-mcp](https://github.com/maxkuminov/obsidian-mcp) ☆`21`
-- Read, write, search and organize an Obsidian vault [smith-and-web/obsidian-mcp-server](https://github.com/smith-and-web/obsidian-mcp-server) ☆`20`
-- Local Obsidian access, including Bases, with no plugin [aka-kika/kika-obsidian-mcp](https://github.com/aka-kika/kika-obsidian-mcp) ☆`20`
-- Obsidian graph and search, with guarded remote edits [junnnnnw00/obsidian-everywhere](https://github.com/junnnnnw00/obsidian-everywhere) ☆`18`
-- Governed Obsidian MCP server for agents, locally [The-40-Thieves/reliquary-tc](https://github.com/The-40-Thieves/reliquary-tc) ☆`18`
-- Search Obsidian through the Omnisearch plugin [anpigon/mcp-server-obsidian-omnisearch](https://github.com/anpigon/mcp-server-obsidian-omnisearch) ☆`30`
+- Reads and edits Obsidian notes via its REST plugin [MarkusPfundstein/mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) ☆`4,572`
+- Reads and edits Obsidian notes, keeping unchanged frontmatter [bitbonsai/mcpvault](https://github.com/bitbonsai/mcpvault) ☆`1,746`
+- Reads and edits Obsidian notes and updates backlinks [StevenStavrakis/obsidian-mcp](https://github.com/StevenStavrakis/obsidian-mcp) ☆`755`
+- Edits one Obsidian section through the REST plugin [cyanheads/obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) ☆`727`
+- Searches and edits an Obsidian vault, with tasks and OAuth [aliasunder/vault-cortex](https://github.com/aliasunder/vault-cortex) ☆`45`
+- Searches and edits Obsidian notes on disk, with no plugin [shaqmughal/seekstone](https://github.com/shaqmughal/seekstone) ☆`41`
+- Searches Obsidian read-only and cites paths and note age [oomkapwn/enquire-mcp](https://github.com/oomkapwn/enquire-mcp) ☆`38`
+- Reads and edits Obsidian notes, tags, links, and canvases [rps321321/obsidian-mcp-pro](https://github.com/rps321321/obsidian-mcp-pro) ☆`34`
+- Builds a semantic graph over Markdown, Obsidian, and Logseq [Semiotronika/NOUZ-MCP](https://github.com/Semiotronika/NOUZ-MCP) ☆`25`
+- Searches and edits an Obsidian vault, with a change feed [maxkuminov/obsidian-mcp](https://github.com/maxkuminov/obsidian-mcp) ☆`21`
+- Reads and edits Obsidian notes on disk, by section [smith-and-web/obsidian-mcp-server](https://github.com/smith-and-web/obsidian-mcp-server) ☆`20`
+- Reads and edits Obsidian notes and Bases, with no plugin [aka-kika/kika-obsidian-mcp](https://github.com/aka-kika/kika-obsidian-mcp) ☆`20`
+- Searches an Obsidian graph and guards remote edits [junnnnnw00/obsidian-everywhere](https://github.com/junnnnnw00/obsidian-everywhere) ☆`18`
+- Gates Obsidian tools with auth, ACLs, and an audit log [The-40-Thieves/reliquary-tc](https://github.com/The-40-Thieves/reliquary-tc) ☆`18`
+- Searches Obsidian via the Omnisearch plugin [anpigon/mcp-server-obsidian-omnisearch](https://github.com/anpigon/mcp-server-obsidian-omnisearch) ☆`30`
 
 <a id="productivity--project-management"></a>
 **Project Management**
 
-- Boards, lists and cards in Trello [delorenj/mcp-server-trello](https://github.com/delorenj/mcp-server-trello) ☆`448`
-- Projects, tasks and notes for agents, stored in Neo4j [cyanheads/atlas-mcp-server](https://github.com/cyanheads/atlas-mcp-server) ☆`483`
-- AI agents with secure data access [mondaycom/mcp](https://github.com/mondaycom/mcp) ☆`440`
-- Plane's Official Model Context Protocol Server [makeplane/plane-mcp-server](https://github.com/makeplane/plane-mcp-server) ☆`380`
-- MCP server for Linear issue tracking [jerhadf/linear-mcp-server](https://github.com/jerhadf/linear-mcp-server) ☆`348`
-- Official MCP server for Nulab Backlog [nulab/backlog-mcp-server](https://github.com/nulab/backlog-mcp-server) ☆`253`
-- MCP server for Taskade project management [taskade/mcp](https://github.com/taskade/mcp) ☆`173`
-- MCP server for Linear project management [tacticlaunch/mcp-linear](https://github.com/tacticlaunch/mcp-linear) ☆`151`
-- MCP server for Asana task and project management [roychri/mcp-server-asana](https://github.com/roychri/mcp-server-asana) ☆`149`
-- Yandex Tracker MCP Server with OAuth2 support [aikts/yandex-tracker-mcp](https://github.com/aikts/yandex-tracker-mcp) ☆`127`
-- Dart AI Model Context Protocol (MCP) server [its-dart/dart-mcp-server](https://github.com/its-dart/dart-mcp-server) ☆`128`
-- Basecamp 3+ project management [georgeantonopoulos/Basecamp-MCP-Server](https://github.com/georgeantonopoulos/Basecamp-MCP-Server) ☆`101`
-- YouTrack server, ARM64 and AMD64 [tonyzorin/youtrack-mcp](https://github.com/tonyzorin/youtrack-mcp) ☆`99`
-- Work items and documents on the Huly platform [dearlordylord/huly-mcp](https://github.com/dearlordylord/huly-mcp) ☆`64`
-- ClickUp MCP Server - project management with AI [taazkareem/clickup-mcp-server](https://github.com/taazkareem/clickup-mcp-server) ☆`56`
-- Shared project and task board for coding agents, on desktop and iPhone [JoxoAI/joxo](https://github.com/JoxoAI/joxo) ☆`52`
-- Projects, work packages and time entries in OpenProject [jtauschl/openproject-ce-mcp](https://github.com/jtauschl/openproject-ce-mcp) ☆`48`
-- SQLite tracker for projects, epics, tasks and dependencies [spranab/saga-mcp](https://github.com/spranab/saga-mcp) ☆`44`
-- Teamwork.com MCP server [Teamwork/mcp](https://github.com/Teamwork/mcp) ☆`29`
-- The Procore REST API [TylerIlunga/procore-mcp-server](https://github.com/TylerIlunga/procore-mcp-server) ☆`25`
-- Trello integration for Claude Desktop via MCP [kocakli/Trello-Desktop-MCP](https://github.com/kocakli/Trello-Desktop-MCP) ☆`40`
-- ClickUp tasks, docs and checklists from the conversation [nsxdavid/clickup-mcp-server](https://github.com/nsxdavid/clickup-mcp-server) ☆`43`
-- Documents, work items and test runs in Polarion ALM [devemberx/mcp-server-polarion](https://github.com/devemberx/mcp-server-polarion) ☆`18`
-- MCP server for Plane.so project management [kelvin6365/plane-mcp-server](https://github.com/kelvin6365/plane-mcp-server) ☆`40`
+- Reads and edits Trello cards, lists, and checklists [delorenj/mcp-server-trello](https://github.com/delorenj/mcp-server-trello) ☆`448`
+- Tracks agent projects, tasks, and notes in Neo4j [cyanheads/atlas-mcp-server](https://github.com/cyanheads/atlas-mcp-server) ☆`483`
+- Reads and updates monday.com boards and items [mondaycom/mcp](https://github.com/mondaycom/mcp) ☆`440`
+- Reads and manages Plane projects, cycles, and work items [makeplane/plane-mcp-server](https://github.com/makeplane/plane-mcp-server) ☆`380`
+- Deprecated; reads and updates Linear issues [jerhadf/linear-mcp-server](https://github.com/jerhadf/linear-mcp-server) ☆`348`
+- Manages Backlog projects, issues, wiki, and Git [nulab/backlog-mcp-server](https://github.com/nulab/backlog-mcp-server) ☆`253`
+- Runs Taskade projects, agents, automations, and apps [taskade/mcp](https://github.com/taskade/mcp) ☆`173`
+- Reads and updates Linear issues, projects, and cycles [tacticlaunch/mcp-linear](https://github.com/tacticlaunch/mcp-linear) ☆`151`
+- Searches and updates Asana tasks, projects, and tags [roychri/mcp-server-asana](https://github.com/roychri/mcp-server-asana) ☆`149`
+- Reads and updates Yandex Tracker issues and queues [aikts/yandex-tracker-mcp](https://github.com/aikts/yandex-tracker-mcp) ☆`127`
+- Deprecated; the hosted Dart server replaces this one [its-dart/dart-mcp-server](https://github.com/its-dart/dart-mcp-server) ☆`128`
+- Edits Basecamp projects, to-dos, and messages [georgeantonopoulos/Basecamp-MCP-Server](https://github.com/georgeantonopoulos/Basecamp-MCP-Server) ☆`101`
+- Searches and updates YouTrack issues on Server and Cloud [tonyzorin/youtrack-mcp](https://github.com/tonyzorin/youtrack-mcp) ☆`99`
+- Manages Huly work items and documents [dearlordylord/huly-mcp](https://github.com/dearlordylord/huly-mcp) ☆`64`
+- Manages ClickUp tasks, docs, sprints, and time [taazkareem/clickup-mcp-server](https://github.com/taazkareem/clickup-mcp-server) ☆`56`
+- Puts teammates and their coding agents on one project [JoxoAI/joxo](https://github.com/JoxoAI/joxo) ☆`52`
+- Reads and updates OpenProject projects and work packages [jtauschl/openproject-ce-mcp](https://github.com/jtauschl/openproject-ce-mcp) ☆`48`
+- Tracks projects, epics, and tasks in a local SQLite file [spranab/saga-mcp](https://github.com/spranab/saga-mcp) ☆`44`
+- Reads and updates Teamwork.com projects, tasks, and chat [Teamwork/mcp](https://github.com/Teamwork/mcp) ☆`29`
+- Discovers and calls Procore REST API endpoints [TylerIlunga/procore-mcp-server](https://github.com/TylerIlunga/procore-mcp-server) ☆`25`
+- Searches and edits Trello boards, cards, and lists [kocakli/Trello-Desktop-MCP](https://github.com/kocakli/Trello-Desktop-MCP) ☆`40`
+- Reads and edits ClickUp tasks, docs, and checklists [nsxdavid/clickup-mcp-server](https://github.com/nsxdavid/clickup-mcp-server) ☆`43`
+- Manages Polarion documents, work items, and test runs [devemberx/mcp-server-polarion](https://github.com/devemberx/mcp-server-polarion) ☆`18`
+- Lists Plane projects and creates or updates issues [kelvin6365/plane-mcp-server](https://github.com/kelvin6365/plane-mcp-server) ☆`40`
 - MCP server for Kanboard project management integration [bivex/kanboard-mcp](https://github.com/bivex/kanboard-mcp) ☆`30`
 - MCP Server to interact with Monday.com boards and items [Prat011/mcp-server-monday](https://github.com/Prat011/mcp-server-monday) ☆`34`
 - Tasks and workspaces in ClickUp [Nazruden/clickup-mcp-server](https://github.com/Nazruden/clickup-mcp-server) ☆`23`
@@ -3322,7 +3322,7 @@
 1. AI conversations that remember context [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) ☆`4,897`
 1. Edits Unity scenes and C#, runs tests, and takes screenshots [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) ☆`4,821`
 1. Lists Google's official MCP servers and Cloud examples [google/mcp](https://github.com/google/mcp) ☆`4,764`
-1. Official Notion MCP Server [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) ☆`4,744`
+1. Unmaintained; searches and edits Notion via its API [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) ☆`4,744`
 1. Edits and grades a DaVinci Resolve Studio project [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,687`
 1. Official C# SDK for MCP servers and clients [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) ☆`4,682`
 1. Serves REST and MCP on an existing Postgres or MySQL [prest/prest](https://github.com/prest/prest) ☆`4,641`
