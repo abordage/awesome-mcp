@@ -6403,7 +6403,7 @@ categories:
           - url: https://github.com/aikts/yandex-tracker-mcp
             description: "Reads and updates Yandex Tracker issues and queues"
           - url: https://github.com/bivex/kanboard-mcp
-            description: MCP server for Kanboard project management integration
+            description: "Manages Kanboard projects, tasks, and users"
           - url: https://github.com/blackopsrepl/yuga-planner
           - url: https://github.com/croffasia/mcp-project-manager
           - url: https://github.com/its-dart/dart-mcp-server
@@ -6411,7 +6411,7 @@ categories:
           - url: https://github.com/kelvin6365/plane-mcp-server
             description: "Lists Plane projects and creates or updates issues"
           - url: https://github.com/khaoss85/mcp-orchestro
-            description: Task breakdown, dependencies, and progress for AI teams
+            description: "Breaks product work into tasks and tracks dependencies"
           - url: https://github.com/kocakli/Trello-Desktop-MCP
             description: "Searches and edits Trello boards, cards, and lists"
           - url: https://github.com/m0xai/trello-mcp-server
@@ -6441,6 +6441,7 @@ categories:
           - url: https://github.com/redducklabs/github-projects-mcp
           - url: https://github.com/anoncam/linear-mcp
           - url: https://github.com/Prat011/mcp-server-monday
+            description: "Reads and edits monday.com boards, items, and comments"
           - url: https://github.com/kenjihikmatullah/productboard-mcp
           - url: https://github.com/useshortcut/mcp-server-shortcut
           - url: https://github.com/boma086/mcp-openproject
@@ -6474,7 +6475,7 @@ categories:
           - url: https://github.com/nsxdavid/clickup-mcp-server
             description: "Reads and edits ClickUp tasks, docs, and checklists"
           - url: https://github.com/Nazruden/clickup-mcp-server
-            description: "Tasks and workspaces in ClickUp"
+            description: "Reads and edits ClickUp tasks, spaces, and docs"
           - url: https://github.com/geropl/linear-mcp-go
             description: "linear MCP server based on mcp-go"
           - url: https://github.com/3KniGHtcZ/codebeamer-mcp
@@ -6484,11 +6485,11 @@ categories:
       - name: Jobs
         repos:
           - url: https://github.com/workopia/workopia-mcp
-            description: "Job search, a resume builder and career advice"
+            description: "Searches jobs, tailors resumes, and tracks applications"
           - url: https://github.com/6figr-com/jobgpt-mcp-server
-            description: "Search jobs, tailor resumes and track applications"
+            description: "Searches jobs, tailors resumes, and submits applications"
           - url: https://github.com/borgius/jobspy-mcp-server
-            description: "Search jobs across several listing sites"
+            description: "Searches jobs on Indeed, LinkedIn, and Glassdoor"
           - url: https://github.com/Simba0315/jobseveryhour-mcp
             description: "Search open jobs read hourly from employers' career pages"
           - url: https://github.com/benmonopoli/open-greenhouse-mcp
@@ -6499,18 +6500,19 @@ categories:
             description: "MCP server (+ OpenClaw SKILL.md) that gives AI agents access to real-world people who listed themselves to be hired by agents. Search by skill/location/equipment, Post job offers"
           - url: https://github.com/zaiwork/mcp
           - url: https://github.com/thechandanbhagat/cv-forge
-            description: ATS-friendly CVs, cover letters, and job-tailored emails
+            description: "Builds an ATS-friendly CV, cover letter, and email"
           - url: https://github.com/0xDAEF0F/job-searchoor
+            description: "Lists jobs by keyword, date, and remote work"
           - url: https://github.com/Himalayas-App/himalayas-mcp
-            description: Remote job search, listings, candidates, and salaries
+            description: "Searches remote jobs, salaries, and candidates"
           - url: https://github.com/KyuRish/mcp-server-for-fiverr-unofficial
-            description: "Search public Fiverr gig listings"
+            description: "Searches public Fiverr gigs and sellers"
           - url: https://github.com/MadGapun/PBP
             description: "Local AI job application assistant for the German-speaking job market"
       - name: Tasks & Calendar
         repos:
           - url: https://github.com/abhiz123/todoist-mcp-server
-            description: Todoist natural language task management
+            description: "Creates and completes Todoist tasks in plain language"
           - url: https://github.com/MAG-Cie/mcp-microsoft-todo
             description: "Reads and edits lists and tasks in Microsoft To Do"
           - url: https://github.com/verygoodplugins/mcp-toggl
@@ -6519,98 +6521,104 @@ categories:
             description: "Manages Harvest time entries, projects, and clients"
           - url: https://github.com/Acqusys/taskeract-mcp
           - url: https://github.com/awwaiid/mcp-server-taskwarrior
+            description: "Lists, adds, and completes local Taskwarrior tasks"
           - url: https://github.com/dominik1001/caldav-mcp
-            description: CalDAV calendar sync
+            description: "Lists and edits CalDAV events and tasks"
           - url: https://github.com/ekkyarmandi/ticktick-mcp
           - url: https://github.com/flesler/mcp-tasks
-            description: Efficient task management with views
+            description: "Tracks tasks kept in Markdown, JSON, or YAML"
           - url: https://github.com/jen6/ticktick-mcp
-            description: TickTick task management with filtering
+            description: "Filters and edits TickTick tasks, projects, and tags"
           - url: https://github.com/jimfilippou/things-mcp
           - url: https://github.com/louis030195/toggl-mcp
           - url: https://github.com/screenpipe/screenpipe
-            description: "Search text and audio captured from the screen"
+            description: "Records computer work locally and finds repeated workflows"
           - url: https://github.com/movstox/lazy-toggl-mcp
           - url: https://github.com/stanislavlysenko0912/todoist-mcp-server
-            description: Todoist Rest API and Sync API
+            description: "Edits Todoist tasks, projects, and labels"
           - url: https://github.com/takumi0706/google-calendar-mcp
-            description: Google Calendar for Claude Desktop
+            description: "Reads and edits Google Calendar events"
           - url: https://github.com/arpitbatra123/mcp-googletasks
-            description: MCP server for Google Tasks management
+            description: "Lists and edits Google Tasks lists and tasks"
           - url: https://github.com/zcaceres/gtasks-mcp
             description: "Reads and edits Google Tasks from an assistant"
           - url: https://github.com/Danielpeter-99/calcom-mcp
-            description: Cal.com event types, bookings, and schedule data
+            description: "Reads and edits Cal.com event types and bookings"
           - url: https://github.com/madbonez/caldav-mcp
           - url: https://github.com/arifszn/reminder-mcp
           - url: https://github.com/yusufk/salaah-mcp
           - url: https://github.com/Omar-v2/mcp-ical
-            description: Interact with MacOS Calendar
+            description: "Reads and edits events in the Mac calendar"
           - url: https://github.com/nspady/google-calendar-mcp
+            description: "Reads and edits Google Calendar events across accounts"
           - url: https://github.com/jbrinkman/valkey-ai-tasks
+            description: "Tracks plans and tasks stored in Valkey"
           - url: https://github.com/meAmitPatil/calendly-mcp-server
           - url: https://github.com/doist/todoist-ai
-            description: Todoist tools for AI agents
+            description: "Reads and updates Todoist tasks for an agent"
           - url: https://github.com/urbanogardun/things3-mcp
+            description: "Reads and edits Things3 tasks, projects, and tags"
           - url: https://github.com/alexarevalo9/ticktick-mcp-server
-            description: TickTick task management
+            description: "Reads and edits TickTick tasks, projects, and habits"
           - url: https://github.com/tomelliot/todos-mcp
           - url: https://github.com/hichana/goalstory-mcp
-            description: Goal tracking with AI-powered storytelling
+            description: "Guides one GoalMochi goal and writes a story around it"
           - url: https://github.com/2nd1st/open-mcp-apps
-            description: "Interactive MCP apps whose data outlives the conversation"
+            description: "Saves interactive MCP apps and the data behind them"
           - url: https://github.com/bit2beat/bitrix24-mcp
             description: "Bitrix24 CRM, tasks, and calendar for Claude"
           - url: https://github.com/gettaskhold/taskhold-plugin
             description: "Shared task list for people and coding agents"
           - url: https://github.com/PhilflowIO/dav-mcp
-            description: "Calendars, contacts and tasks over CalDAV and CardDAV"
+            description: "Reads and edits calendars, contacts, and tasks over DAV"
           - url: https://github.com/FradSer/mcp-server-apple-events
-            description: Native integration with Apple Reminders and Calendar
+            description: "Reads and edits Apple reminders and calendar events"
           - url: https://github.com/dev-mirzabicer/ticktick-sdk
-            description: "Async Python client for TickTick, with MCP tools"
+            description: "Reads and edits TickTick and Dida365 tasks"
           - url: https://github.com/renezander030/agentic-task-system
-            description: "Tasks over TickTick, Notion, GitHub and Obsidian"
+            description: "Reads TickTick, Notion, GitHub, and Obsidian tasks"
           - url: https://github.com/shadowfax92/apple-reminders-mcp
-            description: "Create, complete and delete Apple Reminders"
+            description: "Lists, creates, and completes Apple reminders"
       - name: Wiki & Collaboration
         repos:
           - url: https://github.com/brianxiadong/ones-wiki-mcp-server
           - url: https://github.com/growilabs/growi-mcp-server
-            description: GROWI wiki search and retrieval for AI answers
+            description: "Searches and edits GROWI pages, tags, and comments"
           - url: https://github.com/HenryHaoson/Yuque-MCP-Server
+            description: "Searches and edits Yuque documents"
           - url: https://github.com/kiwamizamurai/mcp-kibela-server
           - url: https://github.com/kj455/mcp-kibela
           - url: https://github.com/anyproto/anytype-mcp
-            description: AI with Anytype encrypted local data
+            description: "Searches and edits Anytype objects and spaces"
           - url: https://github.com/ProfessionalWiki/MediaWiki-MCP-Server
-            description: Connect AI with any MediaWiki
+            description: "Reads and edits pages on any MediaWiki wiki"
           - url: https://github.com/lucamauri/MediaWiki-MCP-adapter
           - url: https://github.com/wisflux/docmost-local-mcp
-            description: "MCP server for self-hosted Docmost (Community Edition)"
+            description: "Reads and edits pages on a self-hosted Docmost"
           - url: https://github.com/dlbolshov/yandex-wiki-search-mcp
             description: "MCP server for Yandex Wiki: full-text search, pages"
           - url: https://github.com/evergreen-it-dev/folio
-            description: "Git-backed team wiki with tables, whiteboards and live editing"
+            description: "Hosts a Git-backed team wiki that people and agents edit"
           - url: https://github.com/Vortiago/mcp-outline
-            description: AI assistants with Outline docs
+            description: "Searches and edits Outline documents and comments"
           - url: https://github.com/zcag/tela
-            description: "Self-hosted markdown wiki agents can read, edit and search"
+            description: "Hosts a Markdown wiki that agents can read and edit"
           - url: https://github.com/olgasafonova/mediawiki-mcp-server
-            description: "Search, read and edit a MediaWiki wiki"
+            description: "Searches and edits MediaWiki pages from MCP or CLI"
           - url: https://github.com/HiAi-gg/docsmint
-            description: "Knowledge base with rich text, hybrid search and GraphRAG"
+            description: "Writes and searches notes for people and agents"
           - url: https://github.com/lethain/library-mcp
-            description: "MCP server for operating on Markdown knowledge bases"
+            description: "Searches a folder of Markdown posts by tag and text"
           - url: https://github.com/StitchAI/stitch-ai-mcp
-            description: Decentralized Knowledge Hub for AI
+            description: "Creates and retrieves agent memories in named spaces"
           - url: https://github.com/knaisoma/data-olympus
-            description: "Knowledge-base format with a single-writer server and CLI"
+            description: "Stores agent decisions as Markdown and queues edits"
           - url: https://github.com/Destrayon/Connapse
-            description: "Self-hosted knowledge base with hybrid search and permissions"
+            description: "Searches files, docs, and tickets for agents"
           - url: https://github.com/leonardoca1/aesthetics-wiki-mcp
             description: "MCP server for the Aesthetics Wiki (aesthetics.fandom.com) - search, read, and discover aesthetics from your LLM."
           - url: https://github.com/cbcoutinho/nextcloud-mcp-server
+            description: "Edits Nextcloud notes, files, calendars, and mail"
       - name: Education
         repos:
           - url: https://github.com/RohanMuppa/brightspace-mcp-server
