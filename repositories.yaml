@@ -5597,7 +5597,7 @@ categories:
           - url: https://github.com/apinetwork/piapi-mcp-server
             description: "Generates images, video, and music through PiAPI"
           - url: https://github.com/zxkane/mcp-server-amazon-bedrock
-            description: Amazon Bedrock Nova Canvas image generation
+            description: "Generates images with Amazon Bedrock Nova Canvas"
           - url: https://github.com/GenWaveLLC/svgmaker-mcp
             description: "Generates, edits, and vectorizes SVG images"
           - url: https://github.com/rishimohan/orshot-mcp-server
@@ -5639,7 +5639,7 @@ categories:
           - url: https://github.com/ConstantineB6/comfy-pilot
             description: "Sees, edits, and runs ComfyUI graphs"
           - url: https://github.com/arikusi/nakkas
-            description: "MCP server that turns AI into an SVG artist"
+            description: "Renders animated SVG logos, icons, and banners"
           - url: https://github.com/mikeyny/ai-image-gen-mcp
             description: "Generates images from text with Flux on Replicate"
           - url: https://github.com/Comfy-Org/comfy-mcp
@@ -5651,42 +5651,46 @@ categories:
           - url: https://github.com/Siddhant-K-code/memory-journal-mcp-server
             description: "Searches an iCloud Photos library"
           - url: https://github.com/stass/exif-mcp
+            description: "Reads EXIF, GPS, XMP, and IPTC from local images"
           - url: https://github.com/sunriseapps/imagesorcery-mcp
-            description: Image processing operations
+            description: "Crops, draws, detects, and OCRs images locally"
           - url: https://github.com/flowy11/imagician
+            description: "Resizes, crops, converts, and compresses images"
           - url: https://github.com/upnorthmedia/ScreenshotMCP
-            description: Website screenshot capture and optimization
+            description: "Captures full-page and element screenshots of a site"
           - url: https://github.com/nota/gyazo-mcp-server
           - url: https://github.com/MoussaabBadla/code-screenshot-mcp
-            description: Generate code screenshots
+            description: "Renders themed screenshots of source code and diffs"
           - url: https://github.com/GongRzhe/opencv-mcp-server
             description: OpenCV image and video processing
           - url: https://github.com/trycon/scanova-mcp
             description: "Manage Scanova QR codes, designs, folders, and analytics"
           - url: https://github.com/screenshotone/mcp
+            description: "Renders site screenshots and can return page Markdown"
           - url: https://github.com/SergiuPogor/curlshot-mcp
             description: Hosted MCP server for web page screenshots, PDFs and scrolling videos
           - url: https://github.com/groundlight/mcp-vision
+            description: "Finds objects in an image with a Hugging Face model"
           - url: https://github.com/IDEA-Research/DINO-X-MCP
-            description: MCP server for DINO-X vision model
+            description: "Detects objects in an image and describes regions"
           - url: https://github.com/landing-ai/vision-agent-mcp
           - url: https://github.com/steipete/Peekaboo
-            description: macOS screenshot and window capture MCP server
+            description: "Captures the macOS screen and drives clicks and typing"
           - url: https://github.com/magarcia/mcp-server-giphy
             description: Giphy GIF integration
           - url: https://github.com/nanana-app/mcp-server-nano-banana
           - url: https://github.com/szj2ys/pic2svg-mcp
             description: "Dependency-free Node client and stdio MCP server"
           - url: https://github.com/BeatAPI/BeatDesign
-            description: "Local canvas and timeline that any MCP agent can drive"
+            description: "Builds image and video work on a local canvas and timeline"
           - url: https://github.com/drolosoft/immich-photo-manager
-            description: "Search and organize a self-hosted Immich photo library"
+            description: "Searches a self-hosted Immich library and builds albums"
           - url: https://github.com/kazuph/mcp-screenshot
-            description: "Repository for MCP screenshot functionality"
+            description: "Captures the screen and reads Japanese or English text"
           - url: https://github.com/editmamei/editmamei
-            description: "Edit photos in Photoshop with natural-language instructions"
+            description: "Edits layered photos in Photoshop or GIMP"
           - url: https://github.com/torrentclaw/torrentclaw-mcp
-            description: "The official MCP by TorrentClaw.com"
+            description: "Searches movie and TV torrents and where they stream"
           - url: https://github.com/botmonster/image2svg-mcp
             description: "MCP server that converts raster images (PNG/JPG/WEBP) to SVG vector format"
           - url: https://github.com/woladi/macos-vision-mcp
@@ -5700,26 +5704,30 @@ categories:
           - url: https://github.com/TRW123123/bewerbungsfoto-check-mcp
             description: "Remote MCP server (no auth) that technically checks"
           - url: https://github.com/InhiblabCore/mcp-image-compression
-            description: High-performance image compression service
+            description: "Compresses JPEG, PNG, WebP, and AVIF images"
           - url: https://github.com/tan-yong-sheng/ai-vision-mcp
-            description: Image and video analysis capabilities
+            description: "Analyzes images and video with Gemini or Vertex AI"
           - url: https://github.com/attalla1/photopea-mcp-server
-            description: "MCP server for AI-driven image editing with Photopea"
+            description: "Edits photos and posters in Photopea in the browser"
           - url: https://github.com/AeyeOps/mcp-imagemagick
             description: "MCP server for image conversion using ImageMagick and darktable"
           - url: https://github.com/gimp-mcp/gimp-mcp
+            description: "Edits a live GIMP image and checks each step"
       - name: Media Services
         repos:
           - url: https://github.com/felores/cloudinary-mcp-server
           - url: https://github.com/nkapila6/mcp-meme-sticky
           - url: https://github.com/lidorshimoni/meme-mcp
           - url: https://github.com/garylab/pexels-mcp-server
+            description: "Searches Pexels photos, videos, and collections"
           - url: https://github.com/shaktech786/restream-mcp-server
           - url: https://github.com/cloudinary/mcp-servers
           - url: https://github.com/hellokaton/unsplash-mcp-server
+            description: "Searches Unsplash by keyword, color, and orientation"
           - url: https://github.com/joelio/stocky
+            description: "Searches Pexels and Unsplash and downloads the photo"
           - url: https://github.com/cevatkerim/unsplash-mcp
-            description: "Search Unsplash photos and get ready-to-use attribution"
+            description: "Searches Unsplash and returns ready-made attribution"
           - url: https://github.com/cooldk/kunavo-mcp
             description: "Paid media tasks, status polling and usage via Kunavo."
       - name: Video
@@ -5728,13 +5736,15 @@ categories:
             description: "Claude Code plugin client for Kling hosted image"
           - url: https://github.com/bogdanminko/zapcap-mcp-server
           - url: https://github.com/anaisbetts/mcp-youtube
+            description: "Downloads YouTube subtitles with yt-dlp"
           - url: https://github.com/burningion/video-editing-mcp
+            description: "Searches Video Jungle clips and builds an edit"
           - url: https://github.com/muxinc/mux-node-sdk
-            description: Mux Video and Data API wrapper
+            description: "Calls the Mux Video and Data APIs from TypeScript"
           - url: https://github.com/video-db/agent-toolkit
-            description: MCP toolkit for video database operations
+            description: "Earlier VideoDB toolkit; new work is in video-db/skills"
           - url: https://github.com/ZubeidHendricks/youtube-mcp-server
-            description: YouTube API and video management
+            description: "Searches YouTube videos, channels, and transcripts"
           - url: https://github.com/shaktech786/arr-suite-mcp-server
             description: "MCP Server for Plex + the *arr suite of media server"
           - url: https://github.com/omergocmen/json2video-mcp-server
@@ -5748,6 +5758,7 @@ categories:
           - url: https://github.com/tubeagentkit/youtube-mcp
             description: "YouTube transcripts, search and playlists"
           - url: https://github.com/eat-pray-ai/yutu
+            description: "Uploads YouTube videos and manages playlists and comments"
           - url: https://github.com/TSavo/creatify-mcp
             description: MCP server for AI video generation
           - url: https://github.com/kaltura/mcp-events
@@ -5760,26 +5771,26 @@ categories:
           - url: https://github.com/abhiemj/manim-mcp-server
             description: "Runs Manim code and returns the rendered video"
           - url: https://github.com/frankShan001/CutVoke
-            description: "Local video editor whose shared timeline AI agents edit over MCP"
+            description: "Cuts and captions a shared local multi-track timeline"
 
           - url: https://github.com/ronak-create/FableCut
-            description: "Browser video editor an agent can drive from a JSON timeline"
+            description: "Edits browser video from one JSON timeline"
           - url: https://github.com/ffroliva/gflow-cli
-            description: "Generate Veo video and Imagen images from Google Flow"
+            description: "Generates Veo video and Imagen images in Google Flow"
           - url: https://github.com/WeftCut/WeftCut
-            description: "Video editor whose timeline any MCP client can drive"
+            description: "Edits a local timeline and writes motion graphics in code"
           - url: https://github.com/KyaniteLabs/kinocut
-            description: "Guardrailed video editing with FFmpeg and Hyperframes"
+            description: "Checks each FFmpeg edit, then writes a new file"
           - url: https://github.com/Cassette-Editor/oh-my-cassette
-            description: "Pocket AI co-editor and MCP server for video montage"
+            description: "Asks Cassette to cut a montage and export an MP4"
           - url: https://github.com/video-creator/ffmpeg-mcp
-            description: "Search, cut, join and overlay local video with ffmpeg"
+            description: "Finds, trims, joins, and overlays local video with FFmpeg"
           - url: https://github.com/DareDev256/fcp-mcp-server
-            description: "Read and edit Final Cut Pro timelines from XML"
+            description: "Reads and edits Final Cut Pro timelines as FCPXML"
           - url: https://github.com/runapi-ai/mcp
-            description: "Model list, prices, media tasks and balance on RunAPI"
+            description: "Lists RunAPI models and starts image, video, and audio tasks"
           - url: https://github.com/Aditya2755/video-edit-mcp
-            description: "Trim, merge and convert video and audio, including YouTube"
+            description: "Trims, merges, and converts video and can download it"
           - url: https://github.com/maoxiaoke/mcp-media-processor
             description: "Process video and images from Node.js"
           - url: https://github.com/ananddtyagi/gif-creator-mcp
@@ -5796,24 +5807,27 @@ categories:
           - url: https://github.com/AetherWave-Studio/aetherwave-mcp
             description: "Model Context Protocol server for AetherWave Studio"
           - url: https://github.com/clipy-recorder/clipy-mcp
-            description: "Clipy is the first agent-readable screen recorder - free"
+            description: "Reads Clipy screen recordings, transcripts, and clicks"
           - url: https://github.com/makeaivideo-ai/mcp
             description: "Create short-form AI videos with voiceover, scenes"
           - url: https://github.com/Orkas-AI/Orkas-VideoStudio
-            description: "Describe a video; the agent writes and renders it"
+            description: "Cuts footage and motion graphics into a checked MP4"
           - url: https://github.com/anwerj/youtube-uploader-mcp
-            description: Upload, update, and schedule YouTube videos
+            description: "Uploads, updates, and schedules YouTube videos"
           - url: https://github.com/format37/youtube_mcp
+            description: "Transcribes YouTube videos with an OpenAI key"
           - url: https://github.com/samuelgursky/davinci-resolve-mcp
+            description: "Edits and grades a DaVinci Resolve Studio project"
           - url: https://github.com/Flyworks-AI/flyworks-mcp
+            description: "Makes lipsync video from avatar footage and audio"
           - url: https://github.com/royshil/obs-mcp
-            description: "An MCP server for OBS"
+            description: "Switches OBS scenes and starts streams or recordings"
           - url: https://github.com/a-y-ibrahim/after-effects-mcp
-            description: "Run scripts, render and inspect After Effects projects"
+            description: "Runs After Effects scripts and renders a preview frame"
           - url: https://github.com/ultrafastmov/ultrafast
             description: "JSON scenes to MP4 on the GPU, with an MCP server for agents"
           - url: https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp
-            description: "Cut and grade a DaVinci Resolve timeline"
+            description: "Cuts and grades a DaVinci Resolve timeline"
           - url: https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP
             description: "Edits a Premiere Pro timeline from an agent"
   - name: Monitoring & Observability
