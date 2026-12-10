@@ -4193,8 +4193,6 @@ categories:
           - url: https://github.com/token-metrics/mcp
             description: MCP server for cryptocurrency data, analytics and trading signals
           - url: https://github.com/tumf/web3-mcp
-          - url: https://github.com/twelvedata/mcp
-            description: "Streams market prices, fundamentals, and indicators"
           - url: https://github.com/wowinter13/solscan-mcp
             description: Solana transaction queries
           - url: https://github.com/wuye-ai/mcp-server-wuye-ai
@@ -4228,14 +4226,10 @@ categories:
           - url: https://github.com/devonmojito/ton-blockchain-mcp
             description: TON blockchain interaction
           - url: https://github.com/marctheshark3/ergo-mcp
-          - url: https://github.com/atilaahmettaner/tradingview-mcp
-            description: "Screens and backtests stocks, crypto, FX, and metals"
           - url: https://github.com/sendaifun/solana-mcp
             description: "Runs Solana transactions and reads account data"
           - url: https://github.com/Scottcjn/rustchain-mcp
             description: "Runs RustChain wallets, bounties, video, and agent messages"
-          - url: https://github.com/lazy-dinosaur/ccxt-mcp
-            description: "Trades on crypto exchanges through the CCXT library"
           - url: https://github.com/amygdala-labs/web3-mcp
             description: "Reads balances and sends transfers on several chains"
           - url: https://github.com/Nayshins/mcp-server-ccxt
@@ -4371,6 +4365,8 @@ categories:
           - url: https://github.com/kukapay/etf-flow-mcp
           - url: https://github.com/narumiruna/yfinance-mcp
             description: MCP server for Yahoo Finance stock data and news
+          - url: https://github.com/twelvedata/mcp
+            description: "Streams market prices, fundamentals, and indicators"
           - url: https://github.com/OctagonAI/octagon-mcp-server
             description: Public filings, earnings, financial analysis
           - url: https://github.com/massive-com/mcp_massive
@@ -4494,6 +4490,8 @@ categories:
             description: MetaTrader trading platform for AI LLMs
           - url: https://github.com/doggybee/mcp-server-ccxt
             description: Cryptocurrency exchange integration via CCXT
+          - url: https://github.com/lazy-dinosaur/ccxt-mcp
+            description: "Trades on crypto exchanges through the CCXT library"
           - url: https://github.com/ferdousbhai/investor-agent
             description: Investor agent building via MCP
           - url: https://github.com/ferdousbhai/tasty-agent
@@ -4505,6 +4503,8 @@ categories:
             description: Alpaca stock and crypto trading
           - url: https://github.com/QuantConnect/mcp-server
             description: QuantConnect algo trading interaction
+          - url: https://github.com/atilaahmettaner/tradingview-mcp
+            description: "Screens and backtests stocks, crypto, FX, and metals"
           - url: https://github.com/trade-it-inc/trade-it-mcp
             description: Trade It stocks and crypto trading
           - url: https://github.com/alpacahq/alpaca-mcp-server
