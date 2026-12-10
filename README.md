@@ -2379,77 +2379,77 @@
 - Investigates Bugsnag errors and their stack traces [tgeselle/bugsnag-mcp](https://github.com/tgeselle/bugsnag-mcp) ☆`24`
 - Finds heavy CPU, memory, and network use on macOS [Pratyay/mac-monitor-mcp](https://github.com/Pratyay/mac-monitor-mcp) ☆`23`
 - Lists CloudWatch log groups and reads matching events [serkanh/cloudwatch-logs-mcp](https://github.com/serkanh/cloudwatch-logs-mcp) ☆`27`
-- Read-only logs, traces and dashboards in OpenObserve [alilxxey/openobserve-community-mcp](https://github.com/alilxxey/openobserve-community-mcp) ☆`16`
-- MCP server for ilert [iLert/mcp-ilert](https://github.com/iLert/mcp-ilert) ☆`17`
+- Reads OpenObserve logs, dashboards, and traces [alilxxey/openobserve-community-mcp](https://github.com/alilxxey/openobserve-community-mcp) ☆`16`
+- Reads ilert alerts and incidents [iLert/mcp-ilert](https://github.com/iLert/mcp-ilert) ☆`17`
 ## Productivity
 
 
 <a id="productivity--atlassian"></a>
 **Atlassian**
 
-- MCP server for Atlassian tools (Confluence, Jira) [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,198`
-- Official server for Jira, Confluence and Bitbucket [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ☆`1,212`
-- Jira issues and sprints via Go MCP [nguyenvanduocit/jira-mcp](https://github.com/nguyenvanduocit/jira-mcp) ☆`96`
-- Atlassian Jira projects, issues and sprints [aashari/mcp-server-atlassian-jira](https://github.com/aashari/mcp-server-atlassian-jira) ☆`79`
-- Atlassian Confluence spaces and pages [aashari/mcp-server-atlassian-confluence](https://github.com/aashari/mcp-server-atlassian-confluence) ☆`63`
-- Jira and Confluence integration [phuc-nt/mcp-atlassian-server](https://github.com/phuc-nt/mcp-atlassian-server) ☆`52`
-- Search, RAG, GitLab, Jira, Confluence and YouTube in one server [athapong/aio-mcp](https://github.com/athapong/aio-mcp) ☆`37`
-- Jira tickets info for AI coding agents [rahulthedevil/Jira-Context-MCP](https://github.com/rahulthedevil/Jira-Context-MCP) ☆`26`
-- A test of jira mcp server [KS-GEN-AI/jira-mcp-server](https://github.com/KS-GEN-AI/jira-mcp-server) ☆`26`
+- Searches and edits Jira and Confluence on Cloud or Server [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,198`
+- Searches and edits Jira, Confluence, and Bitbucket [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ☆`1,212`
+- Manages Jira issues, sprints, and linked pull requests [nguyenvanduocit/jira-mcp](https://github.com/nguyenvanduocit/jira-mcp) ☆`96`
+- Calls any Jira endpoint to read or edit issues [aashari/mcp-server-atlassian-jira](https://github.com/aashari/mcp-server-atlassian-jira) ☆`79`
+- Reads and edits Confluence pages and spaces [aashari/mcp-server-atlassian-confluence](https://github.com/aashari/mcp-server-atlassian-confluence) ☆`63`
+- Manages Jira issues and sprints plus Confluence pages [phuc-nt/mcp-atlassian-server](https://github.com/phuc-nt/mcp-atlassian-server) ☆`52`
+- Calls Jira, GitLab, YouTube, Gmail, and web search [athapong/aio-mcp](https://github.com/athapong/aio-mcp) ☆`37`
+- Fetches Jira issues for an agent to work from [rahulthedevil/Jira-Context-MCP](https://github.com/rahulthedevil/Jira-Context-MCP) ☆`26`
+- Runs JQL and creates, edits, or deletes Jira issues [KS-GEN-AI/jira-mcp-server](https://github.com/KS-GEN-AI/jira-mcp-server) ☆`26`
 
 <a id="productivity--collaboration"></a>
 **Collaboration**
 
-- Encrypted clipboard sync for Mac, Windows and Linux [CrossPaste/crosspaste-desktop](https://github.com/CrossPaste/crosspaste-desktop) ☆`2,772`
-- Raindrop.io bookmark management [hiromitsusasaki/raindrop-io-mcp-server](https://github.com/hiromitsusasaki/raindrop-io-mcp-server) ☆`75`
-- Kintone official MCP server [kintone/mcp-server](https://github.com/kintone/mcp-server) ☆`60`
-- Org knowledge plus authoring of automations, tests and deploys [tale-project/tale](https://github.com/tale-project/tale) ☆`50`
-- MCP Server for Coda [orellazri/coda-mcp](https://github.com/orellazri/coda-mcp) ☆`62`
-- Host AI-generated pages and documents as versioned links [lexmount/artifact-site](https://github.com/lexmount/artifact-site) ☆`42`
+- Syncs an encrypted clipboard across devices [CrossPaste/crosspaste-desktop](https://github.com/CrossPaste/crosspaste-desktop) ☆`2,772`
+- Creates and searches Raindrop.io bookmarks [hiromitsusasaki/raindrop-io-mcp-server](https://github.com/hiromitsusasaki/raindrop-io-mcp-server) ☆`75`
+- Reads and edits kintone apps, records, and spaces [kintone/mcp-server](https://github.com/kintone/mcp-server) ☆`60`
+- Assigns project tasks to teammates and agents [tale-project/tale](https://github.com/tale-project/tale) ☆`50`
+- Reads and edits Coda pages, tables, and rows [orellazri/coda-mcp](https://github.com/orellazri/coda-mcp) ☆`62`
+- Publishes HTML, PDFs, and Office files as versioned links [lexmount/artifact-site](https://github.com/lexmount/artifact-site) ☆`42`
 - Operates LINE WORKS messages, calendar, drive, mail, tasks, and boards [yjcho9317/nworks](https://github.com/yjcho9317/nworks) ☆`28`
 
 <a id="productivity--documents"></a>
 **Documents**
 
-- Read and edit Korean HWP, HWPX, PDF and Office documents via MCP [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc) ☆`3,291`
-- Convert almost anything to Markdown [zcaceres/markdownify-mcp](https://github.com/zcaceres/markdownify-mcp) ☆`3,009`
-- PDF, Office, EPUB, images and audio turned into markdown [SylphxAI/anymd](https://github.com/SylphxAI/anymd) ☆`1,092`
-- MCP server for document format conversion using pandoc. [vivekVells/mcp-pandoc](https://github.com/vivekVells/mcp-pandoc) ☆`586`
-- MCP server for ebook processing [onebirdrocks/ebook-mcp](https://github.com/onebirdrocks/ebook-mcp) ☆`399`
-- Mcp for handling hwp [jkf87/hwp-mcp](https://github.com/jkf87/hwp-mcp) ☆`272`
-- Edit a Word file as markdown and write back tracked changes [dealfluence/adeu](https://github.com/dealfluence/adeu) ☆`175`
-- MCP server for Typst markup-based typesetting system [johannesbrandenburger/typst-mcp](https://github.com/johannesbrandenburger/typst-mcp) ☆`188`
-- MCP server for Paperless-NGX document management [baruchiro/paperless-mcp](https://github.com/baruchiro/paperless-mcp) ☆`158`
-- Novels and screenplays in Scrivener [writerslogic/scrivener-mcp](https://github.com/writerslogic/scrivener-mcp) ☆`80`
-- MCP server for working with PDF files [hanweg/mcp-pdf-tools](https://github.com/hanweg/mcp-pdf-tools) ☆`76`
+- Reads and writes Korean HWP, PDF, and Office files [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc) ☆`3,291`
+- Converts files, web pages, and Git repos to Markdown [zcaceres/markdownify-mcp](https://github.com/zcaceres/markdownify-mcp) ☆`3,009`
+- Converts PDF, Office, EPUB, images, audio, and video to Markdown [SylphxAI/anymd](https://github.com/SylphxAI/anymd) ☆`1,092`
+- Converts documents between formats with pandoc [vivekVells/mcp-pandoc](https://github.com/vivekVells/mcp-pandoc) ☆`586`
+- Reads EPUB and PDF metadata, contents, and chapters [onebirdrocks/ebook-mcp](https://github.com/onebirdrocks/ebook-mcp) ☆`399`
+- Drives Hangul to create and edit HWP documents [jkf87/hwp-mcp](https://github.com/jkf87/hwp-mcp) ☆`272`
+- Edits a Word file as Markdown and writes tracked changes [dealfluence/adeu](https://github.com/dealfluence/adeu) ☆`175`
+- Checks Typst, converts LaTeX, and renders a preview [johannesbrandenburger/typst-mcp](https://github.com/johannesbrandenburger/typst-mcp) ☆`188`
+- Searches and files documents in Paperless-ngx [baruchiro/paperless-mcp](https://github.com/baruchiro/paperless-mcp) ☆`158`
+- Reads and edits novels and screenplays in Scrivener [writerslogic/scrivener-mcp](https://github.com/writerslogic/scrivener-mcp) ☆`80`
+- Merges PDFs, extracts pages, and searches the text [hanweg/mcp-pdf-tools](https://github.com/hanweg/mcp-pdf-tools) ☆`76`
 - Creates and publishes Contentful entries [contentful/contentful-mcp-server](https://github.com/contentful/contentful-mcp-server) ☆`63`
-- Feishu/Lark OAuth and document management [ztxtxwd/open-feishu-mcp-server](https://github.com/ztxtxwd/open-feishu-mcp-server) ☆`87`
-- Apple Books MCP Server [vgnshiyer/apple-books-mcp](https://github.com/vgnshiyer/apple-books-mcp) ☆`66`
-- Process documents in natural language [PSPDFKit/nutrient-document-engine-mcp-server](https://github.com/PSPDFKit/nutrient-document-engine-mcp-server) ☆`62`
-- Word documents with track changes, comments and footnotes [SecurityRonin/docx-mcp](https://github.com/SecurityRonin/docx-mcp) ☆`71`
-- Inline review comments on markdown specs, handed to the agent [dejuknow/md-redline](https://github.com/dejuknow/md-redline) ☆`54`
-- Compare Word documents and edit them through a safer tool set [UseJunior/safe-docx](https://github.com/UseJunior/safe-docx) ☆`52`
-- MCP server for Unstructured document processing [Unstructured-IO/UNS-MCP](https://github.com/Unstructured-IO/UNS-MCP) ☆`43`
-- ESignatures.com document signing [esignaturescom/mcp-server-esignatures](https://github.com/esignaturescom/mcp-server-esignatures) ☆`40`
+- Searches and edits Feishu document blocks [ztxtxwd/open-feishu-mcp-server](https://github.com/ztxtxwd/open-feishu-mcp-server) ☆`87`
+- Reads Apple Books progress, highlights, and chapter text [vgnshiyer/apple-books-mcp](https://github.com/vgnshiyer/apple-books-mcp) ☆`66`
+- Extracts and redacts on-prem documents [PSPDFKit/nutrient-document-engine-mcp-server](https://github.com/PSPDFKit/nutrient-document-engine-mcp-server) ☆`62`
+- Creates and redlines Word files, with comments and notes [SecurityRonin/docx-mcp](https://github.com/SecurityRonin/docx-mcp) ☆`71`
+- Anchors review comments in a Markdown file [dejuknow/md-redline](https://github.com/dejuknow/md-redline) ☆`54`
+- Reads, edits, and compares Word and OpenDocument files [UseJunior/safe-docx](https://github.com/UseJunior/safe-docx) ☆`52`
+- Unmaintained; manages Unstructured sources and workflows [Unstructured-IO/UNS-MCP](https://github.com/Unstructured-IO/UNS-MCP) ☆`43`
+- Sends and edits eSignatures.com contracts [esignaturescom/mcp-server-esignatures](https://github.com/esignaturescom/mcp-server-esignatures) ☆`40`
 - Edits a self-hosted CMS through the admin UI, REST, and MCP [metavert-io/lightcms](https://github.com/metavert-io/lightcms) ☆`38`
-- HTML to Markdown converter using Turndown [levz0r/html-to-markdown-mcp](https://github.com/levz0r/html-to-markdown-mcp) ☆`27`
-- MCP server for analyzing PDF documents [saury1120/pdf-mcp](https://github.com/saury1120/pdf-mcp) ☆`51`
-- MCP server for PDF manipulation (merge, extract, snippets) [danielkennedy1/pdf-tools-mcp](https://github.com/danielkennedy1/pdf-tools-mcp) ☆`32`
-- An MCP server to extraxt/search text from pdf [gpetraroli/mcp_pdf_reader](https://github.com/gpetraroli/mcp_pdf_reader) ☆`32`
-- OCR and document-to-Markdown conversion [intsig-textin/textin-mcp](https://github.com/intsig-textin/textin-mcp) ☆`29`
-- Read a PDF, highlight findings and write structured notes [dengls24/annota](https://github.com/dengls24/annota) ☆`21`
-- Merge, split, encrypt and optimize PDFs [Sohaib-2/pdf-mcp-server](https://github.com/Sohaib-2/pdf-mcp-server) ☆`16`
+- Fetches a page and converts its HTML to Markdown [levz0r/html-to-markdown-mcp](https://github.com/levz0r/html-to-markdown-mcp) ☆`27`
+- Extracts text, images, and tables from a PDF [saury1120/pdf-mcp](https://github.com/saury1120/pdf-mcp) ☆`51`
+- Renders PDF pages and merges or snips them [danielkennedy1/pdf-tools-mcp](https://github.com/danielkennedy1/pdf-tools-mcp) ☆`32`
+- Reads PDF text, searches it, and returns metadata [gpetraroli/mcp_pdf_reader](https://github.com/gpetraroli/mcp_pdf_reader) ☆`32`
+- Runs TextIn OCR and converts documents to Markdown [intsig-textin/textin-mcp](https://github.com/intsig-textin/textin-mcp) ☆`29`
+- Highlights a Zotero PDF and writes reading notes [dengls24/annota](https://github.com/dengls24/annota) ☆`21`
+- Merges, splits, encrypts, and compresses PDFs [Sohaib-2/pdf-mcp-server](https://github.com/Sohaib-2/pdf-mcp-server) ☆`16`
 
 <a id="productivity--google-workspace"></a>
 **Google Workspace**
 
-- MCP server for Google Workspace integration [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ☆`3,649`
-- MCP Server to interact with Google Gsuite prodcuts [MarkusPfundstein/mcp-gsuite](https://github.com/MarkusPfundstein/mcp-gsuite) ☆`490`
-- Google Drive file reading [isaacphi/mcp-gdrive](https://github.com/isaacphi/mcp-gdrive) ☆`283`
-- MCP server built with Google Apps Script for Gemini CLI [tanaikech/ToolsForMCPServer](https://github.com/tanaikech/ToolsForMCPServer) ☆`109`
-- Efficient implementation of the Google Drive MCP server [felores/gdrive-mcp-server](https://github.com/felores/gdrive-mcp-server) ☆`72`
-- Google Calendar events and scheduling [v-3/google-calendar](https://github.com/v-3/google-calendar) ☆`72`
-- Gmail, Calendar, and Drive integration [giuseppe-coco/Google-Workspace-MCP-Server](https://github.com/giuseppe-coco/Google-Workspace-MCP-Server) ☆`30`
+- Runs Gmail, Calendar, Drive, Docs, and Sheets [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ☆`3,649`
+- Reads Gmail and manages Calendar events [MarkusPfundstein/mcp-gsuite](https://github.com/MarkusPfundstein/mcp-gsuite) ☆`490`
+- Searches Drive files and reads or edits Sheets [isaacphi/mcp-gdrive](https://github.com/isaacphi/mcp-gdrive) ☆`283`
+- Calls Google Workspace through an Apps Script server [tanaikech/ToolsForMCPServer](https://github.com/tanaikech/ToolsForMCPServer) ☆`109`
+- Searches and reads files in Google Drive [felores/gdrive-mcp-server](https://github.com/felores/gdrive-mcp-server) ☆`72`
+- Lists, creates, and finds free time on Google Calendar [v-3/google-calendar](https://github.com/v-3/google-calendar) ☆`72`
+- Reads and edits Gmail, Calendar, and Drive [giuseppe-coco/Google-Workspace-MCP-Server](https://github.com/giuseppe-coco/Google-Workspace-MCP-Server) ☆`30`
 - Gmail, Calendar, and other Google workspace tools [vakharwalad23/google-mcp](https://github.com/vakharwalad23/google-mcp) ☆`21`
 
 <a id="productivity--helpdesk--support"></a>
@@ -3305,7 +3305,7 @@
 1. Builds no-code databases, apps, and agents on shared data [baserow/baserow](https://github.com/baserow/baserow) ☆`6,462`
 1. Runs local agents with MCP and remote chat control [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,440`
 1. Asks until the goal is a spec, then checks the agent's work [Q00/ouroboros](https://github.com/Q00/ouroboros) ☆`6,427`
-1. MCP server for Atlassian tools (Confluence, Jira) [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,198`
+1. Searches and edits Jira and Confluence on Cloud or Server [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,198`
 1. Drives pages with Playwright and can emit test code [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) ☆`5,686`
 1. Controls mobile, web, TV, and desktop apps locally or remotely [callstack/agent-device](https://github.com/callstack/agent-device) ☆`5,683`
 1. Captures the macOS screen and drives clicks and typing [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) ☆`5,591`
