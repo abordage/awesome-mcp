@@ -2867,6 +2867,7 @@ categories:
             description: "Generates many chart types from a typed configuration."
           - url: https://github.com/chunkydotdev/bldbl-mcp
           - url: https://github.com/Webvizio/mcp
+            description: "Turns website feedback into tasks for coding agents"
           - url: https://github.com/mastergo-design/mastergo-magic-mcp
             description: "Reads MasterGo files as DSL for an agent"
           - url: https://github.com/grab/cursor-talk-to-figma-mcp
@@ -7126,6 +7127,7 @@ categories:
             description: "Searches Google and needs no API key"
           - url: https://github.com/gleanwork/mcp-server
           - url: https://github.com/moorcheh-ai/moorcheh-mcp
+            description: "Brings Moorcheh search and RAG into MCP clients"
           - url: https://github.com/searchunify/su-mcp
           - url: https://github.com/coder-linping/azure-wiki-search-server
           - url: https://github.com/ubie-oss/mcp-vertexai-search
@@ -7998,6 +8000,7 @@ categories:
           - url: https://github.com/lucygoodchild/mcp-national-rail
             description: "A Model Context Protocol (MCP) server"
           - url: https://github.com/openbnb-org/mcp-server-airbnb
+            description: "Searches Airbnb listings from a local MCP server"
           - url: https://github.com/pab1it0/tripadvisor-mcp
             description: MCP server for Tripadvisor location data and reviews
           - url: https://github.com/skedgo/tripgo-mcp-server
