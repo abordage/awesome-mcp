@@ -7795,6 +7795,8 @@ categories:
         description: "Live public data from TikTok, Instagram, YouTube, X"
       - url: https://github.com/getopenpost/openpost
         description: "Create, adapt, schedule and track social posts"
+      - url: https://github.com/postgale/postgale-mcp
+        description: "Hosted MCP server that posts and schedules to social networks."
       - url: https://github.com/nirholas/XActions
         description: "Scrape and automate X without paying for the API"
       - url: https://github.com/cameronrye/activitypub-mcp
