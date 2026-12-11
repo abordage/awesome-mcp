@@ -1023,6 +1023,12 @@ categories:
             description: "Drives a browser with the browser-use library"
           - url: https://github.com/aircodelabs/grasp
             description: "The agentic browser for your AI apps and agents, with built-in MCP and A2A support."
+          - url: https://github.com/PhungXuanAnh/selenium-mcp-server
+            description: "Drive a browser with Selenium: open pages, click"
+          - url: https://github.com/djannot/puppeteer-vision-mcp
+            description: Web scraping with AI-driven interaction handling
+          - url: https://github.com/jae-jae/fetcher-mcp
+            description: Playwright web page content fetching
       - name: Cloud Services
         repos:
           - url: https://github.com/browserbase/mcp-server-browserbase
@@ -7999,113 +8005,111 @@ categories:
           - url: https://github.com/AwardTravelFinder/mcp
             description: "Award Travel Finder MCP server"
   - name: Web Scraping
-    repos:
-      - url: https://github.com/ilien-dev/svipall
-        description: "Reads pages and search results locally, past anti-bot checks"
-      - url: https://github.com/olostep/olostep-mcp-server
-        description: Live web scrape, crawl, batch extract, and search
-      - url: https://github.com/PhungXuanAnh/selenium-mcp-server
-        description: "Drive a browser with Selenium: open pages, click"
-      - url: https://github.com/rohanrav/screeny
-        description: "Screenshots of Mac windows the user has approved"
-      - url: https://github.com/gustavo-meilus/mcp-web-snapshot
-      - url: https://github.com/djannot/puppeteer-vision-mcp
-        description: Web scraping with AI-driven interaction handling
-      - url: https://github.com/brightdata/brightdata-mcp
-        description: All-in-one public web access solution
-      - url: https://github.com/firecrawl/firecrawl-mcp-server
-        description: Web scraping and search for LLM clients
-      - url: https://github.com/geekflare/geekflare-api-mcp
-        description: "Web scraping, search, crawling and screenshots"
-      - url: https://github.com/pskill9/website-downloader
-      - url: https://github.com/ananddtyagi/webpage-screenshot-mcp
-        description: MCP server for webpage screenshot capture
-      - url: https://github.com/any4ai/anycrawl-mcp-server
-      - url: https://github.com/apify/apify-mcp-server
-        description: MCP server for Apify web scraping and data extraction
-      - url: https://github.com/apify/mcp-server-rag-web-browser
-      - url: https://github.com/CraftCamp1/apify-mcp-servers
-        description: Hosted Apify MCP servers for jobs, domains, Shopify, SEO
-      - url: https://github.com/studio001inc/studio001-agent-tools
-        description: 55 zero-browser Apify Actors in one HTTP MCP URL
-      - url: https://github.com/chasesaurabh/mcp-page-capture
-      - url: https://github.com/jae-jae/fetcher-mcp
-        description: Playwright web page content fetching
-      - url: https://github.com/just-every/mcp-read-website-fast
-        description: Fast webpage to markdown conversion
-      - url: https://github.com/just-every/mcp-screenshot-website-fast
-        description: Fast webpage screenshots for LLMs
-      - url: https://github.com/kimdonghwi94/web-analyzer-mcp
-      - url: https://github.com/oxylabs/oxylabs-mcp
-      - url: https://github.com/pragmar/mcp-server-webcrawl
-        description: Web crawler data and archives connection
-      - url: https://github.com/sascharo/gxtract
-      - url: https://github.com/ScrapeGraphAI/Scrapegraph-ai
-      - url: https://github.com/scrapeless-ai/scrapeless-mcp-server
-      - url: https://github.com/scrapezy/mcp
-      - url: https://github.com/manchittlab/TheCrawler
-        description: Validated extraction contracts and diagnostics for agent web workflows
-      - url: https://github.com/tinyfish-io/agentql-mcp
-        description: AgentQL data extraction integration
-      - url: https://github.com/webscraping-ai/webscraping-ai-mcp-server
-        description: MCP server for AI-powered web scraping
-      - url: https://github.com/wong2/mcp-jina-reader
-      - url: https://github.com/crawlbase/crawlbase-mcp
-        description: MCP server connecting AI agents with real-time web data
-      - url: https://github.com/supadata-ai/mcp
-        description: Video and web scraping for Claude
-      - url: https://github.com/narumiruna/gitingest-mcp
-      - url: https://github.com/Decodo/mcp-web-scraper
-        description: Decodo web scraping for MCP clients
-      - url: https://github.com/puremd/puremd-mcp
-      - url: https://github.com/DevEnterpriseSoftware/scrapi-mcp
-      - url: https://github.com/domdomegg/defuddle-fetch-mcp-server
-        description: "Fetch content from the web"
-      - url: https://github.com/sunshad0w/html2md-mcp
-      - url: https://github.com/cyberchitta/scrapling-fetch-mcp
-        description: Access bot-protected websites
-      - url: https://github.com/KnockOutEZ/wigolo
-        description: "Local web search, fetch and crawl, with no API key"
-      - url: https://github.com/0xMassi/webclaw
-        description: "Local web scraper and crawler with a CLI, REST API and MCP server"
-      - url: https://github.com/fastcrw/crw
-        description: "Rust scraper, crawler and search API, with a Firecrawl-like API"
-      - url: https://github.com/skrapeai/skrape-mcp
-        description: "MCP Server for skrape.ai, lets you input any URL and it returns clean markdown for the LLM"
-      - url: https://github.com/Crawleo/Crawleo-MCP
-        description: "Crawleo MCP Server - Real-Time Web Knowledge for AI Crawleo's Model Context Protocol (MCP) server enables AI assistants like Claude to access real-time web data directly through"
-      - url: https://github.com/BEBOTECH-OU/scrapewise-mcp
-        description: "Remote MCP server that scrapes"
-      - url: https://github.com/emirmrkaljevic/tinyrex-mcp
-        description: "Scrapes jobs, Shopify products, tech stacks and EU tenders."
-      - url: https://github.com/SanggonBoy/PyreCrawl
-        description: "Self-hosted scrape, crawl, search and monitor, with no API key"
-      - url: https://github.com/Mingye-Lu/AgenticCrawler
-        description: "acrawl - LLM-powered web crawler"
-      - url: https://github.com/wukan1986/mcp_query_table
-        description: "query table from some websites, support MCP"
-      - url: https://github.com/laurentvv/crawl4ai-mcp-llm
-        description: "Crawl pages and hand the text to an assistant"
-      - url: https://github.com/andyliszewski/webcrawl-mcp
-        description: "Local scrape, search and crawl, with a Firecrawl fallback"
-      - url: https://github.com/MikkoParkkola/nab
-        description: "Fetch a URL as clean markdown, using real browser cookies"
-      - url: https://github.com/dazeb/markdown-downloader
-        description: "Save a web page as markdown for the editor"
-      - url: https://github.com/HasData/hasdata-mcp
-        description: "Scrape Google, Amazon, Zillow, and other sites as JSON"
-      - url: https://github.com/cameronrye/gopher-mcp
-        description: "Browse Gopher and Gemini sites"
-      - url: https://github.com/tokenizin-agency/mcp-npx-fetch
-        description: "Fetch a page as HTML, JSON, markdown or plain text"
-      - url: https://github.com/Decodo/mcp-server
-        description: "Scrape sites, search and shops into structured results"
-      - url: https://github.com/ofershap/mcp-server-scraper
-        description: "MCP server for web scraping - extract clean markdown, links, metadata from any URL"
-      - url: https://github.com/stqnbapxao-source/structmint-b2b-automation-kit
-        description: "Whisper, PDF OCR, R2/S3 & CWV MCP tools"
-      - url: https://github.com/Evil0ctal/Douyin_TikTok_Download_API
-        description: "Self-hosted Douyin and TikTok download API"
+    subcategories:
+      - name: Crawl
+        repos:
+          - url: https://github.com/olostep/olostep-mcp-server
+            description: Live web scrape, crawl, batch extract, and search
+          - url: https://github.com/firecrawl/firecrawl-mcp-server
+            description: Web scraping and search for LLM clients
+          - url: https://github.com/geekflare/geekflare-api-mcp
+            description: "Web scraping, search, crawling and screenshots"
+          - url: https://github.com/any4ai/anycrawl-mcp-server
+          - url: https://github.com/pragmar/mcp-server-webcrawl
+            description: Web crawler data and archives connection
+          - url: https://github.com/manchittlab/TheCrawler
+            description: Validated extraction contracts and diagnostics for agent web workflows
+          - url: https://github.com/crawlbase/crawlbase-mcp
+            description: MCP server connecting AI agents with real-time web data
+          - url: https://github.com/KnockOutEZ/wigolo
+            description: "Local web search, fetch and crawl, with no API key"
+          - url: https://github.com/0xMassi/webclaw
+            description: "Local web scraper and crawler with a CLI, REST API and MCP server"
+          - url: https://github.com/fastcrw/crw
+            description: "Rust scraper, crawler and search API, with a Firecrawl-like API"
+          - url: https://github.com/Crawleo/Crawleo-MCP
+            description: "Crawleo MCP Server - Real-Time Web Knowledge for AI Crawleo's Model Context Protocol (MCP) server enables AI assistants like Claude to access real-time web data directly through"
+          - url: https://github.com/SanggonBoy/PyreCrawl
+            description: "Self-hosted scrape, crawl, search and monitor, with no API key"
+          - url: https://github.com/Mingye-Lu/AgenticCrawler
+            description: "acrawl - LLM-powered web crawler"
+          - url: https://github.com/laurentvv/crawl4ai-mcp-llm
+            description: "Crawl pages and hand the text to an assistant"
+          - url: https://github.com/andyliszewski/webcrawl-mcp
+            description: "Local scrape, search and crawl, with a Firecrawl fallback"
+      - name: Scraping
+        repos:
+          - url: https://github.com/ilien-dev/svipall
+            description: "Reads pages and search results locally, past anti-bot checks"
+          - url: https://github.com/rohanrav/screeny
+            description: "Screenshots of Mac windows the user has approved"
+          - url: https://github.com/gustavo-meilus/mcp-web-snapshot
+          - url: https://github.com/brightdata/brightdata-mcp
+            description: All-in-one public web access solution
+          - url: https://github.com/pskill9/website-downloader
+          - url: https://github.com/ananddtyagi/webpage-screenshot-mcp
+            description: MCP server for webpage screenshot capture
+          - url: https://github.com/apify/apify-mcp-server
+            description: MCP server for Apify web scraping and data extraction
+          - url: https://github.com/apify/mcp-server-rag-web-browser
+          - url: https://github.com/CraftCamp1/apify-mcp-servers
+            description: Hosted Apify MCP servers for jobs, domains, Shopify, SEO
+          - url: https://github.com/studio001inc/studio001-agent-tools
+            description: 55 zero-browser Apify Actors in one HTTP MCP URL
+          - url: https://github.com/chasesaurabh/mcp-page-capture
+          - url: https://github.com/just-every/mcp-read-website-fast
+            description: Fast webpage to markdown conversion
+          - url: https://github.com/just-every/mcp-screenshot-website-fast
+            description: Fast webpage screenshots for LLMs
+          - url: https://github.com/kimdonghwi94/web-analyzer-mcp
+          - url: https://github.com/oxylabs/oxylabs-mcp
+          - url: https://github.com/sascharo/gxtract
+          - url: https://github.com/ScrapeGraphAI/Scrapegraph-ai
+          - url: https://github.com/scrapeless-ai/scrapeless-mcp-server
+          - url: https://github.com/scrapezy/mcp
+          - url: https://github.com/tinyfish-io/agentql-mcp
+            description: AgentQL data extraction integration
+          - url: https://github.com/webscraping-ai/webscraping-ai-mcp-server
+            description: MCP server for AI-powered web scraping
+          - url: https://github.com/wong2/mcp-jina-reader
+          - url: https://github.com/supadata-ai/mcp
+            description: Video and web scraping for Claude
+          - url: https://github.com/narumiruna/gitingest-mcp
+          - url: https://github.com/Decodo/mcp-web-scraper
+            description: Decodo web scraping for MCP clients
+          - url: https://github.com/puremd/puremd-mcp
+          - url: https://github.com/DevEnterpriseSoftware/scrapi-mcp
+          - url: https://github.com/domdomegg/defuddle-fetch-mcp-server
+            description: "Fetch content from the web"
+          - url: https://github.com/sunshad0w/html2md-mcp
+          - url: https://github.com/cyberchitta/scrapling-fetch-mcp
+            description: Access bot-protected websites
+          - url: https://github.com/skrapeai/skrape-mcp
+            description: "MCP Server for skrape.ai, lets you input any URL and it returns clean markdown for the LLM"
+          - url: https://github.com/BEBOTECH-OU/scrapewise-mcp
+            description: "Remote MCP server that scrapes"
+          - url: https://github.com/emirmrkaljevic/tinyrex-mcp
+            description: "Scrapes jobs, Shopify products, tech stacks and EU tenders."
+          - url: https://github.com/wukan1986/mcp_query_table
+            description: "query table from some websites, support MCP"
+          - url: https://github.com/MikkoParkkola/nab
+            description: "Fetch a URL as clean markdown, using real browser cookies"
+          - url: https://github.com/dazeb/markdown-downloader
+            description: "Save a web page as markdown for the editor"
+          - url: https://github.com/HasData/hasdata-mcp
+            description: "Scrape Google, Amazon, Zillow, and other sites as JSON"
+          - url: https://github.com/cameronrye/gopher-mcp
+            description: "Browse Gopher and Gemini sites"
+          - url: https://github.com/tokenizin-agency/mcp-npx-fetch
+            description: "Fetch a page as HTML, JSON, markdown or plain text"
+          - url: https://github.com/Decodo/mcp-server
+            description: "Scrape sites, search and shops into structured results"
+          - url: https://github.com/ofershap/mcp-server-scraper
+            description: "MCP server for web scraping - extract clean markdown, links, metadata from any URL"
+          - url: https://github.com/stqnbapxao-source/structmint-b2b-automation-kit
+            description: "Whisper, PDF OCR, R2/S3 & CWV MCP tools"
+          - url: https://github.com/Evil0ctal/Douyin_TikTok_Download_API
+            description: "Self-hosted Douyin and TikTok download API"
   - name: E-Commerce
     repos:
       - url: https://github.com/Azure-Samples/eShopLite
