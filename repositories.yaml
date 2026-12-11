@@ -5364,11 +5364,21 @@ categories:
             description: "Read-only Google Search Console MCP server and CLI by SensAI"
           - url: https://github.com/cnych/seo-mcp
             description: "Reads Ahrefs backlinks, keywords, and traffic"
-      - name: Marketing
+      - name: Prospecting
         repos:
           - url: https://github.com/explorium-ai/vibeprospecting-mcp
             description: "Finds companies and builds B2B lead lists"
           - url: https://github.com/louis030195/apollo-io-mcp
+          - url: https://github.com/tomba-io/tomba-mcp-server
+          - url: https://github.com/AgentX-ai/apollo-io-mcp-server
+      - name: Analytics
+        repos:
+          - url: https://github.com/mackenly/mcp-fathom-analytics
+          - url: https://github.com/posthog/mcp
+          - url: https://github.com/surendranb/google-analytics-mcp
+            description: "Queries GA4 reports with schema lookup and totals"
+      - name: Marketing
+        repos:
           - url: https://github.com/open-strategy-partners/osp_marketing_tools
             description: "Builds value maps and edits marketing copy"
           - url: https://github.com/Parsegl/parse-mcp
@@ -5377,8 +5387,6 @@ categories:
             description: "Sets up Stape server-side tagging containers"
           - url: https://github.com/stape-io/google-tag-manager-mcp-server
             description: "Manages Google Tag Manager containers"
-          - url: https://github.com/tomba-io/tomba-mcp-server
-          - url: https://github.com/mackenly/mcp-fathom-analytics
           - url: https://github.com/AudienseCo/mcp-audiense-insights
           - url: https://github.com/vaneform/vaneform-mcp
             description: "Hosted MCP for free website traffic lookups (monthly visits"
@@ -5390,11 +5398,8 @@ categories:
           - url: https://github.com/Kiran1689/storyblok-mcp-server
             description: "Manages Storyblok stories, components, and assets"
           - url: https://github.com/louis030195/gptzero-mcp
-          - url: https://github.com/posthog/mcp
           - url: https://github.com/andreycretsu/cueston-mcp
             description: "Builds and measures tours, tooltips, banners, and surveys."
-          - url: https://github.com/surendranb/google-analytics-mcp
-            description: "Queries GA4 reports with schema lookup and totals"
           - url: https://github.com/builtwith/mcp
             description: "Looks up the technologies a website uses"
           - url: https://github.com/commercelayer/mcp-server-metrics
@@ -5404,7 +5409,6 @@ categories:
           - url: https://github.com/PostIdentity/mcp-server
           - url: https://github.com/semilattice-research/mcp
             description: "Tests content, personalizes features, and A/B decisions."
-          - url: https://github.com/AgentX-ai/apollo-io-mcp-server
           - url: https://github.com/mkotsollaris/kwrds-ai-mcp
           - url: https://github.com/AgentX-ai/mailchimp-mcp
           - url: https://github.com/metricool/mcp-metricool
