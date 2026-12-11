@@ -6843,7 +6843,7 @@ categories:
             description: "Searches PubMed, trials, drugs, and preprints"
           - url: https://github.com/WenyuChiou/research-hub
             description: "Links Zotero, Obsidian, and NotebookLM in one workspace"
-      - name: Data APIs
+      - name: Lookups
         repos:
           - url: https://github.com/amzscout-corp/amzscout-skill-mcp
             description: "MCP server providing real Amazon marketplace data"
