@@ -3853,27 +3853,51 @@ categories:
             description: "home-assistant-mcp-server"
           - url: https://github.com/homeassistant-ai/ha-mcp
             description: "Manages a Home Assistant instance from an agent"
-      - name: IoT
+      - name: Industrial
         repos:
-          - url: https://github.com/horw/esp-mcp
-            description: "Runs ESP-IDF install, build, flash, and tests"
           - url: https://github.com/kukapay/modbus-mcp
             description: "Reads and writes Modbus registers and coils"
           - url: https://github.com/kukapay/opcua-mcp
             description: "Reads and writes OPC UA nodes on industrial systems"
-          - url: https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server
           - url: https://github.com/thingsboard/thingsboard-mcp
             description: "Queries ThingsBoard devices, entities, and telemetry"
+      - name: MCU
+        repos:
+          - url: https://github.com/horw/esp-mcp
+            description: "Runs ESP-IDF install, build, flash, and tests"
+          - url: https://github.com/Volt23/mcp-arduino-server
+            description: "Facilitates Arduino development workflows by bridging MCP with Arduino CLI for sketch, board, library, and file management. Enables AI-assisted Arduino programming and device..."
+          - url: https://github.com/SWITCHSCIENCE/mcp-micropython-bridge
+            description: "MCP bridge server for MicroPython (ESP32, RP2040, etc.) via USB serial"
+          - url: https://github.com/78/xiaozhi-esp32
+            description: "Runs a voice chatbot on ESP32 and controls devices over MCP"
+      - name: MQTT & Mesh
+        repos:
+          - url: https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server
+          - url: https://github.com/alexpfau/zigbee2mqtt-mcp
+            description: "Checks Zigbee2MQTT mesh health, pairing, and OTA"
+          - url: https://github.com/0x1abin/matter-controller-mcp
+            description: "An MCP server for Matter Controller, enabling AI agents to control and interact with Matter devices."
+          - url: https://github.com/mcp2everything/mcp2mqtt
+            description: "Bridges MCP to MQTT so an agent can control devices"
+      - name: Smart Home
+        repos:
           - url: https://github.com/Tommertom/plugwise-mcp
           - url: https://github.com/srnetadmin/nanoleaf-mcp-server
             description: "MCP server for controlling Nanoleaf smart lights through"
           - url: https://github.com/pigmej/python-homey-mcp
+          - url: https://github.com/Yeelight/yeelight-iot-mcp
+          - url: https://github.com/claymore666/ccu-mcp
+            description: "MCP server for controlling HomeMatic smart home devices via the CCU"
+          - url: https://github.com/ykhli/mcp-light-control
+            description: "Controls Philips Hue lights and sends Morse code"
+      - name: IoT
+        repos:
           - url: https://github.com/valado/pantheon-mcp
           - url: https://github.com/aqara/aqara-mcp-server
             description: "Connects an agent to Aqara homes and devices"
           - url: https://github.com/thinq-connect/thinqconnect-mcp
             description: "Reads and controls LG ThinQ devices"
-          - url: https://github.com/Yeelight/yeelight-iot-mcp
           - url: https://github.com/diegobit/aranet4-mcp-server
             description: "SImple MCP server to manage your aranet4 device and local db"
           - url: https://github.com/Hypijump31/bluetooth-mcp-server
@@ -3897,8 +3921,6 @@ categories:
             description: "Controls Xiaomi Mijia devices over MCP and HomeKit"
           - url: https://github.com/Hybirdss/smartest-tv
             description: "Controls LG, Samsung, Roku, and Android TVs"
-          - url: https://github.com/alexpfau/zigbee2mqtt-mcp
-            description: "Checks Zigbee2MQTT mesh health, pairing, and OTA"
           - url: https://github.com/NickoScope/nickol-knx-mcp
             description: "Designs and checks a KNX project without the live bus"
           - url: https://github.com/kambriso/fritzbox-mcp-server
@@ -3911,12 +3933,6 @@ categories:
             description: "Trace a GX Works3 ladder without opening GX Works3"
           - url: https://github.com/turbyho/fw-context-mcp
             description: "C/C++ semantic index for AI coding assistants"
-          - url: https://github.com/Volt23/mcp-arduino-server
-            description: "Facilitates Arduino development workflows by bridging MCP with Arduino CLI for sketch, board, library, and file management. Enables AI-assisted Arduino programming and device..."
-          - url: https://github.com/0x1abin/matter-controller-mcp
-            description: "An MCP server for Matter Controller, enabling AI agents to control and interact with Matter devices."
-          - url: https://github.com/claymore666/ccu-mcp
-            description: "MCP server for controlling HomeMatic smart home devices via the CCU"
           - url: https://github.com/ober37/ac-infinity-mcp
             description: "MCP server for AC Infinity grow controllers"
           - url: https://github.com/edi3on/py-ue5-mcp-server
@@ -3941,18 +3957,10 @@ categories:
             description: "Controls embedded devices through the Golioth API"
           - url: https://github.com/shieldyguy/stm32-mcp
             description: "Builds, flashes, and talks to STM32 boards"
-          - url: https://github.com/ykhli/mcp-light-control
-            description: "Controls Philips Hue lights and sends Morse code"
-          - url: https://github.com/mcp2everything/mcp2mqtt
-            description: "Bridges MCP to MQTT so an agent can control devices"
           - url: https://github.com/mcp2everything/mcp2serial
             description: "Controls hardware devices over a serial connection"
           - url: https://github.com/ThingsPanel/thingspanel-mcp
             description: "Reads and controls devices on the ThingsPanel platform"
-          - url: https://github.com/SWITCHSCIENCE/mcp-micropython-bridge
-            description: "MCP bridge server for MicroPython (ESP32, RP2040, etc.) via USB serial"
-          - url: https://github.com/78/xiaozhi-esp32
-            description: "Runs a voice chatbot on ESP32 and controls devices over MCP"
   - name: File Systems & Storage
     subcategories:
       - name: Local Files
