@@ -1770,6 +1770,8 @@ categories:
             description: "Sends Discord messages, manages roles, and can time a user out"
           - url: https://github.com/gotoolkits/mcp-wecombot-server
             description: "Sends text, markdown, and images to a WeCom group robot"
+          - url: https://github.com/yjcho9317/nworks
+            description: "Operates LINE WORKS messages, calendar, drive, mail, tasks, and boards"
       - name: Voice & Telephony
         repos:
           - url: https://github.com/joinly-ai/joinly
@@ -6047,8 +6049,6 @@ categories:
             description: "Open source MCP server for Jira & Atlassian - manage issues, sprints & Confluence via Claude, Cursor, or any MCP client. No install, just npx."
       - name: Collaboration
         repos:
-          - url: https://github.com/yjcho9317/nworks
-            description: "Operates LINE WORKS messages, calendar, drive, mail, tasks, and boards"
           - url: https://github.com/Fibery-inc/fibery-mcp-server
             description: MCP server for Fibery workspace integration
           - url: https://github.com/hiromitsusasaki/raindrop-io-mcp-server
@@ -6168,6 +6168,8 @@ categories:
             description: "Read, create, and encrypt PDFs from any MCP client"
           - url: https://github.com/wilsonbright/ilolink-mcp
             description: "Publish docs as links with analytics; team skill registry"
+          - url: https://github.com/SlideSpeak/slidespeak-mcp
+            description: "Creates PowerPoint presentations through SlideSpeak."
       - name: Google Workspace
         repos:
           - url: https://github.com/giuseppe-coco/Google-Workspace-MCP-Server
@@ -6264,22 +6266,16 @@ categories:
           - url: https://github.com/fajarmf/slite-mcp
           - url: https://github.com/lostintangent/gistpad-mcp
             description: "Reads and edits GitHub Gists used as daily notes"
-          - url: https://github.com/louis030195/easy-obsidian-mcp
-            description: "Searches an Obsidian vault and reads notes"
           - url: https://github.com/RafalWilinski/mcp-apple-notes
             description: "Searches Apple Notes with local embeddings"
           - url: https://github.com/sirmews/apple-notes-mcp
           - url: https://github.com/tubasasakunn/context-apps-mcp
-          - url: https://github.com/SlideSpeak/slidespeak-mcp
-            description: "Creates PowerPoint presentations through SlideSpeak."
           - url: https://github.com/Rajathbail/hillnote-mcp-server
             description: "Drives the running Hillnote app and its local workspaces."
           - url: https://github.com/ONLYOFFICE/docspace-mcp
             description: "Manages ONLYOFFICE rooms, files, and permissions"
           - url: https://github.com/joshylchen/zettelkasten_space
           - url: https://github.com/MemTensor/memos-api-mcp
-          - url: https://github.com/Piotr1215/mcp-obsidian
-            description: "Reads markdown notes on disk without opening Obsidian"
           - url: https://github.com/danield137/mcp-workflowy
             description: "Searches and edits lists in Workflowy"
           - url: https://github.com/entanglr/zettelkasten-mcp
@@ -6391,6 +6387,10 @@ categories:
             description: "MCP Server to search individual private Github Repositories"
           - url: https://github.com/dcadolph/slop-chop
             description: "Strip AI tells from text: em-dashes, slop words, and stock phrases"
+          - url: https://github.com/louis030195/easy-obsidian-mcp
+            description: "Searches an Obsidian vault and reads notes"
+          - url: https://github.com/Piotr1215/mcp-obsidian
+            description: "Reads markdown notes on disk without opening Obsidian"
       - name: Project Management
         repos:
           - url: https://github.com/AgileLuminary/mcp-agile-luminary
