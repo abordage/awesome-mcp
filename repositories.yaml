@@ -1255,66 +1255,70 @@ categories:
           - url: https://github.com/joshrutkowski/applescript-mcp
             description: "Runs AppleScript for calendars, files, and notifications"
   - name: CRM & ERP
-    repos:
-      - url: https://github.com/iaptic/mcp-server-iaptic
-      - url: https://github.com/maton-ai/agent-toolkit
-        description: "Connects an agent to SaaS apps through Maton"
-      - url: https://github.com/sergehuber/inoyu-mcp-unomi-server
-        description: "MCP server for the Apache Unomi customer data platform"
-      - url: https://github.com/tinybirdco/mcp-tinybird
-      - url: https://github.com/hmk/attio-mcp-server
-        description: "Reads Attio company records and writes company notes"
-      - url: https://github.com/ivnvxd/mcp-server-odoo
-        description: "Reads and edits Odoo records, and can run workflow actions"
-      - url: https://github.com/MonadsAG/capsulecrm-mcp
-        description: "Talk to Capsule CRM: contacts, pipeline, and tasks"
-      - url: https://github.com/devhub/devhub-cms-mcp
-      - url: https://github.com/picahq/mcp
-      - url: https://github.com/smn2gnt/MCP-Salesforce
-        description: "Runs SOQL and SOSL queries and edits Salesforce records"
-      - url: https://github.com/tsmztech/mcp-server-salesforce
-        description: "Queries and edits Salesforce records, metadata, and Apex"
-      - url: https://github.com/knowall-ai/mcp-business-central
-        description: "Model Context Protocol (MCP) server"
-      - url: https://github.com/encoreshao/bamboohr-mcp
-      - url: https://github.com/vignaesh01/DataverseDevToolsMcpServer
-      - url: https://github.com/umin-ai/itemit-mcp
-      - url: https://github.com/dsvantien/netsuite-mcp-server
-        description: "Runs NetSuite SuiteQL, reports, and saved searches"
-      - url: https://github.com/AiondaDotCom/mcp-salesforce
-        description: "Reads and edits any Salesforce object, and can back it up"
-      - url: https://github.com/Packrift/packrift-mcp
-        description: Packrift packaging catalog, pricing, inventory, and cart helpers
-      - url: https://github.com/mafzaal/d365fo-client
-        description: "Reads and edits Dynamics 365 F&O data, metadata, and reports"
-      - url: https://github.com/raoulbia-ai/mcp-server-for-intercom
-        description: "MCP server for the Intercom API"
-      - url: https://github.com/lciesielski/mcp-salesforce-example
-      - url: https://github.com/peakmojo/mcp-hubspot
-        description: HubSpot CRM integration for AI assistants
-      - url: https://github.com/avisangle/method-crm-mcp
-      - url: https://github.com/inoyu-dev/inoyu-mcp-unomi-server
-        description: "An implementation of Anthropic's Model Context"
-      - url: https://github.com/ckalima/pipedrive-mcp-server
-        description: "MCP server for Pipedrive CRM"
-      - url: https://github.com/embeddedlayers/mcp-analytics
-        description: "A statistical analyst in your AI chat"
-      - url: https://github.com/lionkiii/google-searchconsole-mcp
-        description: "MCP server for Google Search Console - query search analytics, inspect URLs, find keyword opportunities, track SEO performance. Works with Claude Desktop, Cursor, Windsurf."
-      - url: https://github.com/erpipe-org/mcp-odoo
-        description: "Gives agents access to Odoo, with writes that need approval"
-      - url: https://github.com/OurThinkTank/founders-os
-        description: "Keeps a founder's CRM, tasks, ledger, feeds, and memory"
-      - url: https://github.com/srikanth-paladugula/mcp-dynamics365-server
-        description: "Reads and edits Dynamics 365 accounts"
-      - url: https://github.com/relaticle/relaticle
-        description: "CRM for companies, people and deals that an agent can update"
-      - url: https://github.com/infaton/MCP35
-        description: "Reads and edits records in a 1C:Enterprise database"
-      - url: https://github.com/baryhuang/mcp-hubspot
-        description: "Creates and reads HubSpot contacts, companies, and activity"
-      - url: https://github.com/Eventtia/connect-mcp-server
-        description: "Manage events and attendees on Eventtia from any AI"
+    subcategories:
+      - name: CRM
+        repos:
+          - url: https://github.com/iaptic/mcp-server-iaptic
+          - url: https://github.com/maton-ai/agent-toolkit
+            description: "Connects an agent to SaaS apps through Maton"
+          - url: https://github.com/sergehuber/inoyu-mcp-unomi-server
+            description: "MCP server for the Apache Unomi customer data platform"
+          - url: https://github.com/tinybirdco/mcp-tinybird
+          - url: https://github.com/hmk/attio-mcp-server
+            description: "Reads Attio company records and writes company notes"
+          - url: https://github.com/MonadsAG/capsulecrm-mcp
+            description: "Talk to Capsule CRM: contacts, pipeline, and tasks"
+          - url: https://github.com/devhub/devhub-cms-mcp
+          - url: https://github.com/picahq/mcp
+          - url: https://github.com/smn2gnt/MCP-Salesforce
+            description: "Runs SOQL and SOSL queries and edits Salesforce records"
+          - url: https://github.com/tsmztech/mcp-server-salesforce
+            description: "Queries and edits Salesforce records, metadata, and Apex"
+          - url: https://github.com/knowall-ai/mcp-business-central
+            description: "Model Context Protocol (MCP) server"
+          - url: https://github.com/encoreshao/bamboohr-mcp
+          - url: https://github.com/vignaesh01/DataverseDevToolsMcpServer
+          - url: https://github.com/umin-ai/itemit-mcp
+          - url: https://github.com/AiondaDotCom/mcp-salesforce
+            description: "Reads and edits any Salesforce object, and can back it up"
+          - url: https://github.com/Packrift/packrift-mcp
+            description: Packrift packaging catalog, pricing, inventory, and cart helpers
+          - url: https://github.com/mafzaal/d365fo-client
+            description: "Reads and edits Dynamics 365 F&O data, metadata, and reports"
+          - url: https://github.com/raoulbia-ai/mcp-server-for-intercom
+            description: "MCP server for the Intercom API"
+          - url: https://github.com/lciesielski/mcp-salesforce-example
+          - url: https://github.com/peakmojo/mcp-hubspot
+            description: HubSpot CRM integration for AI assistants
+          - url: https://github.com/avisangle/method-crm-mcp
+          - url: https://github.com/inoyu-dev/inoyu-mcp-unomi-server
+            description: "An implementation of Anthropic's Model Context"
+          - url: https://github.com/ckalima/pipedrive-mcp-server
+            description: "MCP server for Pipedrive CRM"
+          - url: https://github.com/embeddedlayers/mcp-analytics
+            description: "A statistical analyst in your AI chat"
+          - url: https://github.com/lionkiii/google-searchconsole-mcp
+            description: "MCP server for Google Search Console - query search analytics, inspect URLs, find keyword opportunities, track SEO performance. Works with Claude Desktop, Cursor, Windsurf."
+          - url: https://github.com/OurThinkTank/founders-os
+            description: "Keeps a founder's CRM, tasks, ledger, feeds, and memory"
+          - url: https://github.com/srikanth-paladugula/mcp-dynamics365-server
+            description: "Reads and edits Dynamics 365 accounts"
+          - url: https://github.com/relaticle/relaticle
+            description: "CRM for companies, people and deals that an agent can update"
+          - url: https://github.com/baryhuang/mcp-hubspot
+            description: "Creates and reads HubSpot contacts, companies, and activity"
+          - url: https://github.com/Eventtia/connect-mcp-server
+            description: "Manage events and attendees on Eventtia from any AI"
+      - name: ERP
+        repos:
+          - url: https://github.com/ivnvxd/mcp-server-odoo
+            description: "Reads and edits Odoo records, and can run workflow actions"
+          - url: https://github.com/dsvantien/netsuite-mcp-server
+            description: "Runs NetSuite SuiteQL, reports, and saved searches"
+          - url: https://github.com/erpipe-org/mcp-odoo
+            description: "Gives agents access to Odoo, with writes that need approval"
+          - url: https://github.com/infaton/MCP35
+            description: "Reads and edits records in a 1C:Enterprise database"
   - name: Cloud & Infrastructure
     subcategories:
       - name: AWS
