@@ -7351,6 +7351,14 @@ categories:
             description: "Scans MCP servers for security findings"
           - url: https://github.com/bradley0710/shipvet
             description: "Local-first AI security, slopsquatting & SBOM MCP"
+          - url: https://github.com/arthurpanhku/DocSentinel
+            description: "Reviews security documents against policy and reports gaps"
+          - url: https://github.com/getgapup/gapup-mcp-public
+            description: "100+ agent-payable C-suite expertises in one MCP"
+          - url: https://github.com/CSOAI-ORG/councilof-ai
+            description: "AI governance measurement MCP: governance/safety/provenance/continuity axes, signed measurement cards"
+          - url: https://github.com/Santiago1971/botvow
+            description: "Create and verify co-signed hash-chained receipts between agents."
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
@@ -7612,18 +7620,6 @@ categories:
             description: "Indicators, reports and threat actors in OpenCTI"
           - url: https://github.com/google/mcp-security
             description: "Chronicle and Mandiant tools for detection and response"
-      - name: Compliance & Regulatory
-        repos:
-          - url: https://github.com/arthurpanhku/DocSentinel
-            description: "Reviews security documents against policy and reports gaps"
-          - url: https://github.com/getgapup/gapup-mcp-public
-            description: "100+ agent-payable C-suite expertises in one MCP"
-          - url: https://github.com/CSOAI-ORG/councilof-ai
-            description: "AI governance measurement MCP: governance/safety/provenance/continuity axes, signed measurement cards"
-          - url: https://github.com/Santiago1971/botvow
-            description: "Create and verify co-signed hash-chained receipts between agents."
-          - url: https://github.com/pjrpjr/sovereign-tariff-fleet
-            description: "USITC HTS2026 Z3 tariff, drawback, and CBP/CIT compliance"
   - name: Social Media
     repos:
       - url: https://github.com/aistudio12/socialmediascraper-mcp-node
@@ -8171,6 +8167,8 @@ categories:
         description: "Official Turkish legislation from mevzuat.gov.tr"
       - url: https://github.com/SFHAJJI/lex
         description: "Point-in-time Luxembourg and reviewed EU law: exact article history"
+      - url: https://github.com/pjrpjr/sovereign-tariff-fleet
+        description: "USITC HTS2026 Z3 tariff, drawback, and CBP/CIT compliance"
   - name: Real Estate
     repos:
       - url: https://github.com/HasData/redfin-mcp
