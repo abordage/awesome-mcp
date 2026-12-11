@@ -2057,7 +2057,7 @@ categories:
             description: "Gets and sets keys in Redis or MemoryDB"
           - url: https://github.com/redis/mcp-redis-cloud
             description: "Creates Redis Cloud databases and lists subscriptions"
-      - name: Cloud Platforms
+      - name: Database Platforms
         repos:
           - url: https://github.com/Aiven-Open/mcp-aiven
             description: "Manages Aiven services, including Postgres and Kafka"
