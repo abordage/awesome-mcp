@@ -8180,6 +8180,8 @@ categories:
         description: "Read-only MCP for ZeroAi AI membership/CDK catalog"
   - name: Legal
     repos:
+      - url: https://github.com/onesixbrands/biznamechecker-mcp
+        description: "Checks LLC names and federal trademarks"
       - url: https://github.com/chrisryugj/korean-law-mcp
         description: "MCP server for Korean statutes, precedents and ordinances"
       - url: https://github.com/ilhamfp/pasal
