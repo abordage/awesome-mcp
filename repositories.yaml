@@ -608,6 +608,8 @@ categories:
             description: "Answers questions from connected business tools"
           - url: https://github.com/epicsagas/alcove
             description: "Hybrid search over private project docs for coding agents"
+          - url: https://github.com/tayseer-dev/airgapped-rag-mcp
+            description: "Searches big PDFs on an offline device with page citations"
   - name: AI Platforms
     repos:
       - url: https://github.com/crewAIInc/enterprise-mcp-server
