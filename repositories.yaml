@@ -7847,6 +7847,27 @@ categories:
             description: "The first MCP server for sports betting - 9 tools, live odds, AI picks, 59.6% win rate across 1,353+ picks"
           - url: https://github.com/pinnfeed/pinnfeed-mcp
             description: "Pinnacle odds with no-vig fair prices via a hosted MCP server"
+      - name: Fitness
+        repos:
+          - url: https://github.com/r-huijts/strava-mcp
+            description: Strava fitness data integration
+          - url: https://github.com/hahahahahahahahah6/fitlog-mcp
+            description: "Self-hosted MCP server giving Alexa+ a memory for training"
+          - url: https://github.com/kw510/strava-mcp
+            description: MCP server with Strava OAuth on Cloudflare Workers
+          - url: https://github.com/tomekkorbak/strava-mcp-server
+          - url: https://github.com/JamsusMaximus/trainingpeaks-mcp
+            description: "Workouts and fitness metrics from TrainingPeaks"
+          - url: https://github.com/googlarz/suunto-mcp
+            description: "Read training data from a Suunto watch"
+          - url: https://github.com/davidmosiah/whoop-mcp
+            description: "Local-first MCP server for WHOOP recovery, HRV & sleep - Claude"
+          - url: https://github.com/anup-shesh/garmin-local-mcp
+            description: "Local-first Garmin data warehouse with an analysis-grade MCP"
+          - url: https://github.com/Milofax/xert-mcp
+            description: "Model Context Protocol (MCP) server for XERT API - access fitness signature, training load, workouts and activities"
+          - url: https://github.com/AlonDrilich/depot-fitness-mcp
+            description: "Hosted MCP for depot.fitness"
       - name: Sports
         repos:
           - url: https://github.com/guillochon/mlb-api-mcp
@@ -7855,45 +7876,30 @@ categories:
             description: MCP server for NBA, NFL, MLB sports data
           - url: https://github.com/r-huijts/firstcycling-mcp
             description: MCP server for professional cycling data from FirstCycling
-          - url: https://github.com/r-huijts/strava-mcp
-            description: Strava fitness data integration
-          - url: https://github.com/hahahahahahahahah6/fitlog-mcp
-            description: "Self-hosted MCP server giving Alexa+ a memory for training"
           - url: https://github.com/RobSpectre/mvf1
             description: Python package and CLI for MultiViewer For F1
           - url: https://github.com/willvelida/mcp-afl-server
             description: Australian Football League data from Squiggle
           - url: https://github.com/cloudbet/sports-mcp-server
           - url: https://github.com/labeveryday/nba_mcp_server
-          - url: https://github.com/kw510/strava-mcp
-            description: MCP server with Strava OAuth on Cloudflare Workers
           - url: https://github.com/rishijatia/fantasy-pl-mcp
           - url: https://github.com/lenwood/cfbd-mcp-server
           - url: https://github.com/jeroenvdmeer/feyod-mcp
           - url: https://github.com/yeonupark/mcp-soccer-data
             description: Real-time football data
-          - url: https://github.com/tomekkorbak/strava-mcp-server
           - url: https://github.com/Taidgh-Robinson/nba-mcp-server
-          - url: https://github.com/JamsusMaximus/trainingpeaks-mcp
-            description: "Workouts and fitness metrics from TrainingPeaks"
           - url: https://github.com/krmisystems/fantasy-football-manager
             description: "ESPN fantasy drafts and lineups, with limits"
-          - url: https://github.com/googlarz/suunto-mcp
-            description: "Read training data from a Suunto watch"
           - url: https://github.com/jordanlyall/wc26-mcp
             description: "Matches, venues and city guides for the 2026 FIFA World Cup"
           - url: https://github.com/Backspace-me/sportscore-mcp
             description: "MCP server exposing the free SportScore sports-data API"
-          - url: https://github.com/davidmosiah/whoop-mcp
-            description: "Local-first MCP server for WHOOP recovery, HRV & sleep - Claude"
           - url: https://github.com/lumifyai/lumify
             description: "Official TypeScript & Python SDKs + MCP integration"
           - url: https://github.com/futureweb/intervals-mcp-server
             description: "Advanced Intervals.icu MCP server for ChatGPT & Claude"
           - url: https://github.com/HasData/booking-mcp
             description: "Booking.com MCP server by HasData"
-          - url: https://github.com/anup-shesh/garmin-local-mcp
-            description: "Local-first Garmin data warehouse with an analysis-grade MCP"
           - url: https://github.com/gondola-ai/gondola-mcp
             description: "Cash-vs-award travel search MCP - hotels, flights"
           - url: https://github.com/harimkang/mcp-korea-tourism-api
@@ -7910,10 +7916,6 @@ categories:
             description: "Google Flights MCP server by HasData: fares, flight legs"
           - url: https://github.com/Flightmussy/trainrouter-atlas
             description: "The world's legendary train routes as an open dataset"
-          - url: https://github.com/Milofax/xert-mcp
-            description: "Model Context Protocol (MCP) server for XERT API - access fitness signature, training load, workouts and activities"
-          - url: https://github.com/AlonDrilich/depot-fitness-mcp
-            description: "Hosted MCP for depot.fitness"
   - name: Text-to-Speech
     repos:
       - url: https://github.com/daisys-ai/daisys-mcp
