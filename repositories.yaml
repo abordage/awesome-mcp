@@ -6690,8 +6690,6 @@ categories:
         description: "Runs deep research via OpenAI, Gemini, Tavily, or local"
       - url: https://github.com/ProgramComputer/NASA-MCP-server
         description: "Reads imagery and other data from public NASA APIs"
-      - url: https://github.com/patsnap/patent-literature-search-mcp
-        description: "Searches patents, PubMed, arXiv, and papers"
       - url: https://github.com/Orthogonalpub/modelica_simulation_mcp_server
         description: "Builds and simulates Modelica models in ODE+"
       - url: https://github.com/Scormave/gramps-web-mcp
@@ -6702,18 +6700,12 @@ categories:
         description: "Runs YADE simulations and looks up the API"
       - url: https://github.com/simpolism/AstroMCP
         description: "An MCP server for querying astrological data."
-      - url: https://github.com/HasData/google-scholar-mcp
-        description: "MCP server for Google Scholar"
-      - url: https://github.com/YGao2005/scholar-feed-mcp
-        description: "MCP server for searching 600,000+ CS/AI research papers"
       - url: https://github.com/dhamma-seeker/tripitaka-mcp
         description: "MCP server for the full Pāli Tipiṭaka"
       - url: https://github.com/sh-patterson/legiscan-mcp
         description: "MCP server for the LegiScan API"
       - url: https://github.com/huang-sh/scanpy-mcp
         description: "MCP server for Scanpy"
-      - url: https://github.com/mlava/scholar-sidekick-mcp
-        description: "MCP server for Scholar Sidekick"
       - url: https://github.com/blake365/macrostrat-mcp
         description: "MCP server for accessing geologic data with the Macrostrat API"
       - url: https://github.com/vassiliylakhonin/agenda-intelligence-md
@@ -6724,10 +6716,6 @@ categories:
         description: "MCP server for injection molding simulation knowledge - material properties, process validation, troubleshooting"
       - url: https://github.com/GreatApo/concrete-properties-mcp
         description: "Concrete Section Properties AI MCP Server"
-      - url: https://github.com/Liyux3/scholar-mcp
-        description: "MCP server aggregating academic search sources into one unified"
-      - url: https://github.com/tushariitr-19/patents-mcp
-        description: "MCP server for patent search and prior art discovery powered by Google Patents public dataset"
       - url: https://github.com/HasData/google-trends-mcp
         description: "Google Trends MCP server by HasData: interest over time"
       - url: https://github.com/roomi-fields/notebooklm-mcp
@@ -6908,6 +6896,18 @@ categories:
             description: "Searches PubMed, trials, drugs, and preprints"
           - url: https://github.com/WenyuChiou/research-hub
             description: "Links Zotero, Obsidian, and NotebookLM in one workspace"
+          - url: https://github.com/patsnap/patent-literature-search-mcp
+            description: "Searches patents, PubMed, arXiv, and papers"
+          - url: https://github.com/HasData/google-scholar-mcp
+            description: "MCP server for Google Scholar"
+          - url: https://github.com/YGao2005/scholar-feed-mcp
+            description: "MCP server for searching 600,000+ CS/AI research papers"
+          - url: https://github.com/mlava/scholar-sidekick-mcp
+            description: "MCP server for Scholar Sidekick"
+          - url: https://github.com/Liyux3/scholar-mcp
+            description: "MCP server aggregating academic search sources into one unified"
+          - url: https://github.com/tushariitr-19/patents-mcp
+            description: "MCP server for patent search and prior art discovery powered by Google Patents public dataset"
       - name: Lookups
         repos:
           - url: https://github.com/amzscout-corp/amzscout-skill-mcp
