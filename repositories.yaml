@@ -4906,6 +4906,8 @@ categories:
             description: "Searches a FHIR server and filters results with FHIRPath"
           - url: https://github.com/JamesANZ/medical-mcp
             description: "Reads FDA, WHO, PubMed, and RxNorm without an API key"
+          - url: https://github.com/the-momentum/open-wearables
+            description: "Unifies wearable health data into one API, with MCP"
           - url: https://github.com/OHNLP/omop_mcp
             description: "Maps clinical terms to OMOP concepts"
           - url: https://github.com/yumaheymans/carejobs-mcp
