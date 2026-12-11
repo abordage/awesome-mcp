@@ -540,6 +540,8 @@ categories:
             description: "Creates and retrieves agent memories in named spaces"
           - url: https://github.com/ultramcp/ultra-plugins
             description: "Team knowledge, shared skills, and work cards."
+          - url: https://github.com/walkover-mcp/ekamula
+            description: "Long-term memory for your AI"
       - name: RAG
         repos:
 
