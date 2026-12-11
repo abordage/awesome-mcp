@@ -5860,8 +5860,6 @@ categories:
             description: "Searches Sentry issues, traces, and logs"
           - url: https://github.com/mpeirone/zabbix-mcp-server
             description: "Calls any Zabbix API method through three tools"
-          - url: https://github.com/seekrays/mcp-monitor
-            description: "Reads CPU, memory, disk, and process stats"
           - url: https://github.com/inspektor-gadget/ig-mcp-server
             description: "Runs Inspektor Gadget traces in Kubernetes"
           - url: https://github.com/firesh/sslmon-mcp
@@ -5870,8 +5868,6 @@ categories:
           - url: https://github.com/dash0hq/mcp-dash0
           - url: https://github.com/digma-ai/digma-mcp-server
           - url: https://github.com/inkbytefo/screenmonitormcp
-          - url: https://github.com/Pratyay/mac-monitor-mcp
-            description: "Finds heavy CPU, memory, and network use on macOS"
           - url: https://github.com/tgeselle/bugsnag-mcp
             description: "Investigates Bugsnag errors and their stack traces"
           - url: https://github.com/Rootly-AI-Labs/Rootly-MCP-server
@@ -6011,6 +6007,10 @@ categories:
             description: "An MCP server for querying Grafana Loki directly"
           - url: https://github.com/VictoriaMetrics-Community/mcp-victorialogs
             description: "Queries VictoriaLogs streams, fields, and docs"
+          - url: https://github.com/seekrays/mcp-monitor
+            description: "Reads CPU, memory, disk, and process stats"
+          - url: https://github.com/Pratyay/mac-monitor-mcp
+            description: "Finds heavy CPU, memory, and network use on macOS"
       - name: Alerting
         repos:
           - url: https://github.com/iLert/mcp-ilert
