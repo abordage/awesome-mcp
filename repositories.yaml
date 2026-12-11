@@ -3776,6 +3776,8 @@ categories:
             description: "Reads NetBox inventory for an agent"
           - url: https://github.com/mcpx-dev/mcp-badges
             description: "Provides badges for MCP servers, clients, and developers"
+          - url: https://github.com/screenpipe/screenpipe
+            description: "Records computer work locally and finds repeated workflows"
       - name: Version Control
         repos:
           - url: https://github.com/adhikasp/mcp-git-ingest
@@ -6587,10 +6589,6 @@ categories:
             description: "Reads courses, grades, and files in Canvas LMS"
           - url: https://github.com/ltvspot/library-of-alexandria-mcp
             description: "Searches classic books and reads summaries and excerpts"
-      - name: Capture
-        repos:
-          - url: https://github.com/screenpipe/screenpipe
-            description: "Records computer work locally and finds repeated workflows"
   - name: Research & Science
     repos:
       - url: https://github.com/burmanharry/cleaningredients-mcp
