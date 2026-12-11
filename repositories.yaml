@@ -822,6 +822,8 @@ categories:
             description: Open standard and registry for converting web APIs into MCP servers
           - url: https://github.com/hashgraph-online/hashnet-mcp
             description: Official MCP server for the Hashgraph Online agent registry - agent discovery, registration, encrypted P2P communication
+          - url: https://github.com/Data-Everything/MCP-Platform
+            description: "Runs MCP servers from templates on Docker or Kubernetes"
           - url: https://github.com/mintmcp/servers
           - url: https://github.com/VeyraX/veyrax-mcp
             description: "One connection to the tools already linked in VeyraX"
@@ -2248,6 +2250,8 @@ categories:
             description: "Runs YDB SQL and explains the query plan"
           - url: https://github.com/Zhwt/go-mcp-mysql
             description: "Runs MySQL CRUD in Go, with a read-only mode"
+          - url: https://github.com/mariadb-corporation/ai-plugins
+            description: "MariaDB Shell MCP server and agent plugins"
           - url: https://github.com/call518/MCP-PostgreSQL-Ops
             description: "Inspects Postgres locks, bloat, and slow queries"
           - url: https://github.com/aliyun/alibabacloud-rds-openapi-mcp-server
@@ -3265,6 +3269,8 @@ categories:
             description: "Looks up Ionic and Capacitor docs and runs their CLI"
           - url: https://github.com/XixianLiang/HarmonyOS-mcp-server
             description: "Controls a HarmonyOS device"
+          - url: https://github.com/auto-mobile-oss/auto-mobile
+            description: "Mobile automation MCP and libraries for tests"
           - url: https://github.com/ambar/simctl-mcp
             description: "Runs simctl on the iOS Simulator over stdio or HTTP"
           - url: https://github.com/hitSlop/shots
