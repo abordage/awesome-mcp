@@ -160,6 +160,28 @@ categories:
           - url: https://github.com/cjo4m06/mcp-shrimp-task-manager
             description: "Breaks a project into tasks with dependencies"
           - url: https://github.com/EchoingVesper/mcp-task-orchestrator
+          - url: https://github.com/vishalmysore/a2ajava
+            description: "Builds Spring A2A agents and exposes them as MCP tools"
+          - url: https://github.com/domdomegg/programmatic-mcp-prototype
+            description: "Runs an agent that composes MCP tools in TypeScript"
+          - url: https://github.com/mastra-ai/mastra
+            description: "Builds TypeScript agents, workflows, and retrieval"
+          - url: https://github.com/lastmile-ai/mcp-agent
+            description: "Builds agents from MCP tools and workflow patterns"
+          - url: https://github.com/agentrpc/agentrpc
+            description: "Registers remote functions in TypeScript, Go, and Python over MCP"
+          - url: https://github.com/mcp-use/mcp-use
+            description: "Builds MCP apps and servers for agents"
+          - url: https://github.com/dhyansraj/mcp-mesh
+            description: "Runs a mesh of Python, Java, and TypeScript agents on Kubernetes"
+          - url: https://github.com/Upsonic/Upsonic
+            description: "Builds autonomous agents in Python"
+          - url: https://github.com/truffle-ai/dexto
+            description: "Runs stateful agents from YAML, with a CLI and SDKs"
+          - url: https://github.com/cuga-project/cuga-agent
+            description: "Runs policy-controlled agents on apps, APIs, and documents"
+          - url: https://github.com/waldzellai/mcp-agent-ts
+            description: "TypeScript port that builds agents from MCP tools and workflows"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/Rai220/think-mcp
@@ -3260,6 +3282,56 @@ categories:
             description: "Ships Quarkus MCP demos, not for production"
           - url: https://github.com/theronic/modex
             description: "Clojure library for MCP tools, resources and prompts"
+          - url: https://github.com/basementstudio/xmcp
+          - url: https://github.com/ECF/MCPToolGroups
+          - url: https://github.com/GongRzhe/MCP-Server-Creator
+            description: Create MCP servers programmatically
+          - url: https://github.com/juspay/neurolink
+            description: "Routes generate, stream, and decide calls across model providers"
+          - url: https://github.com/SerhatUzbas/mcp-server-generator
+          - url: https://github.com/domdomegg/time-mcp-nuget
+          - url: https://github.com/domdomegg/time-mcp-pypi
+          - url: https://github.com/foobara/mcp-connector
+          - url: https://github.com/strowk/foxy-contexts
+            description: "Builds Go MCP servers for tools, resources, and prompts"
+          - url: https://github.com/boost-community/boost-mcp
+            description: Supply chain security for AI dependencies
+          - url: https://github.com/tesla0225/mcp-create
+            description: "Creates and runs child MCP servers from TypeScript"
+          - url: https://github.com/antoinedelorme/kweenkl-mcp
+          - url: https://github.com/pureugong/mmk-mcp
+          - url: https://github.com/aekanun2020/mcp-server
+          - url: https://github.com/paulotaylor/voyp-mcp
+            description: "Place and monitor phone calls through VOYP"
+          - url: https://github.com/i-am-bee/acp-mcp
+          - url: https://github.com/2nd1st/open-mcp-apps
+            description: "Saves interactive MCP apps and the data behind them"
+          - url: https://github.com/afrise/MCPSharp
+            description: "Builds MCP servers and clients in .NET"
+          - url: https://github.com/vinkius-labs/mcpfusion
+            description: "Builds TypeScript MCP servers behind an egress firewall"
+          - url: https://github.com/tekspry/DotnetFastMCP
+            description: "A lightweight .NET framework for building Model Context Protocol"
+          - url: https://github.com/vercel-labs/mcp-handler
+            description: "Mounts an MCP server in Next.js, Nuxt, SvelteKit, and Hono"
+          - url: https://github.com/firebase/genkit
+            description: "Builds AI apps in JavaScript and Go; Python is beta, Dart is preview"
+          - url: https://github.com/supercorp-ai/superinterface
+            description: "Builds chats and wizards from React components and hooks"
+          - url: https://github.com/rectalogic/langchain-mcp
+            description: "Adds MCP tools to LangChain; official adapter supersedes it"
+          - url: https://github.com/xiaotonng/lc2mcp
+            description: "Converts LangChain tools into FastMCP tools"
+          - url: https://github.com/gabrielekarra/mcp-anything
+            description: "Builds and grades MCP servers from a spec, code, or brief"
+          - url: https://github.com/portel-dev/photon
+            description: "One TypeScript file becomes a CLI, an MCP server and a web UI"
+          - url: https://github.com/StefH/McpDotNet.Extensions.SemanticKernel
+            description: "Uses MCP tools as Semantic Kernel functions"
+          - url: https://github.com/hanweg/mcp-tool-builder
+            description: "Creates Python tools from a prompt; unfinished, Windows only"
+          - url: https://github.com/MCP-UI-Org/mcp-ui
+            description: "Creates MCP app interfaces in TypeScript, Python, and Ruby"
       - name: Mobile Development
         repos:
           - url: https://github.com/hyperb1iss/droidmind
@@ -4649,82 +4721,6 @@ categories:
           - url: https://github.com/kukapay/polymarket-predictions-mcp
           - url: https://github.com/Liquidiction/liquidiction-mcp
             description: "MCP server for Hyperliquid HIP-4 prediction markets"
-  - name: Frameworks & SDKs
-    repos:
-      - url: https://github.com/basementstudio/xmcp
-        name: xmcp
-        description: "TypeScript framework for building MCP servers."
-      - url: https://github.com/ECF/MCPToolGroups
-      - url: https://github.com/GongRzhe/MCP-Server-Creator
-        description: Create MCP servers programmatically
-      - url: https://github.com/juspay/neurolink
-        description: "Routes generate, stream, and decide calls across model providers"
-      - url: https://github.com/SerhatUzbas/mcp-server-generator
-      - url: https://github.com/domdomegg/time-mcp-nuget
-      - url: https://github.com/domdomegg/time-mcp-pypi
-      - url: https://github.com/foobara/mcp-connector
-      - url: https://github.com/strowk/foxy-contexts
-        description: "Builds Go MCP servers for tools, resources, and prompts"
-      - url: https://github.com/vishalmysore/a2ajava
-        description: "Builds Spring A2A agents and exposes them as MCP tools"
-      - url: https://github.com/domdomegg/programmatic-mcp-prototype
-        description: "Runs an agent that composes MCP tools in TypeScript"
-      - url: https://github.com/boost-community/boost-mcp
-        description: Supply chain security for AI dependencies
-      - url: https://github.com/tesla0225/mcp-create
-        description: "Creates and runs child MCP servers from TypeScript"
-      - url: https://github.com/antoinedelorme/kweenkl-mcp
-      - url: https://github.com/pureugong/mmk-mcp
-      - url: https://github.com/aekanun2020/mcp-server
-      - url: https://github.com/paulotaylor/voyp-mcp
-        description: "Place and monitor phone calls through VOYP"
-      - url: https://github.com/mastra-ai/mastra
-        description: "Builds TypeScript agents, workflows, and retrieval"
-      - url: https://github.com/lastmile-ai/mcp-agent
-        description: "Builds agents from MCP tools and workflow patterns"
-      - url: https://github.com/agentrpc/agentrpc
-        description: "Registers remote functions in TypeScript, Go, and Python over MCP"
-      - url: https://github.com/i-am-bee/acp-mcp
-      - url: https://github.com/mcp-use/mcp-use
-        description: "Builds MCP apps and servers for agents"
-      - url: https://github.com/2nd1st/open-mcp-apps
-        description: "Saves interactive MCP apps and the data behind them"
-      - url: https://github.com/afrise/MCPSharp
-        description: "Builds MCP servers and clients in .NET"
-      - url: https://github.com/vinkius-labs/mcpfusion
-        description: "Builds TypeScript MCP servers behind an egress firewall"
-      - url: https://github.com/tekspry/DotnetFastMCP
-        description: "A lightweight .NET framework for building Model Context Protocol"
-      - url: https://github.com/dhyansraj/mcp-mesh
-        description: "Runs a mesh of Python, Java, and TypeScript agents on Kubernetes"
-      - url: https://github.com/vercel-labs/mcp-handler
-        description: "Mounts an MCP server in Next.js, Nuxt, SvelteKit, and Hono"
-      - url: https://github.com/Upsonic/Upsonic
-        description: "Builds autonomous agents in Python"
-      - url: https://github.com/truffle-ai/dexto
-        description: "Runs stateful agents from YAML, with a CLI and SDKs"
-      - url: https://github.com/cuga-project/cuga-agent
-        description: "Runs policy-controlled agents on apps, APIs, and documents"
-      - url: https://github.com/waldzellai/mcp-agent-ts
-        description: "TypeScript port that builds agents from MCP tools and workflows"
-      - url: https://github.com/firebase/genkit
-        description: "Builds AI apps in JavaScript and Go; Python is beta, Dart is preview"
-      - url: https://github.com/supercorp-ai/superinterface
-        description: "Builds chats and wizards from React components and hooks"
-      - url: https://github.com/rectalogic/langchain-mcp
-        description: "Adds MCP tools to LangChain; official adapter supersedes it"
-      - url: https://github.com/xiaotonng/lc2mcp
-        description: "Converts LangChain tools into FastMCP tools"
-      - url: https://github.com/gabrielekarra/mcp-anything
-        description: "Builds and grades MCP servers from a spec, code, or brief"
-      - url: https://github.com/portel-dev/photon
-        description: "One TypeScript file becomes a CLI, an MCP server and a web UI"
-      - url: https://github.com/StefH/McpDotNet.Extensions.SemanticKernel
-        description: "Uses MCP tools as Semantic Kernel functions"
-      - url: https://github.com/hanweg/mcp-tool-builder
-        description: "Creates Python tools from a prompt; unfinished, Windows only"
-      - url: https://github.com/MCP-UI-Org/mcp-ui
-        description: "Creates MCP app interfaces in TypeScript, Python, and Ruby"
   - name: Gaming
     subcategories:
       - name: Engines
