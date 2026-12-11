@@ -5256,6 +5256,12 @@ categories:
         description: "Manages MCP servers for Claude in a web page"
       - url: https://github.com/mcpware/cross-code-organizer
         description: "Shows Claude Code, Codex, and other configs in one panel"
+  - name: MCP News
+    description: "Hosted and remote MCP servers for news, search, and information retrieval."
+    repos:
+      - url: https://github.com/aidrivelab/ai-news-mcp
+        name: AIDriveLab AI News MCP
+        description: "Streamable HTTP MCP: 8 read-only AI news tools, no auth, MIT"
   - name: Marketing & Analytics
     subcategories:
       - name: Ads
