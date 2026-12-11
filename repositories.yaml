@@ -157,6 +157,9 @@ categories:
             description: "Splits a research question across several agents"
           - url: https://github.com/coopwork-ai/coop
             description: "Lets several people's agents share one project, with clash warnings"
+          - url: https://github.com/cjo4m06/mcp-shrimp-task-manager
+            description: "Breaks a project into tasks with dependencies"
+          - url: https://github.com/EchoingVesper/mcp-task-orchestrator
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/Rai220/think-mcp
@@ -3419,13 +3422,6 @@ categories:
             description: "Ships JavaScript firmware and mods for an M5Stack robot"
           - url: https://github.com/johannesPettersson80/codesys-mcp-toolkit
             description: "Edits and compiles Structured Text in CODESYS"
-      - name: Task Management
-        repos:
-          - url: https://github.com/cjo4m06/mcp-shrimp-task-manager
-            description: "Breaks a project into tasks with dependencies"
-          - url: https://github.com/EchoingVesper/mcp-task-orchestrator
-          - url: https://github.com/Inflectra/mcp-server-spira
-            description: "Sample MCP Server for Spira by Inflectra (supports SpiraTest"
       - name: Testing & QA
         repos:
           - url: https://github.com/cameroncooke/reloaderoo
@@ -3490,6 +3486,8 @@ categories:
             description: "Test any MCP server in one command: tools, safety labels"
           - url: https://github.com/AndreyVMarkelov/MCPLoadTester
             description: "Apache JMeter sampler plugin for load testing Model Context Protocol (MCP) servers over stdio, HTTP, and HTTP+SSE."
+          - url: https://github.com/Inflectra/mcp-server-spira
+            description: "Sample MCP Server for Spira by Inflectra (supports SpiraTest"
       - name: Utilities
         repos:
           - url: https://github.com/knewstimek/agent-tool
