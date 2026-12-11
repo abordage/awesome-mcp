@@ -5249,8 +5249,6 @@ categories:
             description: "Meta Ads: 42 read tools, 24 opt-in previewed writes"
           - url: https://github.com/talknerdytome-labs/facebook-ads-library-mcp
             description: Facebook Ads Library search and access
-          - url: https://github.com/cnych/seo-mcp
-            description: "Reads Ahrefs backlinks, keywords, and traffic"
           - url: https://github.com/microsoft/clarity-mcp-server
             description: "Reads Clarity analytics, recordings, and AI citations"
           - url: https://github.com/jonathan-politzki/smartlead-mcp-server
@@ -5337,6 +5335,8 @@ categories:
             description: "Queries and diagnoses Google Search Console data"
           - url: https://github.com/sensai-academy/sensai-gsc
             description: "Read-only Google Search Console MCP server and CLI by SensAI"
+          - url: https://github.com/cnych/seo-mcp
+            description: "Reads Ahrefs backlinks, keywords, and traffic"
       - name: Marketing
         repos:
           - url: https://github.com/explorium-ai/vibeprospecting-mcp
@@ -6720,78 +6720,82 @@ categories:
       - url: https://github.com/mjyoo2/OverleafMCP
         description: "Reads Overleaf projects and edits LaTeX through Git"
   - name: Sandboxing & Execution
-    repos:
-      - url: https://github.com/alfonsograziano/node-code-sandbox-mcp
-        description: "Runs JavaScript in ephemeral Docker containers"
-      - url: https://github.com/hileamlakB/Python-Runtime-Interpreter-MCP-Server
-        description: "Runs Python in a fresh sandbox"
-      - url: https://github.com/hungryrobot1/MCP-PIF
-        description: "Lambda calculus runtime that lets an agent build tools"
-      - url: https://github.com/r33drichards/mcp-js
-        description: "Runs JavaScript and TypeScript in a sandboxed V8 isolate"
-      - url: https://github.com/sandbaseai/sandbase-harness
-        description: "Runs local agents in a sandbox, with approvals and audit"
-      - url: https://github.com/zerocore-ai/microsandbox
-        description: "Runs untrusted workloads in fast local microVMs"
-      - url: https://github.com/e2b-dev/mcp-server
-        description: E2B code execution for Claude
-      - url: https://github.com/yepcode/mcp-server-js
-        description: "Runs YepCode processes and scripts as MCP tools"
-      - url: https://github.com/riza-io/riza-mcp
-      - url: https://github.com/kimtth/mcp-remote-call-ping-pong
-      - url: https://github.com/spacecode-ai/SpaceBridge-MCP
-      - url: https://github.com/bazinga012/mcp_code_executor
-        description: "Runs Python in a Conda, venv, or uv environment"
-      - url: https://github.com/Automata-Labs-team/code-sandbox-mcp
-        description: "Runs code in isolated Docker containers"
-      - url: https://github.com/gradion-ai/ipybox
-        description: "Runs Python, shell, and MCP calls in one IPython kernel"
-      - url: https://github.com/avd1729/Onyx
-      - url: https://github.com/irskep/persistproc
-      - url: https://github.com/hopx-ai/mcp
-        description: "Runs Python, JavaScript, Bash, and Go in cloud containers"
-      - url: https://github.com/microsoft/wassette
-        description: "Runs WebAssembly components in a Wasmtime sandbox"
-      - url: https://github.com/formulahendry/mcp-server-code-runner
-        description: "Runs code snippets in many languages"
-      - url: https://github.com/Alec2435/python_mcp
-        description: "MCP Server to run python code locally"
-      - url: https://github.com/hdresearch/mcp-python
-        description: "Runs Python in a persistent REPL session"
-      - url: https://github.com/Tsuchijo/matlab-mcp
-        description: "Writes and runs MATLAB scripts and functions"
-      - url: https://github.com/54rt1n/container-mcp
-        description: "Runs code, shell, and files inside Podman or Docker"
-      - url: https://github.com/Sowiedu/Edict
-        description: "A programming language designed for AI agents"
-      - url: https://github.com/rikarazome/prolog-reasoner
-        description: "SWI-Prolog as a logic calculator for LLMs - MCP server and Python library"
-      - url: https://github.com/alvii147/piston-mcp
-        description: "MCP server that allows LLMs to connect to and execute code using Piston"
-      - url: https://github.com/twolven/mcp-codesavant
-        description: "Code execution and line-editing for Claude Desktop using MCP"
-      - url: https://github.com/hesiod-au/python-mcp
-        description: "A python mcp mainly used to load relevant python context efficiently with minimum tool calls."
-      - url: https://github.com/WasmAgent/wasmagent-js
-        description: "Embedded agent runtime compliance layer - WASM sandbox"
-      - url: https://github.com/musharna/jobd
-        description: "Self-hostable GPU-aware job broker for your own machines"
-      - url: https://github.com/The-40-Thieves/codecalc
-        description: "Universal code & logic calculator for AI models"
-      - url: https://github.com/SalyyS1/omnivm
-        description: "Scale-to-zero Linux Cloud Hypervisor microVM orchestrator"
-      - url: https://github.com/maxim-saplin/mcp_safe_local_python_executor
-        description: "Runs Python locally with no file access"
-      - url: https://github.com/jamsocket/forevervm
-        description: "Runs stateful Python on hosted machines"
-      - url: https://github.com/endorhq/cli
-        description: "Starts throw-away databases and services in a local VM"
-      - url: https://github.com/axliupore/mcp-code-runner
-        description: "Runs code in Docker and returns the result"
-      - url: https://github.com/omnirexflora-labs/omnicoreagent
-        description: "Checks agent actions and resumes a run after a crash"
-      - url: https://github.com/CharlieDigital/runjs
-        description: "Runs sandboxed JavaScript, including HTTP calls"
+    subcategories:
+      - name: Containers
+        repos:
+          - url: https://github.com/alfonsograziano/node-code-sandbox-mcp
+            description: "Runs JavaScript in ephemeral Docker containers"
+          - url: https://github.com/Automata-Labs-team/code-sandbox-mcp
+            description: "Runs code in isolated Docker containers"
+          - url: https://github.com/hopx-ai/mcp
+            description: "Runs Python, JavaScript, Bash, and Go in cloud containers"
+          - url: https://github.com/54rt1n/container-mcp
+            description: "Runs code, shell, and files inside Podman or Docker"
+          - url: https://github.com/axliupore/mcp-code-runner
+            description: "Runs code in Docker and returns the result"
+      - name: Code Execution
+        repos:
+          - url: https://github.com/hileamlakB/Python-Runtime-Interpreter-MCP-Server
+            description: "Runs Python in a fresh sandbox"
+          - url: https://github.com/hungryrobot1/MCP-PIF
+            description: "Lambda calculus runtime that lets an agent build tools"
+          - url: https://github.com/r33drichards/mcp-js
+            description: "Runs JavaScript and TypeScript in a sandboxed V8 isolate"
+          - url: https://github.com/sandbaseai/sandbase-harness
+            description: "Runs local agents in a sandbox, with approvals and audit"
+          - url: https://github.com/zerocore-ai/microsandbox
+            description: "Runs untrusted workloads in fast local microVMs"
+          - url: https://github.com/e2b-dev/mcp-server
+            description: E2B code execution for Claude
+          - url: https://github.com/yepcode/mcp-server-js
+            description: "Runs YepCode processes and scripts as MCP tools"
+          - url: https://github.com/riza-io/riza-mcp
+          - url: https://github.com/kimtth/mcp-remote-call-ping-pong
+          - url: https://github.com/spacecode-ai/SpaceBridge-MCP
+          - url: https://github.com/bazinga012/mcp_code_executor
+            description: "Runs Python in a Conda, venv, or uv environment"
+          - url: https://github.com/gradion-ai/ipybox
+            description: "Runs Python, shell, and MCP calls in one IPython kernel"
+          - url: https://github.com/avd1729/Onyx
+          - url: https://github.com/irskep/persistproc
+          - url: https://github.com/microsoft/wassette
+            description: "Runs WebAssembly components in a Wasmtime sandbox"
+          - url: https://github.com/formulahendry/mcp-server-code-runner
+            description: "Runs code snippets in many languages"
+          - url: https://github.com/Alec2435/python_mcp
+            description: "MCP Server to run python code locally"
+          - url: https://github.com/hdresearch/mcp-python
+            description: "Runs Python in a persistent REPL session"
+          - url: https://github.com/Tsuchijo/matlab-mcp
+            description: "Writes and runs MATLAB scripts and functions"
+          - url: https://github.com/Sowiedu/Edict
+            description: "A programming language designed for AI agents"
+          - url: https://github.com/rikarazome/prolog-reasoner
+            description: "SWI-Prolog as a logic calculator for LLMs - MCP server and Python library"
+          - url: https://github.com/alvii147/piston-mcp
+            description: "MCP server that allows LLMs to connect to and execute code using Piston"
+          - url: https://github.com/twolven/mcp-codesavant
+            description: "Code execution and line-editing for Claude Desktop using MCP"
+          - url: https://github.com/hesiod-au/python-mcp
+            description: "A python mcp mainly used to load relevant python context efficiently with minimum tool calls."
+          - url: https://github.com/WasmAgent/wasmagent-js
+            description: "Embedded agent runtime compliance layer - WASM sandbox"
+          - url: https://github.com/musharna/jobd
+            description: "Self-hostable GPU-aware job broker for your own machines"
+          - url: https://github.com/The-40-Thieves/codecalc
+            description: "Universal code & logic calculator for AI models"
+          - url: https://github.com/SalyyS1/omnivm
+            description: "Scale-to-zero Linux Cloud Hypervisor microVM orchestrator"
+          - url: https://github.com/maxim-saplin/mcp_safe_local_python_executor
+            description: "Runs Python locally with no file access"
+          - url: https://github.com/jamsocket/forevervm
+            description: "Runs stateful Python on hosted machines"
+          - url: https://github.com/endorhq/cli
+            description: "Starts throw-away databases and services in a local VM"
+          - url: https://github.com/omnirexflora-labs/omnicoreagent
+            description: "Checks agent actions and resumes a run after a crash"
+          - url: https://github.com/CharlieDigital/runjs
+            description: "Runs sandboxed JavaScript, including HTTP calls"
   - name: Search & Extraction
     subcategories:
       - name: Academic Research
@@ -7801,86 +7805,90 @@ categories:
           - url: https://github.com/ScrapeAtlas/social-media-agent-skills
             description: "Social media agent skills and MCP config"
   - name: Sports
-    repos:
-      - url: https://github.com/JacobiusMakes/parlay-api-mcp
-        description: Sports odds and player props using your own API key and account allowances
-      - url: https://github.com/guillochon/mlb-api-mcp
-        description: MCP server for MLB baseball statistics
-      - url: https://github.com/mikechao/balldontlie-mcp
-        description: MCP server for NBA, NFL, MLB sports data
-      - url: https://github.com/r-huijts/firstcycling-mcp
-        description: MCP server for professional cycling data from FirstCycling
-      - url: https://github.com/r-huijts/strava-mcp
-        description: Strava fitness data integration
-      - url: https://github.com/hahahahahahahahah6/fitlog-mcp
-        description: "Self-hosted MCP server giving Alexa+ a memory for training"
-      - url: https://github.com/RobSpectre/mvf1
-        description: Python package and CLI for MultiViewer For F1
-      - url: https://github.com/willvelida/mcp-afl-server
-        description: Australian Football League data from Squiggle
-      - url: https://github.com/cloudbet/sports-mcp-server
-      - url: https://github.com/labeveryday/nba_mcp_server
-      - url: https://github.com/kw510/strava-mcp
-        description: MCP server with Strava OAuth on Cloudflare Workers
-      - url: https://github.com/rishijatia/fantasy-pl-mcp
-      - url: https://github.com/lenwood/cfbd-mcp-server
-      - url: https://github.com/jeroenvdmeer/feyod-mcp
-      - url: https://github.com/yeonupark/mcp-soccer-data
-        description: Real-time football data
-      - url: https://github.com/tomekkorbak/strava-mcp-server
-      - url: https://github.com/Taidgh-Robinson/nba-mcp-server
-      - url: https://github.com/GeminiGeorge22/sports-odds-mcp
-        description: "Live odds from Kambi books incl. BetRivers and Unibet"
-      - url: https://github.com/JamsusMaximus/trainingpeaks-mcp
-        description: "Workouts and fitness metrics from TrainingPeaks"
-      - url: https://github.com/livetennisapi/livetennisapi-mcp
-        description: "Live tennis scores, odds and model win probabilities"
-      - url: https://github.com/krmisystems/fantasy-football-manager
-        description: "ESPN fantasy drafts and lineups, with limits"
-      - url: https://github.com/lacausecrypto/mcp-sports-hub
-        description: "Scores, stats and odds from many sports APIs"
-      - url: https://github.com/googlarz/suunto-mcp
-        description: "Read training data from a Suunto watch"
-      - url: https://github.com/jordanlyall/wc26-mcp
-        description: "Matches, venues and city guides for the 2026 FIFA World Cup"
-      - url: https://github.com/DanielTomaro13/sportsdata-mcp
-        description: "Scores, odds and stats from many sports-data providers"
-      - url: https://github.com/Backspace-me/sportscore-mcp
-        description: "MCP server exposing the free SportScore sports-data API"
-      - url: https://github.com/davidmosiah/whoop-mcp
-        description: "Local-first MCP server for WHOOP recovery, HRV & sleep - Claude"
-      - url: https://github.com/lumifyai/lumify
-        description: "Official TypeScript & Python SDKs + MCP integration"
-      - url: https://github.com/futureweb/intervals-mcp-server
-        description: "Advanced Intervals.icu MCP server for ChatGPT & Claude"
-      - url: https://github.com/HasData/booking-mcp
-        description: "Booking.com MCP server by HasData"
-      - url: https://github.com/anup-shesh/garmin-local-mcp
-        description: "Local-first Garmin data warehouse with an analysis-grade MCP"
-      - url: https://github.com/gondola-ai/gondola-mcp
-        description: "Cash-vs-award travel search MCP - hotels, flights"
-      - url: https://github.com/harimkang/mcp-korea-tourism-api
-        description: "Model Context Protocol (MCP) server that provides tools for accessing the Korea Tourism API"
-      - url: https://github.com/amirdaraee/luxembourg-mcp
-        description: "Keyless MCP access to official Luxembourg public data"
-      - url: https://github.com/HasData/airbnb-mcp
-        description: "Airbnb MCP server by HasData"
-      - url: https://github.com/Cyreslab-AI/flightradar-mcp-server
-        description: "MCP server for AviationStack"
-      - url: https://github.com/OctoTrip/rental-cars
-        description: "Free MCP server for rental car discovery"
-      - url: https://github.com/HasData/google-flights-mcp
-        description: "Google Flights MCP server by HasData: fares, flight legs"
-      - url: https://github.com/Flightmussy/trainrouter-atlas
-        description: "The world's legendary train routes as an open dataset"
-      - url: https://github.com/Milofax/xert-mcp
-        description: "Model Context Protocol (MCP) server for XERT API - access fitness signature, training load, workouts and activities"
-      - url: https://github.com/seang1121/sports-betting-mcp
-        description: "The first MCP server for sports betting - 9 tools, live odds, AI picks, 59.6% win rate across 1,353+ picks"
-      - url: https://github.com/AlonDrilich/depot-fitness-mcp
-        description: "Hosted MCP for depot.fitness"
-      - url: https://github.com/pinnfeed/pinnfeed-mcp
-        description: "Pinnacle odds with no-vig fair prices via a hosted MCP server"
+    subcategories:
+      - name: Odds
+        repos:
+          - url: https://github.com/JacobiusMakes/parlay-api-mcp
+            description: Sports odds and player props using your own API key and account allowances
+          - url: https://github.com/GeminiGeorge22/sports-odds-mcp
+            description: "Live odds from Kambi books incl. BetRivers and Unibet"
+          - url: https://github.com/livetennisapi/livetennisapi-mcp
+            description: "Live tennis scores, odds and model win probabilities"
+          - url: https://github.com/lacausecrypto/mcp-sports-hub
+            description: "Scores, stats and odds from many sports APIs"
+          - url: https://github.com/DanielTomaro13/sportsdata-mcp
+            description: "Scores, odds and stats from many sports-data providers"
+          - url: https://github.com/seang1121/sports-betting-mcp
+            description: "The first MCP server for sports betting - 9 tools, live odds, AI picks, 59.6% win rate across 1,353+ picks"
+          - url: https://github.com/pinnfeed/pinnfeed-mcp
+            description: "Pinnacle odds with no-vig fair prices via a hosted MCP server"
+      - name: Sports
+        repos:
+          - url: https://github.com/guillochon/mlb-api-mcp
+            description: MCP server for MLB baseball statistics
+          - url: https://github.com/mikechao/balldontlie-mcp
+            description: MCP server for NBA, NFL, MLB sports data
+          - url: https://github.com/r-huijts/firstcycling-mcp
+            description: MCP server for professional cycling data from FirstCycling
+          - url: https://github.com/r-huijts/strava-mcp
+            description: Strava fitness data integration
+          - url: https://github.com/hahahahahahahahah6/fitlog-mcp
+            description: "Self-hosted MCP server giving Alexa+ a memory for training"
+          - url: https://github.com/RobSpectre/mvf1
+            description: Python package and CLI for MultiViewer For F1
+          - url: https://github.com/willvelida/mcp-afl-server
+            description: Australian Football League data from Squiggle
+          - url: https://github.com/cloudbet/sports-mcp-server
+          - url: https://github.com/labeveryday/nba_mcp_server
+          - url: https://github.com/kw510/strava-mcp
+            description: MCP server with Strava OAuth on Cloudflare Workers
+          - url: https://github.com/rishijatia/fantasy-pl-mcp
+          - url: https://github.com/lenwood/cfbd-mcp-server
+          - url: https://github.com/jeroenvdmeer/feyod-mcp
+          - url: https://github.com/yeonupark/mcp-soccer-data
+            description: Real-time football data
+          - url: https://github.com/tomekkorbak/strava-mcp-server
+          - url: https://github.com/Taidgh-Robinson/nba-mcp-server
+          - url: https://github.com/JamsusMaximus/trainingpeaks-mcp
+            description: "Workouts and fitness metrics from TrainingPeaks"
+          - url: https://github.com/krmisystems/fantasy-football-manager
+            description: "ESPN fantasy drafts and lineups, with limits"
+          - url: https://github.com/googlarz/suunto-mcp
+            description: "Read training data from a Suunto watch"
+          - url: https://github.com/jordanlyall/wc26-mcp
+            description: "Matches, venues and city guides for the 2026 FIFA World Cup"
+          - url: https://github.com/Backspace-me/sportscore-mcp
+            description: "MCP server exposing the free SportScore sports-data API"
+          - url: https://github.com/davidmosiah/whoop-mcp
+            description: "Local-first MCP server for WHOOP recovery, HRV & sleep - Claude"
+          - url: https://github.com/lumifyai/lumify
+            description: "Official TypeScript & Python SDKs + MCP integration"
+          - url: https://github.com/futureweb/intervals-mcp-server
+            description: "Advanced Intervals.icu MCP server for ChatGPT & Claude"
+          - url: https://github.com/HasData/booking-mcp
+            description: "Booking.com MCP server by HasData"
+          - url: https://github.com/anup-shesh/garmin-local-mcp
+            description: "Local-first Garmin data warehouse with an analysis-grade MCP"
+          - url: https://github.com/gondola-ai/gondola-mcp
+            description: "Cash-vs-award travel search MCP - hotels, flights"
+          - url: https://github.com/harimkang/mcp-korea-tourism-api
+            description: "Model Context Protocol (MCP) server that provides tools for accessing the Korea Tourism API"
+          - url: https://github.com/amirdaraee/luxembourg-mcp
+            description: "Keyless MCP access to official Luxembourg public data"
+          - url: https://github.com/HasData/airbnb-mcp
+            description: "Airbnb MCP server by HasData"
+          - url: https://github.com/Cyreslab-AI/flightradar-mcp-server
+            description: "MCP server for AviationStack"
+          - url: https://github.com/OctoTrip/rental-cars
+            description: "Free MCP server for rental car discovery"
+          - url: https://github.com/HasData/google-flights-mcp
+            description: "Google Flights MCP server by HasData: fares, flight legs"
+          - url: https://github.com/Flightmussy/trainrouter-atlas
+            description: "The world's legendary train routes as an open dataset"
+          - url: https://github.com/Milofax/xert-mcp
+            description: "Model Context Protocol (MCP) server for XERT API - access fitness signature, training load, workouts and activities"
+          - url: https://github.com/AlonDrilich/depot-fitness-mcp
+            description: "Hosted MCP for depot.fitness"
   - name: Text-to-Speech
     repos:
       - url: https://github.com/daisys-ai/daisys-mcp
@@ -7916,74 +7924,80 @@ categories:
       - url: https://github.com/lingodotdev/lingo.dev
         description: MCP server for Lingo localization platform
   - name: Travel & Transport
-    repos:
-      - url: https://github.com/campertunity/mcp-server
-        description: Search campgrounds, check availability, and book campsites
-      - url: https://github.com/KyrieTangSheng/mcp-server-nationalparks
-        description: US National Parks info via NPS API
-      - url: https://github.com/lucygoodchild/mcp-national-rail
-        description: "A Model Context Protocol (MCP) server"
-      - url: https://github.com/openbnb-org/mcp-server-airbnb
-      - url: https://github.com/pab1it0/tripadvisor-mcp
-        description: MCP server for Tripadvisor location data and reviews
-      - url: https://github.com/Pradumnasaraf/aviationstack-mcp
-        description: MCP for AviationStack API - real-time flight data
-      - url: https://github.com/r-huijts/ns-mcp-server
-        description: MCP server for Dutch Railways (NS) travel information
-      - url: https://github.com/skedgo/tripgo-mcp-server
-      - url: https://github.com/helpful-AIs/triplyfy-mcp
-      - url: https://github.com/srinath1510/alltrails-mcp-server
-      - url: https://github.com/peek-travel/mcp-intro
-      - url: https://github.com/variflight/variflight-mcp
-        description: Variflight services implementation
-      - url: https://github.com/sunsetcoder/flightradar24-mcp-server
-      - url: https://github.com/remuzel/polarsteps-mcp
-        description: "Reads Polarsteps trips from an assistant"
-      - url: https://github.com/svkaizoku/mcp-bvg
-      - url: https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server
-        description: Travel planning with Google Maps
-      - url: https://github.com/mfukushim/map-traveler-mcp
-      - url: https://github.com/trackmage/trackmage-mcp-server
-      - url: https://github.com/negm17111995/mcp-server
-        description: "Remote MCP server for hotel and flight search on MAQAMI (3M+"
-      - url: https://github.com/sky-access/skyaccess-mcp
-        description: "Search live empty-leg flights and charter prices"
-      - url: https://github.com/huynhtanan/google-hotels-mcp
-        description: "Google Hotels and Vacation Rentals search"
-      - url: https://github.com/Joooook/12306-mcp
-        description: "Search train tickets on 12306"
-      - url: https://github.com/LetsFG/LetsFG
-        description: "Flight and hotel search and booking, with a reliability history"
-      - url: https://github.com/shaikhspeare/wanderlog-mcp
-        description: "Build and edit a Wanderlog trip itinerary"
-      - url: https://github.com/donghyun-chae/mcp-amadeus
-        description: "Amadeus MCP(Model Context Protocol) Server"
-      - url: https://github.com/mothership/agent-plugins
-        description: "Mothership plugins for Claude, ChatGPT, Codex, and Cursor"
-      - url: https://github.com/SoapyRED/freightutils-mcp
-        description: "Neutral freight reference & correctness layer for AI agents"
-      - url: https://github.com/warpfreight/warp-agent-mcp
-        description: "MCP server for the Warp freight API"
-      - url: https://github.com/AlonDrilich/latino-events-mcp
-        description: "Hosted MCP for events.lat: search concerts"
-      - url: https://github.com/theluckystrike/airport-delays-faa-status-mcp
-        description: "Live FAA ground stops, ground delay"
-      - url: https://github.com/theluckystrike/border-wait-times-canada-mexico-mcp
-        description: "Live CBP wait times at US-Mexico"
-      - url: https://github.com/theluckystrike/fuel-economy-gas-mileage-mpg-mcp
-        description: "EPA MPG, EV range and annual fuel cost"
-      - url: https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp
-        description: "Hosted Streamable HTTP MCP server"
-      - url: https://github.com/smamidipaka6/flights-mcp-server
-        description: "MCP Server for Google Flights !!"
-      - url: https://github.com/salamentic/google-flights-mcp
-        description: "Plan flights with the fast-flights API"
-      - url: https://github.com/amith-vp/indian-railway-mcp
-        description: "Trains, seats, live status and delays on Indian Railways"
-      - url: https://github.com/PeanutSplash/chelaile-mcp
-        description: "MCP server for Chelaile realtime bus data"
-      - url: https://github.com/AwardTravelFinder/mcp
-        description: "Award Travel Finder MCP server"
+    subcategories:
+      - name: Flights
+        repos:
+          - url: https://github.com/Pradumnasaraf/aviationstack-mcp
+            description: MCP for AviationStack API - real-time flight data
+          - url: https://github.com/variflight/variflight-mcp
+            description: Variflight services implementation
+          - url: https://github.com/sunsetcoder/flightradar24-mcp-server
+          - url: https://github.com/negm17111995/mcp-server
+            description: "Remote MCP server for hotel and flight search on MAQAMI (3M+"
+          - url: https://github.com/sky-access/skyaccess-mcp
+            description: "Search live empty-leg flights and charter prices"
+          - url: https://github.com/LetsFG/LetsFG
+            description: "Flight and hotel search and booking, with a reliability history"
+          - url: https://github.com/smamidipaka6/flights-mcp-server
+            description: "MCP Server for Google Flights !!"
+          - url: https://github.com/salamentic/google-flights-mcp
+            description: "Plan flights with the fast-flights API"
+      - name: Transit
+        repos:
+          - url: https://github.com/r-huijts/ns-mcp-server
+            description: MCP server for Dutch Railways (NS) travel information
+          - url: https://github.com/Joooook/12306-mcp
+            description: "Search train tickets on 12306"
+          - url: https://github.com/amith-vp/indian-railway-mcp
+            description: "Trains, seats, live status and delays on Indian Railways"
+          - url: https://github.com/PeanutSplash/chelaile-mcp
+            description: "MCP server for Chelaile realtime bus data"
+      - name: Travel
+        repos:
+          - url: https://github.com/campertunity/mcp-server
+            description: Search campgrounds, check availability, and book campsites
+          - url: https://github.com/KyrieTangSheng/mcp-server-nationalparks
+            description: US National Parks info via NPS API
+          - url: https://github.com/lucygoodchild/mcp-national-rail
+            description: "A Model Context Protocol (MCP) server"
+          - url: https://github.com/openbnb-org/mcp-server-airbnb
+          - url: https://github.com/pab1it0/tripadvisor-mcp
+            description: MCP server for Tripadvisor location data and reviews
+          - url: https://github.com/skedgo/tripgo-mcp-server
+          - url: https://github.com/helpful-AIs/triplyfy-mcp
+          - url: https://github.com/srinath1510/alltrails-mcp-server
+          - url: https://github.com/peek-travel/mcp-intro
+          - url: https://github.com/remuzel/polarsteps-mcp
+            description: "Reads Polarsteps trips from an assistant"
+          - url: https://github.com/svkaizoku/mcp-bvg
+          - url: https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server
+            description: Travel planning with Google Maps
+          - url: https://github.com/mfukushim/map-traveler-mcp
+          - url: https://github.com/trackmage/trackmage-mcp-server
+          - url: https://github.com/huynhtanan/google-hotels-mcp
+            description: "Google Hotels and Vacation Rentals search"
+          - url: https://github.com/shaikhspeare/wanderlog-mcp
+            description: "Build and edit a Wanderlog trip itinerary"
+          - url: https://github.com/donghyun-chae/mcp-amadeus
+            description: "Amadeus MCP(Model Context Protocol) Server"
+          - url: https://github.com/mothership/agent-plugins
+            description: "Mothership plugins for Claude, ChatGPT, Codex, and Cursor"
+          - url: https://github.com/SoapyRED/freightutils-mcp
+            description: "Neutral freight reference & correctness layer for AI agents"
+          - url: https://github.com/warpfreight/warp-agent-mcp
+            description: "MCP server for the Warp freight API"
+          - url: https://github.com/AlonDrilich/latino-events-mcp
+            description: "Hosted MCP for events.lat: search concerts"
+          - url: https://github.com/theluckystrike/airport-delays-faa-status-mcp
+            description: "Live FAA ground stops, ground delay"
+          - url: https://github.com/theluckystrike/border-wait-times-canada-mexico-mcp
+            description: "Live CBP wait times at US-Mexico"
+          - url: https://github.com/theluckystrike/fuel-economy-gas-mileage-mpg-mcp
+            description: "EPA MPG, EV range and annual fuel cost"
+          - url: https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp
+            description: "Hosted Streamable HTTP MCP server"
+          - url: https://github.com/AwardTravelFinder/mcp
+            description: "Award Travel Finder MCP server"
   - name: Web Scraping
     repos:
       - url: https://github.com/ilien-dev/svipall
