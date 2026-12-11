@@ -917,19 +917,6 @@ categories:
             description: "Lets an agent find and install other MCP tools"
   - name: Browser Automation
     subcategories:
-      - name: AI Automation
-        repos:
-          - url: https://github.com/imprvhub/mcp-browser-agent
-            description: "Lets Claude Desktop drive a browser and run JavaScript"
-          - url: https://github.com/Skyvern-AI/skyvern
-            description: "Automates browser workflows with vision, on top of Playwright"
-          - url: https://github.com/getrupt/ashra-mcp
-          - url: https://github.com/feder-cr/AIHawk
-            description: AI browser agent as an MCP server and a web UI
-          - url: https://github.com/kontext-security/browser-use-mcp-server
-            description: "Drives a browser with the browser-use library"
-          - url: https://github.com/aircodelabs/grasp
-            description: "The agentic browser for your AI apps and agents, with built-in MCP and A2A support."
       - name: Browser Tools
         repos:
           - url: https://github.com/eyalzh/browser-control-mcp
@@ -1025,6 +1012,17 @@ categories:
             description: "Puts hover labels on page elements, with no extension"
           - url: https://github.com/hangwin/mcp-chrome
             description: "Chrome extension that gives an agent the open browser"
+          - url: https://github.com/imprvhub/mcp-browser-agent
+            description: "Lets Claude Desktop drive a browser and run JavaScript"
+          - url: https://github.com/Skyvern-AI/skyvern
+            description: "Automates browser workflows with vision, on top of Playwright"
+          - url: https://github.com/getrupt/ashra-mcp
+          - url: https://github.com/feder-cr/AIHawk
+            description: AI browser agent as an MCP server and a web UI
+          - url: https://github.com/kontext-security/browser-use-mcp-server
+            description: "Drives a browser with the browser-use library"
+          - url: https://github.com/aircodelabs/grasp
+            description: "The agentic browser for your AI apps and agents, with built-in MCP and A2A support."
       - name: Cloud Services
         repos:
           - url: https://github.com/browserbase/mcp-server-browserbase
