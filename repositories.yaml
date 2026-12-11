@@ -7621,126 +7621,62 @@ categories:
           - url: https://github.com/google/mcp-security
             description: "Chronicle and Mandiant tools for detection and response"
   - name: Social Media
-    repos:
-      - url: https://github.com/aistudio12/socialmediascraper-mcp-node
-        description: "Offline social-data plans; paid retrieval opt-in."
-      - url: https://github.com/azeemkafridi/bulkpublish-api
-        description: "BulkPublish API and hosted MCP"
-      - url: https://github.com/abrahimceylan/kreatix-mcp
-        description: "Schedule one video to many social media accounts at once"
-      - url: https://github.com/Autoposting-ai/autoposting-mcp
-        description: Social post scheduling, generation and publishing across five networks
-      - url: https://github.com/gwbischof/bluesky-social-mcp
-      - url: https://github.com/HagaiHen/facebook-mcp-server
-        description: Facebook posts, comments, insights automation
-      - url: https://github.com/karanb192/reddit-mcp-buddy
-        description: 'Clean Reddit data: posts, search, users'
-      - url: https://github.com/king-of-the-grackles/reddit-research-mcp
-        description: Reddit research with structured insights
-      - url: https://github.com/amflimited/threadfox-lite
-        description: Read-only Reddit research via your signed-in Chrome
-      - url: https://github.com/LuniaKunal/mcp-twitter
-      - url: https://github.com/macrocosm-os/macrocosmos-mcp
-      - url: https://github.com/sinanefeozler/reddit-summarizer-mcp
-      - url: https://github.com/Seym0n/tiktok-mcp
-      - url: https://github.com/kukapay/twitter-username-changes-mcp
-      - url: https://github.com/AbdelStark/nostr-mcp
-        description: Nostr posting and interaction
-      - url: https://github.com/adhikasp/mcp-twikit
-        description: Twitter interaction via MCP
-      - url: https://github.com/jaipandya/producthunt-mcp-server
-        description: MCP server for Product Hunt data access
-      - url: https://github.com/laulauland/bluesky-context-server
-      - url: https://github.com/trypeggy/instagram_dm_mcp
-      - url: https://github.com/dorukardahan/twitterapi-io-mcp
-        description: "TwitterAPI.io MCP server"
-      - url: https://github.com/mbelinky/x-mcp-server
-        description: MCP server to post on x.com with OAuth v1 and v2
-      - url: https://github.com/ifuryst/rednote-mcp
-      - url: https://github.com/wangshunnn/bilibili-mcp-server
-      - url: https://github.com/amurshak/podbeanMCP
-      - url: https://github.com/jonathan-politzki/mcp-writer-substack
-        description: Bridge Substack writings to Claude
-      - url: https://github.com/34892002/bilibili-mcp-js
-        description: Bilibili video search MCP service
-      - url: https://github.com/Xquik-dev/x-twitter-scraper
-        description: X/Twitter search, profiles, posting, and media download
-      - url: https://github.com/kaitoInfra/twitterapi-io-mcp-server
-        description: Hosted MCP for twitterapi.io — Twitter/X data API for AI agents; 12 read-only tools (tweet search, profiles, threads, real-time streaming)
-      - url: https://github.com/Role1776/mcp-x
-        description: Official X API v2 over OAuth 1.0a, 42 tools, cost-aware reads
-      - url: https://github.com/taisly/agent
-        description: "Publish video to TikTok, Reels, Shorts, X and Facebook"
-      - url: https://github.com/ihuzaifashoukat/x-use
-        description: "Read X profiles, inboxes and posts without an X API key"
-      - url: https://github.com/vidhupv/x-mcp
-        description: "Create and publish posts on X"
-      - url: https://github.com/conorbronsdon/substack-mcp
-        description: "Draft Substack posts, Notes and consented subscriber tasks"
-      - url: https://github.com/mikusnuz/meta-mcp
-        description: "Instagram, Threads and other Meta platform APIs"
-      - url: https://github.com/AstaBlackClove/posthive
-        description: "Schedule posts across social networks"
-      - url: https://github.com/bulatko/vk-mcp-server
-        description: "Read and post on VK through its API"
-      - url: https://github.com/lumizone/postsider
-        description: "Schedule posts on 30-plus networks, with an API and SDK"
-      - url: https://github.com/checkra1neth/xbird-skill
-        description: "Twitter/X skill for AI agents - works with Claude Code, Cursor, Windsurf and 35+ agents. Powered by xbird-mcp."
-      - url: https://github.com/HasData/instagram-mcp
-        description: "Hosted Instagram MCP server from HasData"
-      - url: https://github.com/arjun1194/insta-mcp
-        description: "Instagram MCP Server - Provides AI assistants with tools for Instagram analytics, insights, and account management"
-      - url: https://github.com/HasData/tiktok-mcp
-        description: "TikTok MCP server by HasData: public profiles, videos"
-      - url: https://github.com/jj-cheng25/weixin-articles-mcp
-        description: "MCP server for reading WeChat (微信) Official Account articles with native multimodal output - images and video keyframes as content blocks, not URLs."
-      - url: https://github.com/Upload-Post/upload-post-mcp
-        description: "Model Context Protocol (MCP) server for Upload-Post"
-      - url: https://github.com/HasData/facebook-mcp
-        description: "MCP server for Facebook: a public page or profile by handle"
-      - url: https://github.com/HasData/youtube-mcp
-        description: "Hosted YouTube MCP server from HasData"
-      - url: https://github.com/peturgeorgievv-factory/postfast-mcp
-        description: "MCP server for the PostFast API"
-      - url: https://github.com/posteverywhere/mcp
-        description: "MCP server for PostEverywhere: let Claude Code, Claude Desktop"
-      - url: https://github.com/publora/mcp-server
-        description: "Official MCP server for Publora"
-      - url: https://github.com/socialneuron/mcp-server
-        description: "MCP server for Social Neuron - Content that learns what works"
-      - url: https://github.com/TwitterAPIs/twitterapis-mcp
-        description: "Official MCP server for twitterapis.com"
-      - url: https://github.com/Vovala14/vynly-mcp
-        description: "MCP server for Vynly, the AI-only social feed"
-      - url: https://github.com/social-freak-ltd/socialfetch-mcp
-        description: "Live public data from TikTok, Instagram, YouTube, X"
-      - url: https://github.com/getopenpost/openpost
-        description: "Create, adapt, schedule and track social posts"
-      - url: https://github.com/postgale/postgale-mcp
-        description: "Hosted MCP server that posts and schedules to social networks."
-      - url: https://github.com/nirholas/XActions
-        description: "Scrape and automate X without paying for the API"
-      - url: https://github.com/cameronrye/activitypub-mcp
-        description: Fediverse browsing and interaction via ActivityPub
-      - url: https://github.com/XZXZZX-Ai/bilibili-mcp
-        description: "MCP server for Bilibili"
-      - url: https://github.com/shivanshmehendiratta/groundsocial-mcp
-        description: "Hosted MCP for public social data, 70+ platforms"
-      - url: https://github.com/benjaminb10/viewlify-mcp
-        description: "TikTok videos that beat their creator's usual views, by niche"
-      - url: https://github.com/GeminiGeorge22/publicrecords-mcp
-        description: "Skool communities: members, price, rating, growth"
-      - url: https://github.com/adhikasp/mcp-reddit
-        description: "Fetch and analyze Reddit posts and comments"
-      - url: https://github.com/EnesCinr/twitter-mcp
-        description: "Post and search on Twitter"
-      - url: https://github.com/nicklaunches/youtube-advanced-suite
-        description: "Read-only YouTube channel analytics (unofficial)"
-      - url: https://github.com/xpzouying/xiaohongshu-mcp
-      - url: https://github.com/ScrapeAtlas/social-media-agent-skills
-        description: "Social media agent skills and MCP config"
     subcategories:
+      - name: Twitter/X
+        repos:
+          - url: https://github.com/LuniaKunal/mcp-twitter
+          - url: https://github.com/kukapay/twitter-username-changes-mcp
+          - url: https://github.com/adhikasp/mcp-twikit
+            description: Twitter interaction via MCP
+          - url: https://github.com/dorukardahan/twitterapi-io-mcp
+            description: "TwitterAPI.io MCP server"
+          - url: https://github.com/mbelinky/x-mcp-server
+            description: MCP server to post on x.com with OAuth v1 and v2
+          - url: https://github.com/Xquik-dev/x-twitter-scraper
+            description: X/Twitter search, profiles, posting, and media download
+          - url: https://github.com/kaitoInfra/twitterapi-io-mcp-server
+            description: Hosted MCP for twitterapi.io — Twitter/X data API for AI agents; 12 read-only tools (tweet search, profiles, threads, real-time streaming)
+          - url: https://github.com/Role1776/mcp-x
+            description: Official X API v2 over OAuth 1.0a, 42 tools, cost-aware reads
+          - url: https://github.com/ihuzaifashoukat/x-use
+            description: "Read X profiles, inboxes and posts without an X API key"
+          - url: https://github.com/vidhupv/x-mcp
+            description: "Create and publish posts on X"
+          - url: https://github.com/checkra1neth/xbird-skill
+            description: "Twitter/X skill for AI agents - works with Claude Code, Cursor, Windsurf and 35+ agents. Powered by xbird-mcp."
+          - url: https://github.com/TwitterAPIs/twitterapis-mcp
+            description: "Official MCP server for twitterapis.com"
+          - url: https://github.com/nirholas/XActions
+            description: "Scrape and automate X without paying for the API"
+          - url: https://github.com/EnesCinr/twitter-mcp
+            description: "Post and search on Twitter"
+      - name: Reddit
+        repos:
+          - url: https://github.com/karanb192/reddit-mcp-buddy
+            description: 'Clean Reddit data: posts, search, users'
+          - url: https://github.com/king-of-the-grackles/reddit-research-mcp
+            description: Reddit research with structured insights
+          - url: https://github.com/amflimited/threadfox-lite
+            description: Read-only Reddit research via your signed-in Chrome
+          - url: https://github.com/sinanefeozler/reddit-summarizer-mcp
+          - url: https://github.com/adhikasp/mcp-reddit
+            description: "Fetch and analyze Reddit posts and comments"
+      - name: Instagram
+        repos:
+          - url: https://github.com/trypeggy/instagram_dm_mcp
+          - url: https://github.com/mikusnuz/meta-mcp
+            description: "Instagram, Threads and other Meta platform APIs"
+          - url: https://github.com/HasData/instagram-mcp
+            description: "Hosted Instagram MCP server from HasData"
+          - url: https://github.com/arjun1194/insta-mcp
+            description: "Instagram MCP Server - Provides AI assistants with tools for Instagram analytics, insights, and account management"
+      - name: TikTok
+        repos:
+          - url: https://github.com/Seym0n/tiktok-mcp
+          - url: https://github.com/HasData/tiktok-mcp
+            description: "TikTok MCP server by HasData: public profiles, videos"
+          - url: https://github.com/benjaminb10/viewlify-mcp
+            description: "TikTok videos that beat their creator's usual views, by niche"
       - name: LinkedIn
         repos:
           - url: https://github.com/alexey-pelykh/lhremote
@@ -7757,6 +7693,81 @@ categories:
             description: "LinkedIn for AI assistants (MCP) - profiles"
           - url: https://github.com/eliasbiondo/linkedin-mcp-server
             description: "Search LinkedIn people, companies and jobs"
+      - name: China Platforms
+        repos:
+          - url: https://github.com/ifuryst/rednote-mcp
+          - url: https://github.com/wangshunnn/bilibili-mcp-server
+          - url: https://github.com/34892002/bilibili-mcp-js
+            description: Bilibili video search MCP service
+          - url: https://github.com/jj-cheng25/weixin-articles-mcp
+            description: "MCP server for reading WeChat (微信) Official Account articles with native multimodal output - images and video keyframes as content blocks, not URLs."
+          - url: https://github.com/XZXZZX-Ai/bilibili-mcp
+            description: "MCP server for Bilibili"
+          - url: https://github.com/xpzouying/xiaohongshu-mcp
+      - name: Multi
+        repos:
+          - url: https://github.com/aistudio12/socialmediascraper-mcp-node
+            description: "Offline social-data plans; paid retrieval opt-in."
+          - url: https://github.com/azeemkafridi/bulkpublish-api
+            description: "BulkPublish API and hosted MCP"
+          - url: https://github.com/abrahimceylan/kreatix-mcp
+            description: "Schedule one video to many social media accounts at once"
+          - url: https://github.com/Autoposting-ai/autoposting-mcp
+            description: Social post scheduling, generation and publishing across five networks
+          - url: https://github.com/gwbischof/bluesky-social-mcp
+          - url: https://github.com/HagaiHen/facebook-mcp-server
+            description: Facebook posts, comments, insights automation
+          - url: https://github.com/macrocosm-os/macrocosmos-mcp
+          - url: https://github.com/AbdelStark/nostr-mcp
+            description: Nostr posting and interaction
+          - url: https://github.com/jaipandya/producthunt-mcp-server
+            description: MCP server for Product Hunt data access
+          - url: https://github.com/laulauland/bluesky-context-server
+          - url: https://github.com/amurshak/podbeanMCP
+          - url: https://github.com/jonathan-politzki/mcp-writer-substack
+            description: Bridge Substack writings to Claude
+          - url: https://github.com/taisly/agent
+            description: "Publish video to TikTok, Reels, Shorts, X and Facebook"
+          - url: https://github.com/conorbronsdon/substack-mcp
+            description: "Draft Substack posts, Notes and consented subscriber tasks"
+          - url: https://github.com/AstaBlackClove/posthive
+            description: "Schedule posts across social networks"
+          - url: https://github.com/bulatko/vk-mcp-server
+            description: "Read and post on VK through its API"
+          - url: https://github.com/lumizone/postsider
+            description: "Schedule posts on 30-plus networks, with an API and SDK"
+          - url: https://github.com/Upload-Post/upload-post-mcp
+            description: "Model Context Protocol (MCP) server for Upload-Post"
+          - url: https://github.com/HasData/facebook-mcp
+            description: "MCP server for Facebook: a public page or profile by handle"
+          - url: https://github.com/HasData/youtube-mcp
+            description: "Hosted YouTube MCP server from HasData"
+          - url: https://github.com/peturgeorgievv-factory/postfast-mcp
+            description: "MCP server for the PostFast API"
+          - url: https://github.com/posteverywhere/mcp
+            description: "MCP server for PostEverywhere: let Claude Code, Claude Desktop"
+          - url: https://github.com/publora/mcp-server
+            description: "Official MCP server for Publora"
+          - url: https://github.com/socialneuron/mcp-server
+            description: "MCP server for Social Neuron - Content that learns what works"
+          - url: https://github.com/Vovala14/vynly-mcp
+            description: "MCP server for Vynly, the AI-only social feed"
+          - url: https://github.com/social-freak-ltd/socialfetch-mcp
+            description: "Live public data from TikTok, Instagram, YouTube, X"
+          - url: https://github.com/getopenpost/openpost
+            description: "Create, adapt, schedule and track social posts"
+          - url: https://github.com/postgale/postgale-mcp
+            description: "Hosted MCP server that posts and schedules to social networks."
+          - url: https://github.com/cameronrye/activitypub-mcp
+            description: Fediverse browsing and interaction via ActivityPub
+          - url: https://github.com/shivanshmehendiratta/groundsocial-mcp
+            description: "Hosted MCP for public social data, 70+ platforms"
+          - url: https://github.com/GeminiGeorge22/publicrecords-mcp
+            description: "Skool communities: members, price, rating, growth"
+          - url: https://github.com/nicklaunches/youtube-advanced-suite
+            description: "Read-only YouTube channel analytics (unofficial)"
+          - url: https://github.com/ScrapeAtlas/social-media-agent-skills
+            description: "Social media agent skills and MCP config"
   - name: Sports
     repos:
       - url: https://github.com/JacobiusMakes/parlay-api-mcp
