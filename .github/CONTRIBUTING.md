@@ -1,6 +1,6 @@
 # Contributing Guidelines
 
-Thank you for your interest in contributing to this awesome list! 🎉
+Thank you for your interest in contributing to this awesome list.
 
 ## How to Contribute
 
@@ -33,17 +33,7 @@ categories:
   - name: Category Name
     repos:
       - url: https://github.com/owner/repository-name
-        description: "Brief description of what this repository does"
-```
-
-### Category with Description
-
-```yaml
-categories:
-  - name: Category Name
-    description: "Brief description of this category"
-    repos:
-      - url: https://github.com/owner/repository-name
+        description: "Queries BigQuery and exposes tables to the model"
 ```
 
 ### Subcategories
@@ -54,38 +44,41 @@ categories:
     subcategories:
       - name: Subcategory Name
         repos:
-          - url: https://github.com/owner/repository-name
-          - url: https://github.com/owner/another-repository
+          - url: https://github.com/owner/first-repository
+          - url: https://github.com/owner/second-repository
+          - url: https://github.com/owner/third-repository
 ```
 
 ## Complete Example
 
-Here's a complete example showing different structures:
+Here is a complete example showing different structures:
 
 ```yaml
 categories:
   - name: MCP Servers
-    description: "Model Context Protocol server implementations"
     subcategories:
       - name: Databases
         repos:
-          - url: https://github.com/modelcontextprotocol/servers
-            description: "Official MCP servers maintained by Anthropic"
-          - url: https://github.com/benborber/mcp-server-bigquery
+          - url: https://github.com/owner/database-server
+            description: "Queries BigQuery and exposes tables to the model"
+          - url: https://github.com/owner/sql-server
+          - url: https://github.com/owner/cache-server
       - name: File Systems
         repos:
-          - url: https://github.com/mark3labs/mcp-filesystem-server
+          - url: https://github.com/owner/filesystem-server
+          - url: https://github.com/owner/s3-server
+          - url: https://github.com/owner/ftp-server
 
   - name: MCP Clients
     repos:
-      - url: https://github.com/anthropics/claude-code
-        description: "Official Claude Code client"
-      - url: https://github.com/punkpeye/claude-desktop
+      - url: https://github.com/owner/coding-client
+        description: "Runs a coding agent in the terminal"
+      - url: https://github.com/owner/desktop-client
 
   - name: Frameworks
     repos:
-      - url: https://github.com/modelcontextprotocol/python-sdk
-      - url: https://github.com/modelcontextprotocol/typescript-sdk
+      - url: https://github.com/owner/python-sdk
+      - url: https://github.com/owner/typescript-sdk
 ```
 
 ## Guidelines
@@ -93,14 +86,14 @@ categories:
 ### Repository Requirements
 
 - **GitHub only**: Only GitHub repositories are accepted
-- **Active projects**: Repository should be actively maintained
+- **Active projects**: The project should still be maintained
 - **Quality**: High-quality, useful projects
 - **Relevant**: Must fit the theme of the awesome list
+- **Open source**: The project is open source, and the code is in a public GitHub repository
 
 ### Quality Standards
 
 - Repository should have a clear README
-- Should be open source
 - Must have meaningful commit history
 - Should provide value to the community
 
@@ -110,15 +103,48 @@ categories:
 - Create new categories only when necessary
 - Keep category names clear and descriptive
 - Use subcategories for better organization when needed
+- A category with subcategories does not also list repositories at its root
+- Do not add a subcategory for fewer than three repositories
 
 ### Descriptions (Optional)
 
-- Keep descriptions brief and informative
-- Focus on what the repository does, not marketing language
-- Do not include URLs or Markdown links
-- Use sentence case
-- End with a period if it's a complete sentence
-- Max length is calculated in characters per repository: 95 - 7 - link text - formatted star count. The 7 is the list marker, the dash, and the star. Link text is `owner/repo`, or `name` when set. Stars are the current count with a thousands separator (`1,000`). CI prints this maximum for every changed description and comments on the pull request when a changed description is rejected.
+The README line is a short phrase, then the repository link and stars. Write the phrase so a reader knows what to open the project for.
+
+**Do**
+
+- One English phrase about what the project does
+- Start with an action or the thing it acts on: `Queries BigQuery and exposes tables to the model`
+- Sentence case; no period at the end
+- Prefer the concrete object over a vague noun (`calendar events`, not `data`)
+
+**Do not**
+
+- Marketing or filler: `awesome`, `best`, `powerful`, `simple`, `easy`, `modern`, `the official`, `open-source`, `free`
+- Wrappers: `A tool that…`, `This is…`, `Library for…`
+- Repeat the repository name (`owner/repo` is already the link)
+- URLs or Markdown links
+- Trail the list topic when every neighbor shares it (in this list, skip a trailing `for MCP` unless that is what sets the project apart)
+
+**Length**
+
+Visible README line max is 95 characters. Phrase limit:
+
+`90 − length(link text) − length(star count)`
+
+Link text is `owner/repo`, or `name` when set. Star count uses a thousands separator (`1,000`). CI prints the limit for every changed description and comments on the PR when a changed phrase is too long.
+
+**Examples**
+
+```yaml
+# Good
+description: "Queries BigQuery and exposes tables to the model"
+description: "Serves local files as tools the model can call"
+
+# Weak — rewrite before opening a PR
+description: "A powerful open-source tool for BigQuery over MCP."
+description: "Official BigQuery MCP server"
+description: "owner/database-server integration"
+```
 
 ## Commit messages
 
@@ -157,3 +183,4 @@ The daily README regeneration is committed as `chore: update README`.
 ---
 
 **Note**: The README.md file is automatically generated. Any manual edits to README.md will be overwritten during the next update.
+
