@@ -3954,81 +3954,84 @@ categories:
           - url: https://github.com/78/xiaozhi-esp32
             description: "Runs a voice chatbot on ESP32 and controls devices over MCP"
   - name: File Systems & Storage
-    repos:
-
-      - url: https://github.com/tumf/mcp-text-editor
-        description: "Edits text files by line and checks for conflicts"
-      - url: https://github.com/amgadabdelhafez/dbx-mcp-server
-        description: "Lists, uploads, downloads, and searches Dropbox files"
-      - url: https://github.com/7gugu/zip-mcp
-        description: "Compresses and decompresses ZIP files"
-      - url: https://github.com/context-hub/generator
-        description: "Reads and edits project files from one binary"
-      - url: https://github.com/tidybytetools/pdf-table-pull-lite
-        description: "Pull tables from local text PDFs into CSV files (CLI +"
-      - url: https://github.com/tidybytetools/doc2md-lite
-        description: "Convert local text PDFs and HTML into clean Markdown"
-      - url: https://github.com/8b-is/smart-tree
-        description: "Lists a directory tree and searches it for an agent"
-      - url: https://github.com/box/mcp-server-box-remote
-      - url: https://github.com/exoticknight/mcp-file-merger
-        description: "Merges several files into one"
-      - url: https://github.com/hmk/box-mcp-server
-      - url: https://github.com/willianpinho/large-file-mcp
-        description: "Chunks, searches, and streams large files"
-      - url: https://github.com/mamertofabian/mcp-everything-search
-        description: Fast file search across Windows, macOS, Linux
-      - url: https://github.com/mark3labs/mcp-filesystem-server
-        description: "Reads and writes files on the local filesystem"
-      - url: https://github.com/Xuanwo/mcp-server-opendal
-        description: "Lists and reads files through Apache OpenDAL"
-      - url: https://github.com/hexitex/MCP-Backup-Server
-      - url: https://github.com/efforthye/fast-filesystem-mcp
-        description: "Reads and edits local files, including large ones"
-      - url: https://github.com/rust-mcp-stack/rust-mcp-filesystem
-        description: "Reads and writes files through an async Rust server"
-      - url: https://github.com/ctera/mcp-ctera-edge
-      - url: https://github.com/ctera/mcp-ctera-core
-      - url: https://github.com/kiteworks/mcp
-      - url: https://github.com/NetApp/mcp
-        description: "Connects an agent to NetApp docs, storage, and telemetry"
-      - url: https://github.com/putdotio/putio-mcp-server
-      - url: https://github.com/vespo92/TrueNasCoreMCP
-        description: "Manages TrueNAS users, storage, and file shares"
-      - url: https://github.com/CyberhavenInc/filesystem-mcpignore
-      - url: https://github.com/flesler/mcp-files
-      - url: https://github.com/kochetkov-ma/brewpage-openapi
-        description: "Free HTML/Markdown/KV/JSON/file hosting at brewpage.app"
-      - url: https://github.com/j0hanz/filesystem-mcp
-        description: "Searches, reads, and edits files in chosen directories"
-      - url: https://github.com/dimitar-grigorov/mcp-file-tools
-        description: "Reads and writes text files in their original encoding"
-      - url: https://github.com/drolosoft/go-docs-mcp
-        description: "Go MCP server for multi-format document access - PDF, TXT, MD"
-      - url: https://github.com/MarceauSolutions/md-to-pdf-mcp
-        description: "Convert Markdown to professional PDFs with customizable themes - MCP server for Claude Desktop"
-      - url: https://github.com/aadilr/changethisfile-mcp
-        description: "MCP server for ChangeThisFile"
-      - url: https://github.com/ellmos-ai/ellmos-filecommander-mcp
-        description: "Local filesystem tools for an AI agent"
-      - url: https://github.com/ezpzfile/ezpzfile-mcp
-        description: "File tools for AI agents"
-      - url: https://github.com/Synexiom-Labs/nodiom-mcp
-        description: "Let AI agents edit one section of a Markdown file"
-      - url: https://github.com/cyanheads/filesystem-mcp-server
-        description: "Searches, reads, and edits files and directory trees"
-      - url: https://github.com/alxspiker/mcp-server-ftp
-        description: "Manages files over FTP, FTPS, and SFTP"
-      - url: https://github.com/oakenai/mcp-edit-file-lines
-        description: "Edits a text file by replacing matching lines"
-      - url: https://github.com/TexasFortress-AI/rs_filesystem
-        description: "Lists, reads, and writes files from a Rust server"
-      - url: https://github.com/MarcusJellinghaus/mcp-workspace
-        description: "Edits project files and works with git and GitHub"
-      - url: https://github.com/gomcpgo/filesys
-        description: "Enhanced FileSystem MCP server"
-      - url: https://github.com/atom2ueki/mcp-server-synology
-        description: "Manages files and downloads on a Synology NAS"
+    subcategories:
+      - name: Local Files
+        repos:
+          - url: https://github.com/tumf/mcp-text-editor
+            description: "Edits text files by line and checks for conflicts"
+          - url: https://github.com/7gugu/zip-mcp
+            description: "Compresses and decompresses ZIP files"
+          - url: https://github.com/context-hub/generator
+            description: "Reads and edits project files from one binary"
+          - url: https://github.com/tidybytetools/pdf-table-pull-lite
+            description: "Pull tables from local text PDFs into CSV files (CLI +"
+          - url: https://github.com/tidybytetools/doc2md-lite
+            description: "Convert local text PDFs and HTML into clean Markdown"
+          - url: https://github.com/8b-is/smart-tree
+            description: "Lists a directory tree and searches it for an agent"
+          - url: https://github.com/exoticknight/mcp-file-merger
+            description: "Merges several files into one"
+          - url: https://github.com/willianpinho/large-file-mcp
+            description: "Chunks, searches, and streams large files"
+          - url: https://github.com/mamertofabian/mcp-everything-search
+            description: Fast file search across Windows, macOS, Linux
+          - url: https://github.com/mark3labs/mcp-filesystem-server
+            description: "Reads and writes files on the local filesystem"
+          - url: https://github.com/Xuanwo/mcp-server-opendal
+            description: "Lists and reads files through Apache OpenDAL"
+          - url: https://github.com/hexitex/MCP-Backup-Server
+          - url: https://github.com/efforthye/fast-filesystem-mcp
+            description: "Reads and edits local files, including large ones"
+          - url: https://github.com/rust-mcp-stack/rust-mcp-filesystem
+            description: "Reads and writes files through an async Rust server"
+          - url: https://github.com/ctera/mcp-ctera-edge
+          - url: https://github.com/ctera/mcp-ctera-core
+          - url: https://github.com/kiteworks/mcp
+          - url: https://github.com/NetApp/mcp
+            description: "Connects an agent to NetApp docs, storage, and telemetry"
+          - url: https://github.com/putdotio/putio-mcp-server
+          - url: https://github.com/CyberhavenInc/filesystem-mcpignore
+          - url: https://github.com/flesler/mcp-files
+          - url: https://github.com/kochetkov-ma/brewpage-openapi
+            description: "Free HTML/Markdown/KV/JSON/file hosting at brewpage.app"
+          - url: https://github.com/j0hanz/filesystem-mcp
+            description: "Searches, reads, and edits files in chosen directories"
+          - url: https://github.com/dimitar-grigorov/mcp-file-tools
+            description: "Reads and writes text files in their original encoding"
+          - url: https://github.com/drolosoft/go-docs-mcp
+            description: "Go MCP server for multi-format document access - PDF, TXT, MD"
+          - url: https://github.com/MarceauSolutions/md-to-pdf-mcp
+            description: "Convert Markdown to professional PDFs with customizable themes - MCP server for Claude Desktop"
+          - url: https://github.com/aadilr/changethisfile-mcp
+            description: "MCP server for ChangeThisFile"
+          - url: https://github.com/ellmos-ai/ellmos-filecommander-mcp
+            description: "Local filesystem tools for an AI agent"
+          - url: https://github.com/ezpzfile/ezpzfile-mcp
+            description: "File tools for AI agents"
+          - url: https://github.com/Synexiom-Labs/nodiom-mcp
+            description: "Let AI agents edit one section of a Markdown file"
+          - url: https://github.com/cyanheads/filesystem-mcp-server
+            description: "Searches, reads, and edits files and directory trees"
+          - url: https://github.com/alxspiker/mcp-server-ftp
+            description: "Manages files over FTP, FTPS, and SFTP"
+          - url: https://github.com/oakenai/mcp-edit-file-lines
+            description: "Edits a text file by replacing matching lines"
+          - url: https://github.com/TexasFortress-AI/rs_filesystem
+            description: "Lists, reads, and writes files from a Rust server"
+          - url: https://github.com/MarcusJellinghaus/mcp-workspace
+            description: "Edits project files and works with git and GitHub"
+          - url: https://github.com/gomcpgo/filesys
+            description: "Enhanced FileSystem MCP server"
+      - name: Cloud Storage
+        repos:
+          - url: https://github.com/amgadabdelhafez/dbx-mcp-server
+            description: "Lists, uploads, downloads, and searches Dropbox files"
+          - url: https://github.com/box/mcp-server-box-remote
+          - url: https://github.com/hmk/box-mcp-server
+          - url: https://github.com/vespo92/TrueNasCoreMCP
+            description: "Manages TrueNAS users, storage, and file shares"
+          - url: https://github.com/atom2ueki/mcp-server-synology
+            description: "Manages files and downloads on a Synology NAS"
   - name: Finance
     subcategories:
       - name: Accounting & Budgeting
