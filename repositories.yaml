@@ -3230,7 +3230,7 @@ categories:
           - url: https://github.com/modelcontextprotocol/ruby-sdk
             description: "Official Ruby SDK for MCP servers and clients"
           - url: https://github.com/zcaceres/easy-mcp
-            description: "Beta TypeScript API for MCP tools, prompts, and resources"
+            description: "TypeScript API for MCP tools, prompts, and resources"
           - url: https://github.com/agentfront/frontmcp
             description: "Serves typed MCP tools with auth, jobs, and dependency injection"
           - url: https://github.com/agentcathq/agentcat-typescript-sdk
@@ -3483,7 +3483,7 @@ categories:
           - url: https://github.com/aradar46/reuse-before-generate
             description: "Stop your AI agent from rebuilding what already exists"
           - url: https://github.com/om-tajne/pkgdiet
-            description: "Dependency policy and MCP server for AI-assisted JavaScript development. Stop AI coding agents from hallucinating deprecated npm packages."
+            description: "Enforces dependency policy and blocks invented npm packages"
           - url: https://github.com/kirich1409/maven-mcp
             description: "Scans a build for outdated Maven artifacts and CVEs"
       - name: Robotics & Automation
@@ -4409,7 +4409,7 @@ categories:
           - url: https://github.com/square/square-mcp-server
             description: "Calls the Square API from a hosted or local server"
           - url: https://github.com/stripe/ai
-            description: "Stripe plugins and skills; local MCP packages are deprecated"
+            description: "Stripe plugins and skills for agents"
           - url: https://github.com/Fewsats/fewsats-mcp
             description: "Lets an agent pay for a purchase through Fewsats"
           - url: https://github.com/pyrimid-ai/pyrimid
@@ -4667,7 +4667,7 @@ categories:
           - url: https://github.com/Qoyyuum/mcp-metatrader5-server
             description: "Reads MetaTrader 5 data and places trades"
           - url: https://github.com/dfkai/xtquantai
-            description: "QMT research skills; the old MCP server is retired"
+            description: "QMT research skills for agents"
           - url: https://github.com/hypurrquant/perp-cli
             description: "Trades perpetual futures on several decentralized exchanges"
           - url: https://github.com/SidneyBissoli/bcb-br-mcp
