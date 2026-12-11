@@ -1085,171 +1085,175 @@ categories:
           - url: https://github.com/swimmwatch/cloakbrowser-mcp
             description: "Runs Playwright MCP tools on CloakBrowser Chromium"
   - name: CLI Tools
-    repos:
-      - url: https://github.com/mattt/iMCP
-        description: "Exposes calendar, mail, messages, files, and other Mac apps"
-      - url: https://github.com/MrGo2/icloud-mcp
-        description: "Uses AppleScript or iCloud for mail, calendar, notes, and messages"
-      - url: https://github.com/colibird-ai/local-mcp-releases
-        description: "Connects local mail, chat, files, and Office for agents"
-      - url: https://github.com/babelcloud/gbox
-        description: "Gives an agent Android environments to develop and test on"
-      - url: https://github.com/Coding-Dev-Tools/click-to-mcp
-        description: Auto-wrap Click/typer CLIs as MCP servers
-      - url: https://github.com/automateyournetwork/pyATS_MCP
-        description: "Runs show commands and guarded config through pyATS"
-      - url: https://github.com/aybelatchane/mcp-server-terminal
-        description: "Drives terminal apps through a Terminal State Tree"
-      - url: https://github.com/yiwenlu66/PiloTY
-        description: "Gives an agent a persistent interactive terminal"
-      - url: https://github.com/blakerouse/ssh-mcp
-        description: "Stores SSH hosts in groups and runs commands across them"
-      - url: https://github.com/ferrislucas/iterm-mcp
-        description: "Runs commands in the current iTerm session"
-      - url: https://github.com/g0t4/mcp-server-commands
-        description: "Runs a shell command or an argv process on the host"
-      - url: https://github.com/MayberryDT/ibara
-        description: "Runs an agent on a spare Omarchy desktop"
-      - url: https://github.com/misiektoja/kill-process-mcp
-      - url: https://github.com/MladenSU/cli-mcp-server
-        description: "Runs allowlisted commands and flags in one directory"
-      - url: https://github.com/OthmaneBlial/term_mcp_deepseek
-        description: "Runs the command after approval and keeps a signed receipt"
-      - url: https://github.com/ooples/mcp-console-automation
-        description: "Runs local and SSH consoles and checks their output"
-      - url: https://github.com/promptexecution/just-mcp
-        description: "Runs Justfile recipes without opening the Justfile"
-      - url: https://github.com/sandbaseai/cli
-        description: "CLI and local server for many clients and model APIs, with rollback"
-      - url: https://github.com/sonirico/mcp-shell
-        description: "Runs file and git tools, with a raw shell only if enabled"
-      - url: https://github.com/tufantunc/ssh-mcp
-        description: "Runs SSH commands on Linux hosts, with approval"
-      - url: https://github.com/tumf/mcp-shell-server
-        description: "Runs allowlisted shell commands and writes an audit log"
-      - url: https://github.com/wonderwhy-er/DesktopCommanderMCP
-        description: "Searches files, edits them, and runs commands"
-      - url: https://github.com/nihalxkumar/arch-mcp
-        description: "Searches the Arch Wiki, AUR, and official packages"
-      - url: https://github.com/rusiaaman/wcgw
-      - url: https://github.com/simon-ami/win-cli-mcp-server
-      - url: https://github.com/claude-did-this/MCPControl
-      - url: https://github.com/phialsbasement/cmd-mcp-server
-        description: "Runs a Windows or Linux shell and commands over SSH"
-      - url: https://github.com/gentoro-GT/mcp-nodejs-server
-      - url: https://github.com/inercia/MCPShell
-        description: "Turns YAML-defined shell commands into MCP tools"
-      - url: https://github.com/reuvenaor/shadcn-registry-manager
-      - url: https://github.com/nickgnd/tmux-mcp
-        description: "Reads and controls tmux panes, and can run commands there"
-      - url: https://github.com/chrishayuk/mcp-cli
-        description: Feature-rich CLI for interacting with MCP servers
-      - url: https://github.com/wong2/mcp-cli
-        description: "CLI that lists and calls tools on an MCP server"
-      - url: https://github.com/NakaokaRei/swift-mcp-gui
-        description: "Controls the macOS mouse and keyboard through SwiftAutoGUI"
-      - url: https://github.com/JoshuaRileyDev/mac-apps-launcher
-        description: "Lists and launches macOS apps, and opens files in them"
-      - url: https://github.com/paracetamol951/P-Link-MCP
-      - url: https://github.com/peakmojo/applescript-mcp
-        description: "Runs AppleScript to control the Mac"
-      - url: https://github.com/baryhuang/mcp-remote-macos-use
-        description: "Controls a local or remote Mac desktop"
-      - url: https://github.com/classfang/ssh-mcp-server
-        description: "Runs SSH commands and transfers files on a remote host"
-      - url: https://github.com/AB498/computer-control-mcp
-        description: "Controls the mouse and keyboard and reads the screen with OCR"
-      - url: https://github.com/8itlab/reflex-computer-use
-        description: "macOS and Windows desktop control over MCP"
-      - url: https://github.com/domdomegg/computer-use-mcp
-        description: "Gives a model control of the local desktop"
-      - url: https://github.com/trycua/cua
-        description: "Gives agents desktop drivers, sandboxes, and computer-use benchmarks"
-      - url: https://github.com/erniebrodeur/mcp-grep
-        description: "Searches files with the local grep binary"
-      - url: https://github.com/GongRzhe/terminal-controller-mcp
-        description: Secure terminal command execution
-      - url: https://github.com/rishabkoul/iTerm-MCP-Server
-      - url: https://github.com/lacs-project/sysknife
-        description: "Typed Linux admin actions with an audit log and rollback"
-      - url: https://github.com/TheFox666/mduct
-        description: "Call MCP servers from the shell: pipe, script and automate their tools"
-      - url: https://github.com/f/mcptools
-        description: "CLI for calling MCP servers over stdio or HTTP"
-      - url: https://github.com/20000419/fauxnix
-        description: "Translates bash to PowerShell and runs it on Windows"
-      - url: https://github.com/bvisible/mcp-ssh-manager
-        description: "Runs SSH commands and copies files, with approval"
-      - url: https://github.com/AmrDab/clawdcursor
-        description: "Desktop control from screen text and accessibility names"
-      - url: https://github.com/AppachiTech/suvadu
-        description: "Local shell history that also records what agents ran"
-      - url: https://github.com/danmartuszewski/hop
-        description: "Manages SSH hosts from a terminal UI and an MCP server"
-      - url: https://github.com/JonathanRReed/Apple-MCPs
-        description: "Uses Mail, Calendar, Reminders, Messages, and other Mac apps"
-      - url: https://github.com/ferodrigop/forge
-        description: "Spawns persistent terminals and returns only new output"
-      - url: https://github.com/munimtechnologies/munim-computer-use
-        description: "Clicks and types in the background via accessibility"
-      - url: https://github.com/Harusame64/desktop-touch-mcp
-        description: "Drives Windows apps by control name, not by pixels"
-      - url: https://github.com/amol21p/mcp-interactive-terminal
-        description: "Opens REPLs, SSH, database clients, and Docker"
-      - url: https://github.com/fixed-width/glass
-        description: "Lets a coding agent launch, drive, and debug a native GUI app"
-      - url: https://github.com/raychao-oao/pty-mcp
-        description: "Opens interactive shells, SSH sessions, and serial ports"
-      - url: https://github.com/ostapondo/Plonk
-        description: "Combines screenshots, OCR, windows, and shortcuts in the menu bar"
-      - url: https://github.com/nvms/tui-mcp
-        description: "Launch, screenshot and interact with any TUI app."
-      - url: https://github.com/sbuysse/gnome-desktop-mcp
-        description: "GNOME desktop automation via MCP - screenshots, window management, and input injection for AI agents"
-      - url: https://github.com/tinqiao-oss/clawtouch-mcp
-        description: "Sends real mouse and keyboard input through a Pico USB device"
-      - url: https://github.com/faizbawa/mcp-remote-ssh
-        description: "SSH sessions, SFTP, and port forwarding for agents"
-      - url: https://github.com/cygnussystems/cygnus-ssh-mcp
-        description: "MCP server for SSH remote server management"
-      - url: https://github.com/hypnosis/ssh-mcp-server
-        description: "SSH MCP server for AI agents: remote commands, file transfer"
-      - url: https://github.com/laszlopere/mcp-tmux
-        description: "A comprehensive, universal MCP server for driving tmux (local"
-      - url: https://github.com/dimpagk92/cellar
-        description: "Computer Experience Layer - MCP server for native computer use on macOS"
-      - url: https://github.com/HasanJahidul/terminal-history-mcp
-        description: "Search your shell history (zsh/bash/fish)"
-      - url: https://github.com/LukeLamb/claude-terminal-mcp
-        description: "Terminal, filesystem, and background-job tools"
-      - url: https://github.com/eirikb/any-cli-mcp-server
-        description: "Turns any CLI into MCP tools from its --help text"
-      - url: https://github.com/Touchpoint-Labs/Touchpoint
-        description: "Clicks desktop apps via accessibility and browsers via CDP"
-      - url: https://github.com/bulutarkan/mac-mcp
-        description: "Lets an assistant use Mac apps, files, the terminal, and the browser"
-      - url: https://github.com/activeing123/mcptoon
-        description: "Shares one skill and MCP set across agents, with smaller schemas"
-      - url: https://github.com/NON906/omniparser-autogui-mcp
-        description: "Reads the screen with OmniParser and operates the GUI"
-      - url: https://github.com/Mtehabsim/ScreenPilot
-        description: "Captures the screen and controls the mouse and keyboard"
-      - url: https://github.com/joshrutkowski/applescript-mcp
-        description: "Runs AppleScript for calendars, files, and notifications"
-      - url: https://github.com/54yyyu/code-mcp
-        description: "Runs shell, file, and git commands for Claude, locally or over SSH"
-      - url: https://github.com/stefanoamorelli/hyprmcp
-        description: "Controls Hyprland windows, layouts, and inputs through hyprctl"
-      - url: https://github.com/ofek/pycli-mcp
-        description: "Wraps a Click, Typer, or argparse program as MCP tools"
-      - url: https://github.com/sandeepkumar466/shellway-agent
-        description: "Hosted MCP to run commands and edit files on your PCs"
-      - url: https://github.com/CursorTouch/Windows-MCP
-        description: "Lets an agent use the Windows desktop, files, and apps"
-      - url: https://github.com/openclaw/mcporter
-        description: "Calls MCP servers from TypeScript or the command line"
-      - url: https://github.com/knowsuchagency/mcp2cli
-        description: "Turns an MCP, OpenAPI, or GraphQL server into a CLI"
+    subcategories:
+      - name: Shell
+        repos:
+          - url: https://github.com/babelcloud/gbox
+            description: "Gives an agent Android environments to develop and test on"
+          - url: https://github.com/Coding-Dev-Tools/click-to-mcp
+            description: Auto-wrap Click/typer CLIs as MCP servers
+          - url: https://github.com/automateyournetwork/pyATS_MCP
+            description: "Runs show commands and guarded config through pyATS"
+          - url: https://github.com/aybelatchane/mcp-server-terminal
+            description: "Drives terminal apps through a Terminal State Tree"
+          - url: https://github.com/yiwenlu66/PiloTY
+            description: "Gives an agent a persistent interactive terminal"
+          - url: https://github.com/blakerouse/ssh-mcp
+            description: "Stores SSH hosts in groups and runs commands across them"
+          - url: https://github.com/ferrislucas/iterm-mcp
+            description: "Runs commands in the current iTerm session"
+          - url: https://github.com/g0t4/mcp-server-commands
+            description: "Runs a shell command or an argv process on the host"
+          - url: https://github.com/MayberryDT/ibara
+            description: "Runs an agent on a spare Omarchy desktop"
+          - url: https://github.com/misiektoja/kill-process-mcp
+          - url: https://github.com/MladenSU/cli-mcp-server
+            description: "Runs allowlisted commands and flags in one directory"
+          - url: https://github.com/OthmaneBlial/term_mcp_deepseek
+            description: "Runs the command after approval and keeps a signed receipt"
+          - url: https://github.com/ooples/mcp-console-automation
+            description: "Runs local and SSH consoles and checks their output"
+          - url: https://github.com/promptexecution/just-mcp
+            description: "Runs Justfile recipes without opening the Justfile"
+          - url: https://github.com/sandbaseai/cli
+            description: "CLI and local server for many clients and model APIs, with rollback"
+          - url: https://github.com/sonirico/mcp-shell
+            description: "Runs file and git tools, with a raw shell only if enabled"
+          - url: https://github.com/tufantunc/ssh-mcp
+            description: "Runs SSH commands on Linux hosts, with approval"
+          - url: https://github.com/tumf/mcp-shell-server
+            description: "Runs allowlisted shell commands and writes an audit log"
+          - url: https://github.com/wonderwhy-er/DesktopCommanderMCP
+            description: "Searches files, edits them, and runs commands"
+          - url: https://github.com/nihalxkumar/arch-mcp
+            description: "Searches the Arch Wiki, AUR, and official packages"
+          - url: https://github.com/rusiaaman/wcgw
+          - url: https://github.com/simon-ami/win-cli-mcp-server
+          - url: https://github.com/claude-did-this/MCPControl
+          - url: https://github.com/phialsbasement/cmd-mcp-server
+            description: "Runs a Windows or Linux shell and commands over SSH"
+          - url: https://github.com/gentoro-GT/mcp-nodejs-server
+          - url: https://github.com/inercia/MCPShell
+            description: "Turns YAML-defined shell commands into MCP tools"
+          - url: https://github.com/reuvenaor/shadcn-registry-manager
+          - url: https://github.com/nickgnd/tmux-mcp
+            description: "Reads and controls tmux panes, and can run commands there"
+          - url: https://github.com/chrishayuk/mcp-cli
+            description: Feature-rich CLI for interacting with MCP servers
+          - url: https://github.com/wong2/mcp-cli
+            description: "CLI that lists and calls tools on an MCP server"
+          - url: https://github.com/paracetamol951/P-Link-MCP
+          - url: https://github.com/classfang/ssh-mcp-server
+            description: "Runs SSH commands and transfers files on a remote host"
+          - url: https://github.com/AB498/computer-control-mcp
+            description: "Controls the mouse and keyboard and reads the screen with OCR"
+          - url: https://github.com/domdomegg/computer-use-mcp
+            description: "Gives a model control of the local desktop"
+          - url: https://github.com/trycua/cua
+            description: "Gives agents desktop drivers, sandboxes, and computer-use benchmarks"
+          - url: https://github.com/erniebrodeur/mcp-grep
+            description: "Searches files with the local grep binary"
+          - url: https://github.com/GongRzhe/terminal-controller-mcp
+            description: Secure terminal command execution
+          - url: https://github.com/rishabkoul/iTerm-MCP-Server
+          - url: https://github.com/lacs-project/sysknife
+            description: "Typed Linux admin actions with an audit log and rollback"
+          - url: https://github.com/TheFox666/mduct
+            description: "Call MCP servers from the shell: pipe, script and automate their tools"
+          - url: https://github.com/f/mcptools
+            description: "CLI for calling MCP servers over stdio or HTTP"
+          - url: https://github.com/20000419/fauxnix
+            description: "Translates bash to PowerShell and runs it on Windows"
+          - url: https://github.com/bvisible/mcp-ssh-manager
+            description: "Runs SSH commands and copies files, with approval"
+          - url: https://github.com/AmrDab/clawdcursor
+            description: "Desktop control from screen text and accessibility names"
+          - url: https://github.com/AppachiTech/suvadu
+            description: "Local shell history that also records what agents ran"
+          - url: https://github.com/danmartuszewski/hop
+            description: "Manages SSH hosts from a terminal UI and an MCP server"
+          - url: https://github.com/ferodrigop/forge
+            description: "Spawns persistent terminals and returns only new output"
+          - url: https://github.com/munimtechnologies/munim-computer-use
+            description: "Clicks and types in the background via accessibility"
+          - url: https://github.com/Harusame64/desktop-touch-mcp
+            description: "Drives Windows apps by control name, not by pixels"
+          - url: https://github.com/amol21p/mcp-interactive-terminal
+            description: "Opens REPLs, SSH, database clients, and Docker"
+          - url: https://github.com/raychao-oao/pty-mcp
+            description: "Opens interactive shells, SSH sessions, and serial ports"
+          - url: https://github.com/ostapondo/Plonk
+            description: "Combines screenshots, OCR, windows, and shortcuts in the menu bar"
+          - url: https://github.com/sbuysse/gnome-desktop-mcp
+            description: "GNOME desktop automation via MCP - screenshots, window management, and input injection for AI agents"
+          - url: https://github.com/tinqiao-oss/clawtouch-mcp
+            description: "Sends real mouse and keyboard input through a Pico USB device"
+          - url: https://github.com/faizbawa/mcp-remote-ssh
+            description: "SSH sessions, SFTP, and port forwarding for agents"
+          - url: https://github.com/cygnussystems/cygnus-ssh-mcp
+            description: "MCP server for SSH remote server management"
+          - url: https://github.com/hypnosis/ssh-mcp-server
+            description: "SSH MCP server for AI agents: remote commands, file transfer"
+          - url: https://github.com/laszlopere/mcp-tmux
+            description: "A comprehensive, universal MCP server for driving tmux (local"
+          - url: https://github.com/HasanJahidul/terminal-history-mcp
+            description: "Search your shell history (zsh/bash/fish)"
+          - url: https://github.com/LukeLamb/claude-terminal-mcp
+            description: "Terminal, filesystem, and background-job tools"
+          - url: https://github.com/eirikb/any-cli-mcp-server
+            description: "Turns any CLI into MCP tools from its --help text"
+          - url: https://github.com/Touchpoint-Labs/Touchpoint
+            description: "Clicks desktop apps via accessibility and browsers via CDP"
+          - url: https://github.com/activeing123/mcptoon
+            description: "Shares one skill and MCP set across agents, with smaller schemas"
+          - url: https://github.com/NON906/omniparser-autogui-mcp
+            description: "Reads the screen with OmniParser and operates the GUI"
+          - url: https://github.com/Mtehabsim/ScreenPilot
+            description: "Captures the screen and controls the mouse and keyboard"
+          - url: https://github.com/54yyyu/code-mcp
+            description: "Runs shell, file, and git commands for Claude, locally or over SSH"
+          - url: https://github.com/stefanoamorelli/hyprmcp
+            description: "Controls Hyprland windows, layouts, and inputs through hyprctl"
+          - url: https://github.com/ofek/pycli-mcp
+            description: "Wraps a Click, Typer, or argparse program as MCP tools"
+          - url: https://github.com/sandeepkumar466/shellway-agent
+            description: "Hosted MCP to run commands and edit files on your PCs"
+          - url: https://github.com/CursorTouch/Windows-MCP
+            description: "Lets an agent use the Windows desktop, files, and apps"
+          - url: https://github.com/openclaw/mcporter
+            description: "Calls MCP servers from TypeScript or the command line"
+          - url: https://github.com/knowsuchagency/mcp2cli
+            description: "Turns an MCP, OpenAPI, or GraphQL server into a CLI"
+      - name: Local Mac
+        repos:
+          - url: https://github.com/mattt/iMCP
+            description: "Exposes calendar, mail, messages, files, and other Mac apps"
+          - url: https://github.com/MrGo2/icloud-mcp
+            description: "Uses AppleScript or iCloud for mail, calendar, notes, and messages"
+          - url: https://github.com/colibird-ai/local-mcp-releases
+            description: "Connects local mail, chat, files, and Office for agents"
+          - url: https://github.com/NakaokaRei/swift-mcp-gui
+            description: "Controls the macOS mouse and keyboard through SwiftAutoGUI"
+          - url: https://github.com/JoshuaRileyDev/mac-apps-launcher
+            description: "Lists and launches macOS apps, and opens files in them"
+          - url: https://github.com/peakmojo/applescript-mcp
+            description: "Runs AppleScript to control the Mac"
+          - url: https://github.com/baryhuang/mcp-remote-macos-use
+            description: "Controls a local or remote Mac desktop"
+          - url: https://github.com/8itlab/reflex-computer-use
+            description: "macOS and Windows desktop control over MCP"
+          - url: https://github.com/JonathanRReed/Apple-MCPs
+            description: "Uses Mail, Calendar, Reminders, Messages, and other Mac apps"
+          - url: https://github.com/fixed-width/glass
+            description: "Lets a coding agent launch, drive, and debug a native GUI app"
+          - url: https://github.com/nvms/tui-mcp
+            description: "Launch, screenshot and interact with any TUI app."
+          - url: https://github.com/dimpagk92/cellar
+            description: "Computer Experience Layer - MCP server for native computer use on macOS"
+          - url: https://github.com/bulutarkan/mac-mcp
+            description: "Lets an assistant use Mac apps, files, the terminal, and the browser"
+          - url: https://github.com/joshrutkowski/applescript-mcp
+            description: "Runs AppleScript for calendars, files, and notifications"
   - name: CRM & ERP
     repos:
       - url: https://github.com/iaptic/mcp-server-iaptic
