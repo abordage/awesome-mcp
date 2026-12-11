@@ -5216,192 +5216,198 @@ categories:
       - url: https://github.com/mcpware/cross-code-organizer
         description: "Shows Claude Code, Codex, and other configs in one panel"
   - name: Marketing & Analytics
-    repos:
-      - url: https://github.com/explorium-ai/vibeprospecting-mcp
-        description: "Finds companies and builds B2B lead lists"
-      - url: https://github.com/AdsMCP/tiktok-ads-mcp-server
-        description: "Reads TikTok Ads campaigns, audiences, and spend"
-      - url: https://github.com/louis030195/apollo-io-mcp
-      - url: https://github.com/gomarble-ai/facebook-ads-mcp-server
-        description: "Reads and manages Meta ads on this machine"
-      - url: https://github.com/gomarble-ai/google-ads-mcp-server
-        description: "Queries Google Ads with GAQL and keyword ideas"
-      - url: https://github.com/MarketplaceAdPros/amazon-ads-mcp-server
-        description: "Reads Amazon Ads, sellers, vendors, and AMC"
-      - url: https://github.com/open-strategy-partners/osp_marketing_tools
-        description: "Builds value maps and edits marketing copy"
-      - url: https://github.com/Parsegl/parse-mcp
-        description: Look up how any brand surfaces in ChatGPT and Google AI Overviews
-      - url: https://github.com/pipeboard-co/meta-ads-mcp
-        description: "Manages hosted Facebook and Instagram ads"
-      - url: https://github.com/get-mcp-ads/meta-ads-mcp-server
-        description: "Meta Ads: 42 read tools, 24 opt-in previewed writes"
-      - url: https://github.com/stape-io/stape-mcp-server
-        description: "Sets up Stape server-side tagging containers"
-      - url: https://github.com/stape-io/google-tag-manager-mcp-server
-        description: "Manages Google Tag Manager containers"
-      - url: https://github.com/tomba-io/tomba-mcp-server
-      - url: https://github.com/mackenly/mcp-fathom-analytics
-      - url: https://github.com/AudienseCo/mcp-audiense-insights
-      - url: https://github.com/vaneform/vaneform-mcp
-        description: "Hosted MCP for free website traffic lookups (monthly visits"
-      - url: https://github.com/windsor-ai/windsor_mcp
-        description: "Hosted MCP server connecting Claude, ChatGPT"
-      - url: https://github.com/QuentinCody/shopify-storefront-mcp-server
-      - url: https://github.com/kontent-ai/mcp-server
-      - url: https://github.com/plainsignal/plainsignal-mcp
-      - url: https://github.com/Kiran1689/storyblok-mcp-server
-        description: "Manages Storyblok stories, components, and assets"
-      - url: https://github.com/louis030195/gptzero-mcp
-      - url: https://github.com/posthog/mcp
-      - url: https://github.com/andreycretsu/cueston-mcp
-        description: "Builds and measures tours, tooltips, banners, and surveys."
-      - url: https://github.com/talknerdytome-labs/facebook-ads-library-mcp
-        description: Facebook Ads Library search and access
-      - url: https://github.com/surendranb/google-analytics-mcp
-        description: "Queries GA4 reports with schema lookup and totals"
-      - url: https://github.com/cnych/seo-mcp
-        description: "Reads Ahrefs backlinks, keywords, and traffic"
-      - url: https://github.com/builtwith/mcp
-        description: "Looks up the technologies a website uses"
-      - url: https://github.com/commercelayer/mcp-server-metrics
-      - url: https://github.com/hunter-io/hunter-mcp
-        description: "Provides integration between the Hunter API and any LLM provider"
-      - url: https://github.com/azerion/improvedigital-publisher-mcp-server
-      - url: https://github.com/microsoft/clarity-mcp-server
-        description: "Reads Clarity analytics, recordings, and AI citations"
-      - url: https://github.com/PostIdentity/mcp-server
-      - url: https://github.com/semilattice-research/mcp
-        description: "Tests content, personalizes features, and A/B decisions."
-      - url: https://github.com/AgentX-ai/apollo-io-mcp-server
-      - url: https://github.com/mkotsollaris/kwrds-ai-mcp
-      - url: https://github.com/AgentX-ai/mailchimp-mcp
-      - url: https://github.com/metricool/mcp-metricool
-        description: Metricool API integration
-      - url: https://github.com/jonathan-politzki/smartlead-mcp-server
-        description: "Manages Smartlead campaigns, leads, and stats"
-      - url: https://github.com/gvaibhav/TAM-MCP-Server
-        description: "Estimates TAM and SAM from public economic data"
-      - url: https://github.com/amekala/ads-mcp
-        description: "Manages Google, Meta, Amazon, LinkedIn, TikTok, and ChatGPT ads"
-      - url: https://github.com/nowork-studio/toprank
-        description: Google Ads diagnosis, recommendations, and edits
-      - url: https://github.com/nowork-studio/NotFair
-        description: SEO, GEO, ads, Search Console, and Analytics skills
-      - url: https://github.com/GlobalMatchHub/searchlink-lite
-        description: Google Search Console reports in Claude, Cursor, and other MCP clients
-      - url: https://github.com/robot-speed/mcp
-        description: "Hosted SEO audits, Core Web Vitals, keywords"
-      - url: https://github.com/lognorm/lognorm-mcp
-        description: Hosted SEO/GEO growth backlog for Claude Code, Codex and Cursor
-      - url: https://github.com/LAHutchins91/claim-mcp
-        description: "Claim by Ouroboros Apps - approved brand claims, offers"
-      - url: https://github.com/LAHutchins91/rank-mcp
-        description: "Rank by Ouroboros Apps - SEO rankings and traffic from Google"
-      - url: https://github.com/AltoRank/altorank
-        description: "Open-source SEO content software with a hosted MCP server"
-      - url: https://github.com/nikunjness/backlinkgenie-mcp
-        description: "BacklinkGenie - hosted link-building outreach; approve"
-      - url: https://github.com/top-init/socialgrowthengineers-mcp-registry-listing
-        description: "Social Growth Engineers - hosted MCP"
-      - url: https://github.com/top-init/appstoretracker-mcp-registry-listing
-        description: "App Store Tracker - hosted MCP server"
-      - url: https://github.com/top-init/shortimize-mcp-registry-listing
-        description: "Shortimize - hosted MCP server"
-      - url: https://github.com/Teralabsx/meta-ads-mcp
-        description: Tera Ads - hosted MCP server for Meta Ads with approval before changes, undo for pauses and budgets, and Shopify profit after returns (OAuth)
-      - url: https://github.com/GeminiGeorge22/etsy-sales-mcp
-        description: "Etsy search results plus daily sales counts for any shop"
-      - url: https://github.com/GeminiGeorge22/company-social-mcp
-        description: "Finds a company's social profiles from its website"
-      - url: https://github.com/GeminiGeorge22/google-ads-transparency-mcp
-        description: "Competitor Google ads: new, running, stopped"
-      - url: https://github.com/nowork-studio/notfair-plugin
-        description: "Gives agents SEO, GEO, and marketing skills"
-      - url: https://github.com/burmanharry/spillmark-mcp
-        description: "Amazon ads calculators and supplement listing checks over MCP."
-      - url: https://github.com/bzsasson/screaming-frog-mcp
-        description: "Runs headless Screaming Frog crawls and reads exports"
-      - url: https://github.com/mikusnuz/meta-ads-mcp
-        description: "Manages Facebook and Instagram campaigns, ads, and audiences"
-      - url: https://github.com/brandu-mos/konquest-meta-ads-mcp
-        description: "Creates and reviews Meta ads behind a safety check"
-      - url: https://github.com/AKzar1el/mcp-geo
-        description: "Tracks brand mentions and citations in AI answers"
-      - url: https://github.com/damientilman/mailchimp-mcp-server
-        description: "Manages Mailchimp campaigns, audiences, and reports"
-      - url: https://github.com/Synter-Media-AI/mcp-server
-        description: "Reads dozens of ad platforms and can edit campaigns"
-      - url: https://github.com/MatiousCorp/google-ad-manager-mcp
-        description: "Manages orders and creatives in Google Ad Manager"
-      - url: https://github.com/Himanshu-Sangshetti/posy
-        description: "A link-in-bio page that looks hand-made"
-      - url: https://github.com/AppVisionOS/apple-search-ads-mcp
-        description: "MCP server exposing the full Apple Ads (Search Ads) Campaign Management API v5 - 74 typed tools"
-      - url: https://github.com/askads/mcp-vk-ads
-        description: "Manages VK Ads campaigns, bids, and statistics"
-      - url: https://github.com/sharozdawa/ai-visibility
-        description: "Track your brand visibility across ChatGPT, Perplexity, Claude, and Gemini. Open source alternative to Otterly/AthenaHQ."
-      - url: https://github.com/acamolese/google-search-console-mcp
-        description: "MCP server for Google Search Console"
-      - url: https://github.com/antohins/seo-tools-mcp
-        description: "Eight SEO MCP servers for SERP, wordstat, and webmaster tools"
-      - url: https://github.com/askads/mcp-yandex-wordstat
-        description: "MCP server for Yandex Wordstat: search query volume"
-      - url: https://github.com/wavegrain/wavegrain-mcp
-        description: "Wavegrain - curated slideshows and carousels"
-      - url: https://github.com/pucilpet/crawlgraph-mcp
-        description: "MCP server for the CrawlGraph backlink-intelligence API (Common"
-      - url: https://github.com/AKzar1el/mcp-gsc
-        description: "Google Search Console MCP server for Claude, Cursor, ChatGPT"
-      - url: https://github.com/shensi8312/blogburst-mcp-server
-        description: "Official MCP server for BlogBurst - AI content generation, repurposing, and multi-platform publishing"
-      - url: https://github.com/dkships/substack-publisher-mcp
-        description: "MCP server for Substack's official Publisher API"
-      - url: https://github.com/fly0pants/admapix
-        description: "AdMapix - AI ad creative intelligence for mobile games & apps. Search 200M+ ads, competitor creatives, app rankings, downloads & revenue. MCP server + agent skill."
-      - url: https://github.com/socialityio/sociality-mcp
-        description: "Sociality.io MCP server registry metadata"
-      - url: https://github.com/MendleM/Pipepost
-        description: "Publish one post to Dev.to, Ghost, WordPress, and other blogs"
-      - url: https://github.com/optifeed/optifeed-radar
-        description: "Open-source AI brand + product visibility checker (GEO/AEO). Are your brand and products recommended by ChatGPT, Perplexity, Gemini and Claude? CLI + MCP server, BYO keys, runs"
-      - url: https://github.com/seodata-dev/mcp-server
-        description: "Remote keyword search volume"
-      - url: https://github.com/nar-vardanyan/frank-mcp
-        description: "Hosted MCP for AI-moderated voice interviews"
-      - url: https://github.com/saurabhsharma2u/search-console-mcp
-        description: "Reads Search Console, Bing, AdSense, and GA4"
-      - url: https://github.com/needle-ai/needle-mcp
-        description: "Builds leads and runs LinkedIn, Instagram, and email outreach"
-      - url: https://github.com/ahonn/mcp-server-gsc
-        description: "Queries and diagnoses Google Search Console data"
-      - url: https://github.com/sensai-academy/sensai-gsc
-        description: "Read-only Google Search Console MCP server and CLI by SensAI"
-      - url: https://github.com/ictinnovations/ictbroadcast-mcp
-        description: "Reads ICTBroadcast voice, SMS, and fax campaigns"
-      - url: https://github.com/isiahw1/mcp-server-bing-webmaster
-        description: "Reads Bing Webmaster traffic and submits URLs"
-      - url: https://github.com/fortytwode/10xer
-        description: "MCP server for Facebook Ads data, insights, and accounts"
-      - url: https://github.com/proxy-intell/facebook-ads-library-mcp
-        description: "Searches the hosted Facebook ads library"
-      - url: https://github.com/akii-technologies/revenue-scout-plugins
-        description: "Review social leads and draft sales replies"
-      - url: https://github.com/sprites-ai/ads-mcp-servers
-        description: Hosted ads and SEO agent where you approve every change.
-      - url: https://github.com/googleads/google-ads-mcp
-        description: "Queries and manages Google Ads accounts"
-      - url: https://github.com/googleanalytics/google-analytics-mcp
-        description: "Reads Google Analytics reports and live data"
-      - url: https://github.com/dataforseo/mcp-server-typescript
-        description: "Calls the DataForSEO API and reads its docs"
-      - url: https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts
-        description: Track US TikTok Shop competitor price changes
-      - url: https://github.com/tekliner/improvado-mcp
-        description: "Compare ad spend and conversions over hosted OAuth MCP."
-      - url: https://github.com/LinkedCamp/linkedcamp-mcp
-        description: "Runs LinkedIn and email outreach: campaigns, inbox and reports."
+    subcategories:
+      - name: Ads
+        repos:
+          - url: https://github.com/AdsMCP/tiktok-ads-mcp-server
+            description: "Reads TikTok Ads campaigns, audiences, and spend"
+          - url: https://github.com/gomarble-ai/facebook-ads-mcp-server
+            description: "Reads and manages Meta ads on this machine"
+          - url: https://github.com/gomarble-ai/google-ads-mcp-server
+            description: "Queries Google Ads with GAQL and keyword ideas"
+          - url: https://github.com/MarketplaceAdPros/amazon-ads-mcp-server
+            description: "Reads Amazon Ads, sellers, vendors, and AMC"
+          - url: https://github.com/pipeboard-co/meta-ads-mcp
+            description: "Manages hosted Facebook and Instagram ads"
+          - url: https://github.com/get-mcp-ads/meta-ads-mcp-server
+            description: "Meta Ads: 42 read tools, 24 opt-in previewed writes"
+          - url: https://github.com/talknerdytome-labs/facebook-ads-library-mcp
+            description: Facebook Ads Library search and access
+          - url: https://github.com/cnych/seo-mcp
+            description: "Reads Ahrefs backlinks, keywords, and traffic"
+          - url: https://github.com/microsoft/clarity-mcp-server
+            description: "Reads Clarity analytics, recordings, and AI citations"
+          - url: https://github.com/jonathan-politzki/smartlead-mcp-server
+            description: "Manages Smartlead campaigns, leads, and stats"
+          - url: https://github.com/amekala/ads-mcp
+            description: "Manages Google, Meta, Amazon, LinkedIn, TikTok, and ChatGPT ads"
+          - url: https://github.com/nowork-studio/toprank
+            description: Google Ads diagnosis, recommendations, and edits
+          - url: https://github.com/nowork-studio/NotFair
+            description: SEO, GEO, ads, Search Console, and Analytics skills
+          - url: https://github.com/Teralabsx/meta-ads-mcp
+            description: Tera Ads - hosted MCP server for Meta Ads with approval before changes, undo for pauses and budgets, and Shopify profit after returns (OAuth)
+          - url: https://github.com/GeminiGeorge22/google-ads-transparency-mcp
+            description: "Competitor Google ads: new, running, stopped"
+          - url: https://github.com/burmanharry/spillmark-mcp
+            description: "Amazon ads calculators and supplement listing checks over MCP."
+          - url: https://github.com/bzsasson/screaming-frog-mcp
+            description: "Runs headless Screaming Frog crawls and reads exports"
+          - url: https://github.com/mikusnuz/meta-ads-mcp
+            description: "Manages Facebook and Instagram campaigns, ads, and audiences"
+          - url: https://github.com/brandu-mos/konquest-meta-ads-mcp
+            description: "Creates and reviews Meta ads behind a safety check"
+          - url: https://github.com/Synter-Media-AI/mcp-server
+            description: "Reads dozens of ad platforms and can edit campaigns"
+          - url: https://github.com/AppVisionOS/apple-search-ads-mcp
+            description: "MCP server exposing the full Apple Ads (Search Ads) Campaign Management API v5 - 74 typed tools"
+          - url: https://github.com/askads/mcp-vk-ads
+            description: "Manages VK Ads campaigns, bids, and statistics"
+          - url: https://github.com/askads/mcp-yandex-wordstat
+            description: "MCP server for Yandex Wordstat: search query volume"
+          - url: https://github.com/fly0pants/admapix
+            description: "AdMapix - AI ad creative intelligence for mobile games & apps. Search 200M+ ads, competitor creatives, app rankings, downloads & revenue. MCP server + agent skill."
+          - url: https://github.com/saurabhsharma2u/search-console-mcp
+            description: "Reads Search Console, Bing, AdSense, and GA4"
+          - url: https://github.com/needle-ai/needle-mcp
+            description: "Builds leads and runs LinkedIn, Instagram, and email outreach"
+          - url: https://github.com/ictinnovations/ictbroadcast-mcp
+            description: "Reads ICTBroadcast voice, SMS, and fax campaigns"
+          - url: https://github.com/isiahw1/mcp-server-bing-webmaster
+            description: "Reads Bing Webmaster traffic and submits URLs"
+          - url: https://github.com/fortytwode/10xer
+            description: "MCP server for Facebook Ads data, insights, and accounts"
+          - url: https://github.com/proxy-intell/facebook-ads-library-mcp
+            description: "Searches the hosted Facebook ads library"
+          - url: https://github.com/akii-technologies/revenue-scout-plugins
+            description: "Review social leads and draft sales replies"
+          - url: https://github.com/sprites-ai/ads-mcp-servers
+            description: Hosted ads and SEO agent where you approve every change.
+          - url: https://github.com/googleads/google-ads-mcp
+            description: "Queries and manages Google Ads accounts"
+          - url: https://github.com/googleanalytics/google-analytics-mcp
+            description: "Reads Google Analytics reports and live data"
+          - url: https://github.com/dataforseo/mcp-server-typescript
+            description: "Calls the DataForSEO API and reads its docs"
+      - name: SEO
+        repos:
+          - url: https://github.com/GlobalMatchHub/searchlink-lite
+            description: Google Search Console reports in Claude, Cursor, and other MCP clients
+          - url: https://github.com/robot-speed/mcp
+            description: "Hosted SEO audits, Core Web Vitals, keywords"
+          - url: https://github.com/lognorm/lognorm-mcp
+            description: Hosted SEO/GEO growth backlog for Claude Code, Codex and Cursor
+          - url: https://github.com/LAHutchins91/rank-mcp
+            description: "Rank by Ouroboros Apps - SEO rankings and traffic from Google"
+          - url: https://github.com/AltoRank/altorank
+            description: "Open-source SEO content software with a hosted MCP server"
+          - url: https://github.com/nikunjness/backlinkgenie-mcp
+            description: "BacklinkGenie - hosted link-building outreach; approve"
+          - url: https://github.com/nowork-studio/notfair-plugin
+            description: "Gives agents SEO, GEO, and marketing skills"
+          - url: https://github.com/acamolese/google-search-console-mcp
+            description: "MCP server for Google Search Console"
+          - url: https://github.com/antohins/seo-tools-mcp
+            description: "Eight SEO MCP servers for SERP, wordstat, and webmaster tools"
+          - url: https://github.com/pucilpet/crawlgraph-mcp
+            description: "MCP server for the CrawlGraph backlink-intelligence API (Common"
+          - url: https://github.com/AKzar1el/mcp-gsc
+            description: "Google Search Console MCP server for Claude, Cursor, ChatGPT"
+          - url: https://github.com/seodata-dev/mcp-server
+            description: "Remote keyword search volume"
+          - url: https://github.com/nar-vardanyan/frank-mcp
+            description: "Hosted MCP for AI-moderated voice interviews"
+          - url: https://github.com/ahonn/mcp-server-gsc
+            description: "Queries and diagnoses Google Search Console data"
+          - url: https://github.com/sensai-academy/sensai-gsc
+            description: "Read-only Google Search Console MCP server and CLI by SensAI"
+      - name: Marketing
+        repos:
+          - url: https://github.com/explorium-ai/vibeprospecting-mcp
+            description: "Finds companies and builds B2B lead lists"
+          - url: https://github.com/louis030195/apollo-io-mcp
+          - url: https://github.com/open-strategy-partners/osp_marketing_tools
+            description: "Builds value maps and edits marketing copy"
+          - url: https://github.com/Parsegl/parse-mcp
+            description: Look up how any brand surfaces in ChatGPT and Google AI Overviews
+          - url: https://github.com/stape-io/stape-mcp-server
+            description: "Sets up Stape server-side tagging containers"
+          - url: https://github.com/stape-io/google-tag-manager-mcp-server
+            description: "Manages Google Tag Manager containers"
+          - url: https://github.com/tomba-io/tomba-mcp-server
+          - url: https://github.com/mackenly/mcp-fathom-analytics
+          - url: https://github.com/AudienseCo/mcp-audiense-insights
+          - url: https://github.com/vaneform/vaneform-mcp
+            description: "Hosted MCP for free website traffic lookups (monthly visits"
+          - url: https://github.com/windsor-ai/windsor_mcp
+            description: "Hosted MCP server connecting Claude, ChatGPT"
+          - url: https://github.com/QuentinCody/shopify-storefront-mcp-server
+          - url: https://github.com/kontent-ai/mcp-server
+          - url: https://github.com/plainsignal/plainsignal-mcp
+          - url: https://github.com/Kiran1689/storyblok-mcp-server
+            description: "Manages Storyblok stories, components, and assets"
+          - url: https://github.com/louis030195/gptzero-mcp
+          - url: https://github.com/posthog/mcp
+          - url: https://github.com/andreycretsu/cueston-mcp
+            description: "Builds and measures tours, tooltips, banners, and surveys."
+          - url: https://github.com/surendranb/google-analytics-mcp
+            description: "Queries GA4 reports with schema lookup and totals"
+          - url: https://github.com/builtwith/mcp
+            description: "Looks up the technologies a website uses"
+          - url: https://github.com/commercelayer/mcp-server-metrics
+          - url: https://github.com/hunter-io/hunter-mcp
+            description: "Provides integration between the Hunter API and any LLM provider"
+          - url: https://github.com/azerion/improvedigital-publisher-mcp-server
+          - url: https://github.com/PostIdentity/mcp-server
+          - url: https://github.com/semilattice-research/mcp
+            description: "Tests content, personalizes features, and A/B decisions."
+          - url: https://github.com/AgentX-ai/apollo-io-mcp-server
+          - url: https://github.com/mkotsollaris/kwrds-ai-mcp
+          - url: https://github.com/AgentX-ai/mailchimp-mcp
+          - url: https://github.com/metricool/mcp-metricool
+            description: Metricool API integration
+          - url: https://github.com/gvaibhav/TAM-MCP-Server
+            description: "Estimates TAM and SAM from public economic data"
+          - url: https://github.com/LAHutchins91/claim-mcp
+            description: "Claim by Ouroboros Apps - approved brand claims, offers"
+          - url: https://github.com/top-init/socialgrowthengineers-mcp-registry-listing
+            description: "Social Growth Engineers - hosted MCP"
+          - url: https://github.com/top-init/appstoretracker-mcp-registry-listing
+            description: "App Store Tracker - hosted MCP server"
+          - url: https://github.com/top-init/shortimize-mcp-registry-listing
+            description: "Shortimize - hosted MCP server"
+          - url: https://github.com/GeminiGeorge22/etsy-sales-mcp
+            description: "Etsy search results plus daily sales counts for any shop"
+          - url: https://github.com/GeminiGeorge22/company-social-mcp
+            description: "Finds a company's social profiles from its website"
+          - url: https://github.com/AKzar1el/mcp-geo
+            description: "Tracks brand mentions and citations in AI answers"
+          - url: https://github.com/damientilman/mailchimp-mcp-server
+            description: "Manages Mailchimp campaigns, audiences, and reports"
+          - url: https://github.com/MatiousCorp/google-ad-manager-mcp
+            description: "Manages orders and creatives in Google Ad Manager"
+          - url: https://github.com/Himanshu-Sangshetti/posy
+            description: "A link-in-bio page that looks hand-made"
+          - url: https://github.com/sharozdawa/ai-visibility
+            description: "Track your brand visibility across ChatGPT, Perplexity, Claude, and Gemini. Open source alternative to Otterly/AthenaHQ."
+          - url: https://github.com/wavegrain/wavegrain-mcp
+            description: "Wavegrain - curated slideshows and carousels"
+          - url: https://github.com/shensi8312/blogburst-mcp-server
+            description: "Official MCP server for BlogBurst - AI content generation, repurposing, and multi-platform publishing"
+          - url: https://github.com/dkships/substack-publisher-mcp
+            description: "MCP server for Substack's official Publisher API"
+          - url: https://github.com/socialityio/sociality-mcp
+            description: "Sociality.io MCP server registry metadata"
+          - url: https://github.com/MendleM/Pipepost
+            description: "Publish one post to Dev.to, Ghost, WordPress, and other blogs"
+          - url: https://github.com/optifeed/optifeed-radar
+            description: "Open-source AI brand + product visibility checker (GEO/AEO). Are your brand and products recommended by ChatGPT, Perplexity, Gemini and Claude? CLI + MCP server, BYO keys, runs"
+          - url: https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts
+            description: Track US TikTok Shop competitor price changes
+          - url: https://github.com/tekliner/improvado-mcp
+            description: "Compare ad spend and conversions over hosted OAuth MCP."
+          - url: https://github.com/LinkedCamp/linkedcamp-mcp
+            description: "Runs LinkedIn and email outreach: campaigns, inbox and reports."
   - name: Media Processing
     subcategories:
       - name: 3D & Animation
