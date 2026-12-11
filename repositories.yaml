@@ -6512,7 +6512,7 @@ categories:
   - name: Research & Science
     repos:
       - url: https://github.com/burmanharry/cleaningredients-mcp
-        description: "Botanical extract sourcing evidence, landed-cost and active-cost calculators, and RFQ drafting over MCP."
+        description: "Public botanical sourcing MCP and open datasets."
       - url: https://github.com/haoming-luo/agentfem-mcp
         description: "Local finite-element project creation, validation"
       - url: https://github.com/Sivan22/mcp-sefaria-server
