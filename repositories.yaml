@@ -3819,120 +3819,124 @@ categories:
           - url: https://github.com/aashari/mcp-server-atlassian-bitbucket
             description: "Reads Bitbucket code, repos, and pull requests"
   - name: Embedded & IoT
-    repos:
-      - url: https://github.com/horw/esp-mcp
-        description: "Runs ESP-IDF install, build, flash, and tests"
-      - url: https://github.com/kukapay/modbus-mcp
-        description: "Reads and writes Modbus registers and coils"
-      - url: https://github.com/kukapay/opcua-mcp
-        description: "Reads and writes OPC UA nodes on industrial systems"
-      - url: https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server
-      - url: https://github.com/tevonsb/homeassistant-mcp
-        description: "Controls and monitors a Home Assistant instance"
-      - url: https://github.com/thingsboard/thingsboard-mcp
-        description: "Queries ThingsBoard devices, entities, and telemetry"
-      - url: https://github.com/allenporter/mcp-server-home-assistant
-      - url: https://github.com/Tommertom/plugwise-mcp
-      - url: https://github.com/srnetadmin/nanoleaf-mcp-server
-        description: "MCP server for controlling Nanoleaf smart lights through"
-      - url: https://github.com/pigmej/python-homey-mcp
-      - url: https://github.com/valado/pantheon-mcp
-      - url: https://github.com/voska/hass-mcp
-        description: "Controls and queries Home Assistant devices"
-      - url: https://github.com/aqara/aqara-mcp-server
-        description: "Connects an agent to Aqara homes and devices"
-      - url: https://github.com/thinq-connect/thinqconnect-mcp
-        description: "Reads and controls LG ThinQ devices"
-      - url: https://github.com/Yeelight/yeelight-iot-mcp
-      - url: https://github.com/diegobit/aranet4-mcp-server
-        description: "SImple MCP server to manage your aranet4 device and local db"
-      - url: https://github.com/Hypijump31/bluetooth-mcp-server
-        description: "Scans nearby Bluetooth devices and reads their details"
-      - url: https://github.com/chrisgleissner/c64bridge
-        description: "Drives a C64 in VICE or on Ultimate hardware"
-      - url: https://github.com/coding-sailor/mcp-server-hc3
-      - url: https://github.com/subspace-lab/heatpump-mcp-server
-      - url: https://github.com/MiddlePoint-Solutions/mcp-on-android-tv
-        description: "Controls an Android TV over local ADB"
-      - url: https://github.com/jeff-nasseri/mikrotik-mcp
-        description: "Manages MikroTik RouterOS devices from an agent"
-      - url: https://github.com/SpaceyKasey/TcpSocketMCP
-      - url: https://github.com/nokia/mcp-redfish
-        description: "Queries Redfish servers, systems, and network interfaces"
-      - url: https://github.com/recursechat/mcp-server-apple-shortcuts
-        description: "Lists and runs Apple Shortcuts on macOS"
-      - url: https://github.com/Adancurusul/serial-mcp-server
-        description: "Talks to serial devices through timed JSON macros"
-      - url: https://github.com/handsomejustin/mijia-control
-        description: "Controls Xiaomi Mijia devices over MCP and HomeKit"
-      - url: https://github.com/jango-blockchained/advanced-homeassistant-mcp
-        description: "Controls Home Assistant devices"
-      - url: https://github.com/Hybirdss/smartest-tv
-        description: "Controls LG, Samsung, Roku, and Android TVs"
-      - url: https://github.com/hekmon8/Homeassistant-server-mcp
-        description: "Controls and monitors Home Assistant devices"
-      - url: https://github.com/alexpfau/zigbee2mqtt-mcp
-        description: "Checks Zigbee2MQTT mesh health, pairing, and OTA"
-      - url: https://github.com/NickoScope/nickol-knx-mcp
-        description: "Designs and checks a KNX project without the live bus"
-      - url: https://github.com/kambriso/fritzbox-mcp-server
-        description: "Controls a FRITZ!Box router from an agent"
-      - url: https://github.com/hpohlmann/home-assistant-mcp
-        description: "Finds and controls Home Assistant lights and devices"
-      - url: https://github.com/octoco-ltd/sheetsdata-mcp
-        description: "sheetsdata-mcp"
-      - url: https://github.com/catallo/misterclaw
-        description: "MiSTerClaw - MCP Remote Control for MiSTer-FPGA"
-      - url: https://github.com/purinzan/gx3-cli-mcp
-        description: "Trace a GX Works3 ladder without opening GX Works3"
-      - url: https://github.com/turbyho/fw-context-mcp
-        description: "C/C++ semantic index for AI coding assistants"
-      - url: https://github.com/Volt23/mcp-arduino-server
-        description: "Facilitates Arduino development workflows by bridging MCP with Arduino CLI for sketch, board, library, and file management. Enables AI-assisted Arduino programming and device..."
-      - url: https://github.com/0x1abin/matter-controller-mcp
-        description: "An MCP server for Matter Controller, enabling AI agents to control and interact with Matter devices."
-      - url: https://github.com/claymore666/ccu-mcp
-        description: "MCP server for controlling HomeMatic smart home devices via the CCU"
-      - url: https://github.com/ober37/ac-infinity-mcp
-        description: "MCP server for AC Infinity grow controllers"
-      - url: https://github.com/edi3on/py-ue5-mcp-server
-        description: "an ue5 mcp server that allows the user to access functions in blueprint actors"
-      - url: https://github.com/Leonezz/openbaud
-        description: "Turn serial devices into reusable, auditable tools for coding agents"
-      - url: https://github.com/powerdragonfire/platformio.mcp
-        description: "MCP server that lets AI coding agents drive PlatformIO"
-      - url: https://github.com/zackpeters93/ugs-mcp
-        description: "MCP server for controlling CNC machines via Universal GCode Sender"
-      - url: https://github.com/lxman/obsbot-mcp
-        description: "Cross-platform MCP server for OBSBOT Tiny 2 (UVC) camera control"
-      - url: https://github.com/oleander/home-assistant-mcp-server
-        description: "home-assistant-mcp-server"
-      - url: https://github.com/AliKarami/MikroMCP
-        description: "Operates MikroTik RouterOS routers and SwOS switches"
-      - url: https://github.com/espressif/esp-rainmaker-mcp
-        description: "Controls ESP RainMaker devices through the official CLI"
-      - url: https://github.com/dvcrn/mcp-server-siri-shortcuts
-        description: "Lists, opens, and runs Siri Shortcuts on macOS"
-      - url: https://github.com/cobanov/teslamate-mcp
-        description: "Reads TeslaMate drives, charging, and battery data"
-      - url: https://github.com/golioth/tinymcp
-        description: "Controls embedded devices through the Golioth API"
-      - url: https://github.com/shieldyguy/stm32-mcp
-        description: "Builds, flashes, and talks to STM32 boards"
-      - url: https://github.com/ykhli/mcp-light-control
-        description: "Controls Philips Hue lights and sends Morse code"
-      - url: https://github.com/mcp2everything/mcp2mqtt
-        description: "Bridges MCP to MQTT so an agent can control devices"
-      - url: https://github.com/mcp2everything/mcp2serial
-        description: "Controls hardware devices over a serial connection"
-      - url: https://github.com/ThingsPanel/thingspanel-mcp
-        description: "Reads and controls devices on the ThingsPanel platform"
-      - url: https://github.com/SWITCHSCIENCE/mcp-micropython-bridge
-        description: "MCP bridge server for MicroPython (ESP32, RP2040, etc.) via USB serial"
-      - url: https://github.com/homeassistant-ai/ha-mcp
-        description: "Manages a Home Assistant instance from an agent"
-      - url: https://github.com/78/xiaozhi-esp32
-        description: "Runs a voice chatbot on ESP32 and controls devices over MCP"
+    subcategories:
+      - name: Home Assistant
+        repos:
+          - url: https://github.com/tevonsb/homeassistant-mcp
+            description: "Controls and monitors a Home Assistant instance"
+          - url: https://github.com/allenporter/mcp-server-home-assistant
+          - url: https://github.com/voska/hass-mcp
+            description: "Controls and queries Home Assistant devices"
+          - url: https://github.com/jango-blockchained/advanced-homeassistant-mcp
+            description: "Controls Home Assistant devices"
+          - url: https://github.com/hekmon8/Homeassistant-server-mcp
+            description: "Controls and monitors Home Assistant devices"
+          - url: https://github.com/hpohlmann/home-assistant-mcp
+            description: "Finds and controls Home Assistant lights and devices"
+          - url: https://github.com/oleander/home-assistant-mcp-server
+            description: "home-assistant-mcp-server"
+          - url: https://github.com/homeassistant-ai/ha-mcp
+            description: "Manages a Home Assistant instance from an agent"
+      - name: IoT
+        repos:
+          - url: https://github.com/horw/esp-mcp
+            description: "Runs ESP-IDF install, build, flash, and tests"
+          - url: https://github.com/kukapay/modbus-mcp
+            description: "Reads and writes Modbus registers and coils"
+          - url: https://github.com/kukapay/opcua-mcp
+            description: "Reads and writes OPC UA nodes on industrial systems"
+          - url: https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server
+          - url: https://github.com/thingsboard/thingsboard-mcp
+            description: "Queries ThingsBoard devices, entities, and telemetry"
+          - url: https://github.com/Tommertom/plugwise-mcp
+          - url: https://github.com/srnetadmin/nanoleaf-mcp-server
+            description: "MCP server for controlling Nanoleaf smart lights through"
+          - url: https://github.com/pigmej/python-homey-mcp
+          - url: https://github.com/valado/pantheon-mcp
+          - url: https://github.com/aqara/aqara-mcp-server
+            description: "Connects an agent to Aqara homes and devices"
+          - url: https://github.com/thinq-connect/thinqconnect-mcp
+            description: "Reads and controls LG ThinQ devices"
+          - url: https://github.com/Yeelight/yeelight-iot-mcp
+          - url: https://github.com/diegobit/aranet4-mcp-server
+            description: "SImple MCP server to manage your aranet4 device and local db"
+          - url: https://github.com/Hypijump31/bluetooth-mcp-server
+            description: "Scans nearby Bluetooth devices and reads their details"
+          - url: https://github.com/chrisgleissner/c64bridge
+            description: "Drives a C64 in VICE or on Ultimate hardware"
+          - url: https://github.com/coding-sailor/mcp-server-hc3
+          - url: https://github.com/subspace-lab/heatpump-mcp-server
+          - url: https://github.com/MiddlePoint-Solutions/mcp-on-android-tv
+            description: "Controls an Android TV over local ADB"
+          - url: https://github.com/jeff-nasseri/mikrotik-mcp
+            description: "Manages MikroTik RouterOS devices from an agent"
+          - url: https://github.com/SpaceyKasey/TcpSocketMCP
+          - url: https://github.com/nokia/mcp-redfish
+            description: "Queries Redfish servers, systems, and network interfaces"
+          - url: https://github.com/recursechat/mcp-server-apple-shortcuts
+            description: "Lists and runs Apple Shortcuts on macOS"
+          - url: https://github.com/Adancurusul/serial-mcp-server
+            description: "Talks to serial devices through timed JSON macros"
+          - url: https://github.com/handsomejustin/mijia-control
+            description: "Controls Xiaomi Mijia devices over MCP and HomeKit"
+          - url: https://github.com/Hybirdss/smartest-tv
+            description: "Controls LG, Samsung, Roku, and Android TVs"
+          - url: https://github.com/alexpfau/zigbee2mqtt-mcp
+            description: "Checks Zigbee2MQTT mesh health, pairing, and OTA"
+          - url: https://github.com/NickoScope/nickol-knx-mcp
+            description: "Designs and checks a KNX project without the live bus"
+          - url: https://github.com/kambriso/fritzbox-mcp-server
+            description: "Controls a FRITZ!Box router from an agent"
+          - url: https://github.com/octoco-ltd/sheetsdata-mcp
+            description: "sheetsdata-mcp"
+          - url: https://github.com/catallo/misterclaw
+            description: "MiSTerClaw - MCP Remote Control for MiSTer-FPGA"
+          - url: https://github.com/purinzan/gx3-cli-mcp
+            description: "Trace a GX Works3 ladder without opening GX Works3"
+          - url: https://github.com/turbyho/fw-context-mcp
+            description: "C/C++ semantic index for AI coding assistants"
+          - url: https://github.com/Volt23/mcp-arduino-server
+            description: "Facilitates Arduino development workflows by bridging MCP with Arduino CLI for sketch, board, library, and file management. Enables AI-assisted Arduino programming and device..."
+          - url: https://github.com/0x1abin/matter-controller-mcp
+            description: "An MCP server for Matter Controller, enabling AI agents to control and interact with Matter devices."
+          - url: https://github.com/claymore666/ccu-mcp
+            description: "MCP server for controlling HomeMatic smart home devices via the CCU"
+          - url: https://github.com/ober37/ac-infinity-mcp
+            description: "MCP server for AC Infinity grow controllers"
+          - url: https://github.com/edi3on/py-ue5-mcp-server
+            description: "an ue5 mcp server that allows the user to access functions in blueprint actors"
+          - url: https://github.com/Leonezz/openbaud
+            description: "Turn serial devices into reusable, auditable tools for coding agents"
+          - url: https://github.com/powerdragonfire/platformio.mcp
+            description: "MCP server that lets AI coding agents drive PlatformIO"
+          - url: https://github.com/zackpeters93/ugs-mcp
+            description: "MCP server for controlling CNC machines via Universal GCode Sender"
+          - url: https://github.com/lxman/obsbot-mcp
+            description: "Cross-platform MCP server for OBSBOT Tiny 2 (UVC) camera control"
+          - url: https://github.com/AliKarami/MikroMCP
+            description: "Operates MikroTik RouterOS routers and SwOS switches"
+          - url: https://github.com/espressif/esp-rainmaker-mcp
+            description: "Controls ESP RainMaker devices through the official CLI"
+          - url: https://github.com/dvcrn/mcp-server-siri-shortcuts
+            description: "Lists, opens, and runs Siri Shortcuts on macOS"
+          - url: https://github.com/cobanov/teslamate-mcp
+            description: "Reads TeslaMate drives, charging, and battery data"
+          - url: https://github.com/golioth/tinymcp
+            description: "Controls embedded devices through the Golioth API"
+          - url: https://github.com/shieldyguy/stm32-mcp
+            description: "Builds, flashes, and talks to STM32 boards"
+          - url: https://github.com/ykhli/mcp-light-control
+            description: "Controls Philips Hue lights and sends Morse code"
+          - url: https://github.com/mcp2everything/mcp2mqtt
+            description: "Bridges MCP to MQTT so an agent can control devices"
+          - url: https://github.com/mcp2everything/mcp2serial
+            description: "Controls hardware devices over a serial connection"
+          - url: https://github.com/ThingsPanel/thingspanel-mcp
+            description: "Reads and controls devices on the ThingsPanel platform"
+          - url: https://github.com/SWITCHSCIENCE/mcp-micropython-bridge
+            description: "MCP bridge server for MicroPython (ESP32, RP2040, etc.) via USB serial"
+          - url: https://github.com/78/xiaozhi-esp32
+            description: "Runs a voice chatbot on ESP32 and controls devices over MCP"
   - name: File Systems & Storage
     repos:
 
@@ -4695,240 +4699,252 @@ categories:
       - url: https://github.com/MCP-UI-Org/mcp-ui
         description: "Creates MCP app interfaces in TypeScript, Python, and Ruby"
   - name: Gaming
-    repos:
-      - url: https://github.com/BergerBerger/brass-perch-agent
-        description: "Base L2 crypto mining game & P2P market MCP (14 tools)"
-      - url: https://github.com/CoderGamester/mcp-unity
-        description: "Edits Unity scenes, components, and prefabs, and runs tests"
-      - url: https://github.com/Coding-Solo/godot-mcp
-        description: "Launches Godot, runs the project, and reads debug output"
-      - url: https://github.com/ddsky/gamebrain-api-clients
-        description: "MCP setup for the GameBrain games API"
-      - url: https://github.com/hkaanengin/opendota-mcp-server
-        description: "MCP server providing AI assistants with access"
-      - url: https://github.com/IvanMurzak/Unity-MCP
-        description: "Edits Unity scenes and C#, runs tests, and takes screenshots"
-      - url: https://github.com/IvanMurzak/Godot-MCP
-        description: "Edits scenes and scripts in the .NET build of Godot 4.3+"
-      - url: https://github.com/IvanMurzak/Unreal-MCP
-        description: "Edits actors, Blueprints, and C++ in Unreal Engine 5.5-5.9"
-      - url: https://github.com/IvanMurzak/GameDev-MCP-Server
-        description: "Hosts MCP for the Unity, Godot, and Unreal plugins"
-      - url: https://github.com/jiayao/mcp-chess
-        description: "Plays chess against the connected language model"
-      - url: https://github.com/kkjdaniel/bgg-mcp
-        description: "Reads BoardGameGeek games, collections, prices, and rules"
-      - url: https://github.com/opgginc/opgg-mcp
-        description: MCP server for OP.GG game data (LoL, TFT, Valorant)
-      - url: https://github.com/pab1it0/chess-mcp
-        description: "Reads Chess.com profiles, games, clubs, and titled players"
-      - url: https://github.com/sonirico/mcp-stockfish
-        description: "Sends positions to the Stockfish chess engine"
-      - url: https://github.com/stjepko-xyz/mcp-server-runescape
-      - url: https://github.com/tomholford/mcp-tic-tac-toe
-      - url: https://github.com/codemaestroai/advanced-unity-mcp
-        description: "Creates Unity scripts, materials, and prefabs"
-      - url: https://github.com/skullzarmy/vibealive
-      - url: https://github.com/Wolfe-Jam/claude-faf-mcp
-      - url: https://github.com/Roblox/studio-rust-mcp-server
-      - url: https://github.com/playcanvas/editor-mcp-server
-        description: "Automates the PlayCanvas Editor and checks that scenes run"
-      - url: https://github.com/jalpp/chessagine-mcp
-        description: "Gives agents chess domain knowledge"
-      - url: https://github.com/wilson-urdaneta/chesspal-mcp-engine
-      - url: https://github.com/jifrozen0110/mcp-riot
-        description: "Reads League of Legends ranks, mastery, and matches"
-      - url: https://github.com/quazaai/UnityMCPIntegration
-        description: "Runs C# in Unity, reads the scene, and toggles play mode"
-      - url: https://github.com/cr2007/mcp-wordle-python
-      - url: https://github.com/asusevski/opendota-mcp-server
-      - url: https://github.com/GeLi2001/tft-mcp-server
-      - url: https://github.com/sawa-zen/vrchat-mcp
-        description: "Reads and changes VRChat friends, avatars, worlds, and groups"
-      - url: https://github.com/youichi-uda/godot-mcp-pro
-        description: "Paid Godot 4 editor server; this repo ships only the addon"
-      - url: https://github.com/ee0pdt/Godot-MCP
-        description: "Edits Godot nodes, scripts, and scenes from an editor plugin"
-      - url: https://github.com/kvick-games/UnrealMCP
-        description: "Edits Unreal scenes; unfinished and tested on Windows"
-      - url: https://github.com/ayeletstudioindia/unreal-analyzer-mcp
-        description: "Analyzes Unreal C++ classes and their references"
-      - url: https://github.com/tonypan2/minesweeper-mcp-server
-        description: "Plays Minesweeper against a local game server"
-      - url: https://github.com/Erodenn/godot-mcp-runtime
-        description: "Drives Godot 4 headless and at runtime, with no addon"
-      - url: https://github.com/hope1026/weppy-roblox-mcp
-        description: "Edits Roblox Studio scripts, terrain, lighting, and UI"
-      - url: https://github.com/Dokujaa/Godot-MCP
-        description: "Lets Claude Desktop control the Godot editor and import Meshy meshes"
-      - url: https://github.com/procload/dnd-mcp
-        description: "Reads D&D 5e spells, monsters, classes, and equipment"
-      - url: https://github.com/beckettlab/beckett-godot-mcp
-        description: "Edits Godot 4 inside the editor and screenshots the game"
-      - url: https://github.com/runeape-sats/unreal-mcp
-        description: "Arranges Unreal 5.3 assets and creates primitive meshes"
-      - url: https://github.com/cryppadotta/scryfall-mcp
-        description: "Looks up Magic card details, rulings, and prices"
-      - url: https://github.com/dearlordylord/5e-quint
-        description: "Runs SRD 5.2.1 character creation, sheets, and battles"
-      - url: https://github.com/kitao/pyxel-mcp
-        description: "Runs Pyxel games headlessly and returns screenshots and state"
-      - url: https://github.com/german-krasnikov/unity-biome-mcp
-        description: "Inspects and edits Unity scenes and runs playtests"
-      - url: https://github.com/DiegoLopez0208/RpgMakerMVUltimate-MCP
-        description: "Debugs MV events, edits maps, and playtests"
-      - url: https://github.com/tahooki/unreal-blender-mcp
-        description: "Controls Blender and Unreal Engine from one server"
-      - url: https://github.com/karayaman/lichess-mcp
-        description: "Plays, analyzes, and joins tournaments on Lichess"
-      - url: https://github.com/3aKHP/prts-mcp
-        description: "Reads Arknights lore, operator files, and voice lines"
-      - url: https://github.com/dmang-dev/mcp-ppsspp
-        description: "Drive PSP games through the PPSSPP WebSocket debugger"
-      - url: https://github.com/gregario/warhammer-oracle
-        description: "Warhammer 40K and Kill Team rules, stats"
-      - url: https://github.com/pzalutski-pixel/godotlens-mcp
-        description: "MCP server for GDScript semantic analysis via Godot's"
-      - url: https://github.com/gregario/godot-forge
-        description: "MCP server for Godot 4: tests, API docs, and script analysis"
-      - url: https://github.com/NAJEMWEHBE/unreal-ai-connection
-        description: "Drive Unreal Engine 5.7 from any MCP client"
-      - url: https://github.com/gregario/dnd-oracle
-        description: "D&D 5e SRD MCP server - monster search, spell lookup"
-      - url: https://github.com/Sarg338/steam-mcp
-        description: "Read-only Steam MCP server for AI agents"
-      - url: https://github.com/dend/halo-infinite-mcp
-        description: "MCP server for Halo Infinite."
-      - url: https://github.com/fenxer/steam-review-mcp
-        description: "Get reviews from Steam store"
-      - url: https://github.com/dmang-dev/mcp-bizhawk
-        description: "MCP server for BizHawk - drive"
-      - url: https://github.com/dmang-dev/mcp-mgba
-        description: "MCP server bridging Claude (and other MCP clients) to the mGBA Game"
-      - url: https://github.com/dmang-dev/mcp-retroarch
-        description: "MCP server for RetroArch - exposes memory r/w, save state"
-      - url: https://github.com/jkiley129/steam-mcp
-        description: "MCP server that exposes your Steam library to Claude. Ask natural-language questions about your games."
-      - url: https://github.com/lodordev/mcp-romm
-        description: "MCP server for RomM - browse and manage your retro game library"
-      - url: https://github.com/antics-gg/antics-mcp
-        description: "MCP server that deploys a web game to a playable multiplayer URL (rooms, state sync, leaderboards)."
-      - url: https://github.com/dmang-dev/mcp-dolphin
-        description: "MCP server for Dolphin (GameCube + Wii) - drives memory r/w"
-      - url: https://github.com/gregario/mtg-oracle
-        description: "Magic: The Gathering MCP server with card search, rules lookup, deck analysis, and Commander intelligence"
-      - url: https://github.com/Grinv/steam-games-mcp
-        description: "MCP server for Steam: keyless store/catalog data (deals, tags"
-      - url: https://github.com/SalyyS1/minecraftkit
-        description: "Offline Minecraft Paper, Folia and RPG plugin bytecode API catalog"
-      - url: https://github.com/SalyyS1/serverdoctor
-        description: "Read-only stdio MCP server and diagnostic auditor for Paper, Purpur"
-      - url: https://github.com/SalyyS1/pluginscope
-        description: "Static bytecode and packaging auditor and stdio MCP server"
-      - url: https://github.com/sato942/game-asset-mcp
-        description: "Generates 2D and 3D game assets from text with Hugging Face"
-      - url: https://github.com/CoplayDev/unity-mcp
-        description: "Controls the Unity Editor from an AI assistant"
+    subcategories:
+      - name: Engines
+        repos:
+          - url: https://github.com/CoderGamester/mcp-unity
+            description: "Edits Unity scenes, components, and prefabs, and runs tests"
+          - url: https://github.com/Coding-Solo/godot-mcp
+            description: "Launches Godot, runs the project, and reads debug output"
+          - url: https://github.com/IvanMurzak/Unity-MCP
+            description: "Edits Unity scenes and C#, runs tests, and takes screenshots"
+          - url: https://github.com/IvanMurzak/Godot-MCP
+            description: "Edits scenes and scripts in the .NET build of Godot 4.3+"
+          - url: https://github.com/IvanMurzak/Unreal-MCP
+            description: "Edits actors, Blueprints, and C++ in Unreal Engine 5.5-5.9"
+          - url: https://github.com/IvanMurzak/GameDev-MCP-Server
+            description: "Hosts MCP for the Unity, Godot, and Unreal plugins"
+          - url: https://github.com/codemaestroai/advanced-unity-mcp
+            description: "Creates Unity scripts, materials, and prefabs"
+          - url: https://github.com/quazaai/UnityMCPIntegration
+            description: "Runs C# in Unity, reads the scene, and toggles play mode"
+          - url: https://github.com/youichi-uda/godot-mcp-pro
+            description: "Paid Godot 4 editor server; this repo ships only the addon"
+          - url: https://github.com/ee0pdt/Godot-MCP
+            description: "Edits Godot nodes, scripts, and scenes from an editor plugin"
+          - url: https://github.com/kvick-games/UnrealMCP
+            description: "Edits Unreal scenes; unfinished and tested on Windows"
+          - url: https://github.com/ayeletstudioindia/unreal-analyzer-mcp
+            description: "Analyzes Unreal C++ classes and their references"
+          - url: https://github.com/Erodenn/godot-mcp-runtime
+            description: "Drives Godot 4 headless and at runtime, with no addon"
+          - url: https://github.com/Dokujaa/Godot-MCP
+            description: "Lets Claude Desktop control the Godot editor and import Meshy meshes"
+          - url: https://github.com/beckettlab/beckett-godot-mcp
+            description: "Edits Godot 4 inside the editor and screenshots the game"
+          - url: https://github.com/runeape-sats/unreal-mcp
+            description: "Arranges Unreal 5.3 assets and creates primitive meshes"
+          - url: https://github.com/german-krasnikov/unity-biome-mcp
+            description: "Inspects and edits Unity scenes and runs playtests"
+          - url: https://github.com/tahooki/unreal-blender-mcp
+            description: "Controls Blender and Unreal Engine from one server"
+          - url: https://github.com/pzalutski-pixel/godotlens-mcp
+            description: "MCP server for GDScript semantic analysis via Godot's"
+          - url: https://github.com/gregario/godot-forge
+            description: "MCP server for Godot 4: tests, API docs, and script analysis"
+          - url: https://github.com/NAJEMWEHBE/unreal-ai-connection
+            description: "Drive Unreal Engine 5.7 from any MCP client"
+          - url: https://github.com/CoplayDev/unity-mcp
+            description: "Controls the Unity Editor from an AI assistant"
+      - name: Chess
+        repos:
+          - url: https://github.com/jiayao/mcp-chess
+            description: "Plays chess against the connected language model"
+          - url: https://github.com/pab1it0/chess-mcp
+            description: "Reads Chess.com profiles, games, clubs, and titled players"
+          - url: https://github.com/sonirico/mcp-stockfish
+            description: "Sends positions to the Stockfish chess engine"
+          - url: https://github.com/jalpp/chessagine-mcp
+            description: "Gives agents chess domain knowledge"
+          - url: https://github.com/wilson-urdaneta/chesspal-mcp-engine
+          - url: https://github.com/karayaman/lichess-mcp
+            description: "Plays, analyzes, and joins tournaments on Lichess"
+      - name: Steam
+        repos:
+          - url: https://github.com/Sarg338/steam-mcp
+            description: "Read-only Steam MCP server for AI agents"
+          - url: https://github.com/fenxer/steam-review-mcp
+            description: "Get reviews from Steam store"
+          - url: https://github.com/jkiley129/steam-mcp
+            description: "MCP server that exposes your Steam library to Claude. Ask natural-language questions about your games."
+          - url: https://github.com/Grinv/steam-games-mcp
+            description: "MCP server for Steam: keyless store/catalog data (deals, tags"
+      - name: Games
+        repos:
+          - url: https://github.com/BergerBerger/brass-perch-agent
+            description: "Base L2 crypto mining game & P2P market MCP (14 tools)"
+          - url: https://github.com/ddsky/gamebrain-api-clients
+            description: "MCP setup for the GameBrain games API"
+          - url: https://github.com/hkaanengin/opendota-mcp-server
+            description: "MCP server providing AI assistants with access"
+          - url: https://github.com/kkjdaniel/bgg-mcp
+            description: "Reads BoardGameGeek games, collections, prices, and rules"
+          - url: https://github.com/opgginc/opgg-mcp
+            description: MCP server for OP.GG game data (LoL, TFT, Valorant)
+          - url: https://github.com/stjepko-xyz/mcp-server-runescape
+          - url: https://github.com/tomholford/mcp-tic-tac-toe
+          - url: https://github.com/skullzarmy/vibealive
+          - url: https://github.com/Wolfe-Jam/claude-faf-mcp
+          - url: https://github.com/Roblox/studio-rust-mcp-server
+          - url: https://github.com/playcanvas/editor-mcp-server
+            description: "Automates the PlayCanvas Editor and checks that scenes run"
+          - url: https://github.com/jifrozen0110/mcp-riot
+            description: "Reads League of Legends ranks, mastery, and matches"
+          - url: https://github.com/cr2007/mcp-wordle-python
+          - url: https://github.com/asusevski/opendota-mcp-server
+          - url: https://github.com/GeLi2001/tft-mcp-server
+          - url: https://github.com/sawa-zen/vrchat-mcp
+            description: "Reads and changes VRChat friends, avatars, worlds, and groups"
+          - url: https://github.com/tonypan2/minesweeper-mcp-server
+            description: "Plays Minesweeper against a local game server"
+          - url: https://github.com/hope1026/weppy-roblox-mcp
+            description: "Edits Roblox Studio scripts, terrain, lighting, and UI"
+          - url: https://github.com/procload/dnd-mcp
+            description: "Reads D&D 5e spells, monsters, classes, and equipment"
+          - url: https://github.com/cryppadotta/scryfall-mcp
+            description: "Looks up Magic card details, rulings, and prices"
+          - url: https://github.com/dearlordylord/5e-quint
+            description: "Runs SRD 5.2.1 character creation, sheets, and battles"
+          - url: https://github.com/kitao/pyxel-mcp
+            description: "Runs Pyxel games headlessly and returns screenshots and state"
+          - url: https://github.com/DiegoLopez0208/RpgMakerMVUltimate-MCP
+            description: "Debugs MV events, edits maps, and playtests"
+          - url: https://github.com/3aKHP/prts-mcp
+            description: "Reads Arknights lore, operator files, and voice lines"
+          - url: https://github.com/dmang-dev/mcp-ppsspp
+            description: "Drive PSP games through the PPSSPP WebSocket debugger"
+          - url: https://github.com/gregario/warhammer-oracle
+            description: "Warhammer 40K and Kill Team rules, stats"
+          - url: https://github.com/gregario/dnd-oracle
+            description: "D&D 5e SRD MCP server - monster search, spell lookup"
+          - url: https://github.com/dend/halo-infinite-mcp
+            description: "MCP server for Halo Infinite."
+          - url: https://github.com/dmang-dev/mcp-bizhawk
+            description: "MCP server for BizHawk - drive"
+          - url: https://github.com/dmang-dev/mcp-mgba
+            description: "MCP server bridging Claude (and other MCP clients) to the mGBA Game"
+          - url: https://github.com/dmang-dev/mcp-retroarch
+            description: "MCP server for RetroArch - exposes memory r/w, save state"
+          - url: https://github.com/lodordev/mcp-romm
+            description: "MCP server for RomM - browse and manage your retro game library"
+          - url: https://github.com/antics-gg/antics-mcp
+            description: "MCP server that deploys a web game to a playable multiplayer URL (rooms, state sync, leaderboards)."
+          - url: https://github.com/dmang-dev/mcp-dolphin
+            description: "MCP server for Dolphin (GameCube + Wii) - drives memory r/w"
+          - url: https://github.com/gregario/mtg-oracle
+            description: "Magic: The Gathering MCP server with card search, rules lookup, deck analysis, and Commander intelligence"
+          - url: https://github.com/SalyyS1/minecraftkit
+            description: "Offline Minecraft Paper, Folia and RPG plugin bytecode API catalog"
+          - url: https://github.com/SalyyS1/serverdoctor
+            description: "Read-only stdio MCP server and diagnostic auditor for Paper, Purpur"
+          - url: https://github.com/SalyyS1/pluginscope
+            description: "Static bytecode and packaging auditor and stdio MCP server"
+          - url: https://github.com/sato942/game-asset-mcp
+            description: "Generates 2D and 3D game assets from text with Hugging Face"
   - name: Healthcare & Bioinformatics
-    repos:
-      - url: https://github.com/helena-bioinformatics/folklore-mcp
-        description: "Public Python adapter for read-only germline variant"
-      - url: https://github.com/zhaoyouj/mcp-slicer
-        description: "Drives 3D Slicer from an agent"
-      - url: https://github.com/costkits/costkits-mcp
-        description: "Healthcare cost estimates, provider pricing"
-      - url: https://github.com/genomoncology/biomcp
-        description: "Searches biomedical sources and analyzes local studies"
-      - url: https://github.com/hlydecker/ucsc-genome-mcp
-      - url: https://github.com/longevity-genie/biothings-mcp
-        description: "Reads biomedical records from BioThings.io"
-      - url: https://github.com/longevity-genie/gget-mcp
-        description: "Runs gget searches for genes, sequences, and expression"
-      - url: https://github.com/longevity-genie/opengenes-mcp
-        description: "Reads aging and longevity data from OpenGenes"
-      - url: https://github.com/longevity-genie/synergy-age-mcp
-      - url: https://github.com/the-momentum/fhir-mcp-server
-        description: "Creates, reads, and updates records on a FHIR server"
-      - url: https://github.com/wso2/fhir-mcp-server
-        description: "Searches a FHIR server and filters results with FHIRPath"
-      - url: https://github.com/JamesANZ/medical-mcp
-        description: "Reads FDA, WHO, PubMed, and RxNorm without an API key"
-      - url: https://github.com/the-momentum/apple-health-mcp-server
-        description: "Superseded; Open Wearables syncs Apple Health"
-      - url: https://github.com/OHNLP/omop_mcp
-        description: "Maps clinical terms to OMOP concepts"
-      - url: https://github.com/yumaheymans/carejobs-mcp
-        description: "Remote MCP server for US healthcare jobs and posted pay by kind"
-      - url: https://github.com/matthewdcage/pbs-mcp-server
-      - url: https://github.com/fulcradynamics/fulcra-context-mcp
-      - url: https://github.com/tomekkorbak/oura-mcp-server
-        description: "Reads Oura sleep, readiness, and resilience"
-      - url: https://github.com/ChristianHinge/dicom-mcp
-        description: "Queries, reads, and moves studies on a DICOM server"
-      - url: https://github.com/akutishevsky/withings-mcp
-        description: "Reads Withings sleep, weight, workouts, and heart data"
-      - url: https://github.com/QuentinCody/dgidb-mcp-server
-        description: "Query the Drug Gene Interaction Database in plain language"
-      - url: https://github.com/QuentinCody/entrez-mcp-server
-      - url: https://github.com/NitayRabi/fitbit-mcp
-      - url: https://github.com/QuentinCody/nci-gdc-mcp-server
-      - url: https://github.com/QuentinCody/open-targets-mcp-server
-      - url: https://github.com/QuentinCody/open-neuro-mcp-server
-      - url: https://github.com/QuentinCody/pharos-mcp-server
-      - url: https://github.com/sssjiang/pubchem_mcp_server
-      - url: https://github.com/QuentinCody/rcsb-pdb-mcp-server
-      - url: https://github.com/QuentinCody/uniprot-mcp-server
-      - url: https://github.com/QuentinCody/zincbind-mcp-server
-      - url: https://github.com/cafferychen777/ChatSpatial
-        description: "Runs spatial transcriptomics analysis through named tools"
-      - url: https://github.com/davidmosiah/google-health-mcp
-        description: "Reads Fitbit and Pixel Watch data through Google Health"
-      - url: https://github.com/soma-intelligence/open-health-sync
-        description: "Collects many wearables into one local health API"
-      - url: https://github.com/OkGoDoIt/beemcp
-        description: "Reads unofficial Bee conversations, facts, and locations"
-      - url: https://github.com/ammawla/encode-toolkit
-        description: "Searches ENCODE sequencing data and runs analysis pipelines"
-      - url: https://github.com/Jezue/fitatu_library
-        description: "Unofficial client that reads and writes a Fitatu diary"
-      - url: https://github.com/deak-ai/openehr-mcp-server
-        description: "Creates openEHR compositions on an EHRbase server"
-      - url: https://github.com/SidneyBissoli/medical-terminologies-mcp
-        description: "Looks up ICD-11, LOINC, RxNorm, MeSH, and ATC"
-      - url: https://github.com/TakumiY235/uniprot-mcp-server
-        description: "MCP server for UniProt protein data access"
-      - url: https://github.com/davidmosiah/wellness-nourish
-        description: "Local-first nutrition MCP for Claude/Cursor"
-      - url: https://github.com/neptun2000/heor-agent-mcp
-        description: "Health economics and outcomes research: literature search across PubMed, NICE, CADTH, ICER and more, cost-effectiveness modeling and HTA dossier preparation."
-      - url: https://github.com/PhilipAD/health-export-mcp
-        description: "Open-source Apple Health MCP server for the MetricBridge iOS"
-      - url: https://github.com/AndrewKlement/gaggiuino-mcp
-        description: "Gaggiuino MCP server"
-      - url: https://github.com/musharna/plant-genomics-mcp
-        description: "Plant genomics MCP server"
-      - url: https://github.com/Thecimal/quantified-self-mcp
-        description: "Reads local health exports and marks how strong a claim is"
-      - url: https://github.com/salwks/mcp-techTrend
-        description: "Academic, code and medical-regulatory trend monitoring across arXiv"
-      - url: https://github.com/GBA-BI/bioos-mcp-server
-        description: "The MCP Servers for Bio-OS instance platforms."
-      - url: https://github.com/NyxToolsDev/dicom-hl7-mcp-server
-        description: "DICOM/HL7 healthcare interoperability MCP server for Claude"
-      - url: https://github.com/theluckystrike/covid-flu-rsv-wastewater-levels-mcp
-        description: "CDC wastewater COVID-19, flu"
-      - url: https://github.com/andrewfinerx/finerx-mcp
-        description: "Dated US prescription prices by pharmacy chain and a free card"
-      - url: https://github.com/shkyyy18/mi_fitness_data_bridge
-        description: "Exports Mi Fitness data to local SQLite, CSV, and JSON"
-      - url: https://github.com/deadletterq/mcp-opennutrition
-        description: "Reads OpenNutrition foods, nutrients, and barcodes"
-      - url: https://github.com/acashmoney/bio-mcp
-        description: "Analyzes protein active sites and finds disease-related proteins"
-      - url: https://github.com/chia-health/chia-mcp
-        description: "Chia Health MCP Server - Patient workflow integration"
-      - url: https://github.com/MarrowHealth/marrow-mcp
-        description: "Self-hosted mirror of your Apple Health data for AI agents"
+    subcategories:
+      - name: Bioinformatics
+        repos:
+          - url: https://github.com/helena-bioinformatics/folklore-mcp
+            description: "Public Python adapter for read-only germline variant"
+          - url: https://github.com/genomoncology/biomcp
+            description: "Searches biomedical sources and analyzes local studies"
+          - url: https://github.com/hlydecker/ucsc-genome-mcp
+          - url: https://github.com/longevity-genie/biothings-mcp
+            description: "Reads biomedical records from BioThings.io"
+          - url: https://github.com/longevity-genie/gget-mcp
+            description: "Runs gget searches for genes, sequences, and expression"
+          - url: https://github.com/longevity-genie/opengenes-mcp
+            description: "Reads aging and longevity data from OpenGenes"
+          - url: https://github.com/longevity-genie/synergy-age-mcp
+          - url: https://github.com/QuentinCody/dgidb-mcp-server
+            description: "Query the Drug Gene Interaction Database in plain language"
+          - url: https://github.com/ammawla/encode-toolkit
+            description: "Searches ENCODE sequencing data and runs analysis pipelines"
+          - url: https://github.com/TakumiY235/uniprot-mcp-server
+            description: "MCP server for UniProt protein data access"
+          - url: https://github.com/musharna/plant-genomics-mcp
+            description: "Plant genomics MCP server"
+          - url: https://github.com/GBA-BI/bioos-mcp-server
+            description: "The MCP Servers for Bio-OS instance platforms."
+          - url: https://github.com/acashmoney/bio-mcp
+            description: "Analyzes protein active sites and finds disease-related proteins"
+      - name: Healthcare
+        repos:
+          - url: https://github.com/zhaoyouj/mcp-slicer
+            description: "Drives 3D Slicer from an agent"
+          - url: https://github.com/costkits/costkits-mcp
+            description: "Healthcare cost estimates, provider pricing"
+          - url: https://github.com/the-momentum/fhir-mcp-server
+            description: "Creates, reads, and updates records on a FHIR server"
+          - url: https://github.com/wso2/fhir-mcp-server
+            description: "Searches a FHIR server and filters results with FHIRPath"
+          - url: https://github.com/JamesANZ/medical-mcp
+            description: "Reads FDA, WHO, PubMed, and RxNorm without an API key"
+          - url: https://github.com/the-momentum/apple-health-mcp-server
+            description: "Superseded; Open Wearables syncs Apple Health"
+          - url: https://github.com/OHNLP/omop_mcp
+            description: "Maps clinical terms to OMOP concepts"
+          - url: https://github.com/yumaheymans/carejobs-mcp
+            description: "Remote MCP server for US healthcare jobs and posted pay by kind"
+          - url: https://github.com/matthewdcage/pbs-mcp-server
+          - url: https://github.com/fulcradynamics/fulcra-context-mcp
+          - url: https://github.com/tomekkorbak/oura-mcp-server
+            description: "Reads Oura sleep, readiness, and resilience"
+          - url: https://github.com/ChristianHinge/dicom-mcp
+            description: "Queries, reads, and moves studies on a DICOM server"
+          - url: https://github.com/akutishevsky/withings-mcp
+            description: "Reads Withings sleep, weight, workouts, and heart data"
+          - url: https://github.com/QuentinCody/entrez-mcp-server
+          - url: https://github.com/NitayRabi/fitbit-mcp
+          - url: https://github.com/QuentinCody/nci-gdc-mcp-server
+          - url: https://github.com/QuentinCody/open-targets-mcp-server
+          - url: https://github.com/QuentinCody/open-neuro-mcp-server
+          - url: https://github.com/QuentinCody/pharos-mcp-server
+          - url: https://github.com/sssjiang/pubchem_mcp_server
+          - url: https://github.com/QuentinCody/rcsb-pdb-mcp-server
+          - url: https://github.com/QuentinCody/uniprot-mcp-server
+          - url: https://github.com/QuentinCody/zincbind-mcp-server
+          - url: https://github.com/cafferychen777/ChatSpatial
+            description: "Runs spatial transcriptomics analysis through named tools"
+          - url: https://github.com/davidmosiah/google-health-mcp
+            description: "Reads Fitbit and Pixel Watch data through Google Health"
+          - url: https://github.com/soma-intelligence/open-health-sync
+            description: "Collects many wearables into one local health API"
+          - url: https://github.com/OkGoDoIt/beemcp
+            description: "Reads unofficial Bee conversations, facts, and locations"
+          - url: https://github.com/Jezue/fitatu_library
+            description: "Unofficial client that reads and writes a Fitatu diary"
+          - url: https://github.com/deak-ai/openehr-mcp-server
+            description: "Creates openEHR compositions on an EHRbase server"
+          - url: https://github.com/SidneyBissoli/medical-terminologies-mcp
+            description: "Looks up ICD-11, LOINC, RxNorm, MeSH, and ATC"
+          - url: https://github.com/davidmosiah/wellness-nourish
+            description: "Local-first nutrition MCP for Claude/Cursor"
+          - url: https://github.com/neptun2000/heor-agent-mcp
+            description: "Health economics and outcomes research: literature search across PubMed, NICE, CADTH, ICER and more, cost-effectiveness modeling and HTA dossier preparation."
+          - url: https://github.com/PhilipAD/health-export-mcp
+            description: "Open-source Apple Health MCP server for the MetricBridge iOS"
+          - url: https://github.com/AndrewKlement/gaggiuino-mcp
+            description: "Gaggiuino MCP server"
+          - url: https://github.com/Thecimal/quantified-self-mcp
+            description: "Reads local health exports and marks how strong a claim is"
+          - url: https://github.com/salwks/mcp-techTrend
+            description: "Academic, code and medical-regulatory trend monitoring across arXiv"
+          - url: https://github.com/NyxToolsDev/dicom-hl7-mcp-server
+            description: "DICOM/HL7 healthcare interoperability MCP server for Claude"
+          - url: https://github.com/theluckystrike/covid-flu-rsv-wastewater-levels-mcp
+            description: "CDC wastewater COVID-19, flu"
+          - url: https://github.com/andrewfinerx/finerx-mcp
+            description: "Dated US prescription prices by pharmacy chain and a free card"
+          - url: https://github.com/shkyyy18/mi_fitness_data_bridge
+            description: "Exports Mi Fitness data to local SQLite, CSV, and JSON"
+          - url: https://github.com/deadletterq/mcp-opennutrition
+            description: "Reads OpenNutrition foods, nutrients, and barcodes"
+          - url: https://github.com/chia-health/chia-mcp
+            description: "Chia Health MCP Server - Patient workflow integration"
+          - url: https://github.com/MarrowHealth/marrow-mcp
+            description: "Self-hosted mirror of your Apple Health data for AI agents"
   - name: LLM Bridges
     repos:
       - url: https://github.com/perplexityai/modelcontextprotocol
