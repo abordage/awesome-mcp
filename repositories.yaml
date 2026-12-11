@@ -1318,6 +1318,8 @@ categories:
         description: "Creates and reads HubSpot contacts, companies, and activity"
       - url: https://github.com/Eventtia/connect-mcp-server
         description: "Manage events and attendees on Eventtia from any AI"
+      - url: https://github.com/leadsets/leadsets-mcp
+        description: "Finds, enriches, and verifies B2B people and company contacts"
   - name: Cloud & Infrastructure
     subcategories:
       - name: AWS
