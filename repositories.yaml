@@ -6602,6 +6602,9 @@ categories:
             description: "Lists, creates, and completes Apple reminders"
           - url: https://github.com/KishSiva/luma-events-mcp
             description: "Searches upcoming San Francisco tech events from Luma"
+          - url: https://github.com/FlicLabs/meetful-mcp
+            name: Meetful
+            description: "Remote MCP for AI video meetings, transcripts, notes, action items & scheduling"
       - name: Wiki & Collaboration
         repos:
           - url: https://github.com/brianxiadong/ones-wiki-mcp-server
