@@ -4207,6 +4207,8 @@ categories:
             description: "Calls Heurist Mesh crypto analytics agents"
           - url: https://github.com/hive-intel/hive-sdk
             description: "Reads markets, wallets, DeFi, and NFT data from Hive"
+          - url: https://github.com/ij8055563-wq/Autocat-mec
+            description: "Reads Solana token price, liquidity, mint authority, and holders"
           - url: https://github.com/JamesANZ/bitcoin-mcp
           - url: https://github.com/JamesANZ/evm-mcp
             description: "An MCP server that provides complete access to Ethereum Virtual Machine"
