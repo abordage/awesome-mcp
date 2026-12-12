@@ -1692,6 +1692,9 @@ categories:
             description: "Draft-only Proton Mail MCP server"
           - url: https://github.com/emailens/mcp
             description: "Let coding agents check an inbox over MCP"
+          - url: https://github.com/FlicLabs/mcpmails-mcp
+            name: MCPMails
+            description: "Remote MCP for real USPS mail (postcards, Certified Mail, EDDM) & agent email"
       - name: Messengers
         repos:
           - url: https://github.com/infobip/mcp
