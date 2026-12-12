@@ -7693,6 +7693,8 @@ categories:
             description: "Indicators, reports and threat actors in OpenCTI"
           - url: https://github.com/google/mcp-security
             description: "Chronicle and Mandiant tools for detection and response"
+          - url: https://github.com/HailBytes/security-mcp
+            description: "Scores CVSS, checks CVEs against KEV and EPSS, and scans SBOMs"
   - name: Social Media
     subcategories:
       - name: Twitter/X
