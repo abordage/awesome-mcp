@@ -945,6 +945,8 @@ categories:
     subcategories:
       - name: Browser Tools
         repos:
+          - url: https://github.com/Juanwar89/tablens-mcp
+            description: "Shares opt-in Chrome tabs with local secret redaction"
           - url: https://github.com/eyalzh/browser-control-mcp
             description: "Opens tabs and reads page text through a Firefox extension"
           - url: https://github.com/julianosig/easi.run
