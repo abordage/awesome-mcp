@@ -1929,6 +1929,8 @@ categories:
             description: "US government and SEC data: SAM.gov, grants, EDGAR"
           - url: https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp
             description: "EU C&I battery grid compliance & sizing API"
+          - url: https://github.com/lorquaid/black-flag-alert-mcp
+            description: "England & Wales company credit risk, accounts, CCJs"
       - name: Data Exploration
         repos:
           - url: https://github.com/phisanti/MCPR
