@@ -5520,6 +5520,8 @@ categories:
             description: "Gated reference-image to Three.js workflow"
       - name: 3D Printing
         repos:
+          - url: https://github.com/stlify/stlify-mcp
+            description: "Turns a photo or prompt into a 3D-printable STL, 3MF, or OBJ"
           - url: https://github.com/DMontgomery40/mcp-3D-printer-server
             description: "Starts prints and slices on common printer APIs"
           - url: https://github.com/MaxEllis/orcaslicer-mcp
