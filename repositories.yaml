@@ -3841,6 +3841,10 @@ categories:
             description: "Five read-only research and synthetic MCP tools for planning identity-verification coverage and exercising sandbox decision results."
           - url: https://github.com/321zz321/computefirst-skill
             description: "Setup kit (Agent Skill, Claude Code plugin, .mcp.json) for ComputeFirst, a hosted MCP server of deterministic tools for CSV, JSON, text, dates and exact math"
+          - url: https://github.com/northlarkhq/plaxis-2d-mcp-server
+            description: "Unofficial MCP server and agent skill for PLAXIS 2D on Windows: edit staged geotechnical models, mesh and calculate as background jobs, and read results, envelopes, CSV tables and plots from PLAXIS Input and Output"
+          - url: https://github.com/northlarkhq/plaxis-3d-mcp-server
+            description: "Unofficial MCP server and agent skill for PLAXIS 3D on Windows: build and stage excavations, shafts and tunnels, run long calculations as background jobs, and read plate, beam and soil results at chosen points"
       - name: Version Control
         repos:
           - url: https://github.com/adhikasp/mcp-git-ingest
