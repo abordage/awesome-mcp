@@ -6033,6 +6033,8 @@ categories:
             description: "Reads CPU, memory, disk, and process stats"
           - url: https://github.com/Pratyay/mac-monitor-mcp
             description: "Finds heavy CPU, memory, and network use on macOS"
+          - url: https://github.com/YORDINDIA/tidybyte
+            description: "Reads CPU, memory, ports, and coding agents, and plans Mac cleanups"
       - name: Alerting
         repos:
           - url: https://github.com/iLert/mcp-ilert
