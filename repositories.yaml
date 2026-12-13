@@ -4185,6 +4185,10 @@ categories:
             description: "Reads a local TallyPrime company and prepares vouchers"
       - name: Crypto & Blockchain
         repos:
+          - url: https://github.com/staccDOTsol/holosol-iaas
+            description: "Pay-per-call x402 v2 RPC/WSS/gRPC across Solana and 13 EVM chains"
+          - url: https://github.com/staccDOTsol/ftl
+            description: "67 pay-per-call x402 v2 Solana LP and 37-DEX atomic Composer tools"
           - url: https://github.com/aaronjmars/web3-research-mcp
             description: "Researches crypto tokens from CoinGecko and DeFiLlama"
           - url: https://github.com/AbdelStark/bitcoin-mcp
