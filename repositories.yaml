@@ -5,7 +5,7 @@ categories:
     subcategories:
       - name: Code Assistants
         repos:
-          - url: https://github.com/mindsdb/mindsdb
+          - url: https://github.com/mindsdb/mindshub
             description: "Runs an agent workspace for research, writing, and coding"
           - url: https://github.com/Whq02/MercuryCLI
             description: "Codes in the terminal with a debugger, LSP, and several models"
@@ -41,7 +41,7 @@ categories:
             description: "Keeps long-running Codex Desktop tasks alive"
           - url: https://github.com/religa/multi_mcp
             description: "Multi-model code review for Claude Code"
-          - url: https://github.com/REX-codebase/fable-mode
+          - url: https://github.com/REX-codebase/mergelock
             description: "Blocks a merge until there is a proof receipt"
           - url: https://github.com/Sim-xia/skill-cortex-server
             description: "Claude Code skills from IDEs that are not Claude Code"
@@ -53,7 +53,7 @@ categories:
             description: "Use Codex agents from Claude Code with live progress"
           - url: https://github.com/parasxos/postbag
             description: "Two local coding-agent sessions, Claude Code or Codex"
-          - url: https://github.com/andreilungeanu/cursor-delegate-mcp
+          - url: https://github.com/andreilungeanu/grok-delegate-mcp
             description: "Delegate multi-file edits to Cursor"
           - url: https://github.com/danieldoderlein/llm-bus
             description: "Open-source coordination engine for AI agents, over MCP"
@@ -143,7 +143,7 @@ categories:
             description: "Coordinates agents in a shared room"
           - url: https://github.com/escapeboy/agent-fleet-o
             description: "Self-hosted mission control for multi-agent workflows"
-          - url: https://github.com/mertkayacs/reevesagents
+          - url: https://github.com/EschatiaLabs/reevesagents
             description: "Runs many coding agents from MCP, a CLI, or the web"
           - url: https://github.com/qualixar/slm-mesh
             description: "Peer-to-peer messaging between coding agents"
@@ -234,7 +234,7 @@ categories:
             description: "Multi-model debate, then one answer"
           - url: https://github.com/MushroomFleet/DeepLucid3D-MCP
             description: "Structured thinking tools for hard problems"
-          - url: https://github.com/adapoet/fabric-mcp-server
+          - url: https://github.com/augmentedivan/fabric-mcp-server
             description: Fabric patterns with AI agents
           - url: https://github.com/minipuft/claude-prompts-mcp
             description: "Reusable prompts, workflow chains and quality gates"
@@ -246,7 +246,7 @@ categories:
     subcategories:
       - name: Memory
         repos:
-          - url: https://github.com/agentic-mcp-tools/memora
+          - url: https://github.com/agentic-box/memora
             description: Persistent shared memories in SQLite
           - url: https://github.com/davidvc/code-knowledge-mcptool
             description: "Answers questions about a codebase from embeddings"
@@ -274,7 +274,7 @@ categories:
             description: Automatic context memory for AI sessions
           - url: https://github.com/gannonh/memento-mcp
             description: "Knowledge graph memory with semantic and temporal recall"
-          - url: https://github.com/knowall-ai/mcp-neo4j-agent-memory
+          - url: https://github.com/knowall-ai/mcp-reverie
             description: "Neo4j graph memory that maps entities and relations"
           - url: https://github.com/peless/claude-thread-continuity
             description: "Saves and restores a Claude thread at the token limit"
@@ -282,11 +282,11 @@ categories:
             description: Persistent tool context for AI models
           - url: https://github.com/skydeckai/mcp-server-rememberizer
             description: "Searches Rememberizer documents and Slack threads"
-          - url: https://github.com/vectorize-io/hindsight
+          - url: https://github.com/hindsightai/hindsight
             description: "Memory that learns, rather than only storing chats"
           - url: https://github.com/JamesANZ/memory-mcp
             description: "Knowledge graph and vector memory in embedded KuzuDB"
-          - url: https://github.com/SebastiaanBoon/cloud-alter-ego
+          - url: https://github.com/SebastiaanBoon/alter-ego
             description: Shared memory and rules for Claude, synced via Git.
           - url: https://github.com/mattjoyce/mcp-persona-sessions
           - url: https://github.com/MWG-Logan/Central-Memory-MCP
@@ -297,7 +297,7 @@ categories:
             description: Cross-session persistent memory for Claude Desktop
           - url: https://github.com/Smart-AI-Memory/empathy-framework
             description: "Git-native memory for context across agent sessions."
-          - url: https://github.com/unibaseio/membase-mcp
+          - url: https://github.com/membaseai/membase
             description: "One hosted memory that every connected agent reads"
           - url: https://github.com/Beever-AI/beever-atlas
             description: LLM Wiki memory for team chat (Slack, Discord, Teams)
@@ -509,7 +509,7 @@ categories:
             description: "MCP server for OWL/TTL/RDF ontologies - SPARQL queries"
           - url: https://github.com/LuizEduPP/Rememb
             description: "Local-first long-term memory for AI agents"
-          - url: https://github.com/soolaugust/vMem
+          - url: https://github.com/soolaugust/memory-os
             description: "Persistent memory for Claude Code that avoids compacting context"
           - url: https://github.com/sunsatosolutions/Vulcanus
             description: "Forge a second brain your AI agents can read"
@@ -585,7 +585,7 @@ categories:
           - url: https://github.com/nonatofabio/local_faiss_mcp
             description: "Local semantic search over documents, stored in FAISS"
           - url: https://github.com/GongRzhe/Langflow-DOC-QA-SERVER
-          - url: https://github.com/dmayboroda/minima
+          - url: https://github.com/Minima-AI-Inc/minima
           - url: https://github.com/Lspace-io/lspace-server
           - url: https://github.com/lyonzin/knowledge-rag
             description: "Local RAG with hybrid search and reranking, no API key"
@@ -622,8 +622,6 @@ categories:
       - url: https://github.com/isaiahbjork/allyson-mcp
       - url: https://github.com/iunera/ypipe
         description: "Local-first neuro-symbolic AI platform and MCP client"
-      - url: https://github.com/IBM/wxflows
-        description: watsonx.ai Flows AI app tutorials
       - url: https://github.com/ReexpressAI/reexpress_mcp_server
       - url: https://github.com/unifai-network/unifai-mcp-server
       - url: https://github.com/gowinston-ai/winston-ai-mcp-server
@@ -643,7 +641,6 @@ categories:
         description: "Scrapes, converts files, and runs code via Dumpling AI"
       - url: https://github.com/hiveflowai/hiveflow-mcp-server
       - url: https://github.com/nerve-hq/nerve-mcp-server
-      - url: https://github.com/patronus-ai/patronus-mcp-server
       - url: https://github.com/Michael98671/agentbay
       - url: https://github.com/whataboutyou-ai/eunomia-MCP-server
       - url: https://github.com/shibley/aisotools-mcp-server
@@ -660,12 +657,8 @@ categories:
     subcategories:
       - name: Aggregators
         repos:
-          - url: https://github.com/foredstudio/mcp-pulse
-            description: "Rust MCP security & observability proxy with audit trails"
           - url: https://github.com/1mcp-app/agent
             description: Unified MCP server aggregator
-          - url: https://github.com/askbudi/roundtable
-            description: Zero-config MCP unifying multiple AI coding assistants
           - url: https://github.com/mcpjungle/MCPJungle
             description: "Runs many MCP servers behind one endpoint"
           - url: https://github.com/glenngillen/mcpmcp-server
@@ -680,7 +673,7 @@ categories:
           - url: https://github.com/thinkchainai/mcpbundles
           - url: https://github.com/hamidra/yamcp
             description: "Groups MCP servers into a local workspace"
-          - url: https://github.com/OldJii/mcp-dock
+          - url: https://github.com/folay-git/mcp-dock
             description: Desktop manager for 14 AI clients and 9200+ MCP servers
           - url: https://github.com/Intelligent-Internet/gemini-cli-mcp-openai-bridge
             description: Gemini CLI to MCP/OpenAI bridge
@@ -692,8 +685,6 @@ categories:
             description: "Routes requests across multiple LLM providers through one"
           - url: https://github.com/ZerouterAI/zerouter-mcp
             description: "AI API gateway for Claude, GPT, Gemini"
-          - url: https://github.com/ComposioHQ/Rube
-            description: Connect AI tools to 500+ apps
           - url: https://github.com/wojtyniak/mcp-mcp
             description: "Suggests an MCP server when a tool is missing"
           - url: https://github.com/VeriTeknik/pluggedin-mcp
@@ -723,14 +714,12 @@ categories:
         repos:
           - url: https://github.com/HelpCode-ai/anythingmcp
             description: Self-hosted gateway from REST, SOAP, GraphQL, and SQL
-          - url: https://github.com/fastnai/mcp-fastn
+          - url: https://github.com/fastn-ai/fastn-mcp
             description: "Routes connected tools through one gateway, with audit"
           - url: https://github.com/lamemind/mcp-server-multiverse
             description: "Runs isolated copies of one MCP server side by side"
           - url: https://github.com/sxhxliang/mcp-access-point
             description: "Turns an existing HTTP service into an MCP endpoint"
-          - url: https://github.com/tigranbs/mcgravity
-            description: Proxy for composing multiple MCP servers into one endpoint
           - url: https://github.com/VeriTeknik/pluggedin-mcp-proxy
             description: "Aggregates other MCP servers into one plugged.in proxy"
           - url: https://github.com/ssut/Remote-MCP
@@ -796,8 +785,6 @@ categories:
             description: "STDIO-to-HTTP gateway, with an example server and client"
           - url: https://github.com/MikkoParkkola/mcp-gateway
             description: "Hides the full tool catalog behind a small fixed menu"
-          - url: https://github.com/hasmcp/hasmcp-ce
-            description: "HasMCP Community Edition"
           - url: https://github.com/phildougherty/mcp-compose
             description: "Runs MCP servers as containers, with one HTTP gateway"
           - url: https://github.com/Rendeverance/toolfunnel
@@ -850,10 +837,6 @@ categories:
             description: "Monorepo of MCP servers and a shared config"
           - url: https://github.com/obot-platform/obot
             description: "Governs models, MCP servers, and agent access for an org"
-          - url: https://github.com/wegotdocs/open-mcp
-            description: Open standard and registry for converting web APIs into MCP servers
-          - url: https://github.com/hashgraph-online/hashnet-mcp
-            description: Official MCP server for the Hashgraph Online agent registry - agent discovery, registration, encrypted P2P communication
           - url: https://github.com/Data-Everything/MCP-Platform
             description: "Runs MCP servers from templates on Docker or Kubernetes"
           - url: https://github.com/mintmcp/servers
@@ -861,7 +844,6 @@ categories:
             description: "One connection to the tools already linked in VeyraX"
           - url: https://github.com/metorial/metorial
             description: "One MCP URL behind SSO, with per-user OAuth and an audit log"
-          - url: https://github.com/integromat/make-mcp-server
           - url: https://github.com/archestra-ai/archestra
             description: Enterprise AI guardrails, registry, gateway, and orchestrator
           - url: https://github.com/liuyoshio/mcp-compass
@@ -870,21 +852,18 @@ categories:
             description: "MCP server for discovering other MCP servers via a catalog synced"
           - url: https://github.com/jaw9c/awesome-remote-mcp-servers
             description: "Curated list of remote MCP servers"
-          - url: https://github.com/milisp/mcp-linker
-            description: Sync MCP configs across clients
           - url: https://github.com/chatmcp/mcpso
             description: "Directory of MCP servers at mcp.so"
           - url: https://github.com/rust-mcp-stack/mcp-discovery
             description: CLI for discovering MCP server capabilities
           - url: https://github.com/matthewdcage/cursor-mcp-installer
             description: "Installs an MCP server into major AI clients"
-          - url: https://github.com/mcpfinder/server
           - url: https://github.com/atonomus/mcp-servers-search
           - url: https://github.com/krzysztofkucmierz/search-mcp-server
           - url: https://github.com/useparagon/paragon-mcp
             description: "Calls 130+ SaaS actions through the Paragon ActionKit API"
-          - url: https://github.com/TheYashGautam/mcp-cli
-            description: 'mcp-brew: Homebrew-style installer for MCP servers with version-pinned installs, OS Keychain secrets, and config backup/rollback'
+          - url: https://github.com/TheYashGautam/mcp-brew
+            description: "Installs and configures MCP servers from one command"
           - url: https://github.com/modelcontextprotocol/registry
             description: "Community registry of MCP servers"
           - url: https://github.com/f-o-x11/perq-skill
@@ -909,8 +888,6 @@ categories:
             description: "Search 13,870+ MCP servers, 4,384+ agent skills, and plugins from your terminal or AI agent. CLI + MCP server for remoteopenclaw.com"
           - url: https://github.com/khalidsaidi/ragmap
             description: "Find a retrieval MCP server that works today"
-          - url: https://github.com/openanysi/openany-mcp
-            description: "The B2A (business to agent) marketplace"
           - url: https://github.com/northlarkhq/kitbay-mcp
             description: "Directory of MCP servers and skills with sourced facts."
           - url: https://github.com/northlarkhq/tresca-mcp
@@ -962,7 +939,6 @@ categories:
             description: "Lets an AI app drive the signed-in Chrome on this computer"
           - url: https://github.com/gmapsscraper/gmapsscraper-mcp
             description: "Extract Google Maps business leads for MCP clients"
-          - url: https://github.com/kontext-dev/browser-use-mcp-server
           - url: https://github.com/ndthanhdev/mcp-browser-kit
             description: "Lets an assistant drive the local browsers"
           - url: https://github.com/Pantheon-Security/chrome-mcp-secure
@@ -981,7 +957,7 @@ categories:
             description: "Drives the signed-in Chrome from the DOM, for an agent"
           - url: https://github.com/hanzili/comet-mcp
             description: "Connects an agent to the Perplexity Comet browser"
-          - url: https://github.com/Agent360dk/browser-mcp
+          - url: https://github.com/agent360dev/browser-mcp
             description: "Pauses a signed-in Chrome task to ask the person, then continues"
           - url: https://github.com/ofershap/real-browser-mcp
             description: "Drives the Chrome already open, with its existing logins"
@@ -1025,8 +1001,6 @@ categories:
             description: "Standalone MCP server for SnapDiff"
           - url: https://github.com/hunglp97/tabpilot-mcp
             description: "Drive the real, logged-in Chrome you already have open"
-          - url: https://github.com/mi60dev/visionaire-engine
-            description: "Eyes for AI coding agents: deterministic MCP server that tells the LLM which CSS rule wins, in which file, on which line - and why. Cascade verdicts, blast radius, interaction"
           - url: https://github.com/angiejones/mcp-selenium
             description: "Drives a browser through Selenium WebDriver"
           - url: https://github.com/gologinapp/gologin-mcp
@@ -1047,8 +1021,7 @@ categories:
             description: "Lets Claude Desktop drive a browser and run JavaScript"
           - url: https://github.com/Skyvern-AI/skyvern
             description: "Automates browser workflows with vision, on top of Playwright"
-          - url: https://github.com/getrupt/ashra-mcp
-          - url: https://github.com/feder-cr/AIHawk
+          - url: https://github.com/feder-cr/Jobs_Applier_AI_Agent
             description: AI browser agent as an MCP server and a web UI
           - url: https://github.com/kontext-security/browser-use-mcp-server
             description: "Drives a browser with the browser-use library"
@@ -1071,7 +1044,7 @@ categories:
             description: "Scrapes pages and runs browser agents in Hyperbrowser"
           - url: https://github.com/nottelabs/notte
             description: "Cloud browsers and a Playwright framework for agents"
-          - url: https://github.com/onkernel/kernel-mcp-server
+          - url: https://github.com/kernel/kernel-mcp-server
             description: "Runs cloud browsers on Kernel"
           - url: https://github.com/browserless/browserless-mcp
             description: "Exposes the Browserless scraper API to an agent"
@@ -1101,7 +1074,7 @@ categories:
             description: "Sample of Azure OpenAI browsing through Playwright"
           - url: https://github.com/microsoft/playwright-mcp
             description: "Lets an agent drive pages through accessibility snapshots"
-          - url: https://github.com/feder-cr/invisible_playwright_mcp
+          - url: https://github.com/oss-invisible/playwright_mcp
             description: "Stealth Firefox browsing that avoids anti-bot checks"
           - url: https://github.com/mcpware/pagecast
             description: "Records a browser page as a GIF or video"
@@ -1169,8 +1142,6 @@ categories:
           - url: https://github.com/reuvenaor/shadcn-registry-manager
           - url: https://github.com/nickgnd/tmux-mcp
             description: "Reads and controls tmux panes, and can run commands there"
-          - url: https://github.com/chrishayuk/mcp-cli
-            description: Feature-rich CLI for interacting with MCP servers
           - url: https://github.com/wong2/mcp-cli
             description: "CLI that lists and calls tools on an MCP server"
           - url: https://github.com/paracetamol951/P-Link-MCP
@@ -1292,15 +1263,12 @@ categories:
           - url: https://github.com/iaptic/mcp-server-iaptic
           - url: https://github.com/maton-ai/agent-toolkit
             description: "Connects an agent to SaaS apps through Maton"
-          - url: https://github.com/sergehuber/inoyu-mcp-unomi-server
-            description: "MCP server for the Apache Unomi customer data platform"
           - url: https://github.com/tinybirdco/mcp-tinybird
           - url: https://github.com/hmk/attio-mcp-server
             description: "Reads Attio company records and writes company notes"
           - url: https://github.com/MonadsAG/capsulecrm-mcp
             description: "Talk to Capsule CRM: contacts, pipeline, and tasks"
           - url: https://github.com/devhub/devhub-cms-mcp
-          - url: https://github.com/picahq/mcp
           - url: https://github.com/smn2gnt/MCP-Salesforce
             description: "Runs SOQL and SOSL queries and edits Salesforce records"
           - url: https://github.com/tsmztech/mcp-server-salesforce
@@ -1319,8 +1287,6 @@ categories:
           - url: https://github.com/raoulbia-ai/mcp-server-for-intercom
             description: "MCP server for the Intercom API"
           - url: https://github.com/lciesielski/mcp-salesforce-example
-          - url: https://github.com/peakmojo/mcp-hubspot
-            description: HubSpot CRM integration for AI assistants
           - url: https://github.com/avisangle/method-crm-mcp
           - url: https://github.com/inoyu-dev/inoyu-mcp-unomi-server
             description: "An implementation of Anthropic's Model Context"
@@ -1355,14 +1321,12 @@ categories:
       - name: AWS
         repos:
           - url: https://github.com/aashari/mcp-server-aws-sso
-          - url: https://github.com/alexei-led/aws-mcp-server
+          - url: https://github.com/alexei-led/cloud-mcp-server
             description: AWS CLI in containerized environment
           - url: https://github.com/awslabs/mcp
             description: "Collects specialized MCP servers for AWS services"
           - url: https://github.com/localstack/localstack-mcp-server
             description: "Lets an agent start LocalStack and deploy into it"
-          - url: https://github.com/trilogy-group/aws-pricing-mcp
-            description: AWS EC2 pricing search by CPU, RAM, network
           - url: https://github.com/aws-powertools/powertools-mcp
           - url: https://github.com/rishikavikondala/mcp-server-aws
             description: "Runs S3 and DynamoDB operations and logs them"
@@ -1397,7 +1361,6 @@ categories:
           - url: https://github.com/erikhoward/adls-mcp-server
           - url: https://github.com/hardik-id/azure-resource-graph-mcp-server
             description: "Runs Azure Resource Graph queries"
-          - url: https://github.com/johnneerdael/ns-private-access-mcp
           - url: https://github.com/liveblocks/liveblocks-mcp-server
             description: "Manages Liveblocks rooms, comments, and storage"
           - url: https://github.com/Nebula-Block-Data/nebulablock-mcp-server
@@ -1432,7 +1395,7 @@ categories:
           - url: https://github.com/dinghuazhou/sample-mcp-server-tos
           - url: https://github.com/kocierik/consul-mcp-server
             description: "Manages Consul services, health checks, and the KV store"
-          - url: https://github.com/edgee-cloud/mcp-server-edgee
+          - url: https://github.com/edgee-ai/mcp-server-edgee
           - url: https://github.com/kleaphq/cli
             description: Build, edit, publish and host real websites and web apps from AI agents
           - url: https://github.com/google/mcp
@@ -1471,13 +1434,13 @@ categories:
             description: "OCI Pricing MCP Server - Model Context Protocol server for Oracle Cloud Infrastructure pricing information"
           - url: https://github.com/Labs64/NetLicensing-MCP
             description: "Official MCP server for NetLicensing in plain language"
-          - url: https://github.com/mrhy7176/cloudgpu-mcp
+          - url: https://github.com/cloudgpu-app/cloudgpu-mcp
             description: "Find rental GPUs, run jobs, and read logs through MCP"
           - url: https://github.com/connormatthewdouglas/agent-work-stack-deals
             description: "Read-only GPU rental prices across providers"
           - url: https://github.com/walkover-mcp/embarko
             description: "Shared workspace to publish, use and improve anything built with AI"
-          - url: https://github.com/hostinger/api-mcp-server
+          - url: https://github.com/hostinger/mcp
             description: "Calls the Hostinger API, hosted or from this package"
           - url: https://github.com/googleapis/gcloud-mcp
             description: "Lets an agent run gcloud commands"
@@ -1636,7 +1599,6 @@ categories:
             description: "Reads and sends Fastmail mail, contacts, and calendar"
           - url: https://github.com/ZilongXue/claude-post
             description: "Searches, reads, and sends mail"
-          - url: https://github.com/trycourier/courier-mcp
           - url: https://github.com/YUHAI0/email-send-mcp
           - url: https://github.com/ClickSend/clicksend-mcp-server
           - url: https://github.com/ElasticEmail/elasticemail-mcp-server
@@ -1645,7 +1607,7 @@ categories:
             description: "Model Context Protocol server implementation of Mailjet's"
           - url: https://github.com/Astroa7m/MailNet-MCP-Server
           - url: https://github.com/recepyavuz0/sendgrid-mcp-server
-          - url: https://github.com/dominik1001/imap-mcp
+          - url: https://github.com/langmail/imap-mcp
             description: "Expose IMAP mail operations as tools for an AI assistant"
           - url: https://github.com/Atomic-Mail/atomic-mail-agentic
             description: "Gives an agent an inbox it can read and send from"
@@ -1727,7 +1689,7 @@ categories:
           - url: https://github.com/YCloud-Developers/ycloud-whatsapp-mcp-server
           - url: https://github.com/intentos-labs/beeper-mcp
           - url: https://github.com/Kashyap-AI-ML-Solutions/webex-messaging-mcp-server
-          - url: https://github.com/wassengerhq/mcp-wassenger
+          - url: https://github.com/wassengerhq/whatsapp-mcp
             description: "WhatsApp Business API tools for any MCP client"
           - url: https://github.com/Tencent-RTC/mcp
             description: "MCP server for Tencent RTC (TRTC/IM/Call/Live/Room) docs & APIs"
@@ -1802,7 +1764,7 @@ categories:
             description: "Reads Slack from a Chrome session, including files and canvases"
           - url: https://github.com/PaSympa/discord-mcp
             description: "Moderates Discord and manages roles, channels, forums, and events"
-          - url: https://github.com/OrygnsCode/Omnicord
+          - url: https://github.com/OrygnsCode/discord-mcp
             description: "Discord management for agents, with destructive actions gated"
           - url: https://github.com/conarti/mattermost-mcp
             description: "Mattermost MCP server to enable Claude"
@@ -1856,7 +1818,6 @@ categories:
             description: "Manages Label Studio projects, tasks, predictions"
           - url: https://github.com/optuna/optuna-mcp
             description: "Runs Optuna studies and plots the results"
-          - url: https://github.com/kumo-ai/kumo-rfm-mcp
           - url: https://github.com/privetin/dataset-viewer
             description: "Browses Hugging Face dataset rows, stats, and search"
           - url: https://github.com/zenml-io/mcp-zenml
@@ -1900,7 +1861,6 @@ categories:
           - url: https://github.com/YangLiangwei/PersonalizationMCP
             description: "Reads Steam, YouTube, Bilibili, Spotify, and Reddit"
           - url: https://github.com/cbinsights/cbi-mcp-server
-          - url: https://github.com/explorium-ai/mcp-explorium
           - url: https://github.com/Jellyfish-AI/jellyfish-mcp
             description: "Reads Jellyfish engineering metrics, teams, and delivery"
           - url: https://github.com/domdomegg/aws-open-data-mcp
@@ -1912,8 +1872,6 @@ categories:
             description: "Tako MCP gives your agent industry-leading live web search"
           - url: https://github.com/data-skunks/kpu-mcp
             description: "Keyword research: People Also Ask, autocomplete, Reddit, and Quora"
-          - url: https://github.com/avabuildsdata/mcp-us-business-data
-            description: US business data - SOS registrations (17 states), building permits, SAM.gov, SEC EDGAR
           - url: https://github.com/waynehamadi/datacircle-plugin
             description: "Find the best GTM APIs. We benchmark all the GTM APIs"
           - url: https://github.com/loootai/looot-mcp
@@ -1995,7 +1953,6 @@ categories:
           - url: https://github.com/yashshingvi/databricks-genie-MCP
             description: "Asks Databricks Genie and returns SQL plus results"
           - url: https://github.com/Peliqan-io/mcp-server-peliqan
-          - url: https://github.com/Verodat/verodat-mcp-server
           - url: https://github.com/BauplanLabs/bauplan-mcp-server
           - url: https://github.com/IBM/data-intelligence-mcp-server
             description: "Governs IBM metadata, quality, and lineage"
@@ -2125,7 +2082,6 @@ categories:
             description: "Manages Neon Postgres databases through its API"
           - url: https://github.com/niledatabase/nile-mcp-server
             description: "Manages Nile databases, tenants, users, and auth"
-          - url: https://github.com/supabase-community/supabase-mcp
           - url: https://github.com/tymonTe/gralio-mcp
           - url: https://github.com/planetscale/cli
             description: "Branches PlanetScale databases and opens deploy requests"
@@ -2170,7 +2126,7 @@ categories:
           - url: https://github.com/ferrants/memvid-mcp-server
           - url: https://github.com/FreePeak/db-mcp-server
             description: "Queries several databases and can open a transaction"
-          - url: https://github.com/googleapis/genai-toolbox
+          - url: https://github.com/googleapis/mcp-toolbox
             description: "Connects agents to databases and hosts custom tools"
           - url: https://github.com/OpenLinkSoftware/mcp-jdbc-server
             description: "Lists JDBC schemas and describes tables"
@@ -2185,7 +2141,6 @@ categories:
             description: "Turns questions into SQL for a connected database"
           - url: https://github.com/executeautomation/mcp-database-server
             description: "Queries SQLite, SQL Server, Postgres, and MySQL"
-          - url: https://github.com/GibsonAI/mcp
           - url: https://github.com/HarperFast/mcp-server
           - url: https://github.com/yimindev/dati
             description: "Publishes databases as access-controlled MCP tools"
@@ -2227,7 +2182,7 @@ categories:
             description: "Serves REST and MCP on an existing Postgres or MySQL"
       - name: NoSQL & Document
         repos:
-          - url: https://github.com/Couchbase-Ecosystem/mcp-server-couchbase
+          - url: https://github.com/couchbase/mcp-server-couchbase
             description: "Queries Couchbase and can run in read-only mode"
           - url: https://github.com/furey/mongodb-lens
             description: "Queries MongoDB, runs aggregations, and explains plans"
@@ -2288,7 +2243,7 @@ categories:
             description: "Queries SQLite, with Datasette metadata and canned SQL"
           - url: https://github.com/singlestore-labs/mcp-server-singlestore
             description: "Manages SingleStore workspaces"
-          - url: https://github.com/skysqlinc/skysql-mcp
+          - url: https://github.com/mariadb-corporation/skysql-mcp
           - url: https://github.com/StarRocks/mcp-server-starrocks
             description: "Runs StarRocks SQL and can chart the result"
           - url: https://github.com/subnetmarco/pgmcp
@@ -2396,9 +2351,8 @@ categories:
           - url: https://github.com/cr7258/elasticsearch-mcp-server
             description: "Searches Elasticsearch or OpenSearch indices"
           - url: https://github.com/mjochum64/mcp-solr-search
-          - url: https://github.com/suhail-ak-s/mcp-typesense-server
+          - url: https://github.com/suhail-ak-2/mcp-typesense-server
             description: "Searches Typesense collections and fetches documents"
-          - url: https://github.com/algolia/mcp
           - url: https://github.com/aliyun/alibabacloud-opensearch-mcp-server
           - url: https://github.com/avarant/typesense-mcp-server
             description: "MCP server for Typesense"
@@ -2549,15 +2503,12 @@ categories:
             description: "Explores a GraphQL schema file without calling the API"
           - url: https://github.com/shannonlal/mcp-postman
             description: "Runs Postman collections with Newman"
-          - url: https://github.com/Tamsi/redbee-mcp
           - url: https://github.com/TBosak/specbridge
           - url: https://github.com/Kong/mcp-konnect
             description: Interact with Kong Konnect APIs
           - url: https://github.com/johnpapa/mcp-starwars
           - url: https://github.com/TykTechnologies/tyk-dashboard-mcp
           - url: https://github.com/Automattic/wordpress-mcp
-          - url: https://github.com/drestrepom/mcp_graphql
-            description: Interact with GraphQL APIs via MCP tools
           - url: https://github.com/ivo-toby/contentful-mcp
             description: "Manages Contentful content through the Management API"
           - url: https://github.com/xxxbrian/mcp-rquest
@@ -2593,8 +2544,6 @@ categories:
             description: "Deploys a Compose app to your own cloud"
           - url: https://github.com/QuantGeekDev/docker-mcp
             description: "Creates Docker containers and deploys Compose stacks"
-          - url: https://github.com/TencentEdgeOne/edgeone-pages-mcp
-            description: Deploy HTML to EdgeOne Pages with public URL
           - url: https://github.com/yangkyeongmo/mcp-server-apache-airflow
             description: "Lists, pauses, and deletes Airflow DAGs"
           - url: https://github.com/harness/mcp-server
@@ -2626,7 +2575,7 @@ categories:
           - url: https://github.com/wangkanai/devops-mcp
           - url: https://github.com/ko1ynnky/github-actions-mcp-server
           - url: https://github.com/jasonkylelol/jenkins-mcp-server
-          - url: https://github.com/leosepulveda/mcp-n8n
+          - url: https://github.com/leonardosepulvedat/mcp-n8n
             description: "Administers n8n and builds workflows from a node catalog"
           - url: https://github.com/czlonkowski/n8n-mcp
             description: "Debugs, edits, and validates n8n workflows"
@@ -2702,7 +2651,7 @@ categories:
             description: "Scans code snippets and changes for security issues"
           - url: https://github.com/admica/FileScopeMCP
             description: "Ranks files by dependencies and draws their graph"
-          - url: https://github.com/ai-1st/deepview-mcp
+          - url: https://github.com/Mitek99/deepview-mcp
             description: "Loads a codebase into Gemini and queries it"
           - url: https://github.com/hyperb1iss/lucidity-mcp
             description: "Reviews a git diff for complexity and security"
@@ -2711,10 +2660,8 @@ categories:
           - url: https://github.com/vitali87/code-graph-rag
             description: Knowledge graph RAG for multi-language codebase analysis
           - url: https://github.com/ArchAI-Labs/fastmcp-sonarqube-metrics
-          - url: https://github.com/bgauryy/octocode-mcp
-            description: MCP server for semantic code search and context generation
           - url: https://github.com/Bigsy/clj-kondo-MCP
-          - url: https://github.com/CodeLogicIncEngineering/codelogic-mcp-server
+          - url: https://github.com/lineai-intelligence/lineai-mcp-server
             description: "Shows method and database impact from Lineai"
           - url: https://github.com/janreges/ai-distiller
             description: "Extracts public signatures and types from a codebase"
@@ -2802,7 +2749,6 @@ categories:
             description: "Builds a C and C++ graph from clangd for questions"
           - url: https://github.com/raye-deng/open-code-review
             description: "Flags hallucinated imports and stale APIs"
-          - url: https://github.com/mobb-dev/bugsy
           - url: https://github.com/StacklokLabs/osv-mcp
             description: "Looks up package vulnerabilities in OSV"
           - url: https://github.com/torshepherd/compiler-explorer-mcp
@@ -2813,7 +2759,7 @@ categories:
             description: "Scans code, dependencies, and config with Snyk"
           - url: https://github.com/Synvoya/codeinspectus
             description: "Scans generated code locally, then rescans after fixes"
-          - url: https://github.com/Shashankss1205/CodeGraphContext
+          - url: https://github.com/CodeGraphContext/CodeGraphContext
             description: "Indexes a repo into a graph an agent can query"
           - url: https://github.com/zilliztech/claude-context
             description: "Searches a codebase semantically for coding agents"
@@ -2874,9 +2820,7 @@ categories:
           - url: https://github.com/VikrantSingh01/adaptive-cards-mcp
             description: "Builds and validates Adaptive Cards for Teams"
           - url: https://github.com/2niuhe/mcp_plantuml
-          - url: https://github.com/2niuhe/qrcode_mcp
           - url: https://github.com/gauravsaini/gluestack-ui-mcp-server
-          - url: https://github.com/holyfata/mermaid-grammer-inspector-mcp
           - url: https://github.com/KamranBiglari/mcp-server-chart
             description: "Generates many chart types from a typed configuration."
           - url: https://github.com/chunkydotdev/bldbl-mcp
@@ -2887,8 +2831,6 @@ categories:
           - url: https://github.com/grab/cursor-talk-to-figma-mcp
             description: "Reads and edits a Figma file through its plugin"
           - url: https://github.com/paulvandermeijs/figma-mcp
-          - url: https://github.com/modao-dev/modao-proto-mcp
-            description: Connect Modao Proto to AI clients
           - url: https://github.com/starwind-ui/starwind-ui-mcp
             description: "Guides Starwind UI v3 in Astro, React, Vue, and Svelte"
           - url: https://github.com/kapilduraphe/webflow-mcp-server
@@ -3011,16 +2953,13 @@ categories:
             description: "Searches Apple docs, interface guidelines, and WWDC"
           - url: https://github.com/andrea9293/mcp-documentation-server
             description: "Indexes local documents and searches them"
-          - url: https://github.com/clix-so/clix-mcp-server
           - url: https://github.com/cortexapps/cortex-mcp
           - url: https://github.com/notifly-tech/notifly-mcp-server
           - url: https://github.com/port-labs/port-mcp-server
-          - url: https://github.com/vaadin/vaadin-mcp
           - url: https://github.com/tosin2013/mcp-adr-analysis-server
             description: "Checks architecture decisions against the code"
           - url: https://github.com/tosin2013/documcp
             description: "Analyzes a repository and deploys its docs to GitHub Pages."
-          - url: https://github.com/jobswithgpt/mcp
           - url: https://github.com/guyru/man-mcp-server
             description: "Searches man pages on the local machine"
           - url: https://github.com/Yorick-Ryu/md2doc-mcp
@@ -3099,8 +3038,6 @@ categories:
             description: "Browses a project's database in VS Code or Cursor"
           - url: https://github.com/biegehydra/BifrostMCP
             description: "Exposes VS Code find-usages and rename"
-          - url: https://github.com/cameroncooke/xcodebuildmcp
-            description: MCP server for Xcode build operations
           - url: https://github.com/dotemacs/domain-lookup-mcp
           - url: https://github.com/hechtcarmel/jetbrains-index-mcp-plugin
             description: "Serves JetBrains code index to an agent"
@@ -3219,7 +3156,7 @@ categories:
           - url: https://github.com/super-i-tech/mcp_plexus
             description: "Hosts multi-tenant MCP servers on FastMCP, with OAuth"
           - url: https://github.com/mumez/pharo-smalltalk-interop-mcp-server
-          - url: https://github.com/kpavlov/tachyon
+          - url: https://github.com/tachyonmcp/tachyon
             description: "Runs Java and Kotlin MCP servers on Netty, with optional sessions"
 
           - url: https://github.com/modelcontextprotocol/python-sdk
@@ -3295,7 +3232,7 @@ categories:
             description: "Python library and CLI that calls MCP tools and local functions"
           - url: https://github.com/quarkiverse/quarkus-mcp-server
             description: "Adds MCP tools, resources, and prompts to a Quarkus app"
-          - url: https://github.com/quarkiverse/quarkus-mcp-servers
+          - url: https://github.com/quarkiverse/quarkus-mcp-server-examples
             description: "Ships Quarkus MCP demos, not for production"
           - url: https://github.com/theronic/modex
             description: "Clojure library for MCP tools, resources and prompts"
@@ -3331,7 +3268,7 @@ categories:
             description: "A lightweight .NET framework for building Model Context Protocol"
           - url: https://github.com/vercel-labs/mcp-handler
             description: "Mounts an MCP server in Next.js, Nuxt, SvelteKit, and Hono"
-          - url: https://github.com/firebase/genkit
+          - url: https://github.com/genkit-ai/genkit
             description: "Builds AI apps in JavaScript and Go; Python is beta, Dart is preview"
           - url: https://github.com/supercorp-ai/superinterface
             description: "Builds chats and wizards from React components and hooks"
@@ -3515,8 +3452,6 @@ categories:
             description: "Controls ROS robots through topics, services, and actions"
           - url: https://github.com/omni-mcp/isaac-sim-mcp
             description: "Drives robots and scenes in NVIDIA Isaac Sim"
-          - url: https://github.com/Superfast-Robotics/robot-skill-hub
-            description: Read-only MCP discovery of pinned robotics code and preparation recipes
           - url: https://github.com/Extelligence-ai/bagel
             description: "Queries robotics, drone, and IoT logs in plain language"
           - url: https://github.com/vishalmysore/choturobo
@@ -3551,7 +3486,6 @@ categories:
           - url: https://github.com/SmartBear/smartbear-mcp
             description: "Opens BugSnag, Swagger, Zephyr, PactFlow, and Reflect"
           - url: https://github.com/steadybit/mcp
-          - url: https://github.com/simplypixi/bugbug-mcp-server
           - url: https://github.com/oguzc/playwright-wizard-mcp
           - url: https://github.com/gremlin/mcp
             description: "MCP server for Gremlin reliability tests and reports"
@@ -3595,7 +3529,7 @@ categories:
         repos:
           - url: https://github.com/knewstimek/agent-tool
             description: "Edits files without breaking their encoding"
-          - url: https://github.com/gornskew/lisply-mcp
+          - url: https://github.com/gornskew/cyborg-whisperer
             description: "Forwards MCP calls to a running Lisply service"
           - url: https://github.com/rafsilva85/credit-optimizer-v5
             description: "Routes Manus tasks so they spend fewer credits"
@@ -3625,7 +3559,7 @@ categories:
           - url: https://github.com/ivan-saorin/mcp-expr-lang
           - url: https://github.com/wrenchpilot/it-tools-mcp
             description: 121+ IT tools for developers and sysadmins
-          - url: https://github.com/taylorleese/mcp-toolz
+          - url: https://github.com/taylorleese/claude-toolz
             description: "Claude Code plugins for second opinions, security, and docs"
           - url: https://github.com/shacharsol/js-package-manager-mcp
           - url: https://github.com/oborchers/mcp-server-pacman
@@ -3994,13 +3928,13 @@ categories:
           - url: https://github.com/chrisgleissner/c64bridge
             description: "Drives a C64 in VICE or on Ultimate hardware"
           - url: https://github.com/coding-sailor/mcp-server-hc3
-          - url: https://github.com/subspace-lab/heatpump-mcp-server
+          - url: https://github.com/jiweiqi/heatpump-mcp-server
           - url: https://github.com/MiddlePoint-Solutions/mcp-on-android-tv
             description: "Controls an Android TV over local ADB"
-          - url: https://github.com/jeff-nasseri/mikrotik-mcp
+          - url: https://github.com/wiresage/mikrotik-mcp
             description: "Manages MikroTik RouterOS devices from an agent"
           - url: https://github.com/SpaceyKasey/TcpSocketMCP
-          - url: https://github.com/nokia/mcp-redfish
+          - url: https://github.com/nokia-steward/mcp-redfish
             description: "Queries Redfish servers, systems, and network interfaces"
           - url: https://github.com/recursechat/mcp-server-apple-shortcuts
             description: "Lists and runs Apple Shortcuts on macOS"
@@ -4087,7 +4021,6 @@ categories:
           - url: https://github.com/NetApp/mcp
             description: "Connects an agent to NetApp docs, storage, and telemetry"
           - url: https://github.com/putdotio/putio-mcp-server
-          - url: https://github.com/CyberhavenInc/filesystem-mcpignore
           - url: https://github.com/flesler/mcp-files
           - url: https://github.com/kochetkov-ma/brewpage-openapi
             description: "Free HTML/Markdown/KV/JSON/file hosting at brewpage.app"
@@ -4101,7 +4034,7 @@ categories:
             description: "Convert Markdown to professional PDFs with customizable themes - MCP server for Claude Desktop"
           - url: https://github.com/aadilr/changethisfile-mcp
             description: "MCP server for ChangeThisFile"
-          - url: https://github.com/ellmos-ai/ellmos-filecommander-mcp
+          - url: https://github.com/open201miles/filecommander-mcp
             description: "Local filesystem tools for an AI agent"
           - url: https://github.com/ezpzfile/ezpzfile-mcp
             description: "File tools for AI agents"
@@ -4150,12 +4083,6 @@ categories:
           - url: https://github.com/john-zhang-dev/xero-mcp
             description: "Connects an agent to a Xero company"
           - url: https://github.com/ChuckBryan/ynabmcpserver
-          - url: https://github.com/theluckystrike/mcp-invoice
-            description: "Local PDF invoices with sequential numbers and VAT rates"
-          - url: https://github.com/theluckystrike/mcp-expense-tracker
-            description: "Track expenses, receipts, and mileage, with VAT splits"
-          - url: https://github.com/theluckystrike/mcp-cash-book
-            description: Local double-entry cash book and ledger
           - url: https://github.com/LAHutchins91/invoice-mcp
             description: "Invoice by Ouroboros Apps - freelance invoice line items, rates"
           - url: https://github.com/LAHutchins91/deposit-mcp
@@ -4206,7 +4133,7 @@ categories:
             description: "Swap and place limit orders on Solana through Jupiter"
           - url: https://github.com/armorwallet/armor-crypto-mcp
             description: "Swaps tokens and manages wallets in Armor Crypto"
-          - url: https://github.com/base/base-mcp
+          - url: https://github.com/base/base-mcp-legacy
             description: MCP server for Base blockchain integration
           - url: https://github.com/BitteProtocol/mcp
           - url: https://github.com/carsol/monarch-mcp-server
@@ -4308,15 +4235,11 @@ categories:
             description: Hosted MCP server, 140+ tools for chain reads, OFAC and phishing checks, PDF and OCR
           - url: https://github.com/tatumio/blockchain-mcp
           - url: https://github.com/ThomasMarches/substrate-mcp-rs
-          - url: https://github.com/token-metrics/mcp
-            description: MCP server for cryptocurrency data, analytics and trading signals
           - url: https://github.com/tumf/web3-mcp
           - url: https://github.com/wowinter13/solscan-mcp
             description: "Reads Solana tokens, accounts, and transactions"
           - url: https://github.com/wuye-ai/mcp-server-wuye-ai
           - url: https://github.com/Zolo-Ryan/MarketAuxMcpServer
-          - url: https://github.com/thirdweb-dev/ai
-            description: Blockchain data, wallet, and smart contracts
           - url: https://github.com/tipdotmd/tip-md-x402-mcp-server
           - url: https://github.com/GoPlausible/algorand-mcp
             description: "Reads Algorand and signs with a local wallet"
@@ -4383,7 +4306,7 @@ categories:
             description: "A MCP Server for beancount query and transaction submmit."
           - url: https://github.com/crazyrabbitLTC/mcp-coingecko-server
             description: "An Anthropic MCP server (with OpenAI Function calling compatibility) for the Coingecko Pro API"
-          - url: https://github.com/gosodax/builders-sodax-mcp-server
+          - url: https://github.com/gosodax/sodax-mcp
             description: "Access SODAX API data and the SDK from an agent"
           - url: https://github.com/refined-element/lightning-enable-mcp
             description: "MCP server enabling AI agents"
@@ -4435,7 +4358,6 @@ categories:
             description: "Lets an agent pay for a purchase through Fewsats"
           - url: https://github.com/pyrimid-ai/pyrimid
             description: MCP server and x402 catalog for paid AI/API products, paid MCP tools, and agent-to-agent commerce on Base USDC.
-          - url: https://github.com/Adfin-Engineering/mcp-server-adfin
           - url: https://github.com/razorpay/razorpay-mcp-server
             description: "Official Razorpay server for payment operations"
           - url: https://github.com/cashfree/cashfree-mcp
@@ -4447,14 +4369,12 @@ categories:
           - url: https://github.com/domdomegg/starling-bank-mcp
             description: "Allow AI systems to view and control your Starling Bank"
           - url: https://github.com/alipay/global-alipayplus-mcp
-          - url: https://github.com/alipay/global-antom-mcp
+          - url: https://github.com/ant-intl/global-antom-mcp
             description: "Handles Antom payments and refunds"
           - url: https://github.com/atharvagupta2003/mcp-stripe
             description: "Handles Stripe payments, customers, and refunds"
           - url: https://github.com/madupay/mcp-sanctions
           - url: https://github.com/paracetamol951/caisse-enregistreuse-mcp-server
-          - url: https://github.com/theluckystrike/mcp-bank-statement
-            description: "Import a bank CSV, categorise it, and match expenses"
           - url: https://github.com/icyberdeveloper/tbank-mcp
             description: "Uses T-Bank accounts, transfers, tickets, and travel"
           - url: https://github.com/Frihet-io/frihet-mcp
@@ -4479,8 +4399,6 @@ categories:
             description: "Serves LLMQuant finance datasets to an agent"
           - url: https://github.com/berlinbra/alpha-vantage-mcp
             description: "Reads Alpha Vantage quotes, profiles, and crypto rates"
-          - url: https://github.com/connerlambden/helium-mcp
-            description: Real-time news with bias scoring, balanced synthesis, live market data, options pricing, and meme search.
           - url: https://github.com/HuggingAGI/mcp-baostock-server
             description: "Reads Chinese stock basics, candles, and industries"
           - url: https://github.com/jjlabsio/korea-stock-mcp
@@ -4519,7 +4437,7 @@ categories:
             description: "Runs venture-capital agents on private-market data"
           - url: https://github.com/Mrbaeksang/korea-stock-analyzer-mcp
             description: "Reads Korean filings and quotes, without a buy call"
-          - url: https://github.com/mtcnbzks/market-fiyati-mcp-server
+          - url: https://github.com/mehmetcanbozkus/market-fiyati-mcp-server
           - url: https://github.com/AgentX-ai/yahoo-finance-server
             description: "Reads Yahoo Finance quotes, news, and search results"
           - url: https://github.com/Adity-star/mcp-yfinance-server
@@ -4552,8 +4470,6 @@ categories:
             description: "Reads A-share quotes, fund flow, and candles"
           - url: https://github.com/atomno-mcp/mcp-fns-check
             description: "Check Russian companies: registry, bankruptcy, and tax debt"
-          - url: https://github.com/BuyWhere/buywhere-mcp
-            description: "BuyWhere MCP server - search 300M+ products across US"
           - url: https://github.com/Avierovich/openpitch
             description: "Open, real-time, fully-sourced intelligence on AI startups"
           - url: https://github.com/blake365/options-chain
@@ -4570,8 +4486,6 @@ categories:
             description: "MCP server for Zerodha Kite -- trade Indian stocks via any MCP-compatible AI assistant"
           - url: https://github.com/IndigoProtocol/indigo-mcp
             description: "MCP for connecting LLMs to Indigo Protocol data"
-          - url: https://github.com/kindrat86/mcp-deal-flow-signal
-            description: "MCP server for VC Deal Flow Signal - startup engineering acceleration data for investors"
           - url: https://github.com/yli769227-jpg/ashare-mcp
             description: "MCP server for Chinese A-share financial statements. 把 A 股财报变成 LLM 可调的工具。"
           - url: https://github.com/arcadia-finance/mcp-server
@@ -4580,8 +4494,6 @@ categories:
             description: "Scores startups across seven dimensions from a company name."
           - url: https://github.com/zemloai-ctrl/elecz-api
             description: "Real-time electricity price signal API for AI agents"
-          - url: https://github.com/theluckystrike/prime-rate-sofr-fed-funds-rate-today-mcp
-            description: "Prime rate, SOFR and fed funds"
           - url: https://github.com/loyt1/flowfeed-mcp
             description: Real-time macro, forex and crypto news and economic calendar for AI agents.
           - url: https://github.com/guangxiangdebizi/FinanceMCP
@@ -4641,7 +4553,7 @@ categories:
             description: "Places stock and crypto orders on Alpaca"
           - url: https://github.com/QuantConnect/mcp-server
             description: "Official hosted QuantConnect server for research and trading"
-          - url: https://github.com/atilaahmettaner/tradingview-mcp
+          - url: https://github.com/atilaahmettaner/tradingmcp
             description: "Screens and backtests stocks, crypto, FX, and metals"
           - url: https://github.com/trade-it-inc/trade-it-mcp
             description: "Reviews brokerage accounts and drafts an order for approval"
@@ -4863,8 +4775,6 @@ categories:
             description: "Warhammer 40K and Kill Team rules, stats"
           - url: https://github.com/gregario/dnd-oracle
             description: "D&D 5e SRD MCP server - monster search, spell lookup"
-          - url: https://github.com/dend/halo-infinite-mcp
-            description: "MCP server for Halo Infinite."
           - url: https://github.com/dmang-dev/mcp-bizhawk
             description: "MCP server for BizHawk - drive"
           - url: https://github.com/dmang-dev/mcp-mgba
@@ -4941,16 +4851,8 @@ categories:
             description: "Queries, reads, and moves studies on a DICOM server"
           - url: https://github.com/akutishevsky/withings-mcp
             description: "Reads Withings sleep, weight, workouts, and heart data"
-          - url: https://github.com/QuentinCody/entrez-mcp-server
           - url: https://github.com/NitayRabi/fitbit-mcp
-          - url: https://github.com/QuentinCody/nci-gdc-mcp-server
-          - url: https://github.com/QuentinCody/open-targets-mcp-server
-          - url: https://github.com/QuentinCody/open-neuro-mcp-server
-          - url: https://github.com/QuentinCody/pharos-mcp-server
           - url: https://github.com/sssjiang/pubchem_mcp_server
-          - url: https://github.com/QuentinCody/rcsb-pdb-mcp-server
-          - url: https://github.com/QuentinCody/uniprot-mcp-server
-          - url: https://github.com/QuentinCody/zincbind-mcp-server
           - url: https://github.com/cafferychen777/ChatSpatial
             description: "Runs spatial transcriptomics analysis through named tools"
           - url: https://github.com/davidmosiah/google-health-mcp
@@ -4979,8 +4881,6 @@ categories:
             description: "Academic, code and medical-regulatory trend monitoring across arXiv"
           - url: https://github.com/NyxToolsDev/dicom-hl7-mcp-server
             description: "DICOM/HL7 healthcare interoperability MCP server for Claude"
-          - url: https://github.com/theluckystrike/covid-flu-rsv-wastewater-levels-mcp
-            description: "CDC wastewater COVID-19, flu"
           - url: https://github.com/andrewfinerx/finerx-mcp
             description: "Dated US prescription prices by pharmacy chain and a free card"
           - url: https://github.com/shkyyy18/mi_fitness_data_bridge
@@ -4999,7 +4899,7 @@ categories:
         description: "Asks the Gemini CLI to analyze large files and codebases"
       - url: https://github.com/DMontgomery40/deepseek-mcp-server
         description: "Calls DeepSeek chat, vision, files, and completions"
-      - url: https://github.com/66julienmartin/MCP-server-Deepseek_R1
+      - url: https://github.com/kamelirzouni/MCP-server-Deepseek_R1
         description: "Calls DeepSeek R1 and V3 from Claude Desktop"
       - url: https://github.com/PV-Bhat/gemsuite-mcp
         description: "Calls Gemini from any MCP host and picks the model"
@@ -5009,7 +4909,7 @@ categories:
         description: "Asks the Gemini CLI to chat and search the web"
       - url: https://github.com/eLyiN/gemini-bridge
         description: "Asks Gemini through the official CLI"
-      - url: https://github.com/66julienmartin/MCP-server-Qwen_Max
+      - url: https://github.com/kamelirzouni/MCP-server-Qwen_Max
         description: "Calls Qwen Max, Plus, and Turbo"
       - url: https://github.com/mzxrai/mcp-openai
         description: "Chats with OpenAI models from another assistant"
@@ -5069,10 +4969,10 @@ categories:
           - url: https://github.com/jjsantos01/qgis_mcp
             description: "Creates QGIS projects and layers and runs processing tools"
           - url: https://github.com/matbel91765/gis-mcp-server
-          - url: https://github.com/Wayfinder-Foundry/gdal-mcp
+          - url: https://github.com/JordanGunn/gdal-mcp
             description: "Converts, reprojects, and clips rasters and vectors"
           - url: https://github.com/MeasureSpace/measure-space-mcp-server
-          - url: https://github.com/Wayfinder-Foundry/stac-mcp
+          - url: https://github.com/BnJam/stac-mcp
             description: "Searches STAC catalogs for imagery and other datasets"
           - url: https://github.com/Knight60/ArcGIS-Pro-MCP
             description: "Drives an open ArcGIS Pro project and its geoprocessing tools"
@@ -5104,7 +5004,7 @@ categories:
             description: "Searches Baidu places, routes, traffic, and weather"
           - url: https://github.com/PinMeTo/pinmeto-location-mcp
             description: "PinMeTo MCP server that enables users"
-          - url: https://github.com/tomtom-international/tomtom-mcp
+          - url: https://github.com/tomtom-international/tomtom-maps-mcp
             description: "Reads TomTom places, routes, and traffic"
           - url: https://github.com/uberall/uberall-mcp-server
           - url: https://github.com/foursquare/foursquare-places-mcp
@@ -5156,8 +5056,6 @@ categories:
             description: "Your AI's personal travel agent - 66 tools, zero API keys"
           - url: https://github.com/xmpuspus/ph-civic-data-mcp
             description: "Philippine civic data as MCP tools"
-          - url: https://github.com/theluckystrike/last-frost-date-hardiness-zone-mcp
-            description: "USDA hardiness zone by ZIP"
           - url: https://github.com/robertn702/mcp-openweathermap
             description: "MCP server for OpenWeatherMap API integration"
   - name: MCP Clients
@@ -5189,7 +5087,7 @@ categories:
         description: "Chats on the desktop through MCP tools"
       - url: https://github.com/Lucassssss/eechat
         description: "Runs a local chat app with MCP tools"
-      - url: https://github.com/off-grid-ai/off-grid-ai-desktop
+      - url: https://github.com/off-grid-ai/OGAD
         description: "Runs local models and tools on macOS, Windows, and Linux"
       - url: https://github.com/benord-labs/frink
         description: "Runs parallel agents from schedules, webhooks, and app events"
@@ -5273,7 +5171,7 @@ categories:
         description: "Tries MCP servers and agents from the terminal or the web"
       - url: https://github.com/isaacwasserman/mcp-langchain-ts-client
         description: "Turns MCP servers into LangChain.js tools"
-      - url: https://github.com/zueai/mcp-manager
+      - url: https://github.com/amxv/mcp-manager
         description: "Manages MCP servers for Claude in a web page"
       - url: https://github.com/mcpware/cross-code-organizer
         description: "Shows Claude Code, Codex, and other configs in one panel"
@@ -5299,18 +5197,12 @@ categories:
             description: "Manages hosted Facebook and Instagram ads"
           - url: https://github.com/get-mcp-ads/meta-ads-mcp-server
             description: "Meta Ads: 42 read tools, 24 opt-in previewed writes"
-          - url: https://github.com/talknerdytome-labs/facebook-ads-library-mcp
-            description: Facebook Ads Library search and access
           - url: https://github.com/microsoft/clarity-mcp-server
             description: "Reads Clarity analytics, recordings, and AI citations"
           - url: https://github.com/jonathan-politzki/smartlead-mcp-server
             description: "Manages Smartlead campaigns, leads, and stats"
           - url: https://github.com/amekala/ads-mcp
             description: "Manages Google, Meta, Amazon, LinkedIn, TikTok, and ChatGPT ads"
-          - url: https://github.com/nowork-studio/toprank
-            description: Google Ads diagnosis, recommendations, and edits
-          - url: https://github.com/nowork-studio/NotFair
-            description: SEO, GEO, ads, Search Console, and Analytics skills
           - url: https://github.com/Teralabsx/meta-ads-mcp
             description: Tera Ads - hosted MCP server for Meta Ads with approval before changes, undo for pauses and budgets, and Shopify profit after returns (OAuth)
           - url: https://github.com/GeminiGeorge22/google-ads-transparency-mcp
@@ -5357,8 +5249,6 @@ categories:
             description: "Calls the DataForSEO API and reads its docs"
       - name: SEO
         repos:
-          - url: https://github.com/GlobalMatchHub/searchlink-lite
-            description: Google Search Console reports in Claude, Cursor, and other MCP clients
           - url: https://github.com/robot-speed/mcp
             description: "Hosted SEO audits, Core Web Vitals, keywords"
           - url: https://github.com/lognorm/lognorm-mcp
@@ -5427,7 +5317,7 @@ categories:
           - url: https://github.com/louis030195/gptzero-mcp
           - url: https://github.com/andreycretsu/cueston-mcp
             description: "Builds and measures tours, tooltips, banners, and surveys."
-          - url: https://github.com/builtwith/mcp
+          - url: https://github.com/builtwith/builtwith-mcp
             description: "Looks up the technologies a website uses"
           - url: https://github.com/commercelayer/mcp-server-metrics
           - url: https://github.com/hunter-io/hunter-mcp
@@ -5438,8 +5328,6 @@ categories:
             description: "Tests content, personalizes features, and A/B decisions."
           - url: https://github.com/mkotsollaris/kwrds-ai-mcp
           - url: https://github.com/AgentX-ai/mailchimp-mcp
-          - url: https://github.com/metricool/mcp-metricool
-            description: Metricool API integration
           - url: https://github.com/gvaibhav/TAM-MCP-Server
             description: "Estimates TAM and SAM from public economic data"
           - url: https://github.com/LAHutchins91/claim-mcp
@@ -5488,7 +5376,7 @@ categories:
         repos:
           - url: https://github.com/jangtrinh/design-os-3d-blender
             description: "Models and checks Blender parts for 3D printing"
-          - url: https://github.com/ahujasid/blender-mcp
+          - url: https://github.com/ahujasid/mcp-for-blender
             description: Blender 3D modeling with Claude AI
           - url: https://github.com/diivi/aseprite-mcp
             description: "Draws and animates pixel art in Aseprite"
@@ -5650,10 +5538,8 @@ categories:
             description: "Generates images with Amazon Bedrock Nova Canvas"
           - url: https://github.com/GenWaveLLC/svgmaker-mcp
             description: "Generates, edits, and vectorizes SVG images"
-          - url: https://github.com/rishimohan/orshot-mcp-server
           - url: https://github.com/recraft-ai/mcp-recraft-server
             description: Recraft API integration
-          - url: https://github.com/spgoodman/createveai-nexus-server
           - url: https://github.com/GongRzhe/Image-Generation-MCP-Server
             description: Image generation with Replicate Flux
           - url: https://github.com/shinpr/mcp-image
@@ -5672,8 +5558,6 @@ categories:
             description: "Finds references and generates images and video"
           - url: https://github.com/glifxyz/glif-mcp-server
             description: "Generates images, video, and audio on hosted Glif"
-          - url: https://github.com/Lulu-The-Narwhal/dali-mcp
-            description: "Creative intelligence MCP - score your prompt before you spend the credit"
           - url: https://github.com/AceDataCloud/NanoBananaMCP
             description: "MCP server for Nano Banana AI image generation"
           - url: https://github.com/metavolve-labs/studiomcphub
@@ -5684,7 +5568,7 @@ categories:
             description: "Official MCP server for generating and editing images and videos."
           - url: https://github.com/i2v-ai/i2v-mcp
             description: "Image generation and text-to-video or image-to-video generation across 12"
-          - url: https://github.com/raveenb/fal-mcp-server
+          - url: https://github.com/luminarylane/fal-mcp-server
             description: "Generates and edits images, video, and audio on Fal"
           - url: https://github.com/ConstantineB6/comfy-pilot
             description: "Sees, edits, and runs ComfyUI graphs"
@@ -5694,7 +5578,7 @@ categories:
             description: "Generates images from text with Flux on Replicate"
           - url: https://github.com/Comfy-Org/comfy-mcp
             description: "Runs a local ComfyUI instance from an AI agent"
-          - url: https://github.com/AIDC-AI/Pixelle-MCP
+          - url: https://github.com/ATH-MaaS/Pixelle-MCP
             description: "Turns ComfyUI workflows into image, audio, and video tools"
       - name: Image Processing
         repos:
@@ -5713,18 +5597,16 @@ categories:
             description: "Renders themed screenshots of source code and diffs"
           - url: https://github.com/GongRzhe/opencv-mcp-server
             description: OpenCV image and video processing
-          - url: https://github.com/trycon/scanova-mcp
+          - url: https://github.com/trycon/qcg-mcp
             description: "Manage Scanova QR codes, designs, folders, and analytics"
           - url: https://github.com/screenshotone/mcp
             description: "Renders site screenshots and can return page Markdown"
-          - url: https://github.com/SergiuPogor/curlshot-mcp
-            description: Hosted MCP server for web page screenshots, PDFs and scrolling videos
           - url: https://github.com/groundlight/mcp-vision
             description: "Finds objects in an image with a Hugging Face model"
           - url: https://github.com/IDEA-Research/DINO-X-MCP
             description: "Detects objects in an image and describes regions"
           - url: https://github.com/landing-ai/vision-agent-mcp
-          - url: https://github.com/steipete/Peekaboo
+          - url: https://github.com/openclaw/Peekaboo
             description: "Captures the macOS screen and drives clicks and typing"
           - url: https://github.com/magarcia/mcp-server-giphy
             description: Giphy GIF integration
@@ -5768,7 +5650,6 @@ categories:
           - url: https://github.com/lidorshimoni/meme-mcp
           - url: https://github.com/garylab/pexels-mcp-server
             description: "Searches Pexels photos, videos, and collections"
-          - url: https://github.com/shaktech786/restream-mcp-server
           - url: https://github.com/cloudinary/mcp-servers
           - url: https://github.com/hellokaton/unsplash-mcp-server
             description: "Searches Unsplash by keyword, color, and orientation"
@@ -5789,7 +5670,7 @@ categories:
             description: "Downloads YouTube subtitles with yt-dlp"
           - url: https://github.com/burningion/video-editing-mcp
             description: "Searches Video Jungle clips and builds an edit"
-          - url: https://github.com/muxinc/mux-node-sdk
+          - url: https://github.com/muxinc/mux-ts
             description: "Calls the Mux Video and Data APIs from TypeScript"
           - url: https://github.com/video-db/agent-toolkit
             description: "Earlier VideoDB toolkit; new work is in video-db/skills"
@@ -5813,7 +5694,6 @@ categories:
             description: "Uploads YouTube videos and manages playlists and comments"
           - url: https://github.com/TSavo/creatify-mcp
             description: "Makes avatar, URL, and short videos on Creatify"
-          - url: https://github.com/kaltura/mcp-events
           - url: https://github.com/plainly-videos/mcp-server
             description: "Model Context Protocol (MCP) server"
           - url: https://github.com/ZeroPointRepo/youtube-mcp
@@ -5893,7 +5773,7 @@ categories:
             description: "Investigates Raygun crashes, performance, and sessions"
           - url: https://github.com/getrunheed/runheed-plugin
             description: "Remote MCP server that gives coding agents production errors"
-          - url: https://github.com/getsentry/sentry-mcp
+          - url: https://github.com/getsentry/toolkit
             description: "Searches Sentry issues, traces, and logs"
           - url: https://github.com/mpeirone/zabbix-mcp-server
             description: "Calls any Zabbix API method through three tools"
@@ -5904,10 +5784,8 @@ categories:
           - url: https://github.com/axiomhq/mcp-server-axiom
           - url: https://github.com/dash0hq/mcp-dash0
           - url: https://github.com/digma-ai/digma-mcp-server
-          - url: https://github.com/inkbytefo/screenmonitormcp
           - url: https://github.com/tgeselle/bugsnag-mcp
             description: "Investigates Bugsnag errors and their stack traces"
-          - url: https://github.com/Rootly-AI-Labs/Rootly-MCP-server
           - url: https://github.com/dynatrace-oss/dynatrace-mcp
           - url: https://github.com/AgentOps-AI/agentops-mcp
           - url: https://github.com/RedHatInsights/insights-mcp
@@ -5922,7 +5800,7 @@ categories:
             description: "Queries LibreNMS devices, alerts, and graphs"
           - url: https://github.com/mcpcap/mcpcap
             description: "Analyzes DNS, DHCP, TCP, and ICMP in a pcap"
-          - url: https://github.com/grafana/tempo-mcp-server
+          - url: https://github.com/grafana-cold-storage/tempo-mcp-server
           - url: https://github.com/Alir3z4/tb-query
           - url: https://github.com/thanhtung0201/mcp-remote-system-health
           - url: https://github.com/abuhamza/tideways-mcp-server
@@ -6027,13 +5905,13 @@ categories:
             description: "Queries Kubernetes metrics and traces in Metoro"
           - url: https://github.com/tumf/grafana-loki-mcp
             description: "Queries Loki logs through a Grafana API"
-          - url: https://github.com/VictoriaMetrics-Community/mcp-victoriametrics
+          - url: https://github.com/VictoriaMetrics/mcp-victoriametrics
             description: "Queries VictoriaMetrics metrics and alert rules"
           - url: https://github.com/yshngg/prometheus-mcp-server
-          - url: https://github.com/VictoriaMetrics-Community/mcp-victoriatraces
+          - url: https://github.com/VictoriaMetrics/mcp-victoriatraces
             description: "Queries services and traces in VictoriaTraces"
-          - url: https://github.com/grafana/loki-mcp
-          - url: https://github.com/tjhop/prometheus-mcp-server
+          - url: https://github.com/grafana-cold-storage/loki-mcp
+          - url: https://github.com/prometheus/prometheus-mcp
             description: "Runs PromQL and reads Prometheus config and docs"
           - url: https://github.com/yanmxa/prometheus-mcp-server
           - url: https://github.com/aliyun/alibabacloud-observability-mcp-server
@@ -6042,7 +5920,7 @@ categories:
             description: "Queries Prometheus metrics over a time range"
           - url: https://github.com/incu6us/loki-mcp-server
             description: "An MCP server for querying Grafana Loki directly"
-          - url: https://github.com/VictoriaMetrics-Community/mcp-victorialogs
+          - url: https://github.com/VictoriaMetrics/mcp-victorialogs
             description: "Queries VictoriaLogs streams, fields, and docs"
           - url: https://github.com/seekrays/mcp-monitor
             description: "Reads CPU, memory, disk, and process stats"
@@ -6084,7 +5962,6 @@ categories:
             description: "Manages Jira issues, sprints, and linked pull requests"
           - url: https://github.com/sooperset/mcp-atlassian
             description: "Searches and edits Jira and Confluence on Cloud or Server"
-          - url: https://github.com/tom28881/mcp-jira-server
           - url: https://github.com/rahulthedevil/Jira-Context-MCP
             description: "Fetches Jira issues for an agent to work from"
           - url: https://github.com/phuc-nt/mcp-atlassian-server
@@ -6175,10 +6052,6 @@ categories:
           - url: https://github.com/vgnshiyer/apple-books-mcp
             description: "Reads Apple Books progress, highlights, and chapter text"
           - url: https://github.com/PhononX/cv-mcp-server
-          - url: https://github.com/theluckystrike/mcp-pdf
-            description: Merge, split, extract, rotate, reorder and stamp PDF pages locally
-          - url: https://github.com/theluckystrike/mcp-docx
-            description: Create and read real Word .docx files locally
           - url: https://github.com/chrisryugj/kordoc
             description: "Reads and writes Korean HWP, PDF, and Office files"
           - url: https://github.com/SylphxAI/anymd
@@ -6257,7 +6130,6 @@ categories:
             description: "Connects a hosted Quickchat agent to an MCP client"
           - url: https://github.com/echelon-ai-labs/servicenow-mcp
             description: "Queries and edits ServiceNow records and its catalog"
-          - url: https://github.com/devrev/mcp-server
           - url: https://github.com/LAHutchins91/desk-mcp
             description: "Desk by Ouroboros Apps - customer support answers, refund rules"
           - url: https://github.com/reminia/zendesk-mcp-server
@@ -6324,7 +6196,7 @@ categories:
             description: "Searches Apple Notes with local embeddings"
           - url: https://github.com/sirmews/apple-notes-mcp
           - url: https://github.com/tubasasakunn/context-apps-mcp
-          - url: https://github.com/Rajathbail/hillnote-mcp-server
+          - url: https://github.com/hillnote/hillnote-mcp-server
             description: "Drives the running Hillnote app and its local workspaces."
           - url: https://github.com/ONLYOFFICE/docspace-mcp
             description: "Manages ONLYOFFICE rooms, files, and permissions"
@@ -6402,12 +6274,10 @@ categories:
             description: "Creates Notion pages and builds mdBooks"
       - name: Obsidian
         repos:
-          - url: https://github.com/bitbonsai/mcp-obsidian
+          - url: https://github.com/bitbonsai/mcpvault
             description: "Reads and edits Obsidian notes, keeping unchanged frontmatter"
           - url: https://github.com/MarkusPfundstein/mcp-obsidian
             description: "Reads and edits Obsidian notes via its REST plugin"
-          - url: https://github.com/smithery-ai/mcp-obsidian
-            description: Obsidian vault read and search for Claude
           - url: https://github.com/StevenStavrakis/obsidian-mcp
             description: "Reads and edits Obsidian notes and updates backlinks"
           - url: https://github.com/mattjoyce/mcp-construe
@@ -6433,7 +6303,7 @@ categories:
             description: "Reads and edits Obsidian notes and Bases, with no plugin"
           - url: https://github.com/junnnnnw00/obsidian-everywhere
             description: "Searches an Obsidian graph and guards remote edits"
-          - url: https://github.com/The-40-Thieves/obsidian-tc
+          - url: https://github.com/The-40-Thieves/reliquary-tc
             description: "Gates Obsidian tools with auth, ACLs, and an audit log"
           - url: https://github.com/mlorentedev/hive
             description: "Context infrastructure for AI-assisted development"
@@ -6472,8 +6342,6 @@ categories:
             description: "Reads and updates Linear issues, projects, and cycles"
           - url: https://github.com/taskade/mcp
             description: "Runs Taskade projects, agents, automations, and apps"
-          - url: https://github.com/teamwork/mcp
-            description: "Reads and updates Teamwork.com projects, tasks, and chat"
           - url: https://github.com/georgeantonopoulos/Basecamp-MCP-Server
             description: "Edits Basecamp projects, to-dos, and messages"
           - url: https://github.com/mattjegan/swarmia-mcp
@@ -6492,7 +6360,7 @@ categories:
           - url: https://github.com/tonyzorin/youtrack-mcp
             description: "Searches and updates YouTrack issues on Server and Cloud"
           - url: https://github.com/boma086/mcp-pm-openproject
-          - url: https://github.com/lioarce01/trello-mcp-server
+          - url: https://github.com/lzvxck/trello-mcp-server
           - url: https://github.com/namar0x0309/wekan-mcp
           - url: https://github.com/LAHutchins91/scope-mcp
             description: "Scope by Ouroboros Apps - freelance scope of work, rates"
@@ -6563,10 +6431,9 @@ categories:
             description: "Reads Toggl time entries and starts timers"
           - url: https://github.com/taiste/harvest-mcp-server
             description: "Manages Harvest time entries, projects, and clients"
-          - url: https://github.com/Acqusys/taskeract-mcp
           - url: https://github.com/awwaiid/mcp-server-taskwarrior
             description: "Lists, adds, and completes local Taskwarrior tasks"
-          - url: https://github.com/dominik1001/caldav-mcp
+          - url: https://github.com/langmail/caldav-mcp
             description: "Lists and edits CalDAV events and tasks"
           - url: https://github.com/ekkyarmandi/ticktick-mcp
           - url: https://github.com/flesler/mcp-tasks
@@ -6596,7 +6463,7 @@ categories:
           - url: https://github.com/jbrinkman/valkey-ai-tasks
             description: "Tracks plans and tasks stored in Valkey"
           - url: https://github.com/meAmitPatil/calendly-mcp-server
-          - url: https://github.com/doist/todoist-ai
+          - url: https://github.com/todoist/todoist-mcp
             description: "Reads and updates Todoist tasks for an agent"
           - url: https://github.com/urbanogardun/things3-mcp
             description: "Reads and edits Things3 tasks, projects, and tags"
@@ -6619,8 +6486,6 @@ categories:
             description: "Reads TickTick, Notion, GitHub, and Obsidian tasks"
           - url: https://github.com/shadowfax92/apple-reminders-mcp
             description: "Lists, creates, and completes Apple reminders"
-          - url: https://github.com/KishSiva/luma-events-mcp
-            description: "Searches upcoming San Francisco tech events from Luma"
           - url: https://github.com/FlicLabs/meetful-mcp
             name: Meetful
             description: "Remote MCP for AI video meetings, transcripts, notes, action items & scheduling"
@@ -6696,7 +6561,6 @@ categories:
       - url: https://github.com/Pantheon-Security/notebooklm-mcp-secure
         description: "Queries and creates NotebookLM notebooks"
       - url: https://github.com/reuvenaor/israel-statistics-mcp
-      - url: https://github.com/IO-Aerospace-software-engineering/mcp-server
       - url: https://github.com/SecretiveShell/MCP-wolfram-alpha
         description: "Answers questions through the Wolfram Alpha API"
       - url: https://github.com/jagan-shanmugam/climatiq-mcp-server
@@ -6728,7 +6592,7 @@ categories:
         description: "Runs deep research via OpenAI, Gemini, Tavily, or local"
       - url: https://github.com/ProgramComputer/NASA-MCP-server
         description: "Reads imagery and other data from public NASA APIs"
-      - url: https://github.com/Orthogonalpub/modelica_simulation_mcp_server
+      - url: https://github.com/odeplus/MCP
         description: "Builds and simulates Modelica models in ODE+"
       - url: https://github.com/Scormave/gramps-web-mcp
         description: "Reads and edits a family tree in Gramps Web"
@@ -6756,8 +6620,6 @@ categories:
         description: "Concrete Section Properties AI MCP Server"
       - url: https://github.com/HasData/google-trends-mcp
         description: "Google Trends MCP server by HasData: interest over time"
-      - url: https://github.com/roomi-fields/notebooklm-mcp
-        description: "NotebookLM questions, citations and Studio generation"
       - url: https://github.com/Jacck/mcp-ortools
         description: "Solves constraint models with Google OR-Tools"
       - url: https://github.com/OctagonAI/octagon-deep-research-mcp
@@ -6798,7 +6660,7 @@ categories:
             description: "Runs JavaScript and TypeScript in a sandboxed V8 isolate"
           - url: https://github.com/sandbaseai/sandbase-harness
             description: "Runs local agents in a sandbox, with approvals and audit"
-          - url: https://github.com/zerocore-ai/microsandbox
+          - url: https://github.com/superradcompany/microsandbox
             description: "Runs untrusted workloads in fast local microVMs"
           - url: https://github.com/e2b-dev/mcp-server
             description: E2B code execution for Claude
@@ -6895,11 +6757,8 @@ categories:
             description: "Fetches OpenReview papers and saves PDF and JSON"
           - url: https://github.com/JackKuo666/PubMed-MCP-Server
             description: "Searches PubMed articles and their metadata"
-          - url: https://github.com/QuentinCody/datacite-mcp-server
           - url: https://github.com/kaliaboi/mcp-zotero
             description: "Lists and searches a Zotero library"
-          - url: https://github.com/connerlambden/bgpt-mcp
-            description: Search scientific papers with structured experimental data from full-text studies
           - url: https://github.com/LAHutchins91/papers-mcp
             description: "Papers by Ouroboros Apps"
           - url: https://github.com/LAHutchins91/patent-mcp
@@ -6976,11 +6835,9 @@ categories:
             description: "Searches and posts messages in Google Chat"
           - url: https://github.com/TheBestCo/bestprice-mcp
             description: "Official BestPrice.gr shopping search, live offers"
-          - url: https://github.com/truonggiang0111/b2b-market-intel-mcp
-            description: "Zero-key B2B leads, tenders & Google News MCP."
           - url: https://github.com/unstoppabledomains/unstoppable-mcp-server
             description: Domain search, registration, DNS, marketplace, and checkout
-          - url: https://github.com/urlbox/urlbox-mcp-server
+          - url: https://github.com/urlbox/screenshot-mcp-server
             description: "Website screenshots, PDFs, and video for AI assistants"
           - url: https://github.com/8enSmith/mcp-open-library
             description: "Searches Open Library books, authors, and covers"
@@ -7033,11 +6890,9 @@ categories:
             description: "New jobs from Ashby, Greenhouse, Lever, SmartRecruiters"
           - url: https://github.com/GeminiGeorge22/gov-tenders-mcp
             description: "Official tenders, grants, awards, council meetings"
-          - url: https://github.com/theluckystrike/powerball-mega-millions-winning-numbers-mcp
-            description: "Powerball and Mega Millions"
           - url: https://github.com/Recall-Kitchen/rk-mcp
             description: "Go client for the hosted Recall Kitchen MCP"
-          - url: https://github.com/Laksh-star/mcp-server-tmdb
+          - url: https://github.com/Laksh-star/screenward
             description: "Plans movies and TV and checks where they stream"
           - url: https://github.com/cfpramod/open-museum-mcp
             description: "Searches many museums and returns rights-checked works"
@@ -7069,8 +6924,6 @@ categories:
             description: "Lists trending topics on Chinese platforms"
           - url: https://github.com/VectorInstitute/mcp-goodnews
             description: "Ranks news stories by how positive they sound"
-          - url: https://github.com/trendsmcp-ai/Trends-MCP
-            description: "Live trends from Google, YouTube, TikTok, Reddit and Amazon"
           - url: https://github.com/pranciskus/newsmcp
             description: "Clusters world news by topic and region"
           - url: https://github.com/aloth/cred-1
@@ -7102,8 +6955,6 @@ categories:
             description: "Searches the web and reads pages through Exa"
           - url: https://github.com/keenableai/keenable-mcp
             description: "Web search and page fetch as clean Markdown"
-          - url: https://github.com/fatwang2/search1api-mcp
-            description: MCP server for web search and crawl via Search1API
           - url: https://github.com/ihor-sokoliuk/mcp-searxng
             description: "Searches the web through your own SearXNG"
           - url: https://github.com/isnow890/naver-search-mcp
@@ -7122,7 +6973,7 @@ categories:
             description: "Searches the web locally and reads full pages"
           - url: https://github.com/nickclyde/duckduckgo-mcp-server
             description: "Searches DuckDuckGo and reads result pages"
-          - url: https://github.com/nkapila6/mcp-local-rag
+          - url: https://github.com/nkapila6/mcpsurfr
             description: "Searches the web locally and ranks passages on device"
           - url: https://github.com/parallel-web/search-mcp
           - url: https://github.com/Pearch-ai/mcp_pearch
@@ -7141,7 +6992,6 @@ categories:
           - url: https://github.com/theishangoswami/exa-mcp-server
           - url: https://github.com/Tomatio13/mcp-server-tavily
             description: "Searches the web through the Tavily API"
-          - url: https://github.com/vpuna/vpuna-ai-search
           - url: https://github.com/zhsama/duckduckgo-mcp-server
             description: "Searches DuckDuckGo and returns Markdown results"
           - url: https://github.com/OvertliDS/mcp-searxng-enhanced
@@ -7165,7 +7015,6 @@ categories:
             description: "Searches private documents through Vertex AI"
           - url: https://github.com/VivekKumarNeu/MCP-Lucene-Server
           - url: https://github.com/surabhya/SafetySearch
-          - url: https://github.com/Cloudsway-AI/smartsearch
           - url: https://github.com/longyi1207/glean-mcp-server
           - url: https://github.com/unitedideas/nothumansearch
             description: "Search engine for AI agents with 300+ tools ranked"
@@ -7233,8 +7082,6 @@ categories:
             description: "Parses a web page into the exact format a decision model needs"
           - url: https://github.com/jeanpfs/stock-images-mcp
             description: "MCP server to search and download stock images from Pexels"
-          - url: https://github.com/kc23go/anybrowse
-            description: "Web scraping MCP server for AI agents. Real Chrome, 84% success rate. 10 free calls/day, no signup."
           - url: https://github.com/keptlive/contextwire-mcp
             description: "Hosted MCP server for ContextWire web search"
           - url: https://github.com/lucasmartins-ai/lookacrawler
@@ -7300,8 +7147,6 @@ categories:
             description: Descope user management and audits
           - url: https://github.com/kanad13/MCP-Server-for-Hashing
           - url: https://github.com/Horizon-Digital-Engineering/fpe-demo-mcp
-          - url: https://github.com/Agnuxo1/enigmagent-mcp
-            description: Encrypted local vault for AI agents — resolve {{SECRET}} placeholders at runtime with AES-256-GCM + Argon2id. LLMs never see real API keys.
           - url: https://github.com/hashicorp/vault-mcp-server
             description: "Read secrets and manage HashiCorp Vault policies via MCP."
           - url: https://github.com/loglux/authmcp-gateway
@@ -7325,14 +7170,6 @@ categories:
             description: Zero-dep security linter CLI & Action for MCP configs
           - url: https://github.com/z99wE/soloknuckle
             description: "Local secret scan, command firewall and mutation checks"
-          - url: https://github.com/doomsday-network/bounty-guard
-            description: Pre-flight GitHub bounty security scanner and on-chain Proof-of-Escrow MCP verifier
-          - url: https://github.com/doomsday-network/doom-pay
-            description: Non-custodial 2-line Web3 checkout widget and MCP server for verifying DOOM and Base Mainnet wDOOM payment receipts
-          - url: https://github.com/doomsday-network/web3-agent-skills
-            description: Modular SKILL.md definitions and MCP tools for AI coding agents to audit Proof-of-Escrow bounties and settle non-custodial Web3 payments
-          - url: https://github.com/doomsday-network/github-bounty-scanner
-            description: Zero-dependency CLI and MCP server that scans open GitHub bounties and verifies on-chain Proof-of-Escrow collateral
           - url: https://github.com/tomelias10/mcp-drift-check
             description: "Passive local CLI that flags mutable npm/npx package"
           - url: https://github.com/82ch/MCP-Dandan
@@ -7340,8 +7177,6 @@ categories:
           - url: https://github.com/swnotmetal/Project-Koma
             description: "Prompt-injection firewall, audio validation"
           - url: https://github.com/AIM-Intelligence/AIM-MCP
-          - url: https://github.com/kontext-dev/attestable-mcp-server
-            description: Hardware attestation for MCP server integrity
           - url: https://github.com/appsec-innovation-labs/secure-mcp-fetch
           - url: https://github.com/eqtylab/mcp-guardian
           - url: https://github.com/kapilduraphe/mcp-watch
@@ -7367,7 +7202,7 @@ categories:
             description: "Security scanner for MCP servers"
           - url: https://github.com/trailofbits/mcp-context-protector
             description: "MCP security wrapper"
-          - url: https://github.com/KryptosAI/mcp-observatory
+          - url: https://github.com/clearframes/mcp-observatory
             description: "Local security tests for MCP servers"
           - url: https://github.com/pomerium/mcp-app-demo
             description: "Demo of securing MCP servers and clients with Pomerium"
@@ -7453,8 +7288,6 @@ categories:
             description: "Open-source local MCP runtime that checks AI-agent tool calls"
           - url: https://github.com/cisco-ai-defense/mcp-scanner
             description: "Scans MCP servers for security findings"
-          - url: https://github.com/bradley0710/shipvet
-            description: "Local-first AI security, slopsquatting & SBOM MCP"
           - url: https://github.com/arthurpanhku/DocSentinel
             description: "Reviews security documents against policy and reports gaps"
           - url: https://github.com/getgapup/gapup-mcp-public
@@ -7504,13 +7337,13 @@ categories:
             description: "Checks whether many domain names are registered"
           - url: https://github.com/zColdWater/mcp-launch-audit
             description: "Pre-launch security headers, SPF/DKIM/DMARC DNS"
-          - url: https://github.com/BurtTheCoder/mcp-dnstwist
+          - url: https://github.com/w0h1v/mcp-dnstwist
             description: DNS fuzzing for phishing detection
-          - url: https://github.com/BurtTheCoder/mcp-maigret
+          - url: https://github.com/w0h1v/mcp-maigret
             description: Maigret OSINT user account collection
-          - url: https://github.com/BurtTheCoder/mcp-shodan
+          - url: https://github.com/w0h1v/mcp-shodan
             description: MCP server for Shodan - device search, IP recon, CVE intel
-          - url: https://github.com/BurtTheCoder/mcp-virustotal
+          - url: https://github.com/w0h1v/mcp-virustotal
             description: VirusTotal API queries
           - url: https://github.com/nickpending/mcp-recon
             description: Tellix conversational recon interface
@@ -7521,7 +7354,6 @@ categories:
           - url: https://github.com/jacksenechal/scan-mcp
           - url: https://github.com/urldna/mcp
           - url: https://github.com/PortSwigger/mcp-server
-          - url: https://github.com/fluidattacks/mcp
           - url: https://github.com/stackhawk/stackhawk-mcp
             description: "Run StackHawk scans and triage findings from an assistant"
           - url: https://github.com/andrasfe/vulnicheck
@@ -7547,8 +7379,6 @@ categories:
             description: "Run Nuclei scans with the context the model needs"
           - url: https://github.com/frangelbarrera/osint-agent-skills
             description: "OSINT playbooks and tools for recon and threat intel"
-          - url: https://github.com/UPinar/contrastapi
-            description: "CVEs, MITRE, Sigma rules, email posture and domain intel"
           - url: https://github.com/SOsintOps/claudii-exploratores
             description: "OSINT tools with an indicator classifier"
           - url: https://github.com/mopanc/depguard
@@ -7637,7 +7467,7 @@ categories:
           - url: https://github.com/13bm/GhidraMCP
           - url: https://github.com/fosdickio/binary_ninja_mcp
             description: Binary Ninja plugin for LLM integration
-          - url: https://github.com/jtang613/GhidrAssistMCP
+          - url: https://github.com/symgraph/GhidrAssistMCP
           - url: https://github.com/LaurieWired/GhidraMCP
           - url: https://github.com/LING71671/open-reverselab
             description: Ghidra, Frida, x64dbg, Rizin, and YARA in one lab
@@ -7681,7 +7511,7 @@ categories:
         repos:
           - url: https://github.com/GitGuardian/ggmcp
             description: "Triages leaked-secret incidents and assigns the fix"
-          - url: https://github.com/mariocandela/beelzebub
+          - url: https://github.com/beelzebub-labs/beelzebub
             description: Low-code honeypot with AI virtualization
           - url: https://github.com/fr0gger/MCP_Security
           - url: https://github.com/gbrigandi/mcp-server-cortex
@@ -7703,15 +7533,11 @@ categories:
           - url: https://github.com/CrowdStrike/falcon-mcp
             description: CrowdStrike Falcon security analysis
           - url: https://github.com/redwaysecurity/the-hive-mcp-server
-          - url: https://github.com/Spathodea-Network/opencti-mcp
-            description: OpenCTI threat intelligence platform
           - url: https://github.com/secureframe/secureframe-mcp-server
           - url: https://github.com/Contrast-Security-OSS/mcp-contrast
           - url: https://github.com/safedep/pinner-mcp
           - url: https://github.com/Program-Integrity-Alliance/pia-mcp-local
             description: "Local MCP Server for the Program Integrity"
-          - url: https://github.com/bernik-bot/ichi-mcp
-            description: Daily internet cyber-health barometer — five-band threat index, critical-vuln advisories, source-health diagnostics
           - url: https://github.com/Farenhytee/database-sentinel
             description: "Read-only audit of a Supabase project for risky settings"
           - url: https://github.com/timescale/rsigma
@@ -7730,7 +7556,6 @@ categories:
     subcategories:
       - name: Twitter/X
         repos:
-          - url: https://github.com/LuniaKunal/mcp-twitter
           - url: https://github.com/kukapay/twitter-username-changes-mcp
           - url: https://github.com/adhikasp/mcp-twikit
             description: Twitter interaction via MCP
@@ -7740,8 +7565,6 @@ categories:
             description: MCP server to post on x.com with OAuth v1 and v2
           - url: https://github.com/Xquik-dev/x-twitter-scraper
             description: X/Twitter search, profiles, posting, and media download
-          - url: https://github.com/kaitoInfra/twitterapi-io-mcp-server
-            description: Hosted MCP for twitterapi.io — Twitter/X data API for AI agents; 12 read-only tools (tweet search, profiles, threads, real-time streaming)
           - url: https://github.com/Role1776/mcp-x
             description: Official X API v2 over OAuth 1.0a, 42 tools, cost-aware reads
           - url: https://github.com/ihuzaifashoukat/x-use
@@ -7760,7 +7583,7 @@ categories:
         repos:
           - url: https://github.com/karanb192/reddit-mcp-buddy
             description: 'Clean Reddit data: posts, search, users'
-          - url: https://github.com/king-of-the-grackles/reddit-research-mcp
+          - url: https://github.com/dialog-tools/reddit-research-mcp
             description: Reddit research with structured insights
           - url: https://github.com/amflimited/threadfox-lite
             description: Read-only Reddit research via your signed-in Chrome
@@ -7866,7 +7689,7 @@ categories:
             description: "Hosted MCP server that posts and schedules to social networks."
           - url: https://github.com/cameronrye/activitypub-mcp
             description: Fediverse browsing and interaction via ActivityPub
-          - url: https://github.com/shivanshmehendiratta/groundsocial-mcp
+          - url: https://github.com/groundsocial/groundsocial-mcp
             description: "Hosted MCP for public social data, 70+ platforms"
           - url: https://github.com/GeminiGeorge22/publicrecords-mcp
             description: "Skool communities: members, price, rating, growth"
@@ -7926,7 +7749,7 @@ categories:
           - url: https://github.com/willvelida/mcp-afl-server
             description: Australian Football League data from Squiggle
           - url: https://github.com/cloudbet/sports-mcp-server
-          - url: https://github.com/labeveryday/nba_mcp_server
+          - url: https://github.com/labeveryday/nba-stats-mcp
           - url: https://github.com/rishijatia/fantasy-pl-mcp
           - url: https://github.com/lenwood/cfbd-mcp-server
           - url: https://github.com/jeroenvdmeer/feyod-mcp
@@ -7988,9 +7811,8 @@ categories:
       - url: https://github.com/rae-api-com/rae-mcp
       - url: https://github.com/caol64/wenyan-mcp
         description: Markdown formatting and translation to Chinese
-      - url: https://github.com/DeepLcom/deepl-mcp-server
+      - url: https://github.com/DeepL/deepl-mcp-server
         description: Translation with DeepL API
-      - url: https://github.com/privetin/stdict
       - url: https://github.com/aymericzip/intlayer
         description: MCP server for Intlayer internationalization
       - url: https://github.com/lingodotdev/lingo.dev
@@ -8061,12 +7883,6 @@ categories:
             description: "MCP server for the Warp freight API"
           - url: https://github.com/AlonDrilich/latino-events-mcp
             description: "Hosted MCP for events.lat: search concerts"
-          - url: https://github.com/theluckystrike/airport-delays-faa-status-mcp
-            description: "Live FAA ground stops, ground delay"
-          - url: https://github.com/theluckystrike/border-wait-times-canada-mexico-mcp
-            description: "Live CBP wait times at US-Mexico"
-          - url: https://github.com/theluckystrike/fuel-economy-gas-mileage-mpg-mcp
-            description: "EPA MPG, EV range and annual fuel cost"
           - url: https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp
             description: "Hosted Streamable HTTP MCP server"
           - url: https://github.com/AwardTravelFinder/mcp
@@ -8106,7 +7922,7 @@ categories:
             description: "Local scrape, search and crawl, with a Firecrawl fallback"
       - name: Scraping
         repos:
-          - url: https://github.com/ilien-dev/svipall
+          - url: https://github.com/illien-dev/svipall
             description: "Reads pages and search results locally, past anti-bot checks"
           - url: https://github.com/rohanrav/screeny
             description: "Screenshots of Mac windows the user has approved"
@@ -8130,7 +7946,6 @@ categories:
             description: Fast webpage screenshots for LLMs
           - url: https://github.com/kimdonghwi94/web-analyzer-mcp
           - url: https://github.com/oxylabs/oxylabs-mcp
-          - url: https://github.com/sascharo/gxtract
           - url: https://github.com/ScrapeGraphAI/Scrapegraph-ai
           - url: https://github.com/scrapeless-ai/scrapeless-mcp-server
           - url: https://github.com/scrapezy/mcp
@@ -8142,8 +7957,6 @@ categories:
           - url: https://github.com/supadata-ai/mcp
             description: Video and web scraping for Claude
           - url: https://github.com/narumiruna/gitingest-mcp
-          - url: https://github.com/Decodo/mcp-web-scraper
-            description: Decodo web scraping for MCP clients
           - url: https://github.com/puremd/puremd-mcp
           - url: https://github.com/DevEnterpriseSoftware/scrapi-mcp
           - url: https://github.com/domdomegg/defuddle-fetch-mcp-server
@@ -8307,8 +8120,6 @@ categories:
         description: "Zillow MCP server by HasData: for-sale"
       - url: https://github.com/ashev87/propstack-mcp
         description: "Connect AI assistants (Claude, ChatGPT) to Propstack real estate"
-      - url: https://github.com/theluckystrike/flood-zone-lookup-fema-flood-map-mcp
-        description: "FEMA flood zone and base flood"
   - name: Speech-to-Text
     repos:
       - url: https://github.com/korovin-aa97/talkthrough-mcp
