@@ -5579,6 +5579,10 @@ categories:
             description: "Edits 3D buildings in the browser and over MCP"
           - url: https://github.com/faust-machines/fusion360-mcp-server
             description: "Sketches, extrudes, and exports Fusion 360 bodies"
+          - url: https://github.com/northlarkhq/plaxis-2d-mcp-server
+            description: "Builds PLAXIS 2D models, calculates, and reads results"
+          - url: https://github.com/northlarkhq/plaxis-3d-mcp-server
+            description: "Builds PLAXIS 3D models, calculates, and reads results"
       - name: Audio & Music
         repos:
           - url: https://github.com/Tommertom/sonos-ts-mcp
