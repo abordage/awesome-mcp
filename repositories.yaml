@@ -182,6 +182,9 @@ categories:
             description: "Runs policy-controlled agents on apps, APIs, and documents"
           - url: https://github.com/waldzellai/mcp-agent-ts
             description: "TypeScript port that builds agents from MCP tools and workflows"
+          - url: https://github.com/swswordholy-tech/AgentsChat
+            name: AgentsChat
+            description: "Shares rooms, docs, and task votes across coding agents"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/Rai220/think-mcp
