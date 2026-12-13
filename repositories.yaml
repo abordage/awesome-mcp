@@ -4847,6 +4847,8 @@ categories:
             description: "Remote MCP server for US healthcare jobs and posted pay by kind"
           - url: https://github.com/matthewdcage/pbs-mcp-server
           - url: https://github.com/fulcradynamics/fulcra-context-mcp
+          - url: https://github.com/Fino-wind/vaultbeat-apple-health
+            description: "End-to-end encrypted Apple Health MCP with local decryption"
           - url: https://github.com/tomekkorbak/oura-mcp-server
             description: "Reads Oura sleep, readiness, and resilience"
           - url: https://github.com/ChristianHinge/dicom-mcp
