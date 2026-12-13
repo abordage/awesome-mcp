@@ -712,7 +712,7 @@ categories:
           - url: https://github.com/nimbus-agent/Nimbus
             description: "On-call intelligence for DevOps and platform teams"
           - url: https://github.com/alexanderclapp/clirank-mcp-server
-            description: "MCP server for CLIRank - search, compare, and get docs for 420+ APIs ranked by AI-agent friendliness"
+            description: "Finds APIs, compares them, and returns docs for agents"
           - url: https://github.com/Aganium/agenium
             description: "AGENIUM - DNS of the Agent Web"
           - url: https://github.com/agent-tool-router/agentik
@@ -7128,6 +7128,7 @@ categories:
           - url: https://github.com/Pearch-ai/mcp_pearch
             description: "The most accurate people search API/MCP"
           - url: https://github.com/searchcraft-inc/searchcraft-mcp-server
+            description: "Searches and administers a Searchcraft cluster"
           - url: https://github.com/SecretiveShell/MCP-searxng
             description: "Searches the web through a SearXNG instance"
           - url: https://github.com/rocosen/flashdata-mcp
