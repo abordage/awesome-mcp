@@ -8222,6 +8222,8 @@ categories:
         description: "Seller and ads APIs for an Ozon shop"
       - url: https://github.com/shaodianzuo-code/zeroai-mcp
         description: "Read-only MCP for ZeroAi AI membership/CDK catalog"
+      - url: https://github.com/founden-bot/evlease-mcp
+        description: "EV lease, salary sacrifice and EV loan offers in 14 countries"
   - name: Legal
     repos:
       - url: https://github.com/onesixbrands/biznamechecker-mcp
