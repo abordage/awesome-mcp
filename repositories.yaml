@@ -1845,6 +1845,8 @@ categories:
         repos:
           - url: https://github.com/BlockRunAI/blockrun-mcp
             description: "Paid tools for search, markets, crypto, and trades"
+          - url: https://github.com/FlicLabs/creditable-mcp
+            description: "Finds investor pitch routes, deck rules and startup credits"
           - url: https://github.com/Cyreslab-AI/crunchbase-mcp-server
             description: "Searches Crunchbase companies, funding, and people"
           - url: https://github.com/stefanoamorelli/companies-house-mcp
