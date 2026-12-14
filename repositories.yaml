@@ -3444,6 +3444,8 @@ categories:
             description: "Enforces dependency policy and blocks invented npm packages"
           - url: https://github.com/kirich1409/maven-mcp
             description: "Scans a build for outdated Maven artifacts and CVEs"
+          - url: https://github.com/PQBlocks/pqblocks-mcp
+            description: "Recommends post-quantum crypto packages and returns install lines"
       - name: Robotics & Automation
         repos:
           - url: https://github.com/akramIOT/MCP_AI_SOC_Sher
