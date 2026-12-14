@@ -1259,7 +1259,7 @@ categories:
           - url: https://github.com/joshrutkowski/applescript-mcp
             description: "Runs AppleScript for calendars, files, and notifications"
           - url: https://github.com/betoxf/universal-computer-use
-            description: "Operates Mac apps in the background without moving the pointer"
+            description: "Background Mac app control that never moves the pointer"
   - name: CRM & ERP
     subcategories:
       - name: CRM
