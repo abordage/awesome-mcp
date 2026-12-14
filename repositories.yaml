@@ -4901,6 +4901,8 @@ categories:
             description: "Chia Health MCP Server - Patient workflow integration"
           - url: https://github.com/MarrowHealth/marrow-mcp
             description: "Self-hosted mirror of your Apple Health data for AI agents"
+          - url: https://github.com/healthvietnam/healthvietnam.com
+            description: "Searches 15-language medical guides and WHO calculators"
   - name: LLM Bridges
     repos:
       - url: https://github.com/perplexityai/modelcontextprotocol
