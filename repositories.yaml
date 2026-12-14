@@ -4848,7 +4848,7 @@ categories:
           - url: https://github.com/matthewdcage/pbs-mcp-server
           - url: https://github.com/fulcradynamics/fulcra-context-mcp
           - url: https://github.com/Fino-wind/vaultbeat-apple-health
-            description: "End-to-end encrypted Apple Health MCP with local decryption"
+            description: "Reads HealthKit data decrypted only on your machine"
           - url: https://github.com/tomekkorbak/oura-mcp-server
             description: "Reads Oura sleep, readiness, and resilience"
           - url: https://github.com/ChristianHinge/dicom-mcp
