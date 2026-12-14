@@ -6640,6 +6640,9 @@ categories:
         description: Open catalog of AI-enabled scientific discoveries.
       - url: https://github.com/mjyoo2/OverleafMCP
         description: "Reads Overleaf projects and edits LaTeX through Git"
+      - url: https://github.com/FlicLabs/humanoids-mcp
+        name: HUMANOIDS.ORG
+        description: "Remote MCP for humanoid robot dossiers, robotics firms, parts & sizing tools"
   - name: Sandboxing & Execution
     subcategories:
       - name: Containers
