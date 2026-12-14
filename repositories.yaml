@@ -5720,6 +5720,8 @@ categories:
             description: "Runs Manim code and returns the rendered video"
           - url: https://github.com/frankShan001/CutVoke
             description: "Cuts and captions a shared local multi-track timeline"
+          - url: https://github.com/openclips/skills
+            description: "Generates AI videos, images and ads from an AI assistant"
 
           - url: https://github.com/ronak-create/FableCut
             description: "Edits browser video from one JSON timeline"
