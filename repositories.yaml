@@ -6437,6 +6437,8 @@ categories:
             description: "Creates and completes Todoist tasks in plain language"
           - url: https://github.com/MAG-Cie/mcp-microsoft-todo
             description: "Reads and edits lists and tasks in Microsoft To Do"
+          - url: https://github.com/awehq/awe-mcp
+            description: "Personal assistant with memory, calendar, mail, files, and browser"
           - url: https://github.com/verygoodplugins/mcp-toggl
             description: "Reads Toggl time entries and starts timers"
           - url: https://github.com/taiste/harvest-mcp-server
