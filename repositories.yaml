@@ -6906,6 +6906,9 @@ categories:
             description: "Searches many museums and returns rights-checked works"
           - url: https://github.com/dorukardahan/domain-search-mcp
             description: "Checks domain names, prices, and social handles"
+          - url: https://github.com/FlicLabs/domainsense-mcp
+            name: DomainSense
+            description: "Remote MCP for live RDAP/DNS domain lookups, a 1,435+ TLD atlas & market stats"
       - name: News & Content
         repos:
           - url: https://github.com/zhuyansen/new-term-radar
