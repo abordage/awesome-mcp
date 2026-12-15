@@ -5968,6 +5968,8 @@ categories:
             description: "Runs uptime checks, incidents, and status pages"
           - url: https://github.com/phuryn/staygreen
             description: "Checks app uptime, cron heartbeats, and incidents"
+          - url: https://github.com/12happyhq/12happy-mcp
+            description: "Manages uptime monitors, incidents, uptime reports and maintenance"
   - name: Productivity
     subcategories:
       - name: Atlassian
