@@ -545,6 +545,8 @@ categories:
             description: "Team knowledge, shared skills, and work cards."
           - url: https://github.com/walkover-mcp/ekamula
             description: "Long-term memory for your AI"
+          - url: https://github.com/cocoindex-io/cocomem
+            description: "Searches past coding-agent sessions in a local SQLite FTS5 index"
       - name: RAG
         repos:
 
