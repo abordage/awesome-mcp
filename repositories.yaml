@@ -5304,7 +5304,7 @@ categories:
           - url: https://github.com/cnych/seo-mcp
             description: "Reads Ahrefs backlinks, keywords, and traffic"
           - url: https://github.com/DiegoMontoya21/factsforai-mcp
-            description: "Checks whether a local business site is readable by AI agents and generates LocalBusiness JSON-LD"
+            description: "Checks AI readability and builds LocalBusiness JSON-LD"
       - name: Prospecting
         repos:
           - url: https://github.com/explorium-ai/vibeprospecting-mcp
