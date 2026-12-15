@@ -5191,6 +5191,8 @@ categories:
         description: "Shows Claude Code, Codex, and other configs in one panel"
       - url: https://github.com/alexsergivan/kwant
         description: "Runs a self-hosted team of bots that use MCP tool servers"
+      - url: https://github.com/TulipFarm/tulipfarm
+        description: "Runs agents on business records and workflows, with approval steps"
   - name: MCP News
     description: "Hosted and remote MCP servers for news, search, and information retrieval."
     repos:
