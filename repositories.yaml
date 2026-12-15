@@ -658,7 +658,7 @@ categories:
       - url: https://github.com/baidubce/app-builder
         description: "Client for Baidu AppBuilder models, components, RAG, and workflows"
       - url: https://github.com/phnx-labs/rush-mcp
-        description: "Hands a task to an agent in Rush's cloud and returns a PR, review or report"
+        description: "Hands a task to an agent in Rush's cloud, returns a PR or a report"
   - name: Aggregators & Gateways
     subcategories:
       - name: Aggregators
