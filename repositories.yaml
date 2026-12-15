@@ -964,7 +964,7 @@ categories:
           - url: https://github.com/hanzili/comet-mcp
             description: "Connects an agent to the Perplexity Comet browser"
           - url: https://github.com/joenayer/computer-use-mini
-            description: "Single Rust binary MCP for signed-in Chrome, PTY, files, desktop"
+            description: "Rust binary MCP for signed-in Chrome, PTY, files, desktop"
           - url: https://github.com/agent360dev/browser-mcp
             description: "Pauses a signed-in Chrome task to ask the person, then continues"
           - url: https://github.com/ofershap/real-browser-mcp
