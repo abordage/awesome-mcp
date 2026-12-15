@@ -2773,6 +2773,8 @@ categories:
             description: "Runs CodeQL queries and decodes their results"
           - url: https://github.com/MarcelRoozekrans/roslyn-codelens-mcp
             description: "Navigates .NET callers, diagnostics, and tests"
+          - url: https://github.com/YaroslavKupriyanov/Crawler
+            description: "Code recon for AI agents: 9-14x less to read, 7x fewer calls"
       - name: Debuggers
         repos:
           - url: https://github.com/pansila/mcp_server_gdb
