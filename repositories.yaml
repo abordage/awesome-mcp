@@ -5303,6 +5303,8 @@ categories:
             description: "Read-only Google Search Console MCP server and CLI by SensAI"
           - url: https://github.com/cnych/seo-mcp
             description: "Reads Ahrefs backlinks, keywords, and traffic"
+          - url: https://github.com/DiegoMontoya21/factsforai-mcp
+            description: "Checks whether a local business site is readable by AI agents and generates LocalBusiness JSON-LD"
       - name: Prospecting
         repos:
           - url: https://github.com/explorium-ai/vibeprospecting-mcp
