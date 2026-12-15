@@ -7732,6 +7732,8 @@ categories:
             description: "Read-only YouTube channel analytics (unofficial)"
           - url: https://github.com/ScrapeAtlas/social-media-agent-skills
             description: "Social media agent skills and MCP config"
+          - url: https://github.com/tokportal/tokportal-mcp
+            description: "Schedules posts and tracks results on TikTok and Instagram"
   - name: Sports
     subcategories:
       - name: Odds
