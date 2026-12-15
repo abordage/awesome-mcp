@@ -3486,7 +3486,7 @@ categories:
             description: "Runs Bruno collections and returns the test results"
           - url: https://github.com/Hypersequent/qasphere-mcp
           - url: https://github.com/Quorum-Proof/quorumproof-verify
-            description: "Offline SHA-256/Ed25519 evidence verifier CLI and free deterministic verification MCP server"
+            description: "Offline SHA-256/Ed25519 verifier and free audit MCP"
           - url: https://github.com/QAInsights/jmeter-mcp-server
             description: "Runs JMeter tests and summarizes the result files"
           - url: https://github.com/QAInsights/k6-mcp-server
