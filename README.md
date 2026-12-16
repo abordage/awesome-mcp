@@ -3576,6 +3576,7 @@ Found something wrong? Open an issue or submit a pull request — contributions 
 - [appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers)
 - [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers)
 - [All Contributors](https://github.com/abordage/awesome-mcp/graphs/contributors)
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ## License
 
