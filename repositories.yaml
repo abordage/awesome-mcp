@@ -7635,6 +7635,8 @@ categories:
           - url: https://github.com/sinanefeozler/reddit-summarizer-mcp
           - url: https://github.com/adhikasp/mcp-reddit
             description: "Fetch and analyze Reddit posts and comments"
+          - url: https://github.com/Pocketaigc/seedtopic-mcp
+            description: "Prechecks Reddit rules and verifies logged-out visibility"
       - name: Instagram
         repos:
           - url: https://github.com/trypeggy/instagram_dm_mcp
