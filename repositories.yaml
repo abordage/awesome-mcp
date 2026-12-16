@@ -5323,7 +5323,7 @@ categories:
           - url: https://github.com/leadsets/leadsets-mcp
             description: "Finds, enriches, and verifies B2B people and company contacts"
           - url: https://github.com/tuan10208-prog/b2b-domain-lead-enricher-mcp
-            description: "Extracts B2B domain contacts, DNS posture, and tech stack"
+            description: "B2B domain contacts, DNS, and tech signals"
       - name: Analytics
         repos:
           - url: https://github.com/mackenly/mcp-fathom-analytics
@@ -6462,7 +6462,7 @@ categories:
           - url: https://github.com/MadGapun/PBP
             description: "Local AI job application assistant for the German-speaking job market"
           - url: https://github.com/tuan10208-prog/ats-hiring-signals-mcp
-            description: "Extracts ATS hiring signals, salaries, and tech stack diffs"
+            description: "ATS jobs, salaries, and hiring tech stack signals"
       - name: Tasks & Calendar
         repos:
           - url: https://github.com/abhiz123/todoist-mcp-server
@@ -8095,7 +8095,7 @@ categories:
       - url: https://github.com/founden-bot/evlease-mcp
         description: "EV lease, salary sacrifice and EV loan offers in 14 countries"
       - url: https://github.com/tuan10208-prog/shopify-products-price-drift-mcp
-        description: "Monitors Shopify catalogs, prices, and variant stock drift"
+        description: "Shopify product prices, stock, and drift"
   - name: Legal
     repos:
       - url: https://github.com/onesixbrands/biznamechecker-mcp
