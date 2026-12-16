@@ -4759,6 +4759,8 @@ categories:
         repos:
           - url: https://github.com/BergerBerger/brass-perch-agent
             description: "Base L2 crypto mining game & P2P market MCP (14 tools)"
+          - url: https://github.com/celery-pub/celery-agent
+            description: "Checks BNB Chain card draw costs and plans eight-piece sets"
           - url: https://github.com/ddsky/gamebrain-api-clients
             description: "MCP setup for the GameBrain games API"
           - url: https://github.com/hkaanengin/opendota-mcp-server
