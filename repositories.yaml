@@ -8031,6 +8031,8 @@ categories:
             description: "Whisper, PDF OCR, R2/S3 & CWV MCP tools"
           - url: https://github.com/Evil0ctal/Douyin_TikTok_Download_API
             description: "Self-hosted Douyin and TikTok download API"
+          - url: https://github.com/scrapingrabbit/scrapingrabbit-mcp
+            description: "Google, Amazon, YouTube, TikTok and X data as JSON"
   - name: E-Commerce
     repos:
       - url: https://github.com/Azure-Samples/eShopLite
