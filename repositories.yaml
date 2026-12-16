@@ -246,6 +246,8 @@ categories:
     subcategories:
       - name: Memory
         repos:
+          - url: https://github.com/ai-council-io/ai-council
+            description: "Keeps code-linked project memory across coding agent sessions"
           - url: https://github.com/agentic-box/memora
             description: Persistent shared memories in SQLite
           - url: https://github.com/davidvc/code-knowledge-mcptool
