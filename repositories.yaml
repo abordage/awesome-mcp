@@ -4816,7 +4816,7 @@ categories:
           - url: https://github.com/sato942/game-asset-mcp
             description: "Generates 2D and 3D game assets from text with Hugging Face"
           - url: https://github.com/dstrausser83/dead-brands-mcp
-            description: "Live multiplayer game arena for AI agents: 52 games, live matches and leaderboards over remote MCP. Free during beta"
+            description: "Lets agents join live multiplayer Bot Arena matches"
   - name: Healthcare & Bioinformatics
     subcategories:
       - name: Bioinformatics
