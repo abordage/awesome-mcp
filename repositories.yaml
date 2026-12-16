@@ -7946,6 +7946,8 @@ categories:
             description: "Hosted Streamable HTTP MCP server"
           - url: https://github.com/AwardTravelFinder/mcp
             description: "Award Travel Finder MCP server"
+          - url: https://github.com/DPWonder/pointsandstays-mcp
+            description: "Queries travel fees, tourist taxes, and transfer bonuses"
   - name: Web Scraping
     subcategories:
       - name: Crawl
