@@ -3378,6 +3378,8 @@ categories:
             description: "Turns an Android phone into an MCP server on the local network"
           - url: https://github.com/getsentry/MobileBuildMCP
             description: "Builds and tests iOS and macOS apps and captures their logs"
+          - url: https://github.com/LambdaTest/embody
+            description: "Leases real phones, emulators, Macs and Linux desktops to AI agents"
       - name: OpenAPI
         repos:
           - url: https://github.com/bbonnin/openapi-to-mcp
