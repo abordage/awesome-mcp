@@ -4374,6 +4374,8 @@ categories:
             description: "Runs local agent payments on Apple silicon, with approval"
           - url: https://github.com/atxp-dev/atxp
             description: "Gives an agent a wallet, email, and paid tools"
+          - url: https://github.com/Radarbg/radar-mcp-server
+            description: "Calls 1,100+ x402 data APIs for finance and compliance"
           - url: https://github.com/portone-io/mcp-server
             description: "Answers PortOne integration questions from the official docs"
           - url: https://github.com/paypal/agent-toolkit
