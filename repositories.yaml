@@ -5628,6 +5628,8 @@ categories:
             description: "Runs a local ComfyUI instance from an AI agent"
           - url: https://github.com/ATH-MaaS/Pixelle-MCP
             description: "Turns ComfyUI workflows into image, audio, and video tools"
+          - url: https://github.com/x0doit/claude-codex-mcp
+            description: "Generates images and GIF animations in the Codex app from Claude"
       - name: Image Processing
         repos:
           - url: https://github.com/Siddhant-K-code/memory-journal-mcp-server
