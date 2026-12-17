@@ -8055,6 +8055,8 @@ categories:
             description: "Google, Amazon, YouTube, TikTok and X data as JSON"
   - name: E-Commerce
     repos:
+      - url: https://github.com/ecom-crawl/amzdownloader-mcp
+        description: "Retrieves Amazon listing images and videos"
       - url: https://github.com/Azure-Samples/eShopLite
         description: ".NET reference store with semantic search and reasoning"
       - url: https://github.com/TonyWang-hub/mcp-cn-commerce
