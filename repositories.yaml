@@ -6192,6 +6192,8 @@ categories:
             description: "Clusters support tickets and requests into product themes"
           - url: https://github.com/dbsanfte/topdesk-mcp
             description: "An MCP server for the TopDesk ticketing system"
+          - url: https://github.com/nks-hub/nks-osticket-mcp
+            description: "Reads, creates and answers osTicket tickets via its API plugin"
       - name: Learning & Flashcards
         repos:
           - url: https://github.com/ankimcp/anki-mcp-server
