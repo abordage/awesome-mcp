@@ -7888,6 +7888,8 @@ categories:
         description: MCP server for Intlayer internationalization
       - url: https://github.com/lingodotdev/lingo.dev
         description: MCP server for Lingo localization platform
+      - url: https://github.com/GeunwooH/korean-romanize
+        description: "Romanizes Korean addresses and place names (Revised Romanization)"
   - name: Travel & Transport
     subcategories:
       - name: Flights
