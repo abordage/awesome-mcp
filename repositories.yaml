@@ -8007,6 +8007,8 @@ categories:
             description: "Crawl pages and hand the text to an assistant"
           - url: https://github.com/andyliszewski/webcrawl-mcp
             description: "Local scrape, search and crawl, with a Firecrawl fallback"
+          - url: https://github.com/quality-network/finedata-mcp
+            description: "Official FineData MCP server for web scraping, JS rendering, anti-bot bypass, async/batch jobs, and Google SERP search."
       - name: Scraping
         repos:
           - url: https://github.com/illien-dev/svipall
