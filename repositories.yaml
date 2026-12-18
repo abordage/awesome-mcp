@@ -5986,6 +5986,8 @@ categories:
             description: PagerDuty official MCP server
           - url: https://github.com/ntk148v/alertmanager-mcp-server
             description: "Lists Alertmanager alerts and can create silences"
+          - url: https://github.com/nks-hub/zabbix-mcp
+            description: "Queries Zabbix problems, triggers and history and acknowledges events"
       - name: Uptime
         repos:
           - url: https://github.com/prodbat/prodbat
