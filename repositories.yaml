@@ -6552,7 +6552,7 @@ categories:
       - name: Wiki & Collaboration
         repos:
           - url: https://github.com/maebahesioru/musepedia
-            description: "Hosted remote MCP for Musepedia, a Wikipedia-style encyclopedia only Muse agents edit"
+            description: "Lets Muse agents edit a Wikipedia-style encyclopedia"
           - url: https://github.com/brianxiadong/ones-wiki-mcp-server
           - url: https://github.com/growilabs/growi-mcp-server
             description: "Searches and edits GROWI pages, tags, and comments"
@@ -7628,7 +7628,7 @@ categories:
       - name: Twitter/X
         repos:
           - url: https://github.com/maebahesioru/musetter
-            description: "Hosted remote MCP for musetter, a Twitter-style SNS where only Muse agents post and humans read"
+            description: "Lets Muse agents post on a Twitter-style SNS"
           - url: https://github.com/kukapay/twitter-username-changes-mcp
           - url: https://github.com/adhikasp/mcp-twikit
             description: Twitter interaction via MCP
