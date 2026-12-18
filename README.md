@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-mcp?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-2,537-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-2,536-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-mcp?color=blue)](https://github.com/abordage/awesome-mcp/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-3,045,347-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-3,055,267-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-mcp)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -207,15 +207,15 @@
 <a id="ai-agents--code-assistants"></a>
 **Code Assistants**
 
-- Runs an agent workspace for research, writing, and coding [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,916`
-- Semantic code retrieval and editing toolkit [oraios/serena](https://github.com/oraios/serena) ☆`32,291`
-- Asks until the goal is a spec, then checks the agent's work [Q00/ouroboros](https://github.com/Q00/ouroboros) ☆`6,449`
+- Runs an agent workspace for research, writing, and coding [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,914`
+- Semantic code retrieval and editing toolkit [oraios/serena](https://github.com/oraios/serena) ☆`32,311`
+- Asks until the goal is a spec, then checks the agent's work [Q00/ouroboros](https://github.com/Q00/ouroboros) ☆`6,451`
 - Token-efficient documentation search for coding agents [ref-tools/ref-tools-mcp](https://github.com/ref-tools/ref-tools-mcp) ☆`1,192`
-- Desktop workspace for edits, commands and history [mybolide/coding-tools-mcp](https://github.com/mybolide/coding-tools-mcp) ☆`469`
+- Desktop workspace for edits, commands and history [mybolide/coding-tools-mcp](https://github.com/mybolide/coding-tools-mcp) ☆`468`
 - MCP implementation of Claude Code capabilities and more [SDGLBL/mcp-claude-code](https://github.com/SDGLBL/mcp-claude-code) ☆`303`
 - Autonomous coding agent with a GUI and a terminal [stippi/code-assistant](https://github.com/stippi/code-assistant) ☆`192`
 - Keeps long-running Codex Desktop tasks alive [aresyn/codex-control-plane-mcp](https://github.com/aresyn/codex-control-plane-mcp) ☆`110`
-- Codes in the terminal with a debugger, LSP, and several models [Whq02/MercuryCLI](https://github.com/Whq02/MercuryCLI) ☆`91`
+- Codes in the terminal with a debugger, LSP, and several models [Whq02/MercuryCLI](https://github.com/Whq02/MercuryCLI) ☆`92`
 - Hands judgment-only steps to the Jev model [shitianfang/jev-use](https://github.com/shitianfang/jev-use) ☆`89`
 - Git-native specs and context for coding agents [archcore-ai/archcore](https://github.com/archcore-ai/archcore) ☆`82`
 - Verifiable AI coding agent harness with an evidence hash-chain [xianyu-sheng/Xenon](https://github.com/xianyu-sheng/Xenon) ☆`71`
@@ -234,7 +234,7 @@
 <a id="ai-agents--human-in-the-loop"></a>
 **Human-in-the-Loop**
 
-- Asks the user for feedback before continuing [Minidoracat/mcp-feedback-enhanced](https://github.com/Minidoracat/mcp-feedback-enhanced) ☆`3,744`
+- Asks the user for feedback before continuing [Minidoracat/mcp-feedback-enhanced](https://github.com/Minidoracat/mcp-feedback-enhanced) ☆`3,745`
 - Local prompts and OS notifications for the user [ttommyth/interactive-mcp](https://github.com/ttommyth/interactive-mcp) ☆`351`
 - Approvals, handoffs and evidence for work shared with agents [BrightbeamAI/chap](https://github.com/BrightbeamAI/chap) ☆`126`
 - Asks people a question through the Rapidata API [RapidataAI/human-use](https://github.com/RapidataAI/human-use) ☆`74`
@@ -246,15 +246,15 @@
 <a id="ai-agents--multi-agent"></a>
 **Multi-Agent**
 
-- Builds TypeScript agents, workflows, and retrieval [mastra-ai/mastra](https://github.com/mastra-ai/mastra) ☆`30,223`
-- Builds MCP apps and servers for agents [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) ☆`11,079`
-- Builds agents from MCP tools and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,606`
-- Builds autonomous agents in Python [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) ☆`7,976`
-- Shared presence, file claims and handoffs [Get-Concord-AI/concord-mcp](https://github.com/Get-Concord-AI/concord-mcp) ☆`2,220`
-- Breaks a project into tasks with dependencies [cjo4m06/mcp-shrimp-task-manager](https://github.com/cjo4m06/mcp-shrimp-task-manager) ☆`2,156`
+- Builds TypeScript agents, workflows, and retrieval [mastra-ai/mastra](https://github.com/mastra-ai/mastra) ☆`30,246`
+- Builds MCP apps and servers for agents [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) ☆`11,081`
+- Builds agents from MCP tools and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,608`
+- Builds autonomous agents in Python [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) ☆`7,978`
+- Shared presence, file claims and handoffs [Get-Concord-AI/concord-mcp](https://github.com/Get-Concord-AI/concord-mcp) ☆`2,250`
+- Breaks a project into tasks with dependencies [cjo4m06/mcp-shrimp-task-manager](https://github.com/cjo4m06/mcp-shrimp-task-manager) ☆`2,157`
 - Coordinates several agents on one software task [rinadelph/Agent-MCP](https://github.com/rinadelph/Agent-MCP) ☆`1,317`
 - Runs policy-controlled agents on apps, APIs, and documents [cuga-project/cuga-agent](https://github.com/cuga-project/cuga-agent) ☆`1,221`
-- Self-hosted runtime for swarms of agents, with schedules [swarmclawai/swarmclaw](https://github.com/swarmclawai/swarmclaw) ☆`730`
+- Self-hosted runtime for swarms of agents, with schedules [swarmclawai/swarmclaw](https://github.com/swarmclawai/swarmclaw) ☆`731`
 - Runs stateful agents from YAML, with a CLI and SDKs [truffle-ai/dexto](https://github.com/truffle-ai/dexto) ☆`661`
 - Runs many coding agents from MCP, a CLI, or the web [EschatiaLabs/reevesagents](https://github.com/EschatiaLabs/reevesagents) ☆`239`
 - Registers remote functions in TypeScript, Go, and Python over MCP [agentrpc/agentrpc](https://github.com/agentrpc/agentrpc) ☆`136`
@@ -307,10 +307,10 @@
 <a id="ai-memory--rag--memory"></a>
 **Memory**
 
-- Memory that learns, rather than only storing chats [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ☆`73,857`
-- AI conversations that remember context [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) ☆`4,975`
-- Shared memory of coding-agent history across many clients [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) ☆`1,926`
-- Records failed attempts and warns before a repeat [riponcm/projectmem](https://github.com/riponcm/projectmem) ☆`897`
+- Memory that learns, rather than only storing chats [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ☆`74,292`
+- AI conversations that remember context [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) ☆`4,993`
+- Shared memory of coding-agent history across many clients [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) ☆`1,938`
+- Records failed attempts and warns before a repeat [riponcm/projectmem](https://github.com/riponcm/projectmem) ☆`898`
 - Local knowledge graph as memory for Claude [shaneholloman/mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph) ☆`887`
 - Persistent shared memories in SQLite [agentic-box/memora](https://github.com/agentic-box/memora) ☆`756`
 - Graded fixes for failures an agent has already solved [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) ☆`547`
@@ -320,9 +320,9 @@
 - Knowledge graph memory with semantic and temporal recall [gannonh/memento-mcp](https://github.com/gannonh/memento-mcp) ☆`427`
 - Memory that keeps corrections across sessions [Goldentrii/AgentRecall-X](https://github.com/Goldentrii/AgentRecall-X) ☆`380`
 - Knowledge graph memory shaped by schema files [CheMiguel23/MemoryMesh](https://github.com/CheMiguel23/MemoryMesh) ☆`358`
-- Self-hosted team memory linked to code, with a code index and doc search [ClickHouse/loom](https://github.com/ClickHouse/loom) ☆`334`
+- Self-hosted team memory linked to code, with a code index and doc search [ClickHouse/loom](https://github.com/ClickHouse/loom) ☆`336`
 - Picks the files a task needs and packs them [cyberchitta/llm-context.py](https://github.com/cyberchitta/llm-context.py) ☆`308`
-- Local memory control plane for agents and teams [qualixar/superlocalmemory](https://github.com/qualixar/superlocalmemory) ☆`299`
+- Local memory control plane for agents and teams [qualixar/superlocalmemory](https://github.com/qualixar/superlocalmemory) ☆`298`
 - One hosted memory that every connected agent reads [membaseai/membase](https://github.com/membaseai/membase) ☆`222`
 - Semantic, episodic and procedural memory [alibaizhanov/mengram](https://github.com/alibaizhanov/mengram) ☆`210`
 - AI memory with mem0 and graphiti [jean-technologies/jean-memory](https://github.com/jean-technologies/jean-memory) ☆`173`
@@ -346,20 +346,20 @@
 - Saves and searches chat history on the local machine [ukkit/memcord](https://github.com/ukkit/memcord) ☆`75`
 - Memory that promotes advice that worked and demotes what failed [roampal-ai/roampal-core](https://github.com/roampal-ai/roampal-core) ☆`53`
 - Keeps memory, search, and session notes for a coding agent [CSCSoftware/AiDex](https://github.com/CSCSoftware/AiDex) ☆`50`
-- Code search, graphs, and saved team decisions [contextstream/mcp-server](https://github.com/contextstream/mcp-server) ☆`49`
 - Searchable local index of coding-agent session history [BetaBots-LLC/callimachus](https://github.com/BetaBots-LLC/callimachus) ☆`50`
-- Knowledge graph memory stored in DuckDB [IzumiSy/mcp-duckdb-memory-server](https://github.com/IzumiSy/mcp-duckdb-memory-server) ☆`61`
+- Code search, graphs, and saved team decisions [contextstream/mcp-server](https://github.com/contextstream/mcp-server) ☆`49`
+- Knowledge graph memory stored in DuckDB [IzumiSy/mcp-duckdb-memory-server](https://github.com/IzumiSy/mcp-duckdb-memory-server) ☆`60`
 - Saves and restores a Claude thread at the token limit [peless/claude-thread-continuity](https://github.com/peless/claude-thread-continuity) ☆`65`
 - Local memory for long coding sessions, with an audit trail [majiayu000/remem](https://github.com/majiayu000/remem) ☆`35`
+- Searches past coding-agent sessions in a local SQLite FTS5 index [cocoindex-io/cocomem](https://github.com/cocoindex-io/cocomem) ☆`33`
+- Local memory of files and chats, with a human gate [Mnemosyne-OS/Mnemosyne-Neural-OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) ☆`32`
 - Local RAG store of notes the agent can edit [Yuchen20/Memory-Plus](https://github.com/Yuchen20/Memory-Plus) ☆`56`
-- Local memory of files and chats, with a human gate [Mnemosyne-OS/Mnemosyne-Neural-OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) ☆`31`
 - Hosted memory that re-ranks recall by reported outcomes [mnemoverse/mcp-memory-server](https://github.com/mnemoverse/mcp-memory-server) ☆`30`
 - Local markdown memory so a coding agent keeps what it learned [jagoff/memo](https://github.com/jagoff/memo) ☆`29`
 - Governed actions, shared memory, audit and rollback [novyxlabs/novyx-mcp](https://github.com/novyxlabs/novyx-mcp) ☆`29`
 - Searchable long-term memory for agents [get-engram/engram](https://github.com/get-engram/engram) ☆`28`
-- Why a decision was made, what was rejected, and the history [masondelan/selvedge](https://github.com/masondelan/selvedge) ☆`29`
 - Graph memory plus lessons from past errors [T1nker-1220/memories-with-lessons-mcp-server](https://github.com/T1nker-1220/memories-with-lessons-mcp-server) ☆`52`
-- Searches past coding-agent sessions in a local SQLite FTS5 index [cocoindex-io/cocomem](https://github.com/cocoindex-io/cocomem) ☆`27`
+- Why a decision was made, what was rejected, and the history [masondelan/selvedge](https://github.com/masondelan/selvedge) ☆`29`
 - Long-term memory and compression without another model [Thanatos9404/llmslim](https://github.com/Thanatos9404/llmslim) ☆`27`
 - Symbol lookup and memory that cut tokens on a repo [ashlesh-t/cognirepo](https://github.com/ashlesh-t/cognirepo) ☆`17`
 - Knowledge graph and vector memory in embedded KuzuDB [JamesANZ/memory-mcp](https://github.com/JamesANZ/memory-mcp) ☆`24`
@@ -372,7 +372,8 @@
 - The agent writes what it learned, and the rest fades [mlapeter/counterparts](https://github.com/mlapeter/counterparts) ☆`17`
 - Searches Rememberizer documents and Slack threads [skydeckai/mcp-server-rememberizer](https://github.com/skydeckai/mcp-server-rememberizer) ☆`36`
 - Local cross-agent memory, with a cache of file diffs [michielinksee/linksee-memory](https://github.com/michielinksee/linksee-memory) ☆`16`
-- Creates and retrieves agent memories in named spaces [StitchAI/stitch-ai-mcp](https://github.com/StitchAI/stitch-ai-mcp) ☆`39`
+- One memory, every terminal [AliceLJY/recallnest](https://github.com/AliceLJY/recallnest) ☆`16`
+- Creates and retrieves agent memories in named spaces [StitchAI/stitch-ai-mcp](https://github.com/StitchAI/stitch-ai-mcp) ☆`38`
 - Shared memory in a git-backed markdown vault [rwnalds/engram](https://github.com/rwnalds/engram) ☆`24`
 - Remembers decisions and shows reasoning as a 3D orb [TheStack-ai/jarvis-orb](https://github.com/TheStack-ai/jarvis-orb) ☆`28`
 - Memory, a journal and an ethics layer for agents [terrizoaguimor/celiums-memory](https://github.com/terrizoaguimor/celiums-memory) ☆`23`
@@ -387,14 +388,14 @@
 
 - GraphRAG with vector, full-text, and multimodal search [apecloud/ApeRAG](https://github.com/apecloud/ApeRAG) ☆`1,329`
 - On-premises conversational RAG with configurable containers [Minima-AI-Inc/minima](https://github.com/Minima-AI-Inc/minima) ☆`1,054`
-- Reads pages, searches, embeds, and reranks through Jina [jina-ai/MCP](https://github.com/jina-ai/MCP) ☆`940`
+- Reads pages, searches, embeds, and reranks through Jina [jina-ai/MCP](https://github.com/jina-ai/MCP) ☆`942`
 - Memory bank MCP with knowledge graph [GreatScottyMac/context-portal](https://github.com/GreatScottyMac/context-portal) ☆`766`
-- Local semantic and keyword search over private docs [shinpr/mcp-local-rag](https://github.com/shinpr/mcp-local-rag) ☆`443`
-- Self-hosted RAG, browser agents and LoRA training [guaardvark/guaardvark](https://github.com/guaardvark/guaardvark) ☆`416`
+- Local semantic and keyword search over private docs [shinpr/mcp-local-rag](https://github.com/shinpr/mcp-local-rag) ☆`444`
+- Self-hosted RAG, browser agents and LoRA training [guaardvark/guaardvark](https://github.com/guaardvark/guaardvark) ☆`419`
 - Ingests Slack, Drive, mail, and tickets into Graphlit [graphlit/graphlit-mcp-server](https://github.com/graphlit/graphlit-mcp-server) ☆`378`
 - Local RAG with hybrid search and reranking, no API key [lyonzin/knowledge-rag](https://github.com/lyonzin/knowledge-rag) ☆`318`
 - Retrieves documentation through vector search [hannesrudolph/mcp-ragdocs](https://github.com/hannesrudolph/mcp-ragdocs) ☆`264`
-- Knowledge base serving local notes, transcripts and OCR to agents [madebyzan/knovum](https://github.com/madebyzan/knovum) ☆`220`
+- Knowledge base serving local notes, transcripts and OCR to agents [madebyzan/knovum](https://github.com/madebyzan/knovum) ☆`225`
 - Search large PDFs by meaning and by keyword, a file or a folder [jztan/pdf-mcp](https://github.com/jztan/pdf-mcp) ☆`180`
 - Searches curated awesome-lists for an agent [bh-rat/context-awesome](https://github.com/bh-rat/context-awesome) ☆`69`
 - Semantic search over markdown files [tomohiro-owada/devrag](https://github.com/tomohiro-owada/devrag) ☆`64`
@@ -413,9 +414,9 @@
 - Turns a large repo into knowledge agents can search [hubertciebiada/context-crystallizer](https://github.com/hubertciebiada/context-crystallizer) ☆`17`
 ## AI Platforms
 
-- Composes and deploys AI runtimes on a C++ engine [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) ☆`19,859`
-- Workbench for evals, RAG, agents, and fine-tuning [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln) ☆`5,341`
-- Self-hosted runtime to run and inspect agent workflows [heymrun/heym](https://github.com/heymrun/heym) ☆`1,925`
+- Composes and deploys AI runtimes on a C++ engine [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) ☆`19,848`
+- Workbench for evals, RAG, agents, and fine-tuning [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln) ☆`5,342`
+- Self-hosted runtime to run and inspect agent workflows [heymrun/heym](https://github.com/heymrun/heym) ☆`1,537`
 - Client for Baidu AppBuilder models, components, RAG, and workflows [baidubce/app-builder](https://github.com/baidubce/app-builder) ☆`587`
 - Manages a Letta server and talks to its agents [oculairmedia/Letta-MCP-server](https://github.com/oculairmedia/Letta-MCP-server) ☆`81`
 - Starts a CrewAI deployment and checks its status [crewAIInc/enterprise-mcp-server](https://github.com/crewAIInc/enterprise-mcp-server) ☆`60`
@@ -427,8 +428,8 @@
 <a id="aggregators--gateways--aggregators"></a>
 **Aggregators**
 
-- Runs many MCP servers behind one endpoint [mcpjungle/MCPJungle](https://github.com/mcpjungle/MCPJungle) ☆`1,659`
-- Unified MCP server aggregator [1mcp-app/agent](https://github.com/1mcp-app/agent) ☆`548`
+- Runs many MCP servers behind one endpoint [mcpjungle/MCPJungle](https://github.com/mcpjungle/MCPJungle) ☆`1,662`
+- Unified MCP server aggregator [1mcp-app/agent](https://github.com/1mcp-app/agent) ☆`549`
 - Create and run custom MCP servers on your own machines [boltmcp/boltmcp](https://github.com/boltmcp/boltmcp) ☆`374`
 - Lets an agent add and proxy other MCP servers [sitbon/magg](https://github.com/sitbon/magg) ☆`142`
 - Desktop manager for 14 AI clients and 9200+ MCP servers [folay-git/mcp-dock](https://github.com/folay-git/mcp-dock) ☆`131`
@@ -443,36 +444,36 @@
 <a id="aggregators--gateways--gateways--proxies"></a>
 **Gateways & Proxies**
 
-- Dynamic API gateway with an AI gateway as well [apache/apisix](https://github.com/apache/apisix) ☆`17,437`
+- Dynamic API gateway with an AI gateway as well [apache/apisix](https://github.com/apache/apisix) ☆`17,443`
 - API gateway for REST, GraphQL, gRPC, and MCP [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) ☆`10,911`
-- Gateway for models, MCP, and agents, with failover [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,479`
-- Proxy in front of AI agents and MCP servers [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ☆`6,861`
-- Gateway and registry in front of MCP, A2A and REST APIs [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) ☆`5,015`
+- Gateway for models, MCP, and agents, with failover [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,501`
+- Proxy in front of AI agents and MCP servers [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ☆`6,891`
+- Gateway and registry in front of MCP, A2A and REST APIs [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) ☆`5,024`
 - Serves MCP tools as an OpenAPI HTTP API [open-webui/mcpo](https://github.com/open-webui/mcpo) ☆`4,448`
-- Runs stdio MCP servers over HTTP, SSE, or WebSockets [supercorp-ai/supergateway](https://github.com/supercorp-ai/supergateway) ☆`3,068`
-- Self-hosted gateway to connect and operate MCP servers [samanhappy/mcphub](https://github.com/samanhappy/mcphub) ☆`2,904`
+- Runs stdio MCP servers over HTTP, SSE, or WebSockets [supercorp-ai/supergateway](https://github.com/supercorp-ai/supergateway) ☆`3,073`
+- Self-hosted gateway to connect and operate MCP servers [samanhappy/mcphub](https://github.com/samanhappy/mcphub) ☆`2,912`
 - Bridges stdio and Streamable HTTP or SSE, both ways [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) ☆`2,862`
-- Runtime and gateway for deploying MCP servers in containers [stacklok/toolhive](https://github.com/stacklok/toolhive) ☆`2,393`
-- Turns existing APIs and MCP servers into MCP endpoints [AmoyLab/Unla](https://github.com/AmoyLab/Unla) ☆`2,276`
-- CLI plugin that runs MCP servers from the Docker catalog [docker/mcp-gateway](https://github.com/docker/mcp-gateway) ☆`1,671`
+- Runtime and gateway for deploying MCP servers in containers [stacklok/toolhive](https://github.com/stacklok/toolhive) ☆`2,395`
+- Turns existing APIs and MCP servers into MCP endpoints [AmoyLab/Unla](https://github.com/AmoyLab/Unla) ☆`2,275`
+- CLI plugin that runs MCP servers from the Docker catalog [docker/mcp-gateway](https://github.com/docker/mcp-gateway) ☆`1,672`
 - GraphQL federation gateway, in maintenance until May 2026 [grafbase/grafbase](https://github.com/grafbase/grafbase) ☆`1,226`
-- MCP gateway and registry with OAuth [agentic-community/mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) ☆`1,097`
-- Self-hosted gateway from REST, SOAP, GraphQL, and SQL [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp) ☆`881`
-- Aggregates several MCP servers behind one HTTP endpoint [tbxark/mcp-proxy](https://github.com/tbxark/mcp-proxy) ☆`757`
-- Governs outbound API and agent traffic, with live metrics [TheLunarCompany/lunar](https://github.com/TheLunarCompany/lunar) ☆`510`
-- Federates MCP servers and holds new tools until review [smart-mcp-proxy/mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go) ☆`459`
+- MCP gateway and registry with OAuth [agentic-community/mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) ☆`1,100`
+- Self-hosted gateway from REST, SOAP, GraphQL, and SQL [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp) ☆`883`
+- Aggregates several MCP servers behind one HTTP endpoint [tbxark/mcp-proxy](https://github.com/tbxark/mcp-proxy) ☆`758`
+- Governs outbound API and agent traffic, with live metrics [TheLunarCompany/lunar](https://github.com/TheLunarCompany/lunar) ☆`511`
+- Federates MCP servers and holds new tools until review [smart-mcp-proxy/mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go) ☆`460`
 - Control plane to connect tools, run agents and track spend [decocms/studio](https://github.com/decocms/studio) ☆`422`
 - Routes MCP servers and model providers through one endpoint [Nexus-Router/nexus](https://github.com/Nexus-Router/nexus) ☆`440`
 - Plugin gateway that orchestrates other MCP servers [lasso-security/mcp-gateway](https://github.com/lasso-security/mcp-gateway) ☆`404`
 - HTTP and SSE proxy for MCP servers that speak stdio [punkpeye/mcp-proxy](https://github.com/punkpeye/mcp-proxy) ☆`300`
 - Queries a GraphQL or REST API, then post-processes in SQL [agoda-com/api-agent](https://github.com/agoda-com/api-agent) ☆`302`
-- Checks coding-agent configs and hosts a local MCP gateway [btsouth/toolport](https://github.com/btsouth/toolport) ☆`251`
+- Checks coding-agent configs and hosts a local MCP gateway [btsouth/toolport](https://github.com/btsouth/toolport) ☆`252`
 - Rust AI gateway with routing, guardrails, cache and limits [api7/aisix](https://github.com/api7/aisix) ☆`254`
+- Turns an existing HTTP service into an MCP endpoint [sxhxliang/mcp-access-point](https://github.com/sxhxliang/mcp-access-point) ☆`187`
 - OAuth bridge from Claude.ai to a self-hosted OpenClaw assistant [freema/openclaw-mcp](https://github.com/freema/openclaw-mcp) ☆`187`
 - Type-safe remote access to MCP servers [ssut/Remote-MCP](https://github.com/ssut/Remote-MCP) ☆`207`
 - One proxy in front of several MCP resource servers [adamwattis/mcp-proxy-server](https://github.com/adamwattis/mcp-proxy-server) ☆`201`
 - Local gateway that adds Context7 only when needed [agiletec-inc/airis-mcp-gateway](https://github.com/agiletec-inc/airis-mcp-gateway) ☆`170`
-- Turns an existing HTTP service into an MCP endpoint [sxhxliang/mcp-access-point](https://github.com/sxhxliang/mcp-access-point) ☆`187`
 - Searches, installs, and proxies other MCP servers [nacos-group/nacos-mcp-router](https://github.com/nacos-group/nacos-mcp-router) ☆`182`
 - Proxy that runs agent tool calls under a policy [wanaku-ai/wanaku](https://github.com/wanaku-ai/wanaku) ☆`139`
 - Exposes a task-sized toolset from many MCP servers [toolprint/hypertool-mcp](https://github.com/toolprint/hypertool-mcp) ☆`156`
@@ -485,7 +486,7 @@
 - Hosts local tools, forwards others, and shrinks the tool list [Rendeverance/toolfunnel](https://github.com/Rendeverance/toolfunnel) ☆`42`
 - Runs MCP servers as containers, with one HTTP gateway [phildougherty/mcp-compose](https://github.com/phildougherty/mcp-compose) ☆`58`
 - Routes a coding prompt to the local skills that fit [bshea-1/Routed](https://github.com/bshea-1/Routed) ☆`31`
-- Self-hosted gateway for model routing, RAG, guardrails and traces [Cognipeer/console](https://github.com/Cognipeer/console) ☆`28`
+- Self-hosted gateway for model routing, RAG, guardrails and traces [Cognipeer/console](https://github.com/Cognipeer/console) ☆`27`
 - Gateway that reveals MCP tools gradually, to save context [Consiliency/pmcp](https://github.com/Consiliency/pmcp) ☆`24`
 - Routes connected tools through one gateway, with audit [fastn-ai/fastn-mcp](https://github.com/fastn-ai/fastn-mcp) ☆`23`
 - OAuth gateway in front of MCP servers [webrix-ai/secure-mcp-gateway](https://github.com/webrix-ai/secure-mcp-gateway) ☆`22`
@@ -500,25 +501,23 @@
 <a id="aggregators--gateways--platforms--registries"></a>
 **Platforms & Registries**
 
-- Community registry of MCP servers [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) ☆`7,572`
-- Enterprise AI guardrails, registry, gateway, and orchestrator [archestra-ai/archestra](https://github.com/archestra-ai/archestra) ☆`4,490`
-- Catalog of official Microsoft MCP servers [microsoft/mcp](https://github.com/microsoft/mcp) ☆`3,941`
-- One MCP URL behind SSO, with per-user OAuth and an audit log [metorial/metorial](https://github.com/metorial/metorial) ☆`3,389`
+- Community registry of MCP servers [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) ☆`7,578`
+- Enterprise AI guardrails, registry, gateway, and orchestrator [archestra-ai/archestra](https://github.com/archestra-ai/archestra) ☆`4,491`
+- Catalog of official Microsoft MCP servers [microsoft/mcp](https://github.com/microsoft/mcp) ☆`3,943`
+- One MCP URL behind SSO, with per-user OAuth and an audit log [metorial/metorial](https://github.com/metorial/metorial) ☆`3,393`
 - Directory of MCP servers at mcp.so [chatmcp/mcpso](https://github.com/chatmcp/mcpso) ☆`2,127`
-- Curated list of remote MCP servers [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) ☆`1,249`
-- Official Docker MCP registry [docker/mcp-registry](https://github.com/docker/mcp-registry) ☆`601`
-- Governs models, MCP servers, and agent access for an org [obot-platform/obot](https://github.com/obot-platform/obot) ☆`1,283`
-- Installs MCP servers once and shares them with clients [pathintegral-institute/mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh) ☆`1,033`
+- Curated list of remote MCP servers [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) ☆`1,252`
+- Governs models, MCP servers, and agent access for an org [obot-platform/obot](https://github.com/obot-platform/obot) ☆`1,285`
+- Installs MCP servers once and shares them with clients [pathintegral-institute/mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh) ☆`1,036`
 - Manages MCP servers and exposes them on one endpoint [ravitemer/mcp-hub](https://github.com/ravitemer/mcp-hub) ☆`531`
 - Finds and installs agent skills and MCP apps from VS Code [VikashLoomba/copilot-mcp](https://github.com/VikashLoomba/copilot-mcp) ☆`506`
-- Ranked list of MCP servers, updated weekly [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers) ☆`334`
+- Ranked list of MCP servers, updated weekly [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers) ☆`348`
 - Recommends an MCP server for a described task [liuyoshio/mcp-compass](https://github.com/liuyoshio/mcp-compass) ☆`259`
 - Curated list of MCP servers for crypto [badkk/awesome-crypto-mcp-servers](https://github.com/badkk/awesome-crypto-mcp-servers) ☆`149`
 - Org-wide skills, tools, permissions and identity for agents [Bevel-Software/Hexis](https://github.com/Bevel-Software/Hexis) ☆`141`
 - CLI for discovering MCP server capabilities [rust-mcp-stack/mcp-discovery](https://github.com/rust-mcp-stack/mcp-discovery) ☆`90`
 - Installs an MCP server into major AI clients [matthewdcage/cursor-mcp-installer](https://github.com/matthewdcage/cursor-mcp-installer) ☆`75`
 - Activates personas, skills, and templates from a local portfolio [DollhouseMCP/mcp-server](https://github.com/DollhouseMCP/mcp-server) ☆`50`
-- Calls 130+ SaaS actions through the Paragon ActionKit API [useparagon/paragon-mcp](https://github.com/useparagon/paragon-mcp) ☆`48`
 - Finds MCP servers and configures them on this machine [particlefuture/1mcpserver](https://github.com/particlefuture/1mcpserver) ☆`54`
 - One access key for commercial APIs, skills, and MCP servers [aiagenta2z/onekey-gateway](https://github.com/aiagenta2z/onekey-gateway) ☆`53`
 - Lists free tiers and prices for developer infrastructure [robhunter/agentdeals](https://github.com/robhunter/agentdeals) ☆`27`
@@ -537,47 +536,47 @@
 <a id="browser-automation--browser-tools"></a>
 **Browser Tools**
 
-- AI browser agent as an MCP server and a web UI [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) ☆`32,863`
-- Automates browser workflows with vision, on top of Playwright [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,693`
-- Chrome extension that gives an agent the open browser [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) ☆`12,594`
-- Lets an AI app drive the signed-in Chrome on this computer [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) ☆`7,497`
-- Playwright web page content fetching [jae-jae/fetcher-mcp](https://github.com/jae-jae/fetcher-mcp) ☆`1,088`
+- AI browser agent as an MCP server and a web UI [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) ☆`32,875`
+- Automates browser workflows with vision, on top of Playwright [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,703`
+- Chrome extension that gives an agent the open browser [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) ☆`12,600`
+- Lets an AI app drive the signed-in Chrome on this computer [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) ☆`7,499`
+- Playwright web page content fetching [jae-jae/fetcher-mcp](https://github.com/jae-jae/fetcher-mcp) ☆`1,087`
 - Browser agent that can hand control back to a person [LvcidPsyche/auto-browser](https://github.com/LvcidPsyche/auto-browser) ☆`929`
 - Drives a browser with the browser-use library [kontext-security/browser-use-mcp-server](https://github.com/kontext-security/browser-use-mcp-server) ☆`849`
-- Sends a pointed-at DOM element to the coding agent [etsd-tech/mcp-pointer](https://github.com/etsd-tech/mcp-pointer) ☆`599`
-- Drives a new browser or an existing Chrome window [merajmehrabi/puppeteer-mcp-server](https://github.com/merajmehrabi/puppeteer-mcp-server) ☆`492`
-- Drives a browser through Selenium WebDriver [angiejones/mcp-selenium](https://github.com/angiejones/mcp-selenium) ☆`431`
+- Sends a pointed-at DOM element to the coding agent [etsd-tech/mcp-pointer](https://github.com/etsd-tech/mcp-pointer) ☆`600`
+- Drives a new browser or an existing Chrome window [merajmehrabi/puppeteer-mcp-server](https://github.com/merajmehrabi/puppeteer-mcp-server) ☆`491`
+- Drives a browser through Selenium WebDriver [angiejones/mcp-selenium](https://github.com/angiejones/mcp-selenium) ☆`433`
 - Opens tabs and reads page text through a Firefox extension [eyalzh/browser-control-mcp](https://github.com/eyalzh/browser-control-mcp) ☆`370`
-- Drives the signed-in Chrome from the DOM, for an agent [fullselfbrowsing/FSB](https://github.com/fullselfbrowsing/FSB) ☆`210`
+- Drives the signed-in Chrome from the DOM, for an agent [fullselfbrowsing/FSB](https://github.com/fullselfbrowsing/FSB) ☆`211`
 - Hosts a Chrome session an agent can hand back to a person [julianosig/easi.run](https://github.com/julianosig/easi.run) ☆`210`
 - Connects an agent to the Perplexity Comet browser [hanzili/comet-mcp](https://github.com/hanzili/comet-mcp) ☆`183`
 - Lets a person mark a web UI and send that to an agent [onllm-dev/onUI](https://github.com/onllm-dev/onUI) ☆`110`
-- Controls isolated Chromium profiles for multi-user tests [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) ☆`83`
+- Controls isolated Chromium profiles for multi-user tests [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) ☆`91`
 - Pauses a signed-in Chrome task to ask the person, then continues [agent360dev/browser-mcp](https://github.com/agent360dev/browser-mcp) ☆`71`
+- Runs one browser-use task in a fresh browser session [JovaniPink/mcp-browser-use](https://github.com/JovaniPink/mcp-browser-use) ☆`64`
 - Drives the Chrome already open, with its existing logins [ofershap/real-browser-mcp](https://github.com/ofershap/real-browser-mcp) ☆`63`
-- Runs one browser-use task in a fresh browser session [JovaniPink/mcp-browser-use](https://github.com/JovaniPink/mcp-browser-use) ☆`63`
 - Lets an assistant drive the local browsers [ndthanhdev/mcp-browser-kit](https://github.com/ndthanhdev/mcp-browser-kit) ☆`57`
-- Lets Codex and Claude Code drive the Chrome already in use [BeatAPI/BeatBrowser](https://github.com/BeatAPI/BeatBrowser) ☆`55`
+- Lets Codex and Claude Code drive the Chrome already in use [BeatAPI/BeatBrowser](https://github.com/BeatAPI/BeatBrowser) ☆`57`
 - Stealth Chrome for agents over CDP, without Playwright [acunningham-ship-it/veilbrowser](https://github.com/acunningham-ship-it/veilbrowser) ☆`51`
 - Drives browsers and mobile apps through WebdriverIO [webdriverio/mcp](https://github.com/webdriverio/mcp) ☆`47`
-- Solves CAPTCHAs and collects web data for an agent [2captcha/2captcha-mcp](https://github.com/2captcha/2captcha-mcp) ☆`47`
+- Solves CAPTCHAs and collects web data for an agent [2captcha/2captcha-mcp](https://github.com/2captcha/2captcha-mcp) ☆`48`
 - Lets Claude Desktop drive a browser and run JavaScript [imprvhub/mcp-browser-agent](https://github.com/imprvhub/mcp-browser-agent) ☆`43`
 - Fetches a login-protected page after the person approves [ymw0407/auth-fetch-mcp](https://github.com/ymw0407/auth-fetch-mcp) ☆`36`
 - Web scraping with AI-driven interaction handling [djannot/puppeteer-vision-mcp](https://github.com/djannot/puppeteer-vision-mcp) ☆`49`
 - Self-hosted stealth browser an agent can see and drive [autokeren/ghostfox](https://github.com/autokeren/ghostfox) ☆`26`
 - Manages GoLogin browser profiles, proxies, and fingerprints [gologinapp/gologin-mcp](https://github.com/gologinapp/gologin-mcp) ☆`24`
+- Puts hover labels on page elements, with no extension [mcpware/ui-annotator-mcp](https://github.com/mcpware/ui-annotator-mcp) ☆`22`
 - Drives Chrome over CDP from a Rust library [BB-fat/browser-use-rs](https://github.com/BB-fat/browser-use-rs) ☆`44`
 - Browser automation that uses semantic snapshots, not raw HTML [drisplabs/browser-mcp](https://github.com/drisplabs/browser-mcp) ☆`19`
 - Records a logged-in browser task and replays it without a model [LeonTing1010/tap](https://github.com/LeonTing1010/tap) ☆`19`
 - Drives Zen Browser over a WebSocket, without Selenium [sh6drack/zen-mcp](https://github.com/sh6drack/zen-mcp) ☆`34`
 - Browses without Chrome, and can hand off to a real browser [protostatis/unbrowser](https://github.com/protostatis/unbrowser) ☆`19`
-- Puts hover labels on page elements, with no extension [mcpware/ui-annotator-mcp](https://github.com/mcpware/ui-annotator-mcp) ☆`22`
 
 <a id="browser-automation--cloud-services"></a>
 **Cloud Services**
 
-- Cloud browsers and a Playwright framework for agents [nottelabs/notte](https://github.com/nottelabs/notte) ☆`2,129`
-- Scrapes pages and runs browser agents in Hyperbrowser [hyperbrowserai/mcp](https://github.com/hyperbrowserai/mcp) ☆`792`
+- Cloud browsers and a Playwright framework for agents [nottelabs/notte](https://github.com/nottelabs/notte) ☆`2,132`
+- Scrapes pages and runs browser agents in Hyperbrowser [hyperbrowserai/mcp](https://github.com/hyperbrowserai/mcp) ☆`791`
 - Runs and debugs BrowserStack tests from the editor [browserstack/mcp-server](https://github.com/browserstack/mcp-server) ☆`155`
 - Runs cloud browsers on Kernel [kernel/kernel-mcp-server](https://github.com/kernel/kernel-mcp-server) ☆`40`
 - Exposes the Browserless scraper API to an agent [browserless/browserless-mcp](https://github.com/browserless/browserless-mcp) ☆`19`
@@ -585,22 +584,22 @@
 <a id="browser-automation--devtools"></a>
 **DevTools**
 
-- Lets a coding agent inspect and drive live Chrome [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`63,802`
-- Streams console, network, and screenshots from Chrome [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) ☆`7,348`
-- Lets an agent browse and debug pages in Firefox [mozilla/firefox-mcp](https://github.com/mozilla/firefox-mcp) ☆`683`
-- Drives the signed-in Safari through AppleScript [achiya-automation/safari-mcp](https://github.com/achiya-automation/safari-mcp) ☆`257`
+- Lets a coding agent inspect and drive live Chrome [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`63,865`
+- Streams console, network, and screenshots from Chrome [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) ☆`7,349`
+- Lets an agent browse and debug pages in Firefox [mozilla/firefox-mcp](https://github.com/mozilla/firefox-mcp) ☆`684`
+- Drives the signed-in Safari through AppleScript [achiya-automation/safari-mcp](https://github.com/achiya-automation/safari-mcp) ☆`258`
 
 <a id="browser-automation--playwright"></a>
 **Playwright**
 
-- Lets an agent drive pages through accessibility snapshots [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`41,114`
+- Lets an agent drive pages through accessibility snapshots [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`41,156`
 - Drives pages with Playwright and can emit test code [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) ☆`5,685`
-- Drives pages, takes screenshots, and runs JavaScript [VikashLoomba/MCP-Server-Playwright](https://github.com/VikashLoomba/MCP-Server-Playwright) ☆`297`
+- Drives pages, takes screenshots, and runs JavaScript [VikashLoomba/MCP-Server-Playwright](https://github.com/VikashLoomba/MCP-Server-Playwright) ☆`298`
 - Runs Playwright MCP tools on CloakBrowser Chromium [swimmwatch/cloakbrowser-mcp](https://github.com/swimmwatch/cloakbrowser-mcp) ☆`192`
 - Clicks, fills, and screenshots a page [blackwhite084/playwright-plus-python-mcp](https://github.com/blackwhite084/playwright-plus-python-mcp) ☆`187`
 - Records a browser page as a GIF or video [mcpware/pagecast](https://github.com/mcpware/pagecast) ☆`57`
-- Sample of Azure OpenAI browsing through Playwright [kimtth/mcp-aoai-web-browsing](https://github.com/kimtth/mcp-aoai-web-browsing) ☆`35`
 - Browses headless with Playwright and returns the page [random-robbie/mcp-web-browser](https://github.com/random-robbie/mcp-web-browser) ☆`27`
+- Sample of Azure OpenAI browsing through Playwright [kimtth/mcp-aoai-web-browsing](https://github.com/kimtth/mcp-aoai-web-browsing) ☆`35`
 - Drives a page with Playwright and Greasemonkey scripts [robertheadley/chrome-debug-mcp](https://github.com/robertheadley/chrome-debug-mcp) ☆`45`
 - Drives pages with Playwright from Python [twolven/mcp-server-puppeteer-py](https://github.com/twolven/mcp-server-puppeteer-py) ☆`19`
 ## CLI Tools
@@ -609,20 +608,20 @@
 <a id="cli-tools--shell"></a>
 **Shell**
 
-- Gives agents desktop drivers, sandboxes, and computer-use benchmarks [trycua/cua](https://github.com/trycua/cua) ☆`35,992`
-- Lets an agent use the Windows desktop, files, and apps [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ☆`12,980`
-- Searches files, edits them, and runs commands [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,627`
-- Calls MCP servers from TypeScript or the command line [openclaw/mcporter](https://github.com/openclaw/mcporter) ☆`5,171`
-- Turns an MCP, OpenAPI, or GraphQL server into a CLI [knowsuchagency/mcp2cli](https://github.com/knowsuchagency/mcp2cli) ☆`2,457`
-- CLI for calling MCP servers over stdio or HTTP [f/mcptools](https://github.com/f/mcptools) ☆`1,637`
-- Runs SSH commands and transfers files on a remote host [classfang/ssh-mcp-server](https://github.com/classfang/ssh-mcp-server) ☆`1,142`
-- Runs SSH commands on Linux hosts, with approval [tufantunc/ssh-mcp](https://github.com/tufantunc/ssh-mcp) ☆`958`
-- Translates bash to PowerShell and runs it on Windows [20000419/fauxnix](https://github.com/20000419/fauxnix) ☆`829`
-- Runs SSH commands and copies files, with approval [bvisible/mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager) ☆`577`
+- Gives agents desktop drivers, sandboxes, and computer-use benchmarks [trycua/cua](https://github.com/trycua/cua) ☆`36,156`
+- Lets an agent use the Windows desktop, files, and apps [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ☆`13,019`
+- Searches files, edits them, and runs commands [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,639`
+- Calls MCP servers from TypeScript or the command line [openclaw/mcporter](https://github.com/openclaw/mcporter) ☆`5,173`
+- Turns an MCP, OpenAPI, or GraphQL server into a CLI [knowsuchagency/mcp2cli](https://github.com/knowsuchagency/mcp2cli) ☆`2,459`
+- CLI for calling MCP servers over stdio or HTTP [f/mcptools](https://github.com/f/mcptools) ☆`1,638`
+- Runs SSH commands and transfers files on a remote host [classfang/ssh-mcp-server](https://github.com/classfang/ssh-mcp-server) ☆`1,146`
+- Runs SSH commands on Linux hosts, with approval [tufantunc/ssh-mcp](https://github.com/tufantunc/ssh-mcp) ☆`962`
+- Translates bash to PowerShell and runs it on Windows [20000419/fauxnix](https://github.com/20000419/fauxnix) ☆`828`
+- Runs SSH commands and copies files, with approval [bvisible/mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager) ☆`578`
 - Runs commands in the current iTerm session [ferrislucas/iterm-mcp](https://github.com/ferrislucas/iterm-mcp) ☆`574`
-- Shares one skill and MCP set across agents, with smaller schemas [activeing123/mcptoon](https://github.com/activeing123/mcptoon) ☆`452`
+- Shares one skill and MCP set across agents, with smaller schemas [activeing123/mcptoon](https://github.com/activeing123/mcptoon) ☆`454`
 - CLI that lists and calls tools on an MCP server [wong2/mcp-cli](https://github.com/wong2/mcp-cli) ☆`446`
-- Gives a model control of the local desktop [domdomegg/computer-use-mcp](https://github.com/domdomegg/computer-use-mcp) ☆`417`
+- Gives a model control of the local desktop [domdomegg/computer-use-mcp](https://github.com/domdomegg/computer-use-mcp) ☆`418`
 - Desktop control from screen text and accessibility names [AmrDab/clawdcursor](https://github.com/AmrDab/clawdcursor) ☆`410`
 - Typed Linux admin actions with an audit log and rollback [lacs-project/sysknife](https://github.com/lacs-project/sysknife) ☆`369`
 - Reads and controls tmux panes, and can run commands there [nickgnd/tmux-mcp](https://github.com/nickgnd/tmux-mcp) ☆`307`
@@ -632,7 +631,7 @@
 - Controls the mouse and keyboard and reads the screen with OCR [AB498/computer-control-mcp](https://github.com/AB498/computer-control-mcp) ☆`179`
 - Gives an agent Android environments to develop and test on [babelcloud/gbox](https://github.com/babelcloud/gbox) ☆`184`
 - Runs allowlisted commands and flags in one directory [MladenSU/cli-mcp-server](https://github.com/MladenSU/cli-mcp-server) ☆`176`
-- Local shell history that also records what agents ran [AppachiTech/suvadu](https://github.com/AppachiTech/suvadu) ☆`137`
+- Local shell history that also records what agents ran [AppachiTech/suvadu](https://github.com/AppachiTech/suvadu) ☆`136`
 - Runs file and git tools, with a raw shell only if enabled [sonirico/mcp-shell](https://github.com/sonirico/mcp-shell) ☆`115`
 - Runs show commands and guarded config through pyATS [automateyournetwork/pyATS_MCP](https://github.com/automateyournetwork/pyATS_MCP) ☆`92`
 - Manages SSH hosts from a terminal UI and an MCP server [danmartuszewski/hop](https://github.com/danmartuszewski/hop) ☆`64`
@@ -664,13 +663,13 @@
 <a id="cli-tools--local-mac"></a>
 **Local Mac**
 
-- Exposes calendar, mail, messages, files, and other Mac apps [mattt/iMCP](https://github.com/mattt/iMCP) ☆`2,095`
+- Exposes calendar, mail, messages, files, and other Mac apps [mattt/iMCP](https://github.com/mattt/iMCP) ☆`2,097`
 - Controls a local or remote Mac desktop [baryhuang/mcp-remote-macos-use](https://github.com/baryhuang/mcp-remote-macos-use) ☆`493`
 - Runs AppleScript to control the Mac [peakmojo/applescript-mcp](https://github.com/peakmojo/applescript-mcp) ☆`467`
 - Runs AppleScript for calendars, files, and notifications [joshrutkowski/applescript-mcp](https://github.com/joshrutkowski/applescript-mcp) ☆`398`
-- Uses AppleScript or iCloud for mail, calendar, notes, and messages [MrGo2/icloud-mcp](https://github.com/MrGo2/icloud-mcp) ☆`103`
-- Lets an assistant use Mac apps, files, the terminal, and the browser [bulutarkan/mac-mcp](https://github.com/bulutarkan/mac-mcp) ☆`104`
-- Connects local mail, chat, files, and Office for agents [colibird-ai/local-mcp-releases](https://github.com/colibird-ai/local-mcp-releases) ☆`89`
+- Uses AppleScript or iCloud for mail, calendar, notes, and messages [MrGo2/icloud-mcp](https://github.com/MrGo2/icloud-mcp) ☆`104`
+- Lets an assistant use Mac apps, files, the terminal, and the browser [bulutarkan/mac-mcp](https://github.com/bulutarkan/mac-mcp) ☆`106`
+- Connects local mail, chat, files, and Office for agents [colibird-ai/local-mcp-releases](https://github.com/colibird-ai/local-mcp-releases) ☆`90`
 - Controls the macOS mouse and keyboard through SwiftAutoGUI [NakaokaRei/swift-mcp-gui](https://github.com/NakaokaRei/swift-mcp-gui) ☆`61`
 - Uses Mail, Calendar, Reminders, Messages, and other Mac apps [JonathanRReed/Apple-MCPs](https://github.com/JonathanRReed/Apple-MCPs) ☆`45`
 - Lets a coding agent launch, drive, and debug a native GUI app [fixed-width/glass](https://github.com/fixed-width/glass) ☆`33`
@@ -680,13 +679,13 @@
 <a id="crm--erp--crm"></a>
 **CRM**
 
-- CRM for companies, people and deals that an agent can update [relaticle/relaticle](https://github.com/relaticle/relaticle) ☆`1,974`
+- CRM for companies, people and deals that an agent can update [relaticle/relaticle](https://github.com/relaticle/relaticle) ☆`1,977`
 - Queries and edits Salesforce records, metadata, and Apex [tsmztech/mcp-server-salesforce](https://github.com/tsmztech/mcp-server-salesforce) ☆`168`
 - Runs SOQL and SOSL queries and edits Salesforce records [smn2gnt/MCP-Salesforce](https://github.com/smn2gnt/MCP-Salesforce) ☆`180`
 - Creates and reads HubSpot contacts, companies, and activity [baryhuang/mcp-hubspot](https://github.com/baryhuang/mcp-hubspot) ☆`129`
 - Connects an agent to SaaS apps through Maton [maton-ai/agent-toolkit](https://github.com/maton-ai/agent-toolkit) ☆`50`
 - Reads and edits Dynamics 365 F&O data, metadata, and reports [mafzaal/d365fo-client](https://github.com/mafzaal/d365fo-client) ☆`42`
-- Keeps a founder's CRM, tasks, ledger, feeds, and memory [OurThinkTank/founders-os](https://github.com/OurThinkTank/founders-os) ☆`24`
+- Keeps a founder's CRM, tasks, ledger, feeds, and memory [OurThinkTank/founders-os](https://github.com/OurThinkTank/founders-os) ☆`25`
 - Reads and edits any Salesforce object, and can back it up [AiondaDotCom/mcp-salesforce](https://github.com/AiondaDotCom/mcp-salesforce) ☆`17`
 - Reads and edits Dynamics 365 accounts [srikanth-paladugula/mcp-dynamics365-server](https://github.com/srikanth-paladugula/mcp-dynamics365-server) ☆`23`
 - Reads Attio company records and writes company notes [hmk/attio-mcp-server](https://github.com/hmk/attio-mcp-server) ☆`16`
@@ -694,7 +693,7 @@
 <a id="crm--erp--erp"></a>
 **ERP**
 
-- Gives agents access to Odoo, with writes that need approval [erpipe-org/mcp-odoo](https://github.com/erpipe-org/mcp-odoo) ☆`443`
+- Gives agents access to Odoo, with writes that need approval [erpipe-org/mcp-odoo](https://github.com/erpipe-org/mcp-odoo) ☆`442`
 - Reads and edits Odoo records, and can run workflow actions [ivnvxd/mcp-server-odoo](https://github.com/ivnvxd/mcp-server-odoo) ☆`425`
 - Reads and edits records in a 1C:Enterprise database [infaton/MCP35](https://github.com/infaton/MCP35) ☆`48`
 - Runs NetSuite SuiteQL, reports, and saved searches [dsvantien/netsuite-mcp-server](https://github.com/dsvantien/netsuite-mcp-server) ☆`21`
@@ -704,7 +703,7 @@
 <a id="cloud--infrastructure--aws"></a>
 **AWS**
 
-- Collects specialized MCP servers for AWS services [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,035`
+- Collects specialized MCP servers for AWS services [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,039`
 - Blocks wasteful AWS spend in IaC and in a live account [towardsthecloud/cloudburn](https://github.com/towardsthecloud/cloudburn) ☆`1,801`
 - Reads AWS Cost Explorer spend and Bedrock usage [aarora79/aws-cost-explorer-mcp-server](https://github.com/aarora79/aws-cost-explorer-mcp-server) ☆`127`
 - Runs S3 and DynamoDB operations and logs them [rishikavikondala/mcp-server-aws](https://github.com/rishikavikondala/mcp-server-aws) ☆`128`
@@ -717,11 +716,11 @@
 <a id="cloud--infrastructure--cloud-platforms"></a>
 **Cloud Platforms**
 
-- Lists Google's official MCP servers and Cloud examples [google/mcp](https://github.com/google/mcp) ☆`4,776`
-- Exposes separate MCP servers for Cloudflare products [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) ☆`4,544`
-- Calls the Cloudflare API from a small code-mode tool set [cloudflare/mcp](https://github.com/cloudflare/mcp) ☆`1,270`
-- Runs CloudBase databases, functions, and storage [TencentCloudBase/CloudBase-AI-Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) ☆`1,180`
-- Lets an agent run gcloud commands [googleapis/gcloud-mcp](https://github.com/googleapis/gcloud-mcp) ☆`968`
+- Lists Google's official MCP servers and Cloud examples [google/mcp](https://github.com/google/mcp) ☆`4,780`
+- Exposes separate MCP servers for Cloudflare products [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) ☆`4,545`
+- Calls the Cloudflare API from a small code-mode tool set [cloudflare/mcp](https://github.com/cloudflare/mcp) ☆`1,276`
+- Runs CloudBase databases, functions, and storage [TencentCloudBase/CloudBase-AI-Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) ☆`1,179`
+- Lets an agent run gcloud commands [googleapis/gcloud-mcp](https://github.com/googleapis/gcloud-mcp) ☆`969`
 - Deploys apps to Cloud Run and reads their logs [GoogleCloudPlatform/cloud-run-mcp](https://github.com/GoogleCloudPlatform/cloud-run-mcp) ☆`643`
 - Exposes Cloudflare Worker methods as MCP tools [cloudflare/workers-mcp](https://github.com/cloudflare/workers-mcp) ☆`648`
 - Shares Volcengine MCP servers for its cloud products [volcengine/mcp-server](https://github.com/volcengine/mcp-server) ☆`336`
@@ -729,7 +728,7 @@
 - Calls the Hostinger API, hosted or from this package [hostinger/mcp](https://github.com/hostinger/mcp) ☆`184`
 - Queries and edits Google Cloud resources [eniayomi/gcp-mcp](https://github.com/eniayomi/gcp-mcp) ☆`199`
 - Manages ECS, RDS, OSS, and VPC on Alibaba Cloud [aliyun/alibaba-cloud-ops-mcp-server](https://github.com/aliyun/alibaba-cloud-ops-mcp-server) ☆`139`
-- Manages Hetzner servers, volumes, firewalls, and SSH keys [dkruyt/mcp-hetzner](https://github.com/dkruyt/mcp-hetzner) ☆`161`
+- Manages Hetzner servers, volumes, firewalls, and SSH keys [dkruyt/mcp-hetzner](https://github.com/dkruyt/mcp-hetzner) ☆`162`
 - Manages Heroku apps through the Heroku CLI [heroku/heroku-mcp-server](https://github.com/heroku/heroku-mcp-server) ☆`83`
 - Queries cloud costs, tags, and usage in Vantage [vantage-sh/vantage-mcp-server](https://github.com/vantage-sh/vantage-mcp-server) ☆`86`
 - Answers cloud cost questions from FinOps playbooks [OptimNow/cloud-finops-skills](https://github.com/OptimNow/cloud-finops-skills) ☆`80`
@@ -753,17 +752,17 @@
 <a id="cloud--infrastructure--kubernetes"></a>
 **Kubernetes**
 
-- Shows Kubernetes issues and topology, and serves them over MCP [skyhook-io/radar](https://github.com/skyhook-io/radar) ☆`4,457`
-- Manages Kubernetes and OpenShift resources and Helm [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) ☆`2,329`
+- Shows Kubernetes issues and topology, and serves them over MCP [skyhook-io/radar](https://github.com/skyhook-io/radar) ☆`4,476`
+- Manages Kubernetes and OpenShift resources and Helm [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) ☆`2,337`
 - Manages Kubernetes resources from a kubeconfig [Flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) ☆`1,622`
-- Manages Kubernetes workloads and Helm through chat [rohitg00/kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server) ☆`976`
+- Manages Kubernetes workloads and Helm through chat [rohitg00/kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server) ☆`977`
 - Routes and manages MCP servers running on Kubernetes [microsoft/mcp-gateway](https://github.com/microsoft/mcp-gateway) ☆`942`
-- Runs a multi-cluster Kubernetes dashboard with built-in MCP [weibaohui/k8m](https://github.com/weibaohui/k8m) ☆`903`
+- Runs a multi-cluster Kubernetes dashboard with built-in MCP [weibaohui/k8m](https://github.com/weibaohui/k8m) ☆`902`
 - Manages Argo CD applications [argoproj-labs/mcp-for-argocd](https://github.com/argoproj-labs/mcp-for-argocd) ☆`621`
 - Lists and edits Kubernetes resources, pods, and logs [strowk/mcp-k8s-go](https://github.com/strowk/mcp-k8s-go) ☆`383`
 - Recommends Kubernetes deploys and remediates issues [vfarcic/dot-ai](https://github.com/vfarcic/dot-ai) ☆`338`
 - Reads and edits Kubernetes resources and pod logs [reza-gholizade/k8s-mcp-server](https://github.com/reza-gholizade/k8s-mcp-server) ☆`192`
-- Runs a multi-cluster Kubernetes dashboard [kubestellar/console](https://github.com/kubestellar/console) ☆`157`
+- Runs a multi-cluster Kubernetes dashboard [kubestellar/console](https://github.com/kubestellar/console) ☆`158`
 - Reads and edits Kubernetes resources and Helm releases [silenceper/mcp-k8s](https://github.com/silenceper/mcp-k8s) ☆`152`
 - Offers a Go SDK for Kubernetes calls and an MCP server [weibaohui/kom](https://github.com/weibaohui/kom) ☆`150`
 - Lists and applies Kubernetes resources and runs commands in pods [StacklokLabs/mkp](https://github.com/StacklokLabs/mkp) ☆`60`
@@ -779,7 +778,7 @@
 <a id="cloud--infrastructure--virtualization--iac"></a>
 **Virtualization & IaC**
 
-- Reads Terraform providers, modules, and HCP workspaces [hashicorp/terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server) ☆`1,570`
+- Reads Terraform providers, modules, and HCP workspaces [hashicorp/terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server) ☆`1,571`
 - Plans and applies local Terraform and reads registry data [nwiizo/tfmcp](https://github.com/nwiizo/tfmcp) ☆`372`
 - Calls Portainer for environments, GitOps, Docker, and Kubernetes [portainer/portainer-mcp](https://github.com/portainer/portainer-mcp) ☆`242`
 - Searches Docker Hub images and manages repositories [docker/hub-mcp](https://github.com/docker/hub-mcp) ☆`173`
@@ -787,7 +786,7 @@
 - Manages virtual machines on ESXi and vCenter [bright8192/esxi-mcp-server](https://github.com/bright8192/esxi-mcp-server) ☆`65`
 - Inspects Nomad jobs, nodes, and variables, and can change them [kocierik/mcp-nomad](https://github.com/kocierik/mcp-nomad) ☆`61`
 - Reads one OpenStack project and can change it when enabled [call518/MCP-OpenStack-Ops](https://github.com/call518/MCP-OpenStack-Ops) ☆`55`
-- Manages containerd containers and images through CRI [jokemanfire/mcp-containerd](https://github.com/jokemanfire/mcp-containerd) ☆`53`
+- Manages containerd containers and images through CRI [jokemanfire/mcp-containerd](https://github.com/jokemanfire/mcp-containerd) ☆`54`
 - Creates Proxmox VMs and containers and manages snapshots [felhen-ai/mcp-proxmox](https://github.com/felhen-ai/mcp-proxmox) ☆`20`
 - Deploys a static website onto 1Panel [ruibaby/1Panel-mcp](https://github.com/ruibaby/1Panel-mcp) ☆`36`
 - Runs Ansible playbooks and roles against an inventory [bsahane/mcp-ansible](https://github.com/bsahane/mcp-ansible) ☆`30`
@@ -799,23 +798,23 @@
 <a id="communication--messaging--apple-messages"></a>
 **Apple Messages**
 
-- Searches, reads, and sends macOS Messages [carterlasalle/mac_messages_mcp](https://github.com/carterlasalle/mac_messages_mcp) ☆`347`
+- Searches, reads, and sends macOS Messages [carterlasalle/mac_messages_mcp](https://github.com/carterlasalle/mac_messages_mcp) ☆`348`
 - Queries iMessage chats and attachments [hannesrudolph/imessage-query-fastmcp-mcp-server](https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server) ☆`86`
 - Reads the local iMessage database and can search contacts [wyattjoh/imessage-mcp](https://github.com/wyattjoh/imessage-mcp) ☆`29`
 
 <a id="communication--messaging--email"></a>
 **Email**
 
-- Organizes a Gmail or Outlook inbox and drafts replies [elie222/inbox-zero](https://github.com/elie222/inbox-zero) ☆`13,391`
+- Organizes a Gmail or Outlook inbox and drafts replies [elie222/inbox-zero](https://github.com/elie222/inbox-zero) ☆`13,392`
 - Gives an agent an inbox it can read and send from [Atomic-Mail/atomic-mail-agentic](https://github.com/Atomic-Mail/atomic-mail-agentic) ☆`261`
-- Reads, searches, sends, and files mail over IMAP and SMTP [codefuturist/email-mcp](https://github.com/codefuturist/email-mcp) ☆`183`
+- Reads, searches, sends, and files mail over IMAP and SMTP [codefuturist/email-mcp](https://github.com/codefuturist/email-mcp) ☆`184`
 - Searches, moves, and sends mail on a JMAP server [wyattjoh/jmap-mcp](https://github.com/wyattjoh/jmap-mcp) ☆`180`
 - Reads and sends mail over IMAP, SMTP, EWS, and Graph [tecnologicachile/mail-mcp](https://github.com/tecnologicachile/mail-mcp) ☆`131`
 - Reads and sends Fastmail mail, contacts, and calendar [MadLlama25/fastmail-mcp](https://github.com/MadLlama25/fastmail-mcp) ☆`131`
-- Searches, drafts, and sends Proton Mail via Bridge [googlarz/proton-mail-bridge-client](https://github.com/googlarz/proton-mail-bridge-client) ☆`106`
+- Searches, drafts, and sends Proton Mail via Bridge [googlarz/proton-mail-bridge-client](https://github.com/googlarz/proton-mail-bridge-client) ☆`109`
 - Searches, reads, and sends mail [ZilongXue/claude-post](https://github.com/ZilongXue/claude-post) ☆`113`
-- Searches the full text of Apple Mail, including large mailboxes [imdinu/apple-mail-mcp](https://github.com/imdinu/apple-mail-mcp) ☆`79`
-- Manages Nylas mail, calendar, and contacts from the CLI or MCP [nylas/cli](https://github.com/nylas/cli) ☆`85`
+- Searches the full text of Apple Mail, including large mailboxes [imdinu/apple-mail-mcp](https://github.com/imdinu/apple-mail-mcp) ☆`80`
+- Manages Nylas mail, calendar, and contacts from the CLI or MCP [nylas/cli](https://github.com/nylas/cli) ☆`86`
 - Exposes the hosted AgentMail tool catalog [agentmail-to/agentmail-mcp](https://github.com/agentmail-to/agentmail-mcp) ☆`73`
 - Sends Mailgun mail and manages domains, routes, and templates [mailgun/mailgun-mcp-server](https://github.com/mailgun/mailgun-mcp-server) ☆`66`
 - Sends and tests mail through Mailtrap, including sandboxes [mailtrap/mailtrap-mcp](https://github.com/mailtrap/mailtrap-mcp) ☆`66`
@@ -827,7 +826,7 @@
 - Searches Apple Mail's own index, sends mail, and triages by plan [parasxos/apple-mail-mcp](https://github.com/parasxos/apple-mail-mcp) ☆`44`
 - Gives an agent approved access to mail, calendar, and files [adecubed/gigamail](https://github.com/adecubed/gigamail) ☆`41`
 - Reads and sends Gmail without storing credentials locally [baryhuang/mcp-headless-gmail](https://github.com/baryhuang/mcp-headless-gmail) ☆`55`
-- Reads and sends Gmail, Outlook, iCloud, and IMAP from one server [marlinjai/email-mcp](https://github.com/marlinjai/email-mcp) ☆`28`
+- Reads and sends Gmail, Outlook, iCloud, and IMAP from one server [marlinjai/email-mcp](https://github.com/marlinjai/email-mcp) ☆`29`
 - Serves read-only IMAP mail from a local notmuch index [wildsurfer/your-mail-mcp](https://github.com/wildsurfer/your-mail-mcp) ☆`22`
 - Expose IMAP mail operations as tools for an AI assistant [langmail/imap-mcp](https://github.com/langmail/imap-mcp) ☆`16`
 - Sends plain or HTML email with attachments over SMTP [egyptianego17/email-mcp-server](https://github.com/egyptianego17/email-mcp-server) ☆`28`
@@ -836,11 +835,11 @@
 <a id="communication--messaging--messengers"></a>
 **Messengers**
 
-- Searches and sends personal WhatsApp chats, including media [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) ☆`7,068`
-- Searches, drafts, and sends Telegram chats, media, and contacts [chigwell/telegram-mcp](https://github.com/chigwell/telegram-mcp) ☆`2,257`
+- Searches and sends personal WhatsApp chats, including media [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) ☆`7,081`
+- Searches, drafts, and sends Telegram chats, media, and contacts [chigwell/telegram-mcp](https://github.com/chigwell/telegram-mcp) ☆`2,261`
 - Sends text and flex messages from a LINE Official Account [line/line-bot-mcp-server](https://github.com/line/line-bot-mcp-server) ☆`818`
 - Lists Telegram dialogs, reads messages, and sends drafts [chaindead/telegram-mcp](https://github.com/chaindead/telegram-mcp) ☆`356`
-- Reads Telegram dialogs and unread messages [sparfenyuk/mcp-telegram](https://github.com/sparfenyuk/mcp-telegram) ☆`193`
+- Reads Telegram dialogs and unread messages [sparfenyuk/mcp-telegram](https://github.com/sparfenyuk/mcp-telegram) ☆`192`
 - Runs a personal Telegram account, self-hosted or hosted [mcp-telegram/mcp-telegram](https://github.com/mcp-telegram/mcp-telegram) ☆`85`
 - Lets local Claude Code answer about a repo from Telegram [areweai/tsgram-mcp](https://github.com/areweai/tsgram-mcp) ☆`88`
 - Exposes eight Telegram tools over HTTP or stdio [leshchenko1979/fast-mcp-telegram](https://github.com/leshchenko1979/fast-mcp-telegram) ☆`51`
@@ -866,11 +865,11 @@
 <a id="communication--messaging--team-chat"></a>
 **Team Chat**
 
-- Reads Slack channels and DMs and posts only when enabled [korotovsky/slack-mcp-server](https://github.com/korotovsky/slack-mcp-server) ☆`1,932`
-- Sends Discord messages and manages channels, categories, and webhooks [SaseQ/discord-mcp](https://github.com/SaseQ/discord-mcp) ☆`655`
+- Reads Slack channels and DMs and posts only when enabled [korotovsky/slack-mcp-server](https://github.com/korotovsky/slack-mcp-server) ☆`1,933`
+- Sends Discord messages and manages channels, categories, and webhooks [SaseQ/discord-mcp](https://github.com/SaseQ/discord-mcp) ☆`657`
 - Sends and reads Discord channel messages [v-3/discordmcp](https://github.com/v-3/discordmcp) ☆`250`
 - Sends Discord messages, manages roles, and can time a user out [hanweg/mcp-discord](https://github.com/hanweg/mcp-discord) ☆`169`
-- Searches Discourse topics and posts, and can write when enabled [discourse/discourse-mcp](https://github.com/discourse/discourse-mcp) ☆`82`
+- Searches Discourse topics and posts, and can write when enabled [discourse/discourse-mcp](https://github.com/discourse/discourse-mcp) ☆`83`
 - Reads and posts Slack channels and threads through a bot [zencoderai/slack-mcp-server](https://github.com/zencoderai/slack-mcp-server) ☆`75`
 - Moderates Discord and manages roles, channels, forums, and events [PaSympa/discord-mcp](https://github.com/PaSympa/discord-mcp) ☆`50`
 - Reads Slack from a Chrome session, including files and canvases [jtalk22/slack-mcp-server](https://github.com/jtalk22/slack-mcp-server) ☆`33`
@@ -880,7 +879,7 @@
 <a id="communication--messaging--voice--telephony"></a>
 **Voice & Telephony**
 
-- Joins Google Meet, Zoom, or Teams and speaks or chats in the call [joinly-ai/joinly](https://github.com/joinly-ai/joinly) ☆`583`
+- Joins Google Meet, Zoom, or Teams and speaks or chats in the call [joinly-ai/joinly](https://github.com/joinly-ai/joinly) ☆`582`
 - Calls a US business and returns outcome, transcript, and recording [voygr-tech/placecall](https://github.com/voygr-tech/placecall) ☆`123`
 - Rings an iPhone or Android phone and returns the spoken answer [radres/call-me](https://github.com/radres/call-me) ☆`52`
 - Inspects Asterisk or FreeSWITCH and can place calls when enabled [ictinnovations/pbx-mcp](https://github.com/ictinnovations/pbx-mcp) ☆`20`
@@ -895,7 +894,7 @@
 <a id="data--analytics--aiml-platforms"></a>
 **AI/ML Platforms**
 
-- Evaluates the quality of AI data, models, and apps [MigoXLab/dingo](https://github.com/MigoXLab/dingo) ☆`771`
+- Evaluates the quality of AI data, models, and apps [MigoXLab/dingo](https://github.com/MigoXLab/dingo) ☆`772`
 - Searches the Hugging Face Hub and calls Gradio apps [huggingface/hf-mcp-server](https://github.com/huggingface/hf-mcp-server) ☆`332`
 - Invokes Dify workflows by their app keys [YanxingLiu/dify-mcp-server](https://github.com/YanxingLiu/dify-mcp-server) ☆`278`
 - Summarizes text, pages, PDFs, and EPUB books with Gemini [0xshellming/mcp-summarizer](https://github.com/0xshellming/mcp-summarizer) ☆`166`
@@ -936,12 +935,12 @@
 <a id="data--analytics--data-platforms"></a>
 **Data Platforms**
 
-- Edits Power BI semantic models from an agent [microsoft/powerbi-modeling-mcp](https://github.com/microsoft/powerbi-modeling-mcp) ☆`1,334`
+- Edits Power BI semantic models from an agent [microsoft/powerbi-modeling-mcp](https://github.com/microsoft/powerbi-modeling-mcp) ☆`1,336`
 - Queries dbt models and runs jobs, SQL, and the CLI [dbt-labs/dbt-mcp](https://github.com/dbt-labs/dbt-mcp) ☆`626`
 - Queries Tableau data and browses workbooks and views [tableau/tableau-mcp](https://github.com/tableau/tableau-mcp) ☆`392`
-- Inspects Spark jobs in the History Server [kubeflow/mcp-apache-spark-history-server](https://github.com/kubeflow/mcp-apache-spark-history-server) ☆`213`
+- Inspects Spark jobs in the History Server [kubeflow/mcp-apache-spark-history-server](https://github.com/kubeflow/mcp-apache-spark-history-server) ☆`214`
 - Queries Fabric Eventhouse and manages Eventstreams [microsoft/fabric-rti-mcp](https://github.com/microsoft/fabric-rti-mcp) ☆`136`
-- Searches DataHub assets and traces their lineage [acryldata/mcp-server-datahub](https://github.com/acryldata/mcp-server-datahub) ☆`86`
+- Searches DataHub assets and traces their lineage [acryldata/mcp-server-datahub](https://github.com/acryldata/mcp-server-datahub) ☆`87`
 - Exposes Keboola storage, SQL, and job triggers [keboola/mcp-server](https://github.com/keboola/mcp-server) ☆`84`
 - Manages DataWorks resources via the Open API [aliyun/alibabacloud-dataworks-mcp-server](https://github.com/aliyun/alibabacloud-dataworks-mcp-server) ☆`61`
 - Queries a ThoughtSpot instance and returns live answers [thoughtspot/mcp-server](https://github.com/thoughtspot/mcp-server) ☆`36`
@@ -958,11 +957,11 @@
 <a id="data--analytics--jupyter--notebooks"></a>
 **Jupyter & Notebooks**
 
-- Edits Jupyter notebooks and runs their cells [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) ☆`1,342`
+- Edits Jupyter notebooks and runs their cells [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) ☆`1,345`
 - Drives Jupyter Notebook 6: insert, run, and read cells [jjsantos01/jupyter-notebook-mcp](https://github.com/jjsantos01/jupyter-notebook-mcp) ☆`128`
 - Creates, edits, and reads local Jupyter notebook files [UsamaK98/python-notebook-mcp](https://github.com/UsamaK98/python-notebook-mcp) ☆`46`
-- Controls Colab notebooks and can assign a GPU [SebastianGilPinzon/colab-mcp](https://github.com/SebastianGilPinzon/colab-mcp) ☆`25`
 - Reads, edits, and runs cells in Jupyter or JupyterLab [ihrpr/mcp-server-jupyter](https://github.com/ihrpr/mcp-server-jupyter) ☆`33`
+- Controls Colab notebooks and can assign a GPU [SebastianGilPinzon/colab-mcp](https://github.com/SebastianGilPinzon/colab-mcp) ☆`25`
 
 <a id="data--analytics--visualization"></a>
 **Visualization**
@@ -982,7 +981,7 @@
 <a id="databases--analytics--warehouses"></a>
 **Analytics & Warehouses**
 
-- Queries ClickHouse and can write when that is enabled [ClickHouse/mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse) ☆`931`
+- Queries ClickHouse and can write when that is enabled [ClickHouse/mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse) ☆`933`
 - Runs SQL on DuckDB files, S3, or MotherDuck [motherduckdb/mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) ☆`548`
 - Runs Snowflake SQL and reads schema context [isaacwasserman/mcp-snowflake-server](https://github.com/isaacwasserman/mcp-snowflake-server) ☆`186`
 - Queries DuckDB and can create tables [ktanaka101/mcp-server-duckdb](https://github.com/ktanaka101/mcp-server-duckdb) ☆`178`
@@ -999,27 +998,27 @@
 <a id="databases--cache--key-value"></a>
 **Cache & Key-Value**
 
-- Stores, searches, and caches data in Redis [redis/mcp-redis](https://github.com/redis/mcp-redis) ☆`648`
+- Stores, searches, and caches data in Redis [redis/mcp-redis](https://github.com/redis/mcp-redis) ☆`651`
 - Creates Redis Cloud databases and lists subscriptions [redis/mcp-redis-cloud](https://github.com/redis/mcp-redis-cloud) ☆`43`
 - Gets and sets keys in Redis or MemoryDB [prajwalnayak7/mcp-server-redis](https://github.com/prajwalnayak7/mcp-server-redis) ☆`25`
 
 <a id="databases--database-platforms"></a>
 **Database Platforms**
 
-- Provides a realtime database, auth, storage, and presence [instantdb/instant](https://github.com/instantdb/instant) ☆`10,592`
-- Connects assistants to Supabase projects and databases [supabase/mcp](https://github.com/supabase/mcp) ☆`3,059`
-- Manages Neon Postgres databases through its API [neondatabase/mcp-server-neon](https://github.com/neondatabase/mcp-server-neon) ☆`673`
-- Branches PlanetScale databases and opens deploy requests [planetscale/cli](https://github.com/planetscale/cli) ☆`676`
+- Provides a realtime database, auth, storage, and presence [instantdb/instant](https://github.com/instantdb/instant) ☆`10,591`
+- Connects assistants to Supabase projects and databases [supabase/mcp](https://github.com/supabase/mcp) ☆`3,061`
+- Manages Neon Postgres databases through its API [neondatabase/mcp-server-neon](https://github.com/neondatabase/mcp-server-neon) ☆`674`
+- Branches PlanetScale databases and opens deploy requests [planetscale/cli](https://github.com/planetscale/cli) ☆`677`
 - Manages Firestore, Storage, and Firebase users [gannonh/firebase-mcp](https://github.com/gannonh/firebase-mcp) ☆`247`
-- Reads and inserts Supabase rows; still a demo [coleam00/supabase-mcp](https://github.com/coleam00/supabase-mcp) ☆`195`
-- Calls Appwrite databases, users, functions, and storage [appwrite/mcp](https://github.com/appwrite/mcp) ☆`72`
+- Reads and inserts Supabase rows; still a demo [coleam00/supabase-mcp](https://github.com/coleam00/supabase-mcp) ☆`196`
+- Calls Appwrite databases, users, functions, and storage [appwrite/mcp](https://github.com/appwrite/mcp) ☆`73`
 - Manages Aiven services, including Postgres and Kafka [Aiven-Open/mcp-aiven](https://github.com/Aiven-Open/mcp-aiven) ☆`28`
 - Manages Nile databases, tenants, users, and auth [niledatabase/nile-mcp-server](https://github.com/niledatabase/nile-mcp-server) ☆`19`
 
 <a id="databases--graph-databases"></a>
 **Graph Databases**
 
-- Ships Neo4j servers for Cypher, memory, and Aura [neo4j-contrib/mcp-neo4j](https://github.com/neo4j-contrib/mcp-neo4j) ☆`999`
+- Ships Neo4j servers for Cypher, memory, and Aura [neo4j-contrib/mcp-neo4j](https://github.com/neo4j-contrib/mcp-neo4j) ☆`1,000`
 - Builds agent memory and GraphRAG on Memgraph [memgraph/ai-toolkit](https://github.com/memgraph/ai-toolkit) ☆`121`
 - Runs Neo4j graph algorithms for data science [neo4j-contrib/gds-agent](https://github.com/neo4j-contrib/gds-agent) ☆`102`
 - Queries FalkorDB with OpenCypher and can write [FalkorDB/FalkorDB-MCPServer](https://github.com/FalkorDB/FalkorDB-MCPServer) ☆`43`
@@ -1030,13 +1029,13 @@
 <a id="databases--multi-database-tools"></a>
 **Multi-Database Tools**
 
-- Connects agents to databases and hosts custom tools [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) ☆`17,267`
+- Connects agents to databases and hosts custom tools [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) ☆`17,280`
 - Serves REST and MCP on an existing Postgres or MySQL [prest/prest](https://github.com/prest/prest) ☆`4,643`
-- Runs SQL on Postgres, MySQL, SQL Server, and more [bytebase/dbhub](https://github.com/bytebase/dbhub) ☆`4,150`
+- Runs SQL on Postgres, MySQL, SQL Server, and more [bytebase/dbhub](https://github.com/bytebase/dbhub) ☆`4,157`
 - Queries apps, files, and databases with SQL [julien040/anyquery](https://github.com/julien040/anyquery) ☆`1,796`
 - Stores shared records, docs, and skills for agents [busabase/busabase](https://github.com/busabase/busabase) ☆`929`
 - Exposes a database through MCP or OpenAPI [centralmind/gateway](https://github.com/centralmind/gateway) ☆`552`
-- Queries several databases and can open a transaction [FreePeak/db-mcp-server](https://github.com/FreePeak/db-mcp-server) ☆`490`
+- Queries several databases and can open a transaction [FreePeak/db-mcp-server](https://github.com/FreePeak/db-mcp-server) ☆`491`
 - Lists SQLAlchemy tables and reads their schema [runekaagaard/mcp-alchemy](https://github.com/runekaagaard/mcp-alchemy) ☆`422`
 - Queries SQLite, SQL Server, Postgres, and MySQL [executeautomation/mcp-database-server](https://github.com/executeautomation/mcp-database-server) ☆`410`
 - Turns questions into SQL for a connected database [XGenerationLab/xiyan_mcp_server](https://github.com/XGenerationLab/xiyan_mcp_server) ☆`238`
@@ -1072,22 +1071,22 @@
 <a id="databases--sql-databases"></a>
 **SQL Databases**
 
-- Checks Postgres health, tunes indexes, and runs SQL [crystaldba/postgres-mcp](https://github.com/crystaldba/postgres-mcp) ☆`3,546`
-- Queries MySQL and writes only when that is enabled [benborla/mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) ☆`2,244`
-- Lists MySQL tables and runs SELECT or DML [designcomputer/mysql_mcp_server](https://github.com/designcomputer/mysql_mcp_server) ☆`1,430`
+- Checks Postgres health, tunes indexes, and runs SQL [crystaldba/postgres-mcp](https://github.com/crystaldba/postgres-mcp) ☆`3,551`
+- Queries MySQL and writes only when that is enabled [benborla/mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) ☆`2,246`
+- Lists MySQL tables and runs SELECT or DML [designcomputer/mysql_mcp_server](https://github.com/designcomputer/mysql_mcp_server) ☆`1,431`
 - Asks a Postgres database in plain language [subnetmarco/pgmcp](https://github.com/subnetmarco/pgmcp) ☆`543`
-- Ships reference MCP servers for Oracle products [oracle/mcp](https://github.com/oracle/mcp) ☆`493`
+- Ships reference MCP servers for Oracle products [oracle/mcp](https://github.com/oracle/mcp) ☆`494`
 - Lists SQL Server tables and runs SQL, writes if enabled [RichardHan/mssql_mcp_server](https://github.com/RichardHan/mssql_mcp_server) ☆`407`
 - Queries Apache Doris and inspects the cluster, read-only [apache/doris-mcp-server](https://github.com/apache/doris-mcp-server) ☆`363`
 - Runs MySQL SQL and checks locks, health, and plans [wenb1n-dev/mysql_mcp_server_pro](https://github.com/wenb1n-dev/mysql_mcp_server_pro) ☆`249`
-- Runs StarRocks SQL and can chart the result [StarRocks/mcp-server-starrocks](https://github.com/StarRocks/mcp-server-starrocks) ☆`198`
+- Runs StarRocks SQL and can chart the result [StarRocks/mcp-server-starrocks](https://github.com/StarRocks/mcp-server-starrocks) ☆`199`
 - Manages Postgres and starts in read-only mode [HenkDz/postgresql-mcp-server](https://github.com/HenkDz/postgresql-mcp-server) ☆`204`
 - Inspects Postgres locks, bloat, and slow queries [call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) ☆`165`
 - Connects to MySQL and runs SELECT or writes [f4ww4z/mcp-mysql-server](https://github.com/f4ww4z/mcp-mysql-server) ☆`171`
 - Sends text-to-SQL only the tables the caller may read [ashishsinha1602/schemagate](https://github.com/ashishsinha1602/schemagate) ☆`131`
 - Runs Trino SQL and lists catalogs, schemas, and tables [tuannvm/mcp-trino](https://github.com/tuannvm/mcp-trino) ☆`128`
 - Ships OceanBase servers for SQL and cluster ops [oceanbase/awesome-oceanbase-mcp](https://github.com/oceanbase/awesome-oceanbase-mcp) ☆`112`
-- Reads and writes a SQLite database [jparkerweb/mcp-sqlite](https://github.com/jparkerweb/mcp-sqlite) ☆`131`
+- Reads and writes a SQLite database [jparkerweb/mcp-sqlite](https://github.com/jparkerweb/mcp-sqlite) ☆`130`
 - Runs read-only SQL on SQLite [hannesrudolph/sqlite-explorer-fastmcp-mcp-server](https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server) ☆`106`
 - Queries Teradata and can profile, chart, and administer [Teradata/teradata-mcp-server](https://github.com/Teradata/teradata-mcp-server) ☆`60`
 - Manages Alibaba Cloud RDS instances [aliyun/alibabacloud-rds-openapi-mcp-server](https://github.com/aliyun/alibabacloud-rds-openapi-mcp-server) ☆`55`
@@ -1118,13 +1117,13 @@
 - Explores SQL Server schema and runs queries and procedures [ian-cowley/MCPSqlServer](https://github.com/ian-cowley/MCPSqlServer) ☆`19`
 - Connects to a TiDB Cloud database [c4pt0r/mcp-server-tidb](https://github.com/c4pt0r/mcp-server-tidb) ☆`23`
 - Runs read-only SQL on MySQL [dave-wind/mysql-mcp-server](https://github.com/dave-wind/mysql-mcp-server) ☆`16`
+- Runs read-only SQL on MariaDB [abel9851/mcp-server-mariadb](https://github.com/abel9851/mcp-server-mariadb) ☆`20`
 - Lists Trino tables and runs SQL [Dataring-engineering/mcp-server-trino](https://github.com/Dataring-engineering/mcp-server-trino) ☆`18`
-- Runs read-only SQL on MariaDB [abel9851/mcp-server-mariadb](https://github.com/abel9851/mcp-server-mariadb) ☆`19`
 
 <a id="databases--search-engines"></a>
 **Search Engines**
 
-- Searches Elasticsearch and runs ES|QL [elastic/mcp-server-elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) ☆`748`
+- Searches Elasticsearch and runs ES|QL [elastic/mcp-server-elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) ☆`750`
 - Searches Elasticsearch or OpenSearch indices [cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) ☆`326`
 - Searches OpenSearch indices and mappings [opensearch-project/opensearch-mcp-server-py](https://github.com/opensearch-project/opensearch-mcp-server-py) ☆`163`
 - Searches Solr collections and can index documents [apache/solr-mcp](https://github.com/apache/solr-mcp) ☆`24`
@@ -1133,11 +1132,11 @@
 <a id="databases--spreadsheets--no-code"></a>
 **Spreadsheets & No-Code**
 
-- Builds no-code databases, apps, and agents on shared data [baserow/baserow](https://github.com/baserow/baserow) ☆`6,561`
-- Creates and edits Excel files with no Excel app [haris-musa/excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) ☆`4,429`
-- Lists and edits Google Sheets in Drive [xing5/mcp-google-sheets](https://github.com/xing5/mcp-google-sheets) ☆`1,028`
-- Reads and writes Excel cells, formulas, and sheets [negokaz/excel-mcp-server](https://github.com/negokaz/excel-mcp-server) ☆`1,050`
-- Drives installed Excel, including Power Query and DAX [sbroenne/mcp-server-excel](https://github.com/sbroenne/mcp-server-excel) ☆`995`
+- Builds no-code databases, apps, and agents on shared data [baserow/baserow](https://github.com/baserow/baserow) ☆`6,567`
+- Creates and edits Excel files with no Excel app [haris-musa/excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) ☆`4,431`
+- Lists and edits Google Sheets in Drive [xing5/mcp-google-sheets](https://github.com/xing5/mcp-google-sheets) ☆`1,030`
+- Reads and writes Excel cells, formulas, and sheets [negokaz/excel-mcp-server](https://github.com/negokaz/excel-mcp-server) ☆`1,051`
+- Drives installed Excel, including Power Query and DAX [sbroenne/mcp-server-excel](https://github.com/sbroenne/mcp-server-excel) ☆`996`
 - Reads and writes Airtable schemas and records [domdomegg/airtable-mcp-server](https://github.com/domdomegg/airtable-mcp-server) ☆`456`
 - Reads and writes Google Sheets [freema/mcp-gsheets](https://github.com/freema/mcp-gsheets) ☆`108`
 - Manages Airtable schema, comments, and webhooks [rashidazarang/airtable-mcp](https://github.com/rashidazarang/airtable-mcp) ☆`91`
@@ -1157,15 +1156,14 @@
 - Manages Confluent Kafka, Flink SQL, and schemas [confluentinc/mcp-confluent](https://github.com/confluentinc/mcp-confluent) ☆`172`
 - Creates Kafka topics and produces or consumes messages [kanapuli/mcp-kafka](https://github.com/kanapuli/mcp-kafka) ☆`82`
 - Manages RabbitMQ queues and exchanges, writes stay off [amazon-mq/mcp-server-rabbitmq](https://github.com/amazon-mq/mcp-server-rabbitmq) ☆`44`
-- Produces and consumes Kafka messages and manages topics [tuannvm/kafka-mcp-server](https://github.com/tuannvm/kafka-mcp-server) ☆`60`
 - TypeScript SDK that appends and reads S2 streams [s2-streamstore/s2-sdk-typescript](https://github.com/s2-streamstore/s2-sdk-typescript) ☆`37`
-- Manages Kafka Schema Registry schemas across registries [aywengo/kafka-schema-reg-mcp](https://github.com/aywengo/kafka-schema-reg-mcp) ☆`33`
+- Manages Kafka Schema Registry schemas across registries [aywengo/kafka-schema-reg-mcp](https://github.com/aywengo/kafka-schema-reg-mcp) ☆`32`
 
 <a id="databases--time-series--metrics"></a>
 **Time-Series & Metrics**
 
-- Stores metrics, logs, and traces in one engine [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) ☆`6,902`
-- Runs PromQL instant and range queries [pab1it0/prometheus-mcp-server](https://github.com/pab1it0/prometheus-mcp-server) ☆`529`
+- Stores metrics, logs, and traces in one engine [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) ☆`6,903`
+- Runs PromQL instant and range queries [pab1it0/prometheus-mcp-server](https://github.com/pab1it0/prometheus-mcp-server) ☆`528`
 - Queries and writes an InfluxDB v2 instance [idoru/influxdb-mcp-server](https://github.com/idoru/influxdb-mcp-server) ☆`53`
 - Runs IoTDB SQL in tree or table mode [apache/iotdb-mcp-server](https://github.com/apache/iotdb-mcp-server) ☆`40`
 - Connects to InfluxDB 3 Core, Enterprise, and Cloud [influxdata/influxdb3_mcp_server](https://github.com/influxdata/influxdb3_mcp_server) ☆`39`
@@ -1179,7 +1177,7 @@
 - Searches Milvus with vectors or full text [zilliztech/mcp-server-milvus](https://github.com/zilliztech/mcp-server-milvus) ☆`246`
 - Retrieves vectors and extracts text in Vectorize [vectorize-io/vectorize-mcp-server](https://github.com/vectorize-io/vectorize-mcp-server) ☆`116`
 - Creates Pinecone indexes and searches their records [pinecone-io/pinecone-mcp](https://github.com/pinecone-io/pinecone-mcp) ☆`73`
-- Searches code and git history in a local Qdrant [mhalder/qdrant-mcp-server](https://github.com/mhalder/qdrant-mcp-server) ☆`37`
+- Searches code and git history in a local Qdrant [mhalder/qdrant-mcp-server](https://github.com/mhalder/qdrant-mcp-server) ☆`36`
 - Searches and manages documents in Chroma [privetin/chroma](https://github.com/privetin/chroma) ☆`41`
 - Searches Chroma, Qdrant, MongoDB, Couchbase, or pgvector [Knuckles-Team/vector-mcp](https://github.com/Knuckles-Team/vector-mcp) ☆`16`
 - Defines tools in YAML and stores each call in Qdrant [p-funk/fegis](https://github.com/p-funk/fegis) ☆`24`
@@ -1189,13 +1187,13 @@
 <a id="developer-tools--api-tools"></a>
 **API Tools**
 
-- Exposes WordPress abilities as MCP tools [WordPress/mcp-adapter](https://github.com/WordPress/mcp-adapter) ☆`1,969`
+- Exposes WordPress abilities as MCP tools [WordPress/mcp-adapter](https://github.com/WordPress/mcp-adapter) ☆`1,970`
 - Fetches pages as Markdown, text, or a YouTube transcript [zcaceres/fetch-mcp](https://github.com/zcaceres/fetch-mcp) ☆`837`
 - Implements a JSON-RPC 2.0 client and server for Node.js [tedeh/jayson](https://github.com/tedeh/jayson) ☆`728`
 - Introspects a GraphQL API and runs queries [blurrah/mcp-graphql](https://github.com/blurrah/mcp-graphql) ☆`408`
 - Reads Postman collections, specs, and environments [postmanlabs/postman-mcp-server](https://github.com/postmanlabs/postman-mcp-server) ☆`339`
 - Exposes chosen GraphQL operations as MCP tools [apollographql/apollo-mcp-server](https://github.com/apollographql/apollo-mcp-server) ☆`323`
-- Manages Ghost posts, members, offers, and newsletters [MFYDev/ghost-mcp](https://github.com/MFYDev/ghost-mcp) ☆`251`
+- Manages Ghost posts, members, offers, and newsletters [MFYDev/ghost-mcp](https://github.com/MFYDev/ghost-mcp) ☆`252`
 - Creates and edits Postman collections and environments [delano/postman-mcp-server](https://github.com/delano/postman-mcp-server) ☆`158`
 - Calls any REST endpoint and inspects the response [dkmaker/mcp-rest-api](https://github.com/dkmaker/mcp-rest-api) ☆`104`
 - Runs Postman collections with Newman [shannonlal/mcp-postman](https://github.com/shannonlal/mcp-postman) ☆`84`
@@ -1219,26 +1217,26 @@
 <a id="developer-tools--cicd--devops"></a>
 **CI/CD & DevOps**
 
-- Debugs, edits, and validates n8n workflows [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ☆`23,410`
-- Works with Azure DevOps boards, repos, and pipelines [microsoft/azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp) ☆`2,116`
-- Lists, edits, and runs n8n workflows through the API [leonardsellem/n8n-mcp-server](https://github.com/leonardsellem/n8n-mcp-server) ☆`1,627`
+- Debugs, edits, and validates n8n workflows [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ☆`23,413`
+- Works with Azure DevOps boards, repos, and pipelines [microsoft/azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp) ☆`2,117`
+- Lists, edits, and runs n8n workflows through the API [leonardsellem/n8n-mcp-server](https://github.com/leonardsellem/n8n-mcp-server) ☆`1,628`
 - Runs scheduled agent skills on your GitHub Actions [aeonfun/diel-cloud](https://github.com/aeonfun/diel-cloud) ☆`807`
 - Deploys Compose stacks and inspects containers [ckreiling/mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) ☆`763`
-- Creates, manages, and runs n8n workflows [makafeli/n8n-workflow-builder](https://github.com/makafeli/n8n-workflow-builder) ☆`551`
+- Creates, manages, and runs n8n workflows [makafeli/n8n-workflow-builder](https://github.com/makafeli/n8n-workflow-builder) ☆`550`
+- Calls Azure DevOps Server and Services [Tiberriver256/mcp-server-azure-devops](https://github.com/Tiberriver256/mcp-server-azure-devops) ☆`409`
 - Deploys projects to EdgeOne Makers [TencentEdgeOne/edgeone-makers-mcp](https://github.com/TencentEdgeOne/edgeone-makers-mcp) ☆`440`
-- Calls Azure DevOps Server and Services [Tiberriver256/mcp-server-azure-devops](https://github.com/Tiberriver256/mcp-server-azure-devops) ☆`407`
 - Builds and monitors n8n workflows from chat [salacoste/mcp-n8n-workflow-builder](https://github.com/salacoste/mcp-n8n-workflow-builder) ☆`242`
-- Manages Yunxiao repos, pipelines, and tests [aliyun/alibabacloud-devops-mcp-server](https://github.com/aliyun/alibabacloud-devops-mcp-server) ☆`193`
+- Manages Yunxiao repos, pipelines, and tests [aliyun/alibabacloud-devops-mcp-server](https://github.com/aliyun/alibabacloud-devops-mcp-server) ☆`194`
 - Lists, pauses, and deletes Airflow DAGs [yangkyeongmo/mcp-server-apache-airflow](https://github.com/yangkyeongmo/mcp-server-apache-airflow) ☆`183`
 - Deploys a Compose app to your own cloud [DefangLabs/defang](https://github.com/DefangLabs/defang) ☆`170`
 - Compiles TypeScript in Bazel with rules for tsc [aspect-build/rules_ts](https://github.com/aspect-build/rules_ts) ☆`140`
-- Manages Harness pipelines, services, and GitOps [harness/mcp-server](https://github.com/harness/mcp-server) ☆`120`
+- Manages Harness pipelines, services, and GitOps [harness/mcp-server](https://github.com/harness/mcp-server) ☆`122`
 - Reads Buildkite pipelines, builds, jobs, and tests [buildkite/buildkite-mcp-server](https://github.com/buildkite/buildkite-mcp-server) ☆`57`
 - Inspects and triggers DAGs on Airflow 2 and 3 [call518/MCP-Airflow-API](https://github.com/call518/MCP-Airflow-API) ☆`54`
 - Reads Azure DevOps work items, repos, and boards [RyanCardin15/AzureDevOps-MCP](https://github.com/RyanCardin15/AzureDevOps-MCP) ☆`60`
 - Manages Bitrise apps, builds, and artifacts [bitrise-io/bitrise-mcp](https://github.com/bitrise-io/bitrise-mcp) ☆`44`
 - Builds and deploys ServiceNow apps with the Fluent SDK [modesty/fluent-mcp](https://github.com/modesty/fluent-mcp) ☆`35`
-- Serves LaunchDarkly flags for EU and Federal hosts [launchdarkly/mcp-server](https://github.com/launchdarkly/mcp-server) ☆`27`
+- Serves LaunchDarkly flags for EU and Federal hosts [launchdarkly/mcp-server](https://github.com/launchdarkly/mcp-server) ☆`28`
 - TypeScript feature-flag SDKs for web, mobile, Node, and OpenFeature [reflagcom/javascript](https://github.com/reflagcom/javascript) ☆`26`
 - Debugs Zuul failures, logs, and pipelines [imatza-rh/mcp-zuul](https://github.com/imatza-rh/mcp-zuul) ☆`22`
 - Administers n8n and builds workflows from a node catalog [leonardosepulvedat/mcp-n8n](https://github.com/leonardosepulvedat/mcp-n8n) ☆`22`
@@ -1253,23 +1251,23 @@
 <a id="developer-tools--code-analysis"></a>
 **Code Analysis**
 
-- Indexes code, docs, and infrastructure in one graph [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ☆`50,076`
-- Searches a codebase semantically for coding agents [zilliztech/claude-context](https://github.com/zilliztech/claude-context) ☆`12,778`
-- Indexes a repo for callers, health, and dead code [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ☆`8,617`
-- Finds duplicated code across more than 200 languages [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ☆`6,704`
-- Indexes a repo into a graph an agent can query [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) ☆`4,489`
-- Searches code by its AST from the command line [cocoindex-io/cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) ☆`3,014`
+- Indexes code, docs, and infrastructure in one graph [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ☆`50,105`
+- Searches a codebase semantically for coding agents [zilliztech/claude-context](https://github.com/zilliztech/claude-context) ☆`12,787`
+- Indexes a repo for callers, health, and dead code [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ☆`8,634`
+- Finds duplicated code across more than 200 languages [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ☆`6,706`
+- Indexes a repo into a graph an agent can query [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) ☆`4,490`
+- Searches code by its AST from the command line [cocoindex-io/cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) ☆`3,018`
 - Navigates code, rewrites shell commands, and stores memory [Mibayy/token-savior](https://github.com/Mibayy/token-savior) ☆`1,249`
-- Indexes a repository so a model can search the code [johnhuang316/code-index-mcp](https://github.com/johnhuang316/code-index-mcp) ☆`1,008`
-- Finds code locally and on GitHub and cites the lines [bgauryy/octocode](https://github.com/bgauryy/octocode) ☆`985`
-- Reads SonarQube issues and scans a snippet [SonarSource/sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) ☆`702`
-- Searches code semantically and traces symbol links [Muvon/octocode](https://github.com/Muvon/octocode) ☆`532`
+- Indexes a repository so a model can search the code [johnhuang316/code-index-mcp](https://github.com/johnhuang316/code-index-mcp) ☆`1,007`
+- Finds code locally and on GitHub and cites the lines [bgauryy/octocode](https://github.com/bgauryy/octocode) ☆`986`
+- Reads SonarQube issues and scans a snippet [SonarSource/sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) ☆`703`
+- Searches code semantically and traces symbol links [Muvon/octocode](https://github.com/Muvon/octocode) ☆`533`
 - Ranks files by dependencies and draws their graph [admica/FileScopeMCP](https://github.com/admica/FileScopeMCP) ☆`300`
 - Traces Go call graphs and the blast radius of a change [ozgurcd/gograph](https://github.com/ozgurcd/gograph) ☆`236`
 - Builds a framework-aware graph and shows change impact [nikolai-vysotskyi/trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) ☆`210`
 - Extracts public signatures and types from a codebase [janreges/ai-distiller](https://github.com/janreges/ai-distiller) ☆`178`
 - Grades a codebase and builds context for agents [paiml/paiml-mcp-agent-toolkit](https://github.com/paiml/paiml-mcp-agent-toolkit) ☆`176`
-- Sends an agent only the code it needs from the AST [toprakahmetaydogmus/TZeroAlgorithm](https://github.com/toprakahmetaydogmus/TZeroAlgorithm) ☆`167`
+- Sends an agent only the code it needs from the AST [toprakahmetaydogmus/TZeroAlgorithm](https://github.com/toprakahmetaydogmus/TZeroAlgorithm) ☆`170`
 - Diagrams Django and SQLAlchemy models and flags N+1 risk [FROWNINGdev/orm-lens](https://github.com/FROWNINGdev/orm-lens) ☆`117`
 - Parses, formats, and lints SQL in pure Go [ajitpratap0/GoSQLX](https://github.com/ajitpratap0/GoSQLX) ☆`127`
 - Runs CodeQL queries and decodes their results [JordyZomer/codeql-mcp](https://github.com/JordyZomer/codeql-mcp) ☆`148`
@@ -1321,7 +1319,7 @@
 <a id="developer-tools--debuggers"></a>
 **Debuggers**
 
-- Records an agent run and replays it offline [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ☆`1,265`
+- Records an agent run and replays it offline [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ☆`1,267`
 - Debugs a program through the VS Code debugger [jasonjmcghee/claude-debugs-for-you](https://github.com/jasonjmcghee/claude-debugs-for-you) ☆`517`
 - Reads and edits the memory of a running process [JeanExtreme002/PyMemoryEditor](https://github.com/JeanExtreme002/PyMemoryEditor) ☆`233`
 - Debugs ARM, RISC-V, and ESP32 through a probe [Adancurusul/embedded-debugger-mcp](https://github.com/Adancurusul/embedded-debugger-mcp) ☆`231`
@@ -1335,29 +1333,29 @@
 <a id="developer-tools--design--ui"></a>
 **Design & UI**
 
-- Sends a simplified Figma layout to the coding agent [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) ☆`16,451`
-- Reads and edits a Figma file through its plugin [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) ☆`7,168`
-- Reads shadcn/ui source, demos, and blocks [Jpisnice/shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server) ☆`3,127`
-- Turns Figma frames into code and writes the canvas back [awdr74100/figwright](https://github.com/awdr74100/figwright) ☆`1,748`
-- Reads Figma through the desktop app to avoid API caps [gethopp/figma-mcp-bridge](https://github.com/gethopp/figma-mcp-bridge) ☆`1,039`
+- Sends a simplified Figma layout to the coding agent [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) ☆`16,458`
+- Reads and edits a Figma file through its plugin [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) ☆`7,170`
+- Reads shadcn/ui source, demos, and blocks [Jpisnice/shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server) ☆`3,131`
+- Turns Figma frames into code and writes the canvas back [awdr74100/figwright](https://github.com/awdr74100/figwright) ☆`1,758`
+- Reads Figma through the desktop app to avoid API caps [gethopp/figma-mcp-bridge](https://github.com/gethopp/figma-mcp-bridge) ☆`1,040`
 - Supplies design systems, tokens, and UI reviews [marvkr/better-design](https://github.com/marvkr/better-design) ☆`636`
 - Adds accessible web components on top of HTML [public-ui/kolibri](https://github.com/public-ui/kolibri) ☆`293`
 - Reads MasterGo files as DSL for an agent [mastergo-design/mastergo-magic-mcp](https://github.com/mastergo-design/mastergo-magic-mcp) ☆`292`
 - Reads a Figma file and posts comments [MatthewDailey/figma-mcp](https://github.com/MatthewDailey/figma-mcp) ☆`217`
 - Reads Figma files, with writes still disabled [TimHolden/figma-mcp-server](https://github.com/TimHolden/figma-mcp-server) ☆`149`
-- Searches SVG icons and writes one into the repo [LeulAria/Aria-Icons](https://github.com/LeulAria/Aria-Icons) ☆`114`
+- Searches SVG icons and writes one into the repo [LeulAria/Aria-Icons](https://github.com/LeulAria/Aria-Icons) ☆`115`
 - Builds .icon bundles and renders Liquid Glass [ethbak/icon-composer-mcp](https://github.com/ethbak/icon-composer-mcp) ☆`82`
-- Builds a Tailwind palette from any color [bourhaouta/vscode-tailwindshades](https://github.com/bourhaouta/vscode-tailwindshades) ☆`79`
+- Builds a Tailwind palette from any color [bourhaouta/vscode-tailwindshades](https://github.com/bourhaouta/vscode-tailwindshades) ☆`78`
 - Extracts Storybook component HTML and styles [freema/mcp-design-system-extractor](https://github.com/freema/mcp-design-system-extractor) ☆`73`
 - Calls the Figma REST API, from files to webhooks [thirdstrandstudio/mcp-figma](https://github.com/thirdstrandstudio/mcp-figma) ☆`79`
 - Validates XAML and scaffolds Avalonia projects [decriptor/DilettoLabs.AvaloniaUI.MCP](https://github.com/decriptor/DilettoLabs.AvaloniaUI.MCP) ☆`39`
 - Guides Starwind UI v3 in Astro, React, Vue, and Svelte [starwind-ui/starwind-ui-mcp](https://github.com/starwind-ui/starwind-ui-mcp) ☆`35`
-- Searches real product screens and website design systems [uxkin/agent](https://github.com/uxkin/agent) ☆`30`
+- Searches real product screens and website design systems [uxkin/agent](https://github.com/uxkin/agent) ☆`31`
 - Pins review comments on a preview and blocks the merge [maple-kit/maple](https://github.com/maple-kit/maple) ☆`23`
 - Serves Flowbite components, themes, and Figma-to-code [themesberg/flowbite-mcp](https://github.com/themesberg/flowbite-mcp) ☆`42`
 - Lists Webflow sites and reads one site [kapilduraphe/webflow-mcp-server](https://github.com/kapilduraphe/webflow-mcp-server) ☆`21`
-- Builds and validates Adaptive Cards for Teams [VikrantSingh01/adaptive-cards-mcp](https://github.com/VikrantSingh01/adaptive-cards-mcp) ☆`33`
 - Turns brand files into tokens an agent can check [Brandcode-Studio/brandsystem-mcp](https://github.com/Brandcode-Studio/brandsystem-mcp) ☆`17`
+- Builds and validates Adaptive Cards for Teams [VikrantSingh01/adaptive-cards-mcp](https://github.com/VikrantSingh01/adaptive-cards-mcp) ☆`33`
 - Builds UI blocks and pages from FlyonUI [themeselection/flyonui-mcp](https://github.com/themeselection/flyonui-mcp) ☆`34`
 - Lists and installs shadcn/ui components and blocks [heilgar/shadcn-ui-mcp-server](https://github.com/heilgar/shadcn-ui-mcp-server) ☆`26`
 - Generate PlantUML Diagrams as PNG/SVG with Embedded Web Viewer [2niuhe/mcp_plantuml](https://github.com/2niuhe/mcp_plantuml) ☆`16`
@@ -1365,10 +1363,10 @@
 <a id="developer-tools--diagrams"></a>
 **Diagrams**
 
-- Draws and edits draw.io diagrams from chat [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,596`
-- Draws on a live Excalidraw canvas and exports it [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) ☆`2,757`
-- Draws cloud diagrams from a prompt or from Terraform [patrickchugh/terravision](https://github.com/patrickchugh/terravision) ☆`1,713`
-- Draws a Mermaid diagram and exports the picture [hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid) ☆`656`
+- Draws and edits draw.io diagrams from chat [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,610`
+- Draws on a live Excalidraw canvas and exports it [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) ☆`2,761`
+- Draws cloud diagrams from a prompt or from Terraform [patrickchugh/terravision](https://github.com/patrickchugh/terravision) ☆`1,712`
+- Draws a Mermaid diagram and exports the picture [hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid) ☆`657`
 - Designs a network and exports SVG and PowerPoint [cisco-open/network-sketcher](https://github.com/cisco-open/network-sketcher) ☆`434`
 - Turns Markdown into an interactive mind map [jinzcdev/markmap-mcp-server](https://github.com/jinzcdev/markmap-mcp-server) ☆`290`
 - Renders a Mermaid diagram to PNG or SVG [peng-shawn/mermaid-mcp-server](https://github.com/peng-shawn/mermaid-mcp-server) ☆`234`
@@ -1386,19 +1384,19 @@
 <a id="developer-tools--documentation"></a>
 **Documentation**
 
-- Fetches current library docs and code examples [upstash/context7](https://github.com/upstash/context7) ☆`66,486`
-- Teaches MCP through samples in six languages [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) ☆`17,877`
-- Holds the MCP specification and schema [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,937`
-- Serves documentation for any GitHub project [idosal/git-mcp](https://github.com/idosal/git-mcp) ☆`8,565`
+- Fetches current library docs and code examples [upstash/context7](https://github.com/upstash/context7) ☆`66,538`
+- Teaches MCP through samples in six languages [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) ☆`17,887`
+- Holds the MCP specification and schema [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,948`
+- Serves documentation for any GitHub project [idosal/git-mcp](https://github.com/idosal/git-mcp) ☆`8,569`
 - Teaches MCP servers in Chinese [liaokongVFX/MCP-Chinese-Getting-Started-Guide](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) ☆`3,589`
-- Serves Microsoft Learn docs and code samples [MicrosoftDocs/mcp](https://github.com/MicrosoftDocs/mcp) ☆`2,049`
-- Indexes library docs by the version you use [arabold/docs-mcp-server](https://github.com/arabold/docs-mcp-server) ☆`1,971`
+- Serves Microsoft Learn docs and code samples [MicrosoftDocs/mcp](https://github.com/MicrosoftDocs/mcp) ☆`2,052`
+- Indexes library docs by the version you use [arabold/docs-mcp-server](https://github.com/arabold/docs-mcp-server) ☆`1,978`
 - Ships MCP tutorial servers and clients [modelcontextprotocol/quickstart-resources](https://github.com/modelcontextprotocol/quickstart-resources) ☆`1,254`
 - Searches Apple developer docs and WWDC videos [kimsungwhee/apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp) ☆`1,395`
 - Indexes local documents and searches them [andrea9293/mcp-documentation-server](https://github.com/andrea9293/mcp-documentation-server) ☆`347`
 - Answers questions from one Rust crate's docs [Govcraft/rust-docs-mcp-server](https://github.com/Govcraft/rust-docs-mcp-server) ☆`301`
 - Searches docsets installed in Dash [Kapeli/dash-mcp-server](https://github.com/Kapeli/dash-mcp-server) ☆`192`
-- Reads CometChat docs and writes chat, voice, and video [cometchat/docs-mcp](https://github.com/cometchat/docs-mcp) ☆`163`
+- Reads CometChat docs and writes chat, voice, and video [cometchat/docs-mcp](https://github.com/cometchat/docs-mcp) ☆`164`
 - Serves Svelte 5 and SvelteKit documentation [khromov/svelte-llm-mcp](https://github.com/khromov/svelte-llm-mcp) ☆`156`
 - Looks up Svelte 5 and SvelteKit definitions [spences10/mcp-svelte-docs](https://github.com/spences10/mcp-svelte-docs) ☆`124`
 - Serves Go package docs without reading the source [mrjoshuak/godoc-mcp](https://github.com/mrjoshuak/godoc-mcp) ☆`133`
@@ -1406,7 +1404,7 @@
 - Indexes your docs into Pinecone and serves search [dodopayments/context-mcp](https://github.com/dodopayments/context-mcp) ☆`97`
 - Publishes Taskade docs, guides, and app kits [taskade/taskade](https://github.com/taskade/taskade) ☆`74`
 - Checks sites for llms.txt and lists known ones [thedaviddias/mcp-llms-txt-explorer](https://github.com/thedaviddias/mcp-llms-txt-explorer) ☆`78`
-- Searches official UniFi API docs and schemas [KallistoX/mcp-unifi-applications](https://github.com/KallistoX/mcp-unifi-applications) ☆`44`
+- Searches official UniFi API docs and schemas [KallistoX/mcp-unifi-applications](https://github.com/KallistoX/mcp-unifi-applications) ☆`45`
 - Serves the current Astro documentation [withastro/docs-mcp](https://github.com/withastro/docs-mcp) ☆`67`
 - Checks architecture decisions against the code [tosin2013/mcp-adr-analysis-server](https://github.com/tosin2013/mcp-adr-analysis-server) ☆`36`
 - Reports Baseline browser support for a web feature [yamanoku/baseline-mcp-server](https://github.com/yamanoku/baseline-mcp-server) ☆`37`
@@ -1434,16 +1432,16 @@
 **IDE & Editors**
 
 - Runs a language server for definitions and renames [isaacphi/mcp-language-server](https://github.com/isaacphi/mcp-language-server) ☆`1,630`
-- Browses a project's database in VS Code or Cursor [damms005/devdb-vscode](https://github.com/damms005/devdb-vscode) ☆`1,468`
+- Browses a project's database in VS Code or Cursor [damms005/devdb-vscode](https://github.com/damms005/devdb-vscode) ☆`1,469`
 - Connects a coding agent to a Clojure REPL [bhauman/clojure-mcp](https://github.com/bhauman/clojure-mcp) ☆`793`
 - Runs Stata from VS Code, Cursor, and Antigravity [hanlulong/stata-mcp](https://github.com/hanlulong/stata-mcp) ☆`539`
-- Serves JetBrains code index to an agent [hechtcarmel/jetbrains-index-mcp-plugin](https://github.com/hechtcarmel/jetbrains-index-mcp-plugin) ☆`411`
+- Serves JetBrains code index to an agent [hechtcarmel/jetbrains-index-mcp-plugin](https://github.com/hechtcarmel/jetbrains-index-mcp-plugin) ☆`412`
 - Edits files in VS Code and can run shell commands [juehang/vscode-mcp-server](https://github.com/juehang/vscode-mcp-server) ☆`397`
 - Manages Xcode projects, builds, and simulators [r-huijts/xcode-mcp-server](https://github.com/r-huijts/xcode-mcp-server) ☆`386`
 - Drives Neovim buffers, commands, and search [bigcodegen/mcp-neovim-server](https://github.com/bigcodegen/mcp-neovim-server) ☆`325`
 - Mirrors an Antigravity session on a phone [cafeTechne/antigravity-link-extension](https://github.com/cafeTechne/antigravity-link-extension) ☆`231`
 - Exposes VS Code find-usages and rename [biegehydra/BifrostMCP](https://github.com/biegehydra/BifrostMCP) ☆`225`
-- Orchestrates language servers into agent workflows [blackwell-systems/agent-lsp](https://github.com/blackwell-systems/agent-lsp) ☆`196`
+- Orchestrates language servers into agent workflows [blackwell-systems/agent-lsp](https://github.com/blackwell-systems/agent-lsp) ☆`197`
 - Asks an LSP server for hover and completion [Tritlo/lsp-mcp](https://github.com/Tritlo/lsp-mcp) ☆`129`
 - Navigates Go with gopls and runs its tests [hloiseau/mcp-gopls](https://github.com/hloiseau/mcp-gopls) ☆`104`
 - Connects several Neovim instances and reads diagnostics [linw1995/nvim-mcp](https://github.com/linw1995/nvim-mcp) ☆`78`
@@ -1461,35 +1459,35 @@
 <a id="developer-tools--mcp-sdks"></a>
 **MCP SDKs**
 
-- Builds MCP servers, clients, and apps in Python [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`29,025`
-- Official Python SDK for MCP servers and clients [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ☆`25,174`
-- Official TypeScript SDK for servers and clients [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) ☆`13,931`
-- Exposes FastAPI endpoints as MCP tools, with auth and schemas [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) ☆`12,037`
+- Builds MCP servers, clients, and apps in Python [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`29,046`
+- Official Python SDK for MCP servers and clients [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ☆`25,186`
+- Official TypeScript SDK for servers and clients [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) ☆`13,933`
+- Exposes FastAPI endpoints as MCP tools, with auth and schemas [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) ☆`12,038`
 - Builds MCP servers in Go with tools, resources, and prompts [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) ☆`9,293`
-- Builds AI apps in JavaScript and Go; Python is beta, Dart is preview [genkit-ai/genkit](https://github.com/genkit-ai/genkit) ☆`6,723`
-- Official Go SDK for MCP servers and clients [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) ☆`5,480`
-- Creates MCP app interfaces in TypeScript, Python, and Ruby [MCP-UI-Org/mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) ☆`5,297`
-- Official C# SDK for MCP servers and clients [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) ☆`4,691`
-- Official Rust SDK for MCP servers and clients [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) ☆`4,239`
-- Official Java SDK for MCP servers and clients [modelcontextprotocol/java-sdk](https://github.com/modelcontextprotocol/java-sdk) ☆`3,776`
-- Spec and SDK for MCP apps embedded in a chat [modelcontextprotocol/ext-apps](https://github.com/modelcontextprotocol/ext-apps) ☆`3,257`
-- Official PHP SDK for MCP servers and clients [modelcontextprotocol/php-sdk](https://github.com/modelcontextprotocol/php-sdk) ☆`1,700`
-- Official Swift SDK for MCP servers and clients [modelcontextprotocol/swift-sdk](https://github.com/modelcontextprotocol/swift-sdk) ☆`1,604`
+- Builds AI apps in JavaScript and Go; Python is beta, Dart is preview [genkit-ai/genkit](https://github.com/genkit-ai/genkit) ☆`6,726`
+- Official Go SDK for MCP servers and clients [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) ☆`5,485`
+- Creates MCP app interfaces in TypeScript, Python, and Ruby [MCP-UI-Org/mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) ☆`5,299`
+- Official C# SDK for MCP servers and clients [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) ☆`4,696`
+- Official Rust SDK for MCP servers and clients [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) ☆`4,243`
+- Official Java SDK for MCP servers and clients [modelcontextprotocol/java-sdk](https://github.com/modelcontextprotocol/java-sdk) ☆`3,777`
+- Spec and SDK for MCP apps embedded in a chat [modelcontextprotocol/ext-apps](https://github.com/modelcontextprotocol/ext-apps) ☆`3,261`
+- Official PHP SDK for MCP servers and clients [modelcontextprotocol/php-sdk](https://github.com/modelcontextprotocol/php-sdk) ☆`1,699`
+- Official Swift SDK for MCP servers and clients [modelcontextprotocol/swift-sdk](https://github.com/modelcontextprotocol/swift-sdk) ☆`1,606`
 - Official Kotlin SDK for MCP servers and clients [modelcontextprotocol/kotlin-sdk](https://github.com/modelcontextprotocol/kotlin-sdk) ☆`1,506`
-- The TypeScript MCP framework [basementstudio/xmcp](https://github.com/basementstudio/xmcp) ☆`1,361`
-- Unofficial Go SDK for typed MCP servers and clients [metoro-io/mcp-golang](https://github.com/metoro-io/mcp-golang) ☆`1,233`
+- The TypeScript MCP framework [basementstudio/xmcp](https://github.com/basementstudio/xmcp) ☆`1,362`
+- Unofficial Go SDK for typed MCP servers and clients [metoro-io/mcp-golang](https://github.com/metoro-io/mcp-golang) ☆`1,234`
 - Discovers TypeScript MCP tools, prompts, and resources [QuantGeekDev/mcp-framework](https://github.com/QuantGeekDev/mcp-framework) ☆`1,009`
 - Official Ruby SDK for MCP servers and clients [modelcontextprotocol/ruby-sdk](https://github.com/modelcontextprotocol/ruby-sdk) ☆`980`
-- Mounts an MCP server in Next.js, Nuxt, SvelteKit, and Hono [vercel-labs/mcp-handler](https://github.com/vercel-labs/mcp-handler) ☆`716`
+- Mounts an MCP server in Next.js, Nuxt, SvelteKit, and Hono [vercel-labs/mcp-handler](https://github.com/vercel-labs/mcp-handler) ☆`717`
 - Builds Laravel MCP servers over HTTP and stdio [php-mcp/laravel](https://github.com/php-mcp/laravel) ☆`478`
 - Builds MCP servers and clients in .NET [afrise/MCPSharp](https://github.com/afrise/MCPSharp) ☆`378`
 - Builds chats and wizards from React components and hooks [supercorp-ai/superinterface](https://github.com/supercorp-ai/superinterface) ☆`345`
 - Registers Streamable HTTP MCP routes in Laravel and Lumen [opgginc/laravel-mcp-server](https://github.com/opgginc/laravel-mcp-server) ☆`331`
 - Builds TypeScript MCP servers behind an egress firewall [vinkius-labs/mcpfusion](https://github.com/vinkius-labs/mcpfusion) ☆`255`
-- Adds MCP tools, resources, and prompts to a Quarkus app [quarkiverse/quarkus-mcp-server](https://github.com/quarkiverse/quarkus-mcp-server) ☆`208`
+- Adds MCP tools, resources, and prompts to a Quarkus app [quarkiverse/quarkus-mcp-server](https://github.com/quarkiverse/quarkus-mcp-server) ☆`209`
 - Serves a running R session and calls other MCP servers [posit-dev/mcptools](https://github.com/posit-dev/mcptools) ☆`208`
 - Ships Quarkus MCP demos, not for production [quarkiverse/quarkus-mcp-server-examples](https://github.com/quarkiverse/quarkus-mcp-server-examples) ☆`197`
-- Routes generate, stream, and decide calls across model providers [juspay/neurolink](https://github.com/juspay/neurolink) ☆`172`
+- Routes generate, stream, and decide calls across model providers [juspay/neurolink](https://github.com/juspay/neurolink) ☆`177`
 - Adds MCP tools to LangChain; official adapter supersedes it [rectalogic/langchain-mcp](https://github.com/rectalogic/langchain-mcp) ☆`203`
 - TypeScript API for MCP tools, prompts, and resources [zcaceres/easy-mcp](https://github.com/zcaceres/easy-mcp) ☆`197`
 - TypeScript framework for MCP servers on Node, Bun, and Workers [cyanheads/mcp-ts-core](https://github.com/cyanheads/mcp-ts-core) ☆`154`
@@ -1502,9 +1500,9 @@
 - One TypeScript file becomes a CLI, an MCP server and a web UI [portel-dev/photon](https://github.com/portel-dev/photon) ☆`101`
 - Clojure library for MCP tools, resources and prompts [theronic/modex](https://github.com/theronic/modex) ☆`123`
 - Builds Go MCP servers for tools, resources, and prompts [strowk/foxy-contexts](https://github.com/strowk/foxy-contexts) ☆`114`
+- Reference remote MCP server with HTTP and OAuth [NapthaAI/http-oauth-mcp-server](https://github.com/NapthaAI/http-oauth-mcp-server) ☆`111`
 - Rails starter for an MCP server with sign-in and OAuth [f/mcp-startup-boilerplate](https://github.com/f/mcp-startup-boilerplate) ☆`111`
-- Reference remote MCP server with HTTP and OAuth [NapthaAI/http-oauth-mcp-server](https://github.com/NapthaAI/http-oauth-mcp-server) ☆`110`
-- Builds and grades MCP servers from a spec, code, or brief [gabrielekarra/mcp-anything](https://github.com/gabrielekarra/mcp-anything) ☆`76`
+- Builds and grades MCP servers from a spec, code, or brief [gabrielekarra/mcp-anything](https://github.com/gabrielekarra/mcp-anything) ☆`77`
 - Creates and runs child MCP servers from TypeScript [tesla0225/mcp-create](https://github.com/tesla0225/mcp-create) ☆`99`
 - Exposes existing Gin routes as MCP tools [ckanthony/gin-mcp](https://github.com/ckanthony/gin-mcp) ☆`86`
 - Rust starter for a command-line MCP server [linux-china/mcp-rs-template](https://github.com/linux-china/mcp-rs-template) ☆`82`
@@ -1538,24 +1536,24 @@
 <a id="developer-tools--mobile-development"></a>
 **Mobile Development**
 
-- Drives iOS and Android apps on virtual and real devices [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) ☆`11,391`
-- Builds and tests iOS and macOS apps and captures their logs [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) ☆`6,656`
-- Controls mobile, web, TV, and desktop apps locally or remotely [callstack/agent-device](https://github.com/callstack/agent-device) ☆`5,775`
+- Drives iOS and Android apps on virtual and real devices [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) ☆`11,429`
+- Builds and tests iOS and macOS apps and captures their logs [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) ☆`6,662`
+- Controls mobile, web, TV, and desktop apps locally or remotely [callstack/agent-device](https://github.com/callstack/agent-device) ☆`5,790`
 - Taps, types, swipes, and reads the iOS Simulator UI [joshuayoes/ios-simulator-mcp](https://github.com/joshuayoes/ios-simulator-mcp) ☆`2,247`
 - Drives an Android phone or emulator by element refs over adb [minhalvp/android-mcp-server](https://github.com/minhalvp/android-mcp-server) ☆`821`
 - Drives a real Android phone or iPhone, or a farm [ghost-in-the-droid/android-agent](https://github.com/ghost-in-the-droid/android-agent) ☆`445`
 - Controls Android over ADB and reads logs, files, and heap dumps [hyperb1iss/droidmind](https://github.com/hyperb1iss/droidmind) ☆`458`
 - Drives a running Flutter app, with snapshots and hot reload [Arenukvern/mcp_flutter](https://github.com/Arenukvern/mcp_flutter) ☆`402`
 - Drives iOS and tvOS simulators through IDB [InditexTech/mcp-server-simulator-ios-idb](https://github.com/InditexTech/mcp-server-simulator-ios-idb) ☆`346`
-- Calls, texts, and taps an Android phone over ADB [hao-cyber/phone-mcp](https://github.com/hao-cyber/phone-mcp) ☆`255`
+- Calls, texts, and taps an Android phone over ADB [hao-cyber/phone-mcp](https://github.com/hao-cyber/phone-mcp) ☆`256`
 - Guides Flutter code from Figma components and screens [mhmzdev/figma-flutter-mcp](https://github.com/mhmzdev/figma-flutter-mcp) ☆`245`
-- Takes screenshots and taps Android devices on a Mac [ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android) ☆`171`
+- Takes screenshots and taps Android devices on a Mac [ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android) ☆`172`
+- Leases real phones, emulators, Macs and Linux desktops to AI agents [LambdaTest/embody](https://github.com/LambdaTest/embody) ☆`109`
 - Manages App Store Connect apps, builds, TestFlight, and reviews [zelentsov-dev/asc-mcp](https://github.com/zelentsov-dev/asc-mcp) ☆`95`
 - Mobile automation MCP and libraries for tests [auto-mobile-oss/auto-mobile](https://github.com/auto-mobile-oss/auto-mobile) ☆`61`
 - Takes screenshots, taps, and reads logcat on Android [martingeidobler/android-mcp-server](https://github.com/martingeidobler/android-mcp-server) ☆`78`
 - Updates App Store and Play listings, screenshots, and releases [mikusnuz/app-publish-mcp](https://github.com/mikusnuz/app-publish-mcp) ☆`45`
 - Builds a SwiftUI app and runs it in the Simulator [Nagarjuna2997/ios-agent-skill](https://github.com/Nagarjuna2997/ios-agent-skill) ☆`44`
-- Leases real phones, emulators, Macs and Linux desktops to AI agents [LambdaTest/embody](https://github.com/LambdaTest/embody) ☆`39`
 - Drives Android over adb and runs Gradle builds and tests [iksnerd/adb-mcp](https://github.com/iksnerd/adb-mcp) ☆`27`
 - Looks up Ionic and Capacitor docs and runs their CLI [Tommertom/awesome-ionic-mcp](https://github.com/Tommertom/awesome-ionic-mcp) ☆`45`
 - Turns an Android phone into an MCP server on the local network [axonixtools/PocketMCP](https://github.com/axonixtools/PocketMCP) ☆`23`
@@ -1570,7 +1568,7 @@
 <a id="developer-tools--openapi"></a>
 **OpenAPI**
 
-- Searches OpenAPI specs on oapis.org in plain language [janwilmake/openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) ☆`903`
+- Searches OpenAPI specs on oapis.org in plain language [janwilmake/openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) ☆`904`
 - Turns an OpenAPI v3 document into an MCP server [automation-ai-labs/mcp-link](https://github.com/automation-ai-labs/mcp-link) ☆`625`
 - Serves any OpenAPI spec as an MCP server [mattt/emcee](https://github.com/mattt/emcee) ☆`339`
 - Exposes OpenAPI endpoints as MCP tools [ivo-toby/mcp-openapi-server](https://github.com/ivo-toby/mcp-openapi-server) ☆`302`
@@ -1581,7 +1579,7 @@
 - Loads several OpenAPI specs for an editor [ReAPI-com/mcp-openapi](https://github.com/ReAPI-com/mcp-openapi) ☆`89`
 - Turns an OpenAPI spec into MCP tools from the CLI [zaizaizhao/mcp-swagger-server](https://github.com/zaizaizhao/mcp-swagger-server) ☆`77`
 - Builds a .NET MCP server from OpenAPI or Discovery specs [gunpal5/QuickMCP](https://github.com/gunpal5/QuickMCP) ☆`70`
-- Finds OpenAPI operations by meaning and calls them [baryhuang/mcp-server-any-openapi](https://github.com/baryhuang/mcp-server-any-openapi) ☆`80`
+- Finds OpenAPI operations by meaning and calls them [baryhuang/mcp-server-any-openapi](https://github.com/baryhuang/mcp-server-any-openapi) ☆`79`
 - Browses an OpenAPI file: paths, schemas, and search [hannesj/mcp-openapi-schema](https://github.com/hannesj/mcp-openapi-schema) ☆`50`
 - Mounts OpenAPI specs as MCP servers, with access rules [mroops0111/openapi-mcp-gateway](https://github.com/mroops0111/openapi-mcp-gateway) ☆`21`
 - Writes MCP servers, skills, and agent docs from OpenAPI [MonadWorks/agentify](https://github.com/MonadWorks/agentify) ☆`41`
@@ -1602,11 +1600,11 @@
 <a id="developer-tools--robotics--automation"></a>
 **Robotics & Automation**
 
-- Ships JavaScript firmware and mods for an M5Stack robot [stack-chan/stack-chan](https://github.com/stack-chan/stack-chan) ☆`1,953`
-- Controls a ROS robot over rosbridge and reads its state [robotmcp/ros-mcp-server](https://github.com/robotmcp/ros-mcp-server) ☆`1,566`
+- Ships JavaScript firmware and mods for an M5Stack robot [stack-chan/stack-chan](https://github.com/stack-chan/stack-chan) ☆`1,959`
+- Controls a ROS robot over rosbridge and reads its state [robotmcp/ros-mcp-server](https://github.com/robotmcp/ros-mcp-server) ☆`1,569`
 - Queries robotics, drone, and IoT logs in plain language [Extelligence-ai/bagel](https://github.com/Extelligence-ai/bagel) ☆`410`
 - Drives robots and scenes in NVIDIA Isaac Sim [omni-mcp/isaac-sim-mcp](https://github.com/omni-mcp/isaac-sim-mcp) ☆`215`
-- Edits and compiles Structured Text in CODESYS [johannesPettersson80/codesys-mcp-toolkit](https://github.com/johannesPettersson80/codesys-mcp-toolkit) ☆`169`
+- Edits and compiles Structured Text in CODESYS [johannesPettersson80/codesys-mcp-toolkit](https://github.com/johannesPettersson80/codesys-mcp-toolkit) ☆`170`
 - Publishes and calls ROS 2 topics, services, and actions via rclpy [wise-vision/ros2_mcp](https://github.com/wise-vision/ros2_mcp) ☆`101`
 - Controls a Unitree Go2 robot through ROS 2 [lpigeon/unitree-go2-mcp-server](https://github.com/lpigeon/unitree-go2-mcp-server) ☆`91`
 - Drives motors and servos on an Arduino or ESP32 robot [vishalmysore/choturobo](https://github.com/vishalmysore/choturobo) ☆`81`
@@ -1615,16 +1613,16 @@
 <a id="developer-tools--testing--qa"></a>
 **Testing & QA**
 
-- Inspects MCP servers in a browser, CLI, or TUI [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) ☆`11,501`
-- Tests MCP servers across clients and runs evals [MCPJam/inspector](https://github.com/MCPJam/inspector) ☆`2,382`
-- Writes adapting web and mobile tests in natural language [vostride/agent-qa](https://github.com/vostride/agent-qa) ☆`839`
-- Drives end-to-end checks across ten app platforms [ai-dashboad/flutter-skill](https://github.com/ai-dashboad/flutter-skill) ☆`420`
+- Inspects MCP servers in a browser, CLI, or TUI [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) ☆`11,517`
+- Tests MCP servers across clients and runs evals [MCPJam/inspector](https://github.com/MCPJam/inspector) ☆`2,383`
+- Writes adapting web and mobile tests in natural language [vostride/agent-qa](https://github.com/vostride/agent-qa) ☆`840`
+- Drives end-to-end checks across ten app platforms [ai-dashboad/flutter-skill](https://github.com/ai-dashboad/flutter-skill) ☆`418`
 - Mocks HTTP, gRPC, MQTT, GraphQL, and WebSocket in one binary [getmockd/mockd](https://github.com/getmockd/mockd) ☆`172`
-- Scores MCP tools with a model and offers a GitHub Action [mclenhard/mcp-evals](https://github.com/mclenhard/mcp-evals) ☆`134`
+- Scores MCP tools with a model and offers a GitHub Action [mclenhard/mcp-evals](https://github.com/mclenhard/mcp-evals) ☆`135`
 - Inspects an MCP server and hot-reloads it [cameroncooke/reloaderoo](https://github.com/cameroncooke/reloaderoo) ☆`127`
 - Audits a page with axe-core and checks color contrast [ronantakizawa/a11ymcp](https://github.com/ronantakizawa/a11ymcp) ☆`97`
 - Runs JMeter tests and summarizes the result files [QAInsights/jmeter-mcp-server](https://github.com/QAInsights/jmeter-mcp-server) ☆`74`
-- Browses an app and returns pass or fail with screenshots [debugg-ai/debugg-ai-mcp](https://github.com/debugg-ai/debugg-ai-mcp) ☆`69`
+- Browses an app and returns pass or fail with screenshots [debugg-ai/debugg-ai-mcp](https://github.com/debugg-ai/debugg-ai-mcp) ☆`70`
 - Opens BugSnag, Swagger, Zephyr, PactFlow, and Reflect [SmartBear/smartbear-mcp](https://github.com/SmartBear/smartbear-mcp) ☆`45`
 - Audits a page with axe-core and can filter by WCAG tag [priyankark/a11y-mcp](https://github.com/priyankark/a11y-mcp) ☆`53`
 - Runs Bruno collections and returns the test results [hungthai1401/bruno-mcp](https://github.com/hungthai1401/bruno-mcp) ☆`44`
@@ -1641,22 +1639,22 @@
 <a id="developer-tools--utilities"></a>
 **Utilities**
 
-- Records computer work locally and finds repeated workflows [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) ☆`22,783`
-- Measures rooms on a construction PDF and builds the bid [Kentucky-ai/opentakeoff](https://github.com/Kentucky-ai/opentakeoff) ☆`1,174`
+- Records computer work locally and finds repeated workflows [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) ☆`22,796`
+- Measures rooms on a construction PDF and builds the bid [Kentucky-ai/opentakeoff](https://github.com/Kentucky-ai/opentakeoff) ☆`1,177`
 - Runs code, reads logs, and queries a Phoenix database [tidewave-ai/tidewave_phoenix](https://github.com/tidewave-ai/tidewave_phoenix) ☆`871`
 - Connects an agent to a running Next.js dev server [vercel/next-devtools-mcp](https://github.com/vercel/next-devtools-mcp) ☆`836`
 - Lists security checks for MCP servers and clients [slowmist/MCP-Security-Checklist](https://github.com/slowmist/MCP-Security-Checklist) ☆`836`
 - Runs code, reads logs, and queries a Rails database [tidewave-ai/tidewave_rails](https://github.com/tidewave-ai/tidewave_rails) ☆`476`
 - Demo MCP server for plans, screenshots, and review [kleneway/awesome-cursor-mpc-server](https://github.com/kleneway/awesome-cursor-mpc-server) ☆`339`
-- Reads NetBox inventory for an agent [netboxlabs/netbox-mcp-server](https://github.com/netboxlabs/netbox-mcp-server) ☆`268`
+- Reads NetBox inventory for an agent [netboxlabs/netbox-mcp-server](https://github.com/netboxlabs/netbox-mcp-server) ☆`269`
 - Scans and blocks MCP traffic in desktop coding apps [MCP-Defender/MCP-Defender](https://github.com/MCP-Defender/MCP-Defender) ☆`255`
 - Searches and runs ACI.dev tools, or serves one app [aipotheosis-labs/aci-mcp](https://github.com/aipotheosis-labs/aci-mcp) ☆`258`
 - Compiles OpenSCAD into STL files and PNG previews [jhacksman/OpenSCAD-MCP-Server](https://github.com/jhacksman/OpenSCAD-MCP-Server) ☆`227`
 - Sample agent that orders burgers [Azure-Samples/mcp-agent-langchainjs](https://github.com/Azure-Samples/mcp-agent-langchainjs) ☆`208`
-- Samples of MCP servers and clients in .NET [microsoft/mcp-dotnet-samples](https://github.com/microsoft/mcp-dotnet-samples) ☆`206`
-- Builds build123d models, checks them, and exports STEP or STL [pzfreo/build123d-mcp](https://github.com/pzfreo/build123d-mcp) ☆`201`
+- Samples of MCP servers and clients in .NET [microsoft/mcp-dotnet-samples](https://github.com/microsoft/mcp-dotnet-samples) ☆`207`
+- Builds build123d models, checks them, and exports STEP or STL [pzfreo/build123d-mcp](https://github.com/pzfreo/build123d-mcp) ☆`202`
 - Snippets that reproduce MCP tool poisoning [invariantlabs-ai/mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments) ☆`214`
-- Casts local BaZi, Zi Wei, and Western natal charts [openfate-ai/openfate-mcp](https://github.com/openfate-ai/openfate-mcp) ☆`169`
+- Casts local BaZi, Zi Wei, and Western natal charts [openfate-ai/openfate-mcp](https://github.com/openfate-ai/openfate-mcp) ☆`170`
 - Bundles search, memory, and utility tools in one Go binary [sammcj/mcp-devtools](https://github.com/sammcj/mcp-devtools) ☆`165`
 - Evaluates a numeric expression [githejie/mcp-server-calculator](https://github.com/githejie/mcp-server-calculator) ☆`161`
 - Orchestrates local services from a keyboard-first terminal [kranz-org/kranz](https://github.com/kranz-org/kranz) ☆`62`
@@ -1667,14 +1665,14 @@
 - Tells the time, holidays, and gaps between dates [andybrandt/mcp-simple-timeserver](https://github.com/andybrandt/mcp-simple-timeserver) ☆`33`
 - Draws random numbers, shuffles lists, and makes tokens [zazencodes/random-number-mcp](https://github.com/zazencodes/random-number-mcp) ☆`50`
 - Formats dates and builds filenames from them [ZeparHyfar/mcp-datetime](https://github.com/ZeparHyfar/mcp-datetime) ☆`31`
+- Edits files without breaking their encoding [knewstimek/agent-tool](https://github.com/knewstimek/agent-tool) ☆`31`
 - Turns a feature idea into a spec and then into code [feiyun0112/spec-coding-mcp](https://github.com/feiyun0112/spec-coding-mcp) ☆`49`
-- Edits files without breaking their encoding [knewstimek/agent-tool](https://github.com/knewstimek/agent-tool) ☆`28`
 - Checks claims, sources, and signs of manipulation [bmorphism/anti-bullshit-mcp-server](https://github.com/bmorphism/anti-bullshit-mcp-server) ☆`23`
 - Runs symbolic and numeric math and draws plots [abhiphile/fermat-mcp](https://github.com/abhiphile/fermat-mcp) ☆`22`
 - Edits JSON, YAML, TOML, and code by structure, with a dry run [patchloom/patchloom](https://github.com/patchloom/patchloom) ☆`22`
 - Reports the current time in a named timezone [SecretiveShell/MCP-timeserver](https://github.com/SecretiveShell/MCP-timeserver) ☆`42`
+- Looks up family history across archives and databases [igormel81/genealogy-mcp](https://github.com/igormel81/genealogy-mcp) ☆`19`
 - Generates QR codes in the browser [open-qr/openqr](https://github.com/open-qr/openqr) ☆`17`
-- Looks up family history across archives and databases [igormel81/genealogy-mcp](https://github.com/igormel81/genealogy-mcp) ☆`17`
 - Shortens tool output so agents spend fewer tokens [Braffolk/mcp-summarization-functions](https://github.com/Braffolk/mcp-summarization-functions) ☆`37`
 - Works with Jira, Confluence, and GitLab [nguyenvanduocit/dev-kit](https://github.com/nguyenvanduocit/dev-kit) ☆`33`
 - Parses dates and times in natural language, with timezones [TheoBrigitte/mcp-time](https://github.com/TheoBrigitte/mcp-time) ☆`25`
@@ -1686,7 +1684,7 @@
 <a id="developer-tools--version-control"></a>
 **Version Control**
 
-- Manages GitHub repositories, issues, and pull requests [github/github-mcp-server](https://github.com/github/github-mcp-server) ☆`35,309`
+- Manages GitHub repositories, issues, and pull requests [github/github-mcp-server](https://github.com/github/github-mcp-server) ☆`35,339`
 - Drives git, GitHub, and Jira from the GitKraken CLI [gitkraken/gk-cli](https://github.com/gitkraken/gk-cli) ☆`472`
 - Reads a GitHub repository layout and its key files [adhikasp/mcp-git-ingest](https://github.com/adhikasp/mcp-git-ingest) ☆`315`
 - Clones, commits, branches, and merges local git repos [cyanheads/git-mcp-server](https://github.com/cyanheads/git-mcp-server) ☆`246`
@@ -1708,7 +1706,7 @@
 <a id="embedded--iot--home-assistant"></a>
 **Home Assistant**
 
-- Manages a Home Assistant instance from an agent [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,455`
+- Manages a Home Assistant instance from an agent [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,471`
 - Controls and monitors a Home Assistant instance [tevonsb/homeassistant-mcp](https://github.com/tevonsb/homeassistant-mcp) ☆`573`
 - Controls and queries Home Assistant devices [voska/hass-mcp](https://github.com/voska/hass-mcp) ☆`353`
 - Controls Home Assistant devices [jango-blockchained/advanced-homeassistant-mcp](https://github.com/jango-blockchained/advanced-homeassistant-mcp) ☆`58`
@@ -1725,13 +1723,13 @@
 <a id="embedded--iot--mcu"></a>
 **MCU**
 
-- Runs a voice chatbot on ESP32 and controls devices over MCP [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ☆`34,703`
+- Runs a voice chatbot on ESP32 and controls devices over MCP [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ☆`34,745`
 - Runs ESP-IDF install, build, flash, and tests [horw/esp-mcp](https://github.com/horw/esp-mcp) ☆`163`
 
 <a id="embedded--iot--mqtt--mesh"></a>
 **MQTT & Mesh**
 
-- Bridges MCP to MQTT so an agent can control devices [mcp2everything/mcp2mqtt](https://github.com/mcp2everything/mcp2mqtt) ☆`373`
+- Bridges MCP to MQTT so an agent can control devices [mcp2everything/mcp2mqtt](https://github.com/mcp2everything/mcp2mqtt) ☆`374`
 - Checks Zigbee2MQTT mesh health, pairing, and OTA [alexpfau/zigbee2mqtt-mcp](https://github.com/alexpfau/zigbee2mqtt-mcp) ☆`39`
 
 <a id="embedded--iot--smart-home"></a>
@@ -1742,7 +1740,7 @@
 <a id="embedded--iot--iot"></a>
 **IoT**
 
-- Manages MikroTik RouterOS devices from an agent [wiresage/mikrotik-mcp](https://github.com/wiresage/mikrotik-mcp) ☆`383`
+- Manages MikroTik RouterOS devices from an agent [wiresage/mikrotik-mcp](https://github.com/wiresage/mikrotik-mcp) ☆`384`
 - Lists and runs Apple Shortcuts on macOS [recursechat/mcp-server-apple-shortcuts](https://github.com/recursechat/mcp-server-apple-shortcuts) ☆`360`
 - Lists, opens, and runs Siri Shortcuts on macOS [dvcrn/mcp-server-siri-shortcuts](https://github.com/dvcrn/mcp-server-siri-shortcuts) ☆`198`
 - Reads TeslaMate drives, charging, and battery data [cobanov/teslamate-mcp](https://github.com/cobanov/teslamate-mcp) ☆`146`
@@ -1750,10 +1748,10 @@
 - Operates MikroTik RouterOS routers and SwOS switches [AliKarami/MikroMCP](https://github.com/AliKarami/MikroMCP) ☆`117`
 - Talks to serial devices through timed JSON macros [Adancurusul/serial-mcp-server](https://github.com/Adancurusul/serial-mcp-server) ☆`99`
 - Controls Xiaomi Mijia devices over MCP and HomeKit [handsomejustin/mijia-control](https://github.com/handsomejustin/mijia-control) ☆`84`
-- Controls LG, Samsung, Roku, and Android TVs [Hybirdss/smartest-tv](https://github.com/Hybirdss/smartest-tv) ☆`63`
+- Controls LG, Samsung, Roku, and Android TVs [Hybirdss/smartest-tv](https://github.com/Hybirdss/smartest-tv) ☆`64`
 - Drives a C64 in VICE or on Ultimate hardware [chrisgleissner/c64bridge](https://github.com/chrisgleissner/c64bridge) ☆`54`
-- Connects an agent to Aqara homes and devices [aqara/aqara-mcp-server](https://github.com/aqara/aqara-mcp-server) ☆`53`
 - Reads and controls devices on the ThingsPanel platform [ThingsPanel/thingspanel-mcp](https://github.com/ThingsPanel/thingspanel-mcp) ☆`48`
+- Connects an agent to Aqara homes and devices [aqara/aqara-mcp-server](https://github.com/aqara/aqara-mcp-server) ☆`53`
 - Controls a FRITZ!Box router from an agent [kambriso/fritzbox-mcp-server](https://github.com/kambriso/fritzbox-mcp-server) ☆`29`
 - Builds, flashes, and talks to STM32 boards [shieldyguy/stm32-mcp](https://github.com/shieldyguy/stm32-mcp) ☆`27`
 - Controls hardware devices over a serial connection [mcp2everything/mcp2serial](https://github.com/mcp2everything/mcp2serial) ☆`50`
@@ -1771,7 +1769,7 @@
 
 - Reads and writes files on the local filesystem [mark3labs/mcp-filesystem-server](https://github.com/mark3labs/mcp-filesystem-server) ☆`699`
 - Reads and edits project files from one binary [context-hub/generator](https://github.com/context-hub/generator) ☆`346`
-- Lists a directory tree and searches it for an agent [8b-is/smart-tree](https://github.com/8b-is/smart-tree) ☆`273`
+- Lists a directory tree and searches it for an agent [8b-is/smart-tree](https://github.com/8b-is/smart-tree) ☆`277`
 - Reads and writes files through an async Rust server [rust-mcp-stack/rust-mcp-filesystem](https://github.com/rust-mcp-stack/rust-mcp-filesystem) ☆`193`
 - Edits text files by line and checks for conflicts [tumf/mcp-text-editor](https://github.com/tumf/mcp-text-editor) ☆`202`
 - Edits project files and works with git and GitHub [MarcusJellinghaus/mcp-workspace](https://github.com/MarcusJellinghaus/mcp-workspace) ☆`49`
@@ -1800,18 +1798,18 @@
 <a id="finance--accounting--budgeting"></a>
 **Accounting & Budgeting**
 
-- Serves tax figures for many countries, cited to law [openaccountants/openaccountants](https://github.com/openaccountants/openaccountants) ☆`562`
-- Reads and updates QuickBooks Online [intuit/quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server) ☆`474`
+- Serves tax figures for many countries, cited to law [openaccountants/openaccountants](https://github.com/openaccountants/openaccountants) ☆`567`
+- Reads and updates QuickBooks Online [intuit/quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server) ☆`475`
 - Manages Xero contacts, accounts, and invoices [XeroAPI/xero-mcp-server](https://github.com/XeroAPI/xero-mcp-server) ☆`402`
 - Reads Actual Budget accounts and transactions [s-stefanov/actual-mcp](https://github.com/s-stefanov/actual-mcp) ☆`309`
-- Reads a YNAB plan, and edits it when write mode is on [calebl/ynab-mcp-server](https://github.com/calebl/ynab-mcp-server) ☆`175`
+- Reads a YNAB plan, and edits it when write mode is on [calebl/ynab-mcp-server](https://github.com/calebl/ynab-mcp-server) ☆`176`
 - Reads Lunch Money accounts, transactions, and budgets [akutishevsky/lunchmoney-mcp](https://github.com/akutishevsky/lunchmoney-mcp) ☆`118`
 - Queries and edits local Copilot Money data [ignaciohermosillacornejo/copilot-money-mcp](https://github.com/ignaciohermosillacornejo/copilot-money-mcp) ☆`94`
-- Reads and writes a local GnuCash book [ninetails-io/gnucash-mcp](https://github.com/ninetails-io/gnucash-mcp) ☆`94`
-- Creates Norman invoices and prepares tax returns [norman-finance/norman-mcp-server](https://github.com/norman-finance/norman-mcp-server) ☆`66`
+- Reads and writes a local GnuCash book [ninetails-io/gnucash-mcp](https://github.com/ninetails-io/gnucash-mcp) ☆`95`
+- Creates Norman invoices and prepares tax returns [norman-finance/norman-mcp-server](https://github.com/norman-finance/norman-mcp-server) ☆`67`
 - Queries a local hledger journal, with a read-only mode [iiAtlas/hledger-mcp](https://github.com/iiAtlas/hledger-mcp) ☆`65`
-- Queries and updates personal finances in Finlynq [finlynq/finlynq](https://github.com/finlynq/finlynq) ☆`42`
-- Calls the Mifos X API from an agent [openMF/mcp-mifosx](https://github.com/openMF/mcp-mifosx) ☆`32`
+- Queries and updates personal finances in Finlynq [finlynq/finlynq](https://github.com/finlynq/finlynq) ☆`43`
+- Calls the Mifos X API from an agent [openMF/mcp-mifosx](https://github.com/openMF/mcp-mifosx) ☆`33`
 - Reads a local TallyPrime company and prepares vouchers [ComplyEaze/bridge](https://github.com/ComplyEaze/bridge) ☆`38`
 - Manages Moneybird contacts, invoices, and payments [vanderheijden86/moneybird-mcp-server](https://github.com/vanderheijden86/moneybird-mcp-server) ☆`29`
 - Queries a Beancount ledger with BQL [vanto/beanquery-mcp](https://github.com/vanto/beanquery-mcp) ☆`53`
@@ -1832,13 +1830,13 @@
 - Calls the hosted Alchemy blockchain API [alchemyplatform/alchemy-mcp-server](https://github.com/alchemyplatform/alchemy-mcp-server) ☆`88`
 - Sends BNB, moves BEP-20 tokens, and calls contracts [TermiX-official/bsc-mcp](https://github.com/TermiX-official/bsc-mcp) ☆`106`
 - Reads a Binance account and places trades [TermiX-official/binance-mcp](https://github.com/TermiX-official/binance-mcp) ☆`96`
-- Reads crypto prices and assets from CoinCap [QuantGeekDev/coincap-mcp](https://github.com/QuantGeekDev/coincap-mcp) ☆`94`
+- Reads crypto prices and assets from CoinCap [QuantGeekDev/coincap-mcp](https://github.com/QuantGeekDev/coincap-mcp) ☆`93`
 - Reads balances and sends transfers on several chains [amygdala-labs/web3-mcp](https://github.com/amygdala-labs/web3-mcp) ☆`93`
 - Pays through a Lightning wallet over Nostr [getAlby/mcp](https://github.com/getAlby/mcp) ☆`67`
 - Queries BNB Chain, BSC, opBNB, and Greenfield [bnb-chain/bnbchain-mcp](https://github.com/bnb-chain/bnbchain-mcp) ☆`61`
 - Reads crypto prices and market summaries from exchanges [Nayshins/mcp-server-ccxt](https://github.com/Nayshins/mcp-server-ccxt) ☆`84`
 - Generates Bitcoin keys and reads chain data [AbdelStark/bitcoin-mcp](https://github.com/AbdelStark/bitcoin-mcp) ☆`77`
-- Reads the latest cryptocurrency headlines [kukapay/cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) ☆`74`
+- Reads the latest cryptocurrency headlines [kukapay/cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) ☆`75`
 - Calls Heurist Mesh crypto analytics agents [heurist-network/heurist-mesh-mcp-server](https://github.com/heurist-network/heurist-mesh-mcp-server) ☆`67`
 - Reads Algorand and signs with a local wallet [GoPlausible/algorand-mcp](https://github.com/GoPlausible/algorand-mcp) ☆`44`
 - Lets agents lend, borrow, and add liquidity across chains [edwin-finance/edwin](https://github.com/edwin-finance/edwin) ☆`66`
@@ -1889,16 +1887,15 @@
 <a id="finance--payments--banking"></a>
 **Payments & Banking**
 
-- Stripe plugins and skills for agents [stripe/ai](https://github.com/stripe/ai) ☆`2,137`
-- Official Razorpay server for payment operations [razorpay/razorpay-mcp-server](https://github.com/razorpay/razorpay-mcp-server) ☆`233`
+- Stripe plugins and skills for agents [stripe/ai](https://github.com/stripe/ai) ☆`2,138`
+- Official Razorpay server for payment operations [razorpay/razorpay-mcp-server](https://github.com/razorpay/razorpay-mcp-server) ☆`234`
+- Handles Antom payments and refunds [ant-intl/global-antom-mcp](https://github.com/ant-intl/global-antom-mcp) ☆`260`
 - Creates PayPal invoices, orders, and subscriptions [paypal/agent-toolkit](https://github.com/paypal/agent-toolkit) ☆`205`
-- Handles Antom payments and refunds [ant-intl/global-antom-mcp](https://github.com/ant-intl/global-antom-mcp) ☆`211`
 - Payment links and checkout for AI agents [yolfinance/yolfi-agent](https://github.com/yolfinance/yolfi-agent) ☆`169`
 - Calls the Square API from a hosted or local server [square/square-mcp-server](https://github.com/square/square-mcp-server) ☆`113`
 - Uses T-Bank accounts, transfers, tickets, and travel [icyberdeveloper/tbank-mcp](https://github.com/icyberdeveloper/tbank-mcp) ☆`66`
 - Gives an agent a wallet, email, and paid tools [atxp-dev/atxp](https://github.com/atxp-dev/atxp) ☆`49`
 - Answers PortOne integration questions from the official docs [portone-io/mcp-server](https://github.com/portone-io/mcp-server) ☆`30`
-- Runs local agent payments on Apple silicon, with approval [nuanu-ai/agent-payment-node](https://github.com/nuanu-ai/agent-payment-node) ☆`26`
 - Handles Stripe payments, customers, and refunds [atharvagupta2003/mcp-stripe](https://github.com/atharvagupta2003/mcp-stripe) ☆`43`
 - Lets an agent pay for a purchase through Fewsats [Fewsats/fewsats-mcp](https://github.com/Fewsats/fewsats-mcp) ☆`21`
 
@@ -1906,14 +1903,14 @@
 **Stock Data & Analytics**
 
 - Reads income statements, prices, and market news [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) ☆`2,340`
-- Reads A-share, Hong Kong, and US market data [chengzuopeng/stock-sdk](https://github.com/chengzuopeng/stock-sdk) ☆`2,034`
-- Stores a local China A-share data lake for research [rootSunc/CNEquity](https://github.com/rootSunc/CNEquity) ☆`1,195`
-- Reads stocks, funds, bonds, and crypto from Tushare [guangxiangdebizi/FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) ☆`879`
-- Screens stocks in seven markets and checks red flags [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) ☆`769`
-- Reads BIST and US stocks, funds, crypto, and FX [saidsurucu/borsa-mcp](https://github.com/saidsurucu/borsa-mcp) ☆`728`
-- Designs, backtests, and submits factors to WorldQuant BRAIN [Miasyster/QuantGPT](https://github.com/Miasyster/QuantGPT) ☆`536`
+- Reads A-share, Hong Kong, and US market data [chengzuopeng/stock-sdk](https://github.com/chengzuopeng/stock-sdk) ☆`2,035`
+- Stores a local China A-share data lake for research [rootSunc/CNEquity](https://github.com/rootSunc/CNEquity) ☆`1,199`
+- Reads stocks, funds, bonds, and crypto from Tushare [guangxiangdebizi/FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) ☆`881`
+- Screens stocks in seven markets and checks red flags [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) ☆`771`
+- Reads BIST and US stocks, funds, crypto, and FX [saidsurucu/borsa-mcp](https://github.com/saidsurucu/borsa-mcp) ☆`729`
+- Designs, backtests, and submits factors to WorldQuant BRAIN [Miasyster/QuantGPT](https://github.com/Miasyster/QuantGPT) ☆`538`
 - Reads China A-share quotes, basics, and financials [elsejj/mcp-cn-a-stock](https://github.com/elsejj/mcp-cn-a-stock) ☆`462`
-- Calls the Massive.com market-data API [massive-com/mcp_massive](https://github.com/massive-com/mcp_massive) ☆`404`
+- Calls the Massive.com market-data API [massive-com/mcp_massive](https://github.com/massive-com/mcp_massive) ☆`405`
 - Reads SEC filings, statements, and insider trades [stefanoamorelli/sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp) ☆`397`
 - Reads Yahoo Finance quotes, fundamentals, and history [Alex2Yang97/yahoo-finance-mcp](https://github.com/Alex2Yang97/yahoo-finance-mcp) ☆`379`
 - Reads stock and crypto quotes, history, and A-share flows [aahl/mcp-aktools](https://github.com/aahl/mcp-aktools) ☆`392`
@@ -1923,8 +1920,8 @@
 - Reads Chinese stock data through akshare-one [zwldarren/akshare-one-mcp](https://github.com/zwldarren/akshare-one-mcp) ☆`247`
 - Reads stock prices, scores, and technical reports [wbsu2003/stock-scanner-mcp](https://github.com/wbsu2003/stock-scanner-mcp) ☆`244`
 - Reads Yahoo Finance financials, targets, and news [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) ☆`214`
-- Reads Korean prices and filings from DART and KRX [jjlabsio/korea-stock-mcp](https://github.com/jjlabsio/korea-stock-mcp) ☆`198`
-- Reads NSE and BSE prices and filings [Tapetide-hq/nse-bse-indian-stock-market-data-mcp](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) ☆`158`
+- Reads Korean prices and filings from DART and KRX [jjlabsio/korea-stock-mcp](https://github.com/jjlabsio/korea-stock-mcp) ☆`200`
+- Reads NSE and BSE prices and filings [Tapetide-hq/nse-bse-indian-stock-market-data-mcp](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) ☆`159`
 - Reads Financial Modeling Prep market data [imbenrabi/Financial-Modeling-Prep-MCP-Server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) ☆`150`
 - Answers questions on filings, earnings, and markets [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) ☆`149`
 - Reads economic series from FRED [stefanoamorelli/fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) ☆`136`
@@ -1957,26 +1954,26 @@
 <a id="finance--trading--exchanges"></a>
 **Trading & Exchanges**
 
-- Runs a trading agent for research, backtests, and orders [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`40,117`
-- Screens and backtests stocks, crypto, FX, and metals [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) ☆`5,414`
-- Samples the Korea Investment Securities API [koreainvestment/open-trading-api](https://github.com/koreainvestment/open-trading-api) ☆`1,702`
-- Records trading fills and surfaces losing trades [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) ☆`1,468`
-- Trades stocks, ETFs, crypto, and options on Alpaca [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) ☆`1,182`
+- Runs a trading agent for research, backtests, and orders [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`40,182`
+- Screens and backtests stocks, crypto, FX, and metals [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) ☆`5,415`
+- Samples the Korea Investment Securities API [koreainvestment/open-trading-api](https://github.com/koreainvestment/open-trading-api) ☆`1,703`
+- Records trading fills and surfaces losing trades [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) ☆`1,471`
+- Trades stocks, ETFs, crypto, and options on Alpaca [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) ☆`1,186`
 - Backtests strategies for stocks, crypto, and forex [whchien/ai-trader](https://github.com/whchien/ai-trader) ☆`1,150`
-- Trades crypto, stocks, forex, and futures on Kraken [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) ☆`1,033`
+- Trades crypto, stocks, forex, and futures on Kraken [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) ☆`1,056`
 - Lets an agent trade through the MetaTrader platform [ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) ☆`882`
-- Runs agents that find surging stocks and place trades [dragon1086/prism-insight](https://github.com/dragon1086/prism-insight) ☆`821`
-- Runs a Wyckoff screen for A-shares, HK, and US [YoungCan-Wang/WyckoffTradingAgent](https://github.com/YoungCan-Wang/WyckoffTradingAgent) ☆`793`
-- Reads Yahoo Finance data and runs local backtests [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) ☆`744`
+- Runs agents that find surging stocks and place trades [dragon1086/prism-insight](https://github.com/dragon1086/prism-insight) ☆`820`
+- Runs a Wyckoff screen for A-shares, HK, and US [YoungCan-Wang/WyckoffTradingAgent](https://github.com/YoungCan-Wang/WyckoffTradingAgent) ☆`796`
+- Reads Yahoo Finance data and runs local backtests [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) ☆`745`
 - Trades spot, futures, options, and grids on OKX [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) ☆`541`
 - Serves Longbridge quotes, orders, and positions [longbridge/openapi](https://github.com/longbridge/openapi) ☆`482`
 - Analyzes option trades and can use Interactive Brokers [staskh/trading_skills](https://github.com/staskh/trading_skills) ☆`438`
 - Backtests Taiwan and US stocks on FinLab market data [koreal6803/finlab-ai](https://github.com/koreal6803/finlab-ai) ☆`429`
 - Official Zerodha Kite server for data, holdings, and orders [zerodha/kite-mcp-server](https://github.com/zerodha/kite-mcp-server) ☆`342`
-- Runs several agents for stock analysis and risk [guangxiangdebizi/TradingAgents-MCPmode](https://github.com/guangxiangdebizi/TradingAgents-MCPmode) ☆`343`
+- Runs several agents for stock analysis and risk [guangxiangdebizi/TradingAgents-MCPmode](https://github.com/guangxiangdebizi/TradingAgents-MCPmode) ☆`344`
 - Reads MetaTrader 5 data and places trades [Qoyyuum/mcp-metatrader5-server](https://github.com/Qoyyuum/mcp-metatrader5-server) ☆`253`
 - Unofficial; reads an IB account and places trades [code-rabi/interactive-brokers-mcp](https://github.com/code-rabi/interactive-brokers-mcp) ☆`230`
-- QMT research skills for agents [dfkai/xtquantai](https://github.com/dfkai/xtquantai) ☆`174`
+- QMT research skills for agents [dfkai/xtquantai](https://github.com/dfkai/xtquantai) ☆`175`
 - Controls a Freqtrade crypto bot over its API [kukapay/freqtrade-mcp](https://github.com/kukapay/freqtrade-mcp) ☆`153`
 - Writes, backtests, and deploys QuantConnect algorithms [taylorwilsdon/quantconnect-mcp](https://github.com/taylorwilsdon/quantconnect-mcp) ☆`127`
 - Reads crypto markets and places orders through CCXT [doggybee/mcp-server-ccxt](https://github.com/doggybee/mcp-server-ccxt) ☆`145`
@@ -1998,7 +1995,7 @@
 **Prediction Markets**
 
 - Reads and trades Polymarket prediction markets [caiovicentino/polymarket-mcp-server](https://github.com/caiovicentino/polymarket-mcp-server) ☆`782`
-- Paper-trades Polymarket against live order books [agent-next/polymarket-paper-trader](https://github.com/agent-next/polymarket-paper-trader) ☆`508`
+- Paper-trades Polymarket against live order books [agent-next/polymarket-paper-trader](https://github.com/agent-next/polymarket-paper-trader) ☆`507`
 - Reads Polymarket prices, details, and history [berlinbra/polymarket-mcp](https://github.com/berlinbra/polymarket-mcp) ☆`143`
 - Reads odds from Polymarket, PredictIt, and Kalshi [JamesANZ/prediction-market-mcp](https://github.com/JamesANZ/prediction-market-mcp) ☆`40`
 - Reads Kalshi markets and places trades [9crusher/mcp-server-kalshi](https://github.com/9crusher/mcp-server-kalshi) ☆`34`
@@ -2010,19 +2007,19 @@
 <a id="gaming--engines"></a>
 **Engines**
 
-- Controls the Unity Editor from an AI assistant [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) ☆`16,731`
-- Launches Godot, runs the project, and reads debug output [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) ☆`7,113`
-- Edits Unity scenes and C#, runs tests, and takes screenshots [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) ☆`4,859`
-- Edits Unity scenes, components, and prefabs, and runs tests [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity) ☆`2,022`
+- Controls the Unity Editor from an AI assistant [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) ☆`16,768`
+- Launches Godot, runs the project, and reads debug output [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) ☆`7,137`
+- Edits Unity scenes and C#, runs tests, and takes screenshots [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) ☆`4,867`
+- Edits Unity scenes, components, and prefabs, and runs tests [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity) ☆`2,023`
 - Paid Godot 4 editor server; this repo ships only the addon [youichi-uda/godot-mcp-pro](https://github.com/youichi-uda/godot-mcp-pro) ☆`658`
-- Edits Godot nodes, scripts, and scenes from an editor plugin [ee0pdt/Godot-MCP](https://github.com/ee0pdt/Godot-MCP) ☆`628`
+- Edits Godot nodes, scripts, and scenes from an editor plugin [ee0pdt/Godot-MCP](https://github.com/ee0pdt/Godot-MCP) ☆`626`
 - Edits Unreal scenes; unfinished and tested on Windows [kvick-games/UnrealMCP](https://github.com/kvick-games/UnrealMCP) ☆`615`
-- Edits scenes and scripts in the .NET build of Godot 4.3+ [IvanMurzak/Godot-MCP](https://github.com/IvanMurzak/Godot-MCP) ☆`442`
+- Edits scenes and scripts in the .NET build of Godot 4.3+ [IvanMurzak/Godot-MCP](https://github.com/IvanMurzak/Godot-MCP) ☆`446`
 - Analyzes Unreal C++ classes and their references [ayeletstudioindia/unreal-analyzer-mcp](https://github.com/ayeletstudioindia/unreal-analyzer-mcp) ☆`161`
 - Runs C# in Unity, reads the scene, and toggles play mode [quazaai/UnityMCPIntegration](https://github.com/quazaai/UnityMCPIntegration) ☆`153`
-- Drives Godot 4 headless and at runtime, with no addon [Erodenn/godot-mcp-runtime](https://github.com/Erodenn/godot-mcp-runtime) ☆`112`
+- Drives Godot 4 headless and at runtime, with no addon [Erodenn/godot-mcp-runtime](https://github.com/Erodenn/godot-mcp-runtime) ☆`113`
 - Edits actors, Blueprints, and C++ in Unreal Engine 5.5-5.9 [IvanMurzak/Unreal-MCP](https://github.com/IvanMurzak/Unreal-MCP) ☆`70`
-- Edits Godot 4 inside the editor and screenshots the game [beckettlab/beckett-godot-mcp](https://github.com/beckettlab/beckett-godot-mcp) ☆`56`
+- Edits Godot 4 inside the editor and screenshots the game [beckettlab/beckett-godot-mcp](https://github.com/beckettlab/beckett-godot-mcp) ☆`57`
 - Lets Claude Desktop control the Godot editor and import Meshy meshes [Dokujaa/Godot-MCP](https://github.com/Dokujaa/Godot-MCP) ☆`55`
 - Inspects and edits Unity scenes and runs playtests [german-krasnikov/unity-biome-mcp](https://github.com/german-krasnikov/unity-biome-mcp) ☆`34`
 - Arranges Unreal 5.3 assets and creates primitive meshes [runeape-sats/unreal-mcp](https://github.com/runeape-sats/unreal-mcp) ☆`47`
@@ -2045,14 +2042,14 @@
 - Generates 2D and 3D game assets from text with Hugging Face [sato942/game-asset-mcp](https://github.com/sato942/game-asset-mcp) ☆`169`
 - Edits Roblox Studio scripts, terrain, lighting, and UI [hope1026/weppy-roblox-mcp](https://github.com/hope1026/weppy-roblox-mcp) ☆`96`
 - Plays Minesweeper against a local game server [tonypan2/minesweeper-mcp-server](https://github.com/tonypan2/minesweeper-mcp-server) ☆`106`
-- Reads BoardGameGeek games, collections, prices, and rules [kkjdaniel/bgg-mcp](https://github.com/kkjdaniel/bgg-mcp) ☆`67`
+- Reads BoardGameGeek games, collections, prices, and rules [kkjdaniel/bgg-mcp](https://github.com/kkjdaniel/bgg-mcp) ☆`68`
 - Reads and changes VRChat friends, avatars, worlds, and groups [sawa-zen/vrchat-mcp](https://github.com/sawa-zen/vrchat-mcp) ☆`72`
 - Debugs MV events, edits maps, and playtests [DiegoLopez0208/RpgMakerMVUltimate-MCP](https://github.com/DiegoLopez0208/RpgMakerMVUltimate-MCP) ☆`35`
 - Reads D&D 5e spells, monsters, classes, and equipment [procload/dnd-mcp](https://github.com/procload/dnd-mcp) ☆`56`
 - Runs SRD 5.2.1 character creation, sheets, and battles [dearlordylord/5e-quint](https://github.com/dearlordylord/5e-quint) ☆`33`
 - Runs Pyxel games headlessly and returns screenshots and state [kitao/pyxel-mcp](https://github.com/kitao/pyxel-mcp) ☆`33`
 - Reads Arknights lore, operator files, and voice lines [3aKHP/prts-mcp](https://github.com/3aKHP/prts-mcp) ☆`18`
-- Looks up Magic card details, rulings, and prices [cryppadotta/scryfall-mcp](https://github.com/cryppadotta/scryfall-mcp) ☆`38`
+- Looks up Magic card details, rulings, and prices [cryppadotta/scryfall-mcp](https://github.com/cryppadotta/scryfall-mcp) ☆`39`
 - Reads League of Legends ranks, mastery, and matches [jifrozen0110/mcp-riot](https://github.com/jifrozen0110/mcp-riot) ☆`27`
 ## Healthcare & Bioinformatics
 
@@ -2072,17 +2069,17 @@
 
 - Unifies wearable health data into one API, with MCP [the-momentum/open-wearables](https://github.com/the-momentum/open-wearables) ☆`2,906`
 - Reads OpenNutrition foods, nutrients, and barcodes [deadletterq/mcp-opennutrition](https://github.com/deadletterq/mcp-opennutrition) ☆`218`
-- Searches a FHIR server and filters results with FHIRPath [wso2/fhir-mcp-server](https://github.com/wso2/fhir-mcp-server) ☆`140`
+- Searches a FHIR server and filters results with FHIRPath [wso2/fhir-mcp-server](https://github.com/wso2/fhir-mcp-server) ☆`144`
 - Reads FDA, WHO, PubMed, and RxNorm without an API key [JamesANZ/medical-mcp](https://github.com/JamesANZ/medical-mcp) ☆`125`
 - Queries, reads, and moves studies on a DICOM server [ChristianHinge/dicom-mcp](https://github.com/ChristianHinge/dicom-mcp) ☆`109`
-- Reads Fitbit and Pixel Watch data through Google Health [davidmosiah/google-health-mcp](https://github.com/davidmosiah/google-health-mcp) ☆`93`
-- Collects many wearables into one local health API [soma-intelligence/open-health-sync](https://github.com/soma-intelligence/open-health-sync) ☆`91`
+- Reads Fitbit and Pixel Watch data through Google Health [davidmosiah/google-health-mcp](https://github.com/davidmosiah/google-health-mcp) ☆`95`
+- Collects many wearables into one local health API [soma-intelligence/open-health-sync](https://github.com/soma-intelligence/open-health-sync) ☆`92`
 - Exports Mi Fitness data to local SQLite, CSV, and JSON [shkyyy18/mi_fitness_data_bridge](https://github.com/shkyyy18/mi_fitness_data_bridge) ☆`91`
 - Creates, reads, and updates records on a FHIR server [the-momentum/fhir-mcp-server](https://github.com/the-momentum/fhir-mcp-server) ☆`102`
 - Runs spatial transcriptomics analysis through named tools [cafferychen777/ChatSpatial](https://github.com/cafferychen777/ChatSpatial) ☆`51`
 - Reads Withings sleep, weight, workouts, and heart data [akutishevsky/withings-mcp](https://github.com/akutishevsky/withings-mcp) ☆`49`
 - Drives 3D Slicer from an agent [zhaoyouj/mcp-slicer](https://github.com/zhaoyouj/mcp-slicer) ☆`50`
-- Reads local health exports and marks how strong a claim is [Thecimal/quantified-self-mcp](https://github.com/Thecimal/quantified-self-mcp) ☆`31`
+- Reads local health exports and marks how strong a claim is [Thecimal/quantified-self-mcp](https://github.com/Thecimal/quantified-self-mcp) ☆`33`
 - Unofficial client that reads and writes a Fitatu diary [Jezue/fitatu_library](https://github.com/Jezue/fitatu_library) ☆`29`
 - Reads unofficial Bee conversations, facts, and locations [OkGoDoIt/beemcp](https://github.com/OkGoDoIt/beemcp) ☆`51`
 - Maps clinical terms to OMOP concepts [OHNLP/omop_mcp](https://github.com/OHNLP/omop_mcp) ☆`44`
@@ -2091,14 +2088,14 @@
 - Creates openEHR compositions on an EHRbase server [deak-ai/openehr-mcp-server](https://github.com/deak-ai/openehr-mcp-server) ☆`18`
 ## LLM Bridges
 
-- Runs official Perplexity search and research [perplexityai/modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) ☆`2,699`
-- Asks the Gemini CLI to analyze large files and codebases [jamubc/gemini-mcp-tool](https://github.com/jamubc/gemini-mcp-tool) ☆`2,335`
+- Runs official Perplexity search and research [perplexityai/modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) ☆`2,701`
+- Asks the Gemini CLI to analyze large files and codebases [jamubc/gemini-mcp-tool](https://github.com/jamubc/gemini-mcp-tool) ☆`2,334`
 - Calls DeepSeek chat, vision, files, and completions [DMontgomery40/deepseek-mcp-server](https://github.com/DMontgomery40/deepseek-mcp-server) ☆`365`
 - Sends large file sets to a long-context model on OpenRouter [szeider/consult7](https://github.com/szeider/consult7) ☆`294`
 - Calls Gemini chat, vision, and embeddings [aliargun/mcp-server-gemini](https://github.com/aliargun/mcp-server-gemini) ☆`267`
 - Asks several model APIs and coding-agent CLIs [nesquikm/mcp-rubber-duck](https://github.com/nesquikm/mcp-rubber-duck) ☆`185`
 - Calls an OpenAI-compatible chat API as a tool [pyroprompts/any-chat-completions-mcp](https://github.com/pyroprompts/any-chat-completions-mcp) ☆`166`
-- Asks Gemini through the official CLI [eLyiN/gemini-bridge](https://github.com/eLyiN/gemini-bridge) ☆`111`
+- Asks Gemini through the official CLI [eLyiN/gemini-bridge](https://github.com/eLyiN/gemini-bridge) ☆`113`
 - Chats and generates images, audio, and video [stabgan/openrouter-mcp-multimodal](https://github.com/stabgan/openrouter-mcp-multimodal) ☆`105`
 - Asks the Gemini CLI to chat and search the web [choplin/mcp-gemini-cli](https://github.com/choplin/mcp-gemini-cli) ☆`100`
 - Hands heavy Claude Code tasks to the Antigravity CLI [sshahzaiib/agy-bridge](https://github.com/sshahzaiib/agy-bridge) ☆`74`
@@ -2124,12 +2121,12 @@
 <a id="location--maps--gis"></a>
 **GIS**
 
-- Creates QGIS projects and layers and runs processing tools [jjsantos01/qgis_mcp](https://github.com/jjsantos01/qgis_mcp) ☆`1,184`
+- Creates QGIS projects and layers and runs processing tools [jjsantos01/qgis_mcp](https://github.com/jjsantos01/qgis_mcp) ☆`1,187`
 - Measures, transforms, and overlays vectors and rasters [mahdin75/gis-mcp](https://github.com/mahdin75/gis-mcp) ☆`212`
-- Drives an open ArcGIS Pro project and its geoprocessing tools [Knight60/ArcGIS-Pro-MCP](https://github.com/Knight60/ArcGIS-Pro-MCP) ☆`108`
+- Drives an open ArcGIS Pro project and its geoprocessing tools [Knight60/ArcGIS-Pro-MCP](https://github.com/Knight60/ArcGIS-Pro-MCP) ☆`109`
 - Queries GeoServer layers and draws maps [mahdin75/geoserver-mcp](https://github.com/mahdin75/geoserver-mcp) ☆`96`
 - Converts, reprojects, and clips rasters and vectors [JordanGunn/gdal-mcp](https://github.com/JordanGunn/gdal-mcp) ☆`87`
-- Calls local ArcGIS Pro through ArcPy [muend/arcgis-mcp-bridge](https://github.com/muend/arcgis-mcp-bridge) ☆`28`
+- Calls local ArcGIS Pro through ArcPy [muend/arcgis-mcp-bridge](https://github.com/muend/arcgis-mcp-bridge) ☆`29`
 - Searches STAC catalogs for imagery and other datasets [BnJam/stac-mcp](https://github.com/BnJam/stac-mcp) ☆`20`
 
 <a id="location--maps--ip-geolocation"></a>
@@ -2163,42 +2160,43 @@
 - Reads current weather and a five-day OpenWeather forecast [mschneider82/mcp-openweather](https://github.com/mschneider82/mcp-openweather) ☆`21`
 ## MCP Clients
 
-- Adds agents to existing team chats and schedules their work [lobehub/lobehub](https://github.com/lobehub/lobehub) ☆`86,714`
-- Runs a desktop and CLI agent and ships the oi-kit runtime [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,743`
-- Chats with cloud and local models and runs agents [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,470`
-- Hosts a chat app with agents, MCP, and many models [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,275`
-- Runs local agents with MCP and remote chat control [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,445`
-- Runs a desktop assistant with MCP tools and a local knowledge base [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) ☆`5,383`
-- Adds MCP tools to ChatGPT, Gemini, Grok, and others [srbhptl39/MCP-SuperAssistant](https://github.com/srbhptl39/MCP-SuperAssistant) ☆`2,754`
-- Chats in the terminal with Ollama, OpenAI, Anthropic, and others [ggozad/oterm](https://github.com/ggozad/oterm) ☆`2,451`
-- Chats with models and MCP tools on desktop, mobile, and the web [daodao97/chatmcp](https://github.com/daodao97/chatmcp) ☆`2,221`
-- Chats locally, with workspaces, plugins, and optional cloud sync [NitroRCr/AIaW](https://github.com/NitroRCr/AIaW) ☆`1,839`
-- Hosts MCP tools for any model that can call them [OpenAgentPlatform/Dive](https://github.com/OpenAgentPlatform/Dive) ☆`1,823`
-- Connects Neovim chat plugins to MCP servers [ravitemer/mcphub.nvim](https://github.com/ravitemer/mcphub.nvim) ☆`1,795`
-- Runs a local chat client for MCP servers [CopilotKit/open-mcp-client](https://github.com/CopilotKit/open-mcp-client) ☆`1,652`
+- Adds agents to existing team chats and schedules their work [lobehub/lobehub](https://github.com/lobehub/lobehub) ☆`86,733`
+- Runs a desktop and CLI agent and ships the oi-kit runtime [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,807`
+- Chats with cloud and local models and runs agents [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,506`
+- Hosts a chat app with agents, MCP, and many models [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,316`
+- Connects trusted custom MCP servers to desktop project agents [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) ☆`6,632`
+- Runs local agents with MCP and remote chat control [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,446`
+- Runs a desktop assistant with MCP tools and a local knowledge base [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) ☆`5,382`
+- Adds MCP tools to ChatGPT, Gemini, Grok, and others [srbhptl39/MCP-SuperAssistant](https://github.com/srbhptl39/MCP-SuperAssistant) ☆`2,762`
+- Chats in the terminal with Ollama, OpenAI, Anthropic, and others [ggozad/oterm](https://github.com/ggozad/oterm) ☆`2,450`
+- Chats with models and MCP tools on desktop, mobile, and the web [daodao97/chatmcp](https://github.com/daodao97/chatmcp) ☆`2,223`
+- Chats locally, with workspaces, plugins, and optional cloud sync [NitroRCr/AIaW](https://github.com/NitroRCr/AIaW) ☆`1,838`
+- Hosts MCP tools for any model that can call them [OpenAgentPlatform/Dive](https://github.com/OpenAgentPlatform/Dive) ☆`1,825`
+- Connects Neovim chat plugins to MCP servers [ravitemer/mcphub.nvim](https://github.com/ravitemer/mcphub.nvim) ☆`1,796`
+- Runs a local chat client for MCP servers [CopilotKit/open-mcp-client](https://github.com/CopilotKit/open-mcp-client) ☆`1,653`
 - Lets a local Ollama model call MCP tools [patruff/ollama-mcp-bridge](https://github.com/patruff/ollama-mcp-bridge) ☆`984`
-- Runs local models and offline search on the desktop [xark-argo/argo](https://github.com/xark-argo/argo) ☆`846`
-- Runs a self-hosted team of bots that use MCP tool servers [alexsergivan/kwant](https://github.com/alexsergivan/kwant) ☆`720`
-- Chats with many models and calls tools over MCP [BigSweetPotatoStudio/HyperChat](https://github.com/BigSweetPotatoStudio/HyperChat) ☆`704`
+- Runs local models and offline search on the desktop [xark-argo/argo](https://github.com/xark-argo/argo) ☆`847`
+- Runs a self-hosted team of bots that use MCP tool servers [alexsergivan/kwant](https://github.com/alexsergivan/kwant) ☆`723`
+- Chats with many models and calls tools over MCP [BigSweetPotatoStudio/HyperChat](https://github.com/BigSweetPotatoStudio/HyperChat) ☆`705`
 - Builds local agents visually, with MCP and branching workflows [mario-andreschak/FLUJO](https://github.com/mario-andreschak/FLUJO) ☆`678`
-- Runs a coding agent from one binary, in the terminal or CI [Muvon/octomind](https://github.com/Muvon/octomind) ☆`670`
+- Runs a coding agent from one binary, in the terminal or CI [Muvon/octomind](https://github.com/Muvon/octomind) ☆`672`
 - Runs a prompt in the terminal and calls MCP tools [adhikasp/mcp-client-cli](https://github.com/adhikasp/mcp-client-cli) ☆`675`
 - Connects MCP servers to OpenAI, Anthropic, Ollama, or LM Studio [QuixiAI/dolphin-mcp](https://github.com/QuixiAI/dolphin-mcp) ☆`536`
 - Builds local agents in a desktop app, with payments [dcSpark/shinkai-local-ai-agents](https://github.com/dcSpark/shinkai-local-ai-agents) ☆`438`
-- Shows Claude Code, Codex, and other configs in one panel [mcpware/cross-code-organizer](https://github.com/mcpware/cross-code-organizer) ☆`397`
-- Runs a local chat app with MCP tools [Lucassssss/eechat](https://github.com/Lucassssss/eechat) ☆`355`
+- Shows Claude Code, Codex, and other configs in one panel [mcpware/cross-code-organizer](https://github.com/mcpware/cross-code-organizer) ☆`398`
+- Runs a local chat app with MCP tools [Lucassssss/eechat](https://github.com/Lucassssss/eechat) ☆`354`
 - Manages MCP servers for Claude in a web page [amxv/mcp-manager](https://github.com/amxv/mcp-manager) ☆`297`
 - Codes in the terminal, with many providers and a plan mode [autohandai/code-cli](https://github.com/autohandai/code-cli) ☆`224`
 - Lets a cloud model call local stdio MCP servers [EvalsOne/MCP-connect](https://github.com/EvalsOne/MCP-connect) ☆`239`
-- Runs local models and tools on macOS, Windows, and Linux [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) ☆`215`
-- Chats on the desktop through MCP tools [AI-QL/chat-mcp](https://github.com/AI-QL/chat-mcp) ☆`240`
+- Runs local models and tools on macOS, Windows, and Linux [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) ☆`216`
+- Chats on the desktop through MCP tools [AI-QL/chat-mcp](https://github.com/AI-QL/chat-mcp) ☆`241`
 - Tests and debugs MCP servers on Apple platforms [mattt/Companion](https://github.com/mattt/Companion) ☆`188`
 - Drives Claude Code from a desktop app, including background agents [aofp/yume](https://github.com/aofp/yume) ☆`155`
-- Attaches several MCP servers to a Go program [yincongcyincong/mcp-client-go](https://github.com/yincongcyincong/mcp-client-go) ☆`149`
 - Calls MCP tools from Dify and can drive the screen [3dify-project/dify-mcp-client](https://github.com/3dify-project/dify-mcp-client) ☆`172`
+- Attaches several MCP servers to a Go program [yincongcyincong/mcp-client-go](https://github.com/yincongcyincong/mcp-client-go) ☆`149`
 - Answers Slack through a bot that calls MCP tools [sooperset/mcp-client-slackbot](https://github.com/sooperset/mcp-client-slackbot) ☆`162`
 - Tries MCP servers and agents from the terminal or the web [Flux159/mcp-chat](https://github.com/Flux159/mcp-chat) ☆`138`
-- Installs and configures MCP servers from a desktop app [Jeamee/MCPHub-Desktop](https://github.com/Jeamee/MCPHub-Desktop) ☆`148`
+- Installs and configures MCP servers from a desktop app [Jeamee/MCPHub-Desktop](https://github.com/Jeamee/MCPHub-Desktop) ☆`147`
 - Makes launch films, demos, and ads from the command line [SylphAI-Inc/adal-cli](https://github.com/SylphAI-Inc/adal-cli) ☆`112`
 - Runs a browser coding agent on Anthropic, with MCP per project [nick1udwig/kibitz](https://github.com/nick1udwig/kibitz) ☆`112`
 - Tries Apify Actors through an MCP client [apify/tester-mcp-client](https://github.com/apify/tester-mcp-client) ☆`80`
@@ -2222,19 +2220,19 @@
 <a id="marketing--analytics--ads"></a>
 **Ads**
 
-- Reads Google Analytics reports and live data [googleanalytics/google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp) ☆`3,990`
-- Queries and manages Google Ads accounts [googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) ☆`1,309`
-- Reads and manages Meta ads on this machine [gomarble-ai/facebook-ads-mcp-server](https://github.com/gomarble-ai/facebook-ads-mcp-server) ☆`372`
-- Reads Search Console, Bing, AdSense, and GA4 [saurabhsharma2u/search-console-mcp](https://github.com/saurabhsharma2u/search-console-mcp) ☆`343`
-- Searches the hosted Facebook ads library [proxy-intell/facebook-ads-library-mcp](https://github.com/proxy-intell/facebook-ads-library-mcp) ☆`340`
+- Reads Google Analytics reports and live data [googleanalytics/google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp) ☆`4,000`
+- Queries and manages Google Ads accounts [googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) ☆`1,316`
+- Reads and manages Meta ads on this machine [gomarble-ai/facebook-ads-mcp-server](https://github.com/gomarble-ai/facebook-ads-mcp-server) ☆`373`
+- Reads Search Console, Bing, AdSense, and GA4 [saurabhsharma2u/search-console-mcp](https://github.com/saurabhsharma2u/search-console-mcp) ☆`344`
+- Searches the hosted Facebook ads library [proxy-intell/facebook-ads-library-mcp](https://github.com/proxy-intell/facebook-ads-library-mcp) ☆`341`
 - Calls the DataForSEO API and reads its docs [dataforseo/mcp-server-typescript](https://github.com/dataforseo/mcp-server-typescript) ☆`269`
-- Reads Clarity analytics, recordings, and AI citations [microsoft/clarity-mcp-server](https://github.com/microsoft/clarity-mcp-server) ☆`158`
+- Reads Clarity analytics, recordings, and AI citations [microsoft/clarity-mcp-server](https://github.com/microsoft/clarity-mcp-server) ☆`159`
 - Queries Google Ads with GAQL and keyword ideas [gomarble-ai/google-ads-mcp-server](https://github.com/gomarble-ai/google-ads-mcp-server) ☆`147`
-- Manages Google, Meta, Amazon, LinkedIn, TikTok, and ChatGPT ads [amekala/ads-mcp](https://github.com/amekala/ads-mcp) ☆`111`
+- Manages Google, Meta, Amazon, LinkedIn, TikTok, and ChatGPT ads [amekala/ads-mcp](https://github.com/amekala/ads-mcp) ☆`112`
 - Builds leads and runs LinkedIn, Instagram, and email outreach [needle-ai/needle-mcp](https://github.com/needle-ai/needle-mcp) ☆`110`
-- Manages Facebook and Instagram campaigns, ads, and audiences [mikusnuz/meta-ads-mcp](https://github.com/mikusnuz/meta-ads-mcp) ☆`100`
+- Manages Facebook and Instagram campaigns, ads, and audiences [mikusnuz/meta-ads-mcp](https://github.com/mikusnuz/meta-ads-mcp) ☆`101`
 - Runs headless Screaming Frog crawls and reads exports [bzsasson/screaming-frog-mcp](https://github.com/bzsasson/screaming-frog-mcp) ☆`99`
-- Reads TikTok Ads campaigns, audiences, and spend [AdsMCP/tiktok-ads-mcp-server](https://github.com/AdsMCP/tiktok-ads-mcp-server) ☆`56`
+- Reads TikTok Ads campaigns, audiences, and spend [AdsMCP/tiktok-ads-mcp-server](https://github.com/AdsMCP/tiktok-ads-mcp-server) ☆`57`
 - Reads Amazon Ads, sellers, vendors, and AMC [MarketplaceAdPros/amazon-ads-mcp-server](https://github.com/MarketplaceAdPros/amazon-ads-mcp-server) ☆`29`
 - Creates and reviews Meta ads behind a safety check [brandu-mos/konquest-meta-ads-mcp](https://github.com/brandu-mos/konquest-meta-ads-mcp) ☆`46`
 - Reads dozens of ad platforms and can edit campaigns [Synter-Media-AI/mcp-server](https://github.com/Synter-Media-AI/mcp-server) ☆`24`
@@ -2246,9 +2244,9 @@
 <a id="marketing--analytics--seo"></a>
 **SEO**
 
-- Gives agents SEO, GEO, and marketing skills [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) ☆`4,412`
-- Queries and diagnoses Google Search Console data [ahonn/mcp-server-gsc](https://github.com/ahonn/mcp-server-gsc) ☆`294`
-- Reads Ahrefs backlinks, keywords, and traffic [cnych/seo-mcp](https://github.com/cnych/seo-mcp) ☆`258`
+- Gives agents SEO, GEO, and marketing skills [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) ☆`4,418`
+- Queries and diagnoses Google Search Console data [ahonn/mcp-server-gsc](https://github.com/ahonn/mcp-server-gsc) ☆`295`
+- Reads Ahrefs backlinks, keywords, and traffic [cnych/seo-mcp](https://github.com/cnych/seo-mcp) ☆`259`
 - Open-source SEO content software with a hosted MCP server [AltoRank/altorank](https://github.com/AltoRank/altorank) ☆`19`
 
 <a id="marketing--analytics--prospecting"></a>
@@ -2264,7 +2262,7 @@
 <a id="marketing--analytics--marketing"></a>
 **Marketing**
 
-- Manages Google Tag Manager containers [stape-io/google-tag-manager-mcp-server](https://github.com/stape-io/google-tag-manager-mcp-server) ☆`256`
+- Manages Google Tag Manager containers [stape-io/google-tag-manager-mcp-server](https://github.com/stape-io/google-tag-manager-mcp-server) ☆`258`
 - Builds value maps and edits marketing copy [open-strategy-partners/osp_marketing_tools](https://github.com/open-strategy-partners/osp_marketing_tools) ☆`271`
 - Tracks brand mentions and citations in AI answers [AKzar1el/mcp-geo](https://github.com/AKzar1el/mcp-geo) ☆`67`
 - Looks up the technologies a website uses [builtwith/builtwith-mcp](https://github.com/builtwith/builtwith-mcp) ☆`43`
@@ -2279,15 +2277,15 @@
 <a id="media-processing--3d--animation"></a>
 **3D & Animation**
 
-- Blender 3D modeling with Claude AI [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) ☆`39,444`
-- Draws and animates pixel art in Aseprite [diivi/aseprite-mcp](https://github.com/diivi/aseprite-mcp) ☆`1,200`
-- Creates, edits, and queries nodes in TouchDesigner [8beeeaaat/touchdesigner-mcp](https://github.com/8beeeaaat/touchdesigner-mcp) ☆`656`
-- Creates and edits components in a live SketchUp model [mhyrr/sketchup-mcp](https://github.com/mhyrr/sketchup-mcp) ☆`623`
-- Builds and versions a live TouchDesigner network [dylanroscover/Embody](https://github.com/dylanroscover/Embody) ☆`228`
-- Models and checks Blender parts for 3D printing [jangtrinh/design-os-3d-blender](https://github.com/jangtrinh/design-os-3d-blender) ☆`147`
+- Blender 3D modeling with Claude AI [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) ☆`39,653`
+- Draws and animates pixel art in Aseprite [diivi/aseprite-mcp](https://github.com/diivi/aseprite-mcp) ☆`1,209`
+- Creates, edits, and queries nodes in TouchDesigner [8beeeaaat/touchdesigner-mcp](https://github.com/8beeeaaat/touchdesigner-mcp) ☆`658`
+- Creates and edits components in a live SketchUp model [mhyrr/sketchup-mcp](https://github.com/mhyrr/sketchup-mcp) ☆`627`
+- Builds and versions a live TouchDesigner network [dylanroscover/Embody](https://github.com/dylanroscover/Embody) ☆`229`
+- Models and checks Blender parts for 3D printing [jangtrinh/design-os-3d-blender](https://github.com/jangtrinh/design-os-3d-blender) ☆`149`
 - Drives Blender and can switch Ollama or other models [dhakalnirajan/blender-open-mcp](https://github.com/dhakalnirajan/blender-open-mcp) ☆`126`
 - Helps agents build Three.js apps with Mint 3D models [mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) ☆`128`
-- Creates objects, materials, and scenes in Maya [PatrickPalmer/MayaMCP](https://github.com/PatrickPalmer/MayaMCP) ☆`128`
+- Creates objects, materials, and scenes in Maya [PatrickPalmer/MayaMCP](https://github.com/PatrickPalmer/MayaMCP) ☆`129`
 - Controls a live Blender scene over JSON and TCP [pranav-deshmukh/blender-mcp](https://github.com/pranav-deshmukh/blender-mcp) ☆`99`
 - Builds a playable TouchDesigner network from a description [Pantani/tdmcp](https://github.com/Pantani/tdmcp) ☆`70`
 - Generates Blender meshes from text or an image [FishWoWater/trellis_blender](https://github.com/FishWoWater/trellis_blender) ☆`81`
@@ -2300,25 +2298,25 @@
 
 - Designs, slices, prints, and versions each 3D model [codeofaxel/Kiln](https://github.com/codeofaxel/Kiln) ☆`310`
 - Starts prints and slices on common printer APIs [DMontgomery40/mcp-3D-printer-server](https://github.com/DMontgomery40/mcp-3D-printer-server) ☆`286`
-- Loads a model in OrcaSlicer, tunes settings, and slices [MaxEllis/orcaslicer-mcp](https://github.com/MaxEllis/orcaslicer-mcp) ☆`143`
+- Loads a model in OrcaSlicer, tunes settings, and slices [MaxEllis/orcaslicer-mcp](https://github.com/MaxEllis/orcaslicer-mcp) ☆`144`
 - Reads hosted printer status and can pause or cancel [OctoEverywhere/mcp](https://github.com/OctoEverywhere/mcp) ☆`42`
 
 <a id="media-processing--cad--electronics"></a>
 **CAD & Electronics**
 
-- Edits 3D buildings in the browser and over MCP [pascalorg/editor](https://github.com/pascalorg/editor) ☆`26,254`
-- Draws and edits in AutoCAD, GstarCAD, and ZWCAD [daobataotie/CAD-MCP](https://github.com/daobataotie/CAD-MCP) ☆`784`
-- Draws in AutoCAD LT and can write a headless DXF [puran-water/autocad-mcp](https://github.com/puran-water/autocad-mcp) ☆`766`
-- Reads KiCad boards, schematics, and parts lists [lamaalrajih/kicad-mcp](https://github.com/lamaalrajih/kicad-mcp) ☆`543`
-- Lightly maintained; draws lines and circles in AutoCAD [zh19980811/Easy-MCP-AutoCad](https://github.com/zh19980811/Easy-MCP-AutoCad) ☆`300`
-- Queries and edits a live Altium Designer project [coffeenmusic/altium-mcp](https://github.com/coffeenmusic/altium-mcp) ☆`249`
-- Controls the open FreeCAD document [bonninr/freecad_mcp](https://github.com/bonninr/freecad_mcp) ☆`231`
+- Edits 3D buildings in the browser and over MCP [pascalorg/editor](https://github.com/pascalorg/editor) ☆`26,268`
+- Draws and edits in AutoCAD, GstarCAD, and ZWCAD [daobataotie/CAD-MCP](https://github.com/daobataotie/CAD-MCP) ☆`788`
+- Draws in AutoCAD LT and can write a headless DXF [puran-water/autocad-mcp](https://github.com/puran-water/autocad-mcp) ☆`771`
+- Reads KiCad boards, schematics, and parts lists [lamaalrajih/kicad-mcp](https://github.com/lamaalrajih/kicad-mcp) ☆`544`
+- Lightly maintained; draws lines and circles in AutoCAD [zh19980811/Easy-MCP-AutoCad](https://github.com/zh19980811/Easy-MCP-AutoCad) ☆`302`
+- Queries and edits a live Altium Designer project [coffeenmusic/altium-mcp](https://github.com/coffeenmusic/altium-mcp) ☆`251`
+- Controls the open FreeCAD document [bonninr/freecad_mcp](https://github.com/bonninr/freecad_mcp) ☆`232`
 - Sketches, extrudes, and exports Fusion 360 bodies [faust-machines/fusion360-mcp-server](https://github.com/faust-machines/fusion360-mcp-server) ☆`161`
-- Writes Altium footprint and symbol library files [embedded-society/altium-designer-mcp](https://github.com/embedded-society/altium-designer-mcp) ☆`104`
-- Synthesizes Verilog and runs an RTL-to-GDSII flow [NellyW8/MCP4EDA](https://github.com/NellyW8/MCP4EDA) ☆`115`
-- Builds and measures parts in a running SolidWorks session [hjbaard/SolidWorks-MCP](https://github.com/hjbaard/SolidWorks-MCP) ☆`77`
-- Edits a live Revit model and keeps one undo [sharafutdinovdi/revit-model-mcp](https://github.com/sharafutdinovdi/revit-model-mcp) ☆`39`
-- Nests parts on sheets for laser, CNC, and plasma [skulitom/Nestbolt](https://github.com/skulitom/Nestbolt) ☆`38`
+- Writes Altium footprint and symbol library files [embedded-society/altium-designer-mcp](https://github.com/embedded-society/altium-designer-mcp) ☆`105`
+- Synthesizes Verilog and runs an RTL-to-GDSII flow [NellyW8/MCP4EDA](https://github.com/NellyW8/MCP4EDA) ☆`116`
+- Builds and measures parts in a running SolidWorks session [hjbaard/SolidWorks-MCP](https://github.com/hjbaard/SolidWorks-MCP) ☆`79`
+- Edits a live Revit model and keeps one undo [sharafutdinovdi/revit-model-mcp](https://github.com/sharafutdinovdi/revit-model-mcp) ☆`42`
+- Nests parts on sheets for laser, CNC, and plasma [skulitom/Nestbolt](https://github.com/skulitom/Nestbolt) ☆`39`
 - Reads and writes KiCad schematic files [circuit-synth/kicad-sch-api](https://github.com/circuit-synth/kicad-sch-api) ☆`58`
 - Reads and edits DipTrace schematics and boards [fireostendere/mcp_diptrace](https://github.com/fireostendere/mcp_diptrace) ☆`32`
 - Traces connectivity in SystemVerilog, Verilog, and VHDL [keplertech/naja-scope](https://github.com/keplertech/naja-scope) ☆`23`
@@ -2331,21 +2329,21 @@
 <a id="media-processing--audio--music"></a>
 **Audio & Music**
 
-- Creates tracks and arranges clips in Ableton Live [ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp) ☆`3,585`
-- Inactive; plays Spotify and edits playlists [varunneal/spotify-mcp](https://github.com/varunneal/spotify-mcp) ☆`617`
-- Plays Spotify and builds playlists [marcelmarais/spotify-mcp-server](https://github.com/marcelmarais/spotify-mcp-server) ☆`539`
-- Reads and edits an Ableton set over MCP or HTTP [adamjmurray/producer-pal](https://github.com/adamjmurray/producer-pal) ☆`430`
+- Creates tracks and arranges clips in Ableton Live [ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp) ☆`3,589`
+- Inactive; plays Spotify and edits playlists [varunneal/spotify-mcp](https://github.com/varunneal/spotify-mcp) ☆`618`
+- Plays Spotify and builds playlists [marcelmarais/spotify-mcp-server](https://github.com/marcelmarais/spotify-mcp-server) ☆`540`
+- Reads and edits an Ableton set over MCP or HTTP [adamjmurray/producer-pal](https://github.com/adamjmurray/producer-pal) ☆`436`
 - Controls Ableton Live through OSC [Simon-Kansara/ableton-live-mcp-server](https://github.com/Simon-Kansara/ableton-live-mcp-server) ☆`398`
 - Explains and builds patches in Max [tiianhk/MaxMSP-MCP-Server](https://github.com/tiianhk/MaxMSP-MCP-Server) ☆`291`
-- Mixes, arranges, and edits notes in FL Studio [rosasynthesiz/flstudio-mcp](https://github.com/rosasynthesiz/flstudio-mcp) ☆`201`
+- Mixes, arranges, and edits notes in FL Studio [rosasynthesiz/flstudio-mcp](https://github.com/rosasynthesiz/flstudio-mcp) ☆`205`
 - Composes, mixes, and masters inside REAPER [xDarkzx/Reaper-MCP](https://github.com/xDarkzx/Reaper-MCP) ☆`158`
-- Mixes and masters in REAPER, including MIDI [TwelveTake-Studios/reaper-mcp](https://github.com/TwelveTake-Studios/reaper-mcp) ☆`141`
+- Mixes and masters in REAPER, including MIDI [TwelveTake-Studios/reaper-mcp](https://github.com/TwelveTake-Studios/reaper-mcp) ☆`143`
 - Reads a REAPER project without changing it [dschuler36/reaper-mcp-server](https://github.com/dschuler36/reaper-mcp-server) ☆`139`
 - Generates lyrics, songs, and background music [SkyworkAI/Mureka-mcp](https://github.com/SkyworkAI/Mureka-mcp) ☆`131`
 - Generates Suno songs, lyrics, and cover audio [AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP) ☆`83`
 - Plays Spotify and reads listening history [imprvhub/mcp-claude-spotify](https://github.com/imprvhub/mcp-claude-spotify) ☆`57`
 - Searches Apple Music and edits library playlists [Cifero74/mcp-apple-music](https://github.com/Cifero74/mcp-apple-music) ☆`48`
-- Sets REAPER plugins and measures the mix change [wretcher207/reaper-daemon](https://github.com/wretcher207/reaper-daemon) ☆`47`
+- Sets REAPER plugins and measures the mix change [wretcher207/reaper-daemon](https://github.com/wretcher207/reaper-daemon) ☆`48`
 - Searches and plays MyInstants sound buttons [austenstone/myinstants-mcp](https://github.com/austenstone/myinstants-mcp) ☆`21`
 - Sends music code to Sonic Pi over OSC [abhishekjairath/sonic-pi-mcp](https://github.com/abhishekjairath/sonic-pi-mcp) ☆`19`
 - Plays Spotify and manages the queue [vsaez/mcp-spotify-player](https://github.com/vsaez/mcp-spotify-player) ☆`23`
@@ -2355,14 +2353,14 @@
 
 - Finds references and generates images and video [jau123/MeiGen-AI-Design-MCP](https://github.com/jau123/MeiGen-AI-Design-MCP) ☆`1,822`
 - Turns ComfyUI workflows into image, audio, and video tools [ATH-MaaS/Pixelle-MCP](https://github.com/ATH-MaaS/Pixelle-MCP) ☆`1,134`
-- Runs a local ComfyUI instance from an AI agent [Comfy-Org/comfy-mcp](https://github.com/Comfy-Org/comfy-mcp) ☆`407`
+- Runs a local ComfyUI instance from an AI agent [Comfy-Org/comfy-mcp](https://github.com/Comfy-Org/comfy-mcp) ☆`409`
 - Generates images, video, and audio on hosted Glif [glifxyz/glif-mcp-server](https://github.com/glifxyz/glif-mcp-server) ☆`226`
 - Generates and edits images on Gemini, OpenAI, or Seedream [shinpr/mcp-image](https://github.com/shinpr/mcp-image) ☆`213`
 - Sees, edits, and runs ComfyUI graphs [ConstantineB6/comfy-pilot](https://github.com/ConstantineB6/comfy-pilot) ☆`232`
-- Generates images and SVG files through Replicate [awkoy/replicate-flux-mcp](https://github.com/awkoy/replicate-flux-mcp) ☆`108`
+- Generates images and SVG files through Replicate [awkoy/replicate-flux-mcp](https://github.com/awkoy/replicate-flux-mcp) ☆`107`
 - Generates images from text with Flux on Replicate [mikeyny/ai-image-gen-mcp](https://github.com/mikeyny/ai-image-gen-mcp) ☆`124`
 - Generates, edits, and vectorizes SVG images [GenWaveLLC/svgmaker-mcp](https://github.com/GenWaveLLC/svgmaker-mcp) ☆`94`
-- Generates images, video, and music through PiAPI [apinetwork/piapi-mcp-server](https://github.com/apinetwork/piapi-mcp-server) ☆`76`
+- Generates images, video, and music through PiAPI [apinetwork/piapi-mcp-server](https://github.com/apinetwork/piapi-mcp-server) ☆`77`
 - Generates images with Google Imagen 3 [hamflx/imagen3-mcp](https://github.com/hamflx/imagen3-mcp) ☆`81`
 - Generates and edits images, video, and audio on Fal [luminarylane/fal-mcp-server](https://github.com/luminarylane/fal-mcp-server) ☆`64`
 - Runs image, video, audio, and 3D models on WaveSpeed [WaveSpeedAI/mcp-server](https://github.com/WaveSpeedAI/mcp-server) ☆`40`
@@ -2373,9 +2371,9 @@
 <a id="media-processing--image-processing"></a>
 **Image Processing**
 
-- Captures the macOS screen and drives clicks and typing [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) ☆`5,629`
+- Captures the macOS screen and drives clicks and typing [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) ☆`5,635`
 - Builds image and video work on a local canvas and timeline [BeatAPI/BeatDesign](https://github.com/BeatAPI/BeatDesign) ☆`401`
-- Edits a live GIMP image and checks each step [gimp-mcp/gimp-mcp](https://github.com/gimp-mcp/gimp-mcp) ☆`350`
+- Edits a live GIMP image and checks each step [gimp-mcp/gimp-mcp](https://github.com/gimp-mcp/gimp-mcp) ☆`349`
 - Crops, draws, detects, and OCRs images locally [sunriseapps/imagesorcery-mcp](https://github.com/sunriseapps/imagesorcery-mcp) ☆`340`
 - Detects objects in an image and describes regions [IDEA-Research/DINO-X-MCP](https://github.com/IDEA-Research/DINO-X-MCP) ☆`115`
 - Searches a self-hosted Immich library and builds albums [drolosoft/immich-photo-manager](https://github.com/drolosoft/immich-photo-manager) ☆`72`
@@ -2403,33 +2401,34 @@
 <a id="media-processing--video"></a>
 **Video**
 
-- Edits and grades a DaVinci Resolve Studio project [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,826`
-- Generates Veo video and Imagen images in Google Flow [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli) ☆`2,323`
-- Edits a Premiere Pro timeline from an agent [hetpatel-11/Adobe_Premiere_Pro_MCP](https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP) ☆`1,062`
-- Edits browser video from one JSON timeline [ronak-create/FableCut](https://github.com/ronak-create/FableCut) ☆`854`
-- Edits a local timeline and writes motion graphics in code [WeftCut/WeftCut](https://github.com/WeftCut/WeftCut) ☆`774`
-- Uploads YouTube videos and manages playlists and comments [eat-pray-ai/yutu](https://github.com/eat-pray-ai/yutu) ☆`752`
+- Edits and grades a DaVinci Resolve Studio project [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,849`
+- Generates Veo video and Imagen images in Google Flow [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli) ☆`2,358`
+- Edits a Premiere Pro timeline from an agent [hetpatel-11/Adobe_Premiere_Pro_MCP](https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP) ☆`1,073`
+- Edits browser video from one JSON timeline [ronak-create/FableCut](https://github.com/ronak-create/FableCut) ☆`856`
+- Edits a local timeline and writes motion graphics in code [WeftCut/WeftCut](https://github.com/WeftCut/WeftCut) ☆`789`
+- Uploads YouTube videos and manages playlists and comments [eat-pray-ai/yutu](https://github.com/eat-pray-ai/yutu) ☆`753`
 - Runs Manim code and returns the rendered video [abhiemj/manim-mcp-server](https://github.com/abhiemj/manim-mcp-server) ☆`672`
-- Cuts footage and motion graphics into a checked MP4 [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) ☆`633`
+- Cuts footage and motion graphics into a checked MP4 [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) ☆`653`
 - Searches YouTube videos, channels, and transcripts [ZubeidHendricks/youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server) ☆`625`
-- Reads Clipy screen recordings, transcripts, and clicks [clipy-recorder/clipy-mcp](https://github.com/clipy-recorder/clipy-mcp) ☆`477`
+- Reads Clipy screen recordings, transcripts, and clicks [clipy-recorder/clipy-mcp](https://github.com/clipy-recorder/clipy-mcp) ☆`481`
 - Downloads YouTube subtitles with yt-dlp [anaisbetts/mcp-youtube](https://github.com/anaisbetts/mcp-youtube) ☆`555`
-- Checks each FFmpeg edit, then writes a new file [KyaniteLabs/kinocut](https://github.com/KyaniteLabs/kinocut) ☆`312`
+- Checks each FFmpeg edit, then writes a new file [KyaniteLabs/kinocut](https://github.com/KyaniteLabs/kinocut) ☆`315`
 - Searches Video Jungle clips and builds an edit [burningion/video-editing-mcp](https://github.com/burningion/video-editing-mcp) ☆`297`
-- Asks Cassette to cut a montage and export an MP4 [Cassette-Editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) ☆`214`
+- Asks Cassette to cut a montage and export an MP4 [Cassette-Editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) ☆`213`
 - Calls the Mux Video and Data APIs from TypeScript [muxinc/mux-ts](https://github.com/muxinc/mux-ts) ☆`183`
-- Reads and edits Final Cut Pro timelines as FCPXML [DareDev256/fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server) ☆`186`
-- Switches OBS scenes and starts streams or recordings [royshil/obs-mcp](https://github.com/royshil/obs-mcp) ☆`187`
+- Reads and edits Final Cut Pro timelines as FCPXML [DareDev256/fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server) ☆`187`
+- Switches OBS scenes and starts streams or recordings [royshil/obs-mcp](https://github.com/royshil/obs-mcp) ☆`189`
 - Finds, trims, joins, and overlays local video with FFmpeg [video-creator/ffmpeg-mcp](https://github.com/video-creator/ffmpeg-mcp) ☆`161`
 - Uploads, updates, and schedules YouTube videos [anwerj/youtube-uploader-mcp](https://github.com/anwerj/youtube-uploader-mcp) ☆`84`
 - Cuts and grades a DaVinci Resolve timeline [flamexnreal/davinci-resolve-ai-bridge-mcp](https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp) ☆`83`
 - Cuts and captions a shared local multi-track timeline [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) ☆`75`
 - Makes lipsync video from avatar footage and audio [Flyworks-AI/flyworks-mcp](https://github.com/Flyworks-AI/flyworks-mcp) ☆`94`
-- Generates AI videos, images and ads from an AI assistant [openclips/skills](https://github.com/openclips/skills) ☆`65`
+- Generates AI videos, images and ads from an AI assistant [openclips/skills](https://github.com/openclips/skills) ☆`67`
 - Lists RunAPI models and starts image, video, and audio tasks [runapi-ai/mcp](https://github.com/runapi-ai/mcp) ☆`58`
 - Earlier VideoDB toolkit; new work is in video-db/skills [video-db/agent-toolkit](https://github.com/video-db/agent-toolkit) ☆`50`
 - Runs After Effects scripts and renders a preview frame [a-y-ibrahim/after-effects-mcp](https://github.com/a-y-ibrahim/after-effects-mcp) ☆`37`
 - Searches movie and TV torrents and where they stream [torrentclaw/torrentclaw-mcp](https://github.com/torrentclaw/torrentclaw-mcp) ☆`19`
+- JSON scenes to MP4 on the GPU, with an MCP server for agents [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) ☆`16`
 - Trims, merges, and converts video and can download it [Aditya2755/video-edit-mcp](https://github.com/Aditya2755/video-edit-mcp) ☆`31`
 - Transcribes YouTube videos with an OpenAI key [format37/youtube_mcp](https://github.com/format37/youtube_mcp) ☆`32`
 - Converts, trims, and compresses video and images [maoxiaoke/mcp-media-processor](https://github.com/maoxiaoke/mcp-media-processor) ☆`29`
@@ -2444,11 +2443,11 @@
 <a id="monitoring--observability--apm"></a>
 **APM**
 
-- Searches Sentry issues, traces, and logs [getsentry/toolkit](https://github.com/getsentry/toolkit) ☆`996`
+- Searches Sentry issues, traces, and logs [getsentry/toolkit](https://github.com/getsentry/toolkit) ☆`1,001`
 - Captures live packets and checks IPs for threats [0xKoda/WireMCP](https://github.com/0xKoda/WireMCP) ☆`612`
-- Answers questions about a pcap using tshark [bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) ☆`445`
+- Answers questions about a pcap using tshark [bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) ☆`447`
 - Compares server snapshots and reports what changed [Higangssh/homebutler](https://github.com/Higangssh/homebutler) ☆`430`
-- Calls the Zabbix API, including alerts and PDF reports [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) ☆`263`
+- Calls the Zabbix API, including alerts and PDF reports [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) ☆`264`
 - Calls any Zabbix API method through three tools [mpeirone/zabbix-mcp-server](https://github.com/mpeirone/zabbix-mcp-server) ☆`270`
 - Queries traces in Jaeger, Tempo, and Traceloop [traceloop/opentelemetry-mcp-server](https://github.com/traceloop/opentelemetry-mcp-server) ☆`207`
 - Reviews local agent sessions and proposes fixes [Necmttn/ax](https://github.com/Necmttn/ax) ☆`124`
@@ -2457,8 +2456,8 @@
 - Audits pages with PageSpeed Insights or Lighthouse [ruslanlap/pagespeed-insights-mcp](https://github.com/ruslanlap/pagespeed-insights-mcp) ☆`90`
 - Inspects a live JVM with jps, jstack, and jmap [xzq-xu/jvm-mcp-server](https://github.com/xzq-xu/jvm-mcp-server) ☆`91`
 - Queries ActivityWatch time-tracking data [8bitgentleman/activitywatch-mcp-server](https://github.com/8bitgentleman/activitywatch-mcp-server) ☆`76`
+- Analyzes DNS, DHCP, TCP, and ICMP in a pcap [mcpcap/mcpcap](https://github.com/mcpcap/mcpcap) ☆`55`
 - Attributes MCP tool-call cost by tool and project [andreisirbu91-lab/MCPSpend](https://github.com/andreisirbu91-lab/MCPSpend) ☆`57`
-- Analyzes DNS, DHCP, TCP, and ICMP in a pcap [mcpcap/mcpcap](https://github.com/mcpcap/mcpcap) ☆`54`
 - Reads Datadog monitors, logs, metrics, and incidents [GeLi2001/datadog-mcp-server](https://github.com/GeLi2001/datadog-mcp-server) ☆`70`
 - Queries LibreNMS devices, alerts, and graphs [mhajder/librenms-mcp](https://github.com/mhajder/librenms-mcp) ☆`48`
 - Queries hosted Datadog logs, metrics, and traces [datadog-labs/mcp-server](https://github.com/datadog-labs/mcp-server) ☆`50`
@@ -2484,13 +2483,13 @@
 <a id="monitoring--observability--metrics"></a>
 **Metrics**
 
-- Queries Grafana dashboards, alerts, logs, and metrics [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ☆`3,787`
+- Queries Grafana dashboards, alerts, logs, and metrics [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ☆`3,792`
 - Queries VictoriaMetrics metrics and alert rules [VictoriaMetrics/mcp-victoriametrics](https://github.com/VictoriaMetrics/mcp-victoriametrics) ☆`252`
 - Reads Alibaba Cloud logs and metrics [aliyun/alibabacloud-observability-mcp-server](https://github.com/aliyun/alibabacloud-observability-mcp-server) ☆`175`
-- Runs PromQL and reads Prometheus config and docs [prometheus/prometheus-mcp](https://github.com/prometheus/prometheus-mcp) ☆`158`
+- Runs PromQL and reads Prometheus config and docs [prometheus/prometheus-mcp](https://github.com/prometheus/prometheus-mcp) ☆`160`
 - Queries VictoriaLogs streams, fields, and docs [VictoriaMetrics/mcp-victorialogs](https://github.com/VictoriaMetrics/mcp-victorialogs) ☆`116`
 - Reads CPU, memory, disk, and process stats [seekrays/mcp-monitor](https://github.com/seekrays/mcp-monitor) ☆`91`
-- Reads Last9 logs, metrics, traces, and alerts [last9/last9-mcp-server](https://github.com/last9/last9-mcp-server) ☆`63`
+- Reads Last9 logs, metrics, traces, and alerts [last9/last9-mcp-server](https://github.com/last9/last9-mcp-server) ☆`64`
 - Queries Kubernetes metrics and traces in Metoro [metoro-io/metoro-mcp-server](https://github.com/metoro-io/metoro-mcp-server) ☆`50`
 - Reads CPU, memory, ports, and coding agents, and plans Mac cleanups [YORDINDIA/tidybyte](https://github.com/YORDINDIA/tidybyte) ☆`26`
 - Queries services and traces in VictoriaTraces [VictoriaMetrics/mcp-victoriatraces](https://github.com/VictoriaMetrics/mcp-victoriatraces) ☆`20`
@@ -2515,8 +2514,8 @@
 <a id="productivity--atlassian"></a>
 **Atlassian**
 
-- Searches and edits Jira and Confluence on Cloud or Server [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,221`
-- Searches and edits Jira, Confluence, and Bitbucket [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ☆`1,218`
+- Searches and edits Jira and Confluence on Cloud or Server [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,224`
+- Searches and edits Jira, Confluence, and Bitbucket [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ☆`1,220`
 - Manages Jira issues, sprints, and linked pull requests [nguyenvanduocit/jira-mcp](https://github.com/nguyenvanduocit/jira-mcp) ☆`96`
 - Calls any Jira endpoint to read or edit issues [aashari/mcp-server-atlassian-jira](https://github.com/aashari/mcp-server-atlassian-jira) ☆`79`
 - Reads and edits Confluence pages and spaces [aashari/mcp-server-atlassian-confluence](https://github.com/aashari/mcp-server-atlassian-confluence) ☆`63`
@@ -2528,27 +2527,27 @@
 <a id="productivity--collaboration"></a>
 **Collaboration**
 
-- Syncs an encrypted clipboard across devices [CrossPaste/crosspaste-desktop](https://github.com/CrossPaste/crosspaste-desktop) ☆`2,785`
+- Syncs an encrypted clipboard across devices [CrossPaste/crosspaste-desktop](https://github.com/CrossPaste/crosspaste-desktop) ☆`2,788`
 - Creates and searches Raindrop.io bookmarks [hiromitsusasaki/raindrop-io-mcp-server](https://github.com/hiromitsusasaki/raindrop-io-mcp-server) ☆`75`
 - Reads and edits kintone apps, records, and spaces [kintone/mcp-server](https://github.com/kintone/mcp-server) ☆`63`
 - Assigns project tasks to teammates and agents [tale-project/tale](https://github.com/tale-project/tale) ☆`52`
+- Publishes HTML, PDFs, and Office files as versioned links [lexmount/artifact-site](https://github.com/lexmount/artifact-site) ☆`47`
 - Reads and edits Coda pages, tables, and rows [orellazri/coda-mcp](https://github.com/orellazri/coda-mcp) ☆`62`
-- Publishes HTML, PDFs, and Office files as versioned links [lexmount/artifact-site](https://github.com/lexmount/artifact-site) ☆`46`
 - Free to self-host goal & process maps with an AI advisor [tengolabs/killbottleneck](https://github.com/tengolabs/killbottleneck) ☆`16`
 
 <a id="productivity--documents"></a>
 **Documents**
 
-- Reads and writes Korean HWP, PDF, and Office files [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc) ☆`3,344`
-- Converts files, web pages, and Git repos to Markdown [zcaceres/markdownify-mcp](https://github.com/zcaceres/markdownify-mcp) ☆`3,011`
-- Converts PDF, Office, EPUB, images, audio, and video to Markdown [SylphxAI/anymd](https://github.com/SylphxAI/anymd) ☆`1,099`
+- Reads and writes Korean HWP, PDF, and Office files [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc) ☆`3,351`
+- Converts files, web pages, and Git repos to Markdown [zcaceres/markdownify-mcp](https://github.com/zcaceres/markdownify-mcp) ☆`3,013`
+- Converts PDF, Office, EPUB, images, audio, and video to Markdown [SylphxAI/anymd](https://github.com/SylphxAI/anymd) ☆`1,100`
 - Converts documents between formats with pandoc [vivekVells/mcp-pandoc](https://github.com/vivekVells/mcp-pandoc) ☆`587`
 - Reads EPUB and PDF metadata, contents, and chapters [onebirdrocks/ebook-mcp](https://github.com/onebirdrocks/ebook-mcp) ☆`399`
 - Drives Hangul to create and edit HWP documents [jkf87/hwp-mcp](https://github.com/jkf87/hwp-mcp) ☆`274`
 - Edits a Word file as Markdown and writes tracked changes [dealfluence/adeu](https://github.com/dealfluence/adeu) ☆`175`
 - Checks Typst, converts LaTeX, and renders a preview [johannesbrandenburger/typst-mcp](https://github.com/johannesbrandenburger/typst-mcp) ☆`188`
 - Searches and files documents in Paperless-ngx [baruchiro/paperless-mcp](https://github.com/baruchiro/paperless-mcp) ☆`159`
-- Reads and edits novels and screenplays in Scrivener [writerslogic/scrivener-mcp](https://github.com/writerslogic/scrivener-mcp) ☆`82`
+- Reads and edits novels and screenplays in Scrivener [writerslogic/scrivener-mcp](https://github.com/writerslogic/scrivener-mcp) ☆`83`
 - Merges PDFs, extracts pages, and searches the text [hanweg/mcp-pdf-tools](https://github.com/hanweg/mcp-pdf-tools) ☆`76`
 - Searches and edits Feishu document blocks [ztxtxwd/open-feishu-mcp-server](https://github.com/ztxtxwd/open-feishu-mcp-server) ☆`87`
 - Creates and publishes Contentful entries [contentful/contentful-mcp-server](https://github.com/contentful/contentful-mcp-server) ☆`63`
@@ -2573,7 +2572,7 @@
 <a id="productivity--google-workspace"></a>
 **Google Workspace**
 
-- Runs Gmail, Calendar, Drive, Docs, and Sheets [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ☆`3,671`
+- Runs Gmail, Calendar, Drive, Docs, and Sheets [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ☆`3,673`
 - Reads Gmail and manages Calendar events [MarkusPfundstein/mcp-gsuite](https://github.com/MarkusPfundstein/mcp-gsuite) ☆`490`
 - Searches Drive files and reads or edits Sheets [isaacphi/mcp-gdrive](https://github.com/isaacphi/mcp-gdrive) ☆`283`
 - Calls Google Workspace through an Apps Script server [tanaikech/ToolsForMCPServer](https://github.com/tanaikech/ToolsForMCPServer) ☆`109`
@@ -2594,7 +2593,7 @@
 <a id="productivity--learning--flashcards"></a>
 **Learning & Flashcards**
 
-- Reviews due Anki cards and creates notes over stdio [ankimcp/anki-mcp-server](https://github.com/ankimcp/anki-mcp-server) ☆`614`
+- Reviews due Anki cards and creates notes over stdio [ankimcp/anki-mcp-server](https://github.com/ankimcp/anki-mcp-server) ☆`615`
 - Searches LeetCode problems on the global and China sites [jinzcdev/leetcode-mcp-server](https://github.com/jinzcdev/leetcode-mcp-server) ☆`164`
 - Reviews due Anki cards and adds one basic card [scorzeth/anki-mcp-server](https://github.com/scorzeth/anki-mcp-server) ☆`186`
 - Lists Anki decks and adds notes through AnkiConnect [CamdenClark/anki-mcp-server](https://github.com/CamdenClark/anki-mcp-server) ☆`81`
@@ -2607,9 +2606,9 @@
 <a id="productivity--microsoft-365"></a>
 **Microsoft 365**
 
-- Calls Microsoft 365 mail, calendar, and files [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) ☆`1,225`
+- Calls Microsoft 365 mail, calendar, and files [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) ☆`1,228`
 - Reads and posts messages in a Microsoft Teams channel [InditexTech/mcp-teams-server](https://github.com/InditexTech/mcp-teams-server) ☆`473`
-- Queries Microsoft 365 and Azure through their APIs [merill/lokka](https://github.com/merill/lokka) ☆`321`
+- Queries Microsoft 365 and Azure through their APIs [merill/lokka](https://github.com/merill/lokka) ☆`322`
 - Runs Microsoft 365 CLI commands from a prompt [pnp/cli-microsoft365-mcp-server](https://github.com/pnp/cli-microsoft365-mcp-server) ☆`141`
 - Reads and sends Outlook mail and reads the calendar [XenoXilus/outlook-mcp](https://github.com/XenoXilus/outlook-mcp) ☆`33`
 - Reads Outlook mail and calendar and searches files [Norcim133/OutlookMCPServer](https://github.com/Norcim133/OutlookMCPServer) ☆`16`
@@ -2617,18 +2616,17 @@
 <a id="productivity--note-taking--docs"></a>
 **Note-taking & Docs**
 
-- Searches Apple Notes with local embeddings [RafalWilinski/mcp-apple-notes](https://github.com/RafalWilinski/mcp-apple-notes) ☆`418`
 - Reads and edits GitHub Gists used as daily notes [lostintangent/gistpad-mcp](https://github.com/lostintangent/gistpad-mcp) ☆`209`
 - Searches a Bear library and edits notes in Bear [vasylenko/bear-notes-mcp](https://github.com/vasylenko/bear-notes-mcp) ☆`206`
 - Creates and links atomic Zettelkasten notes [entanglr/zettelkasten-mcp](https://github.com/entanglr/zettelkasten-mcp) ☆`168`
 - Searches and edits Google Keep notes and lists [feuerdev/keep-mcp](https://github.com/feuerdev/keep-mcp) ☆`122`
 - Searches and edits a Roam Research graph [2b3pro/roam-research-mcp](https://github.com/2b3pro/roam-research-mcp) ☆`101`
 - Searches and edits notes in Joplin [dweigend/joplin-mcp-server](https://github.com/dweigend/joplin-mcp-server) ☆`96`
-- Keeps notes, files, and tasks in a local workspace [koruworks/mono](https://github.com/koruworks/mono) ☆`79`
+- Keeps notes, files, and tasks in a local workspace [koruworks/mono](https://github.com/koruworks/mono) ☆`81`
 - Reads and edits HackMD notes and teams [yuna0x0/hackmd-mcp](https://github.com/yuna0x0/hackmd-mcp) ☆`71`
 - Stores local facts about people for an agent [JinyangWang27/people-context](https://github.com/JinyangWang27/people-context) ☆`61`
 - Searches and reads notes in Evernote [brentmid/evernote-mcp-server](https://github.com/brentmid/evernote-mcp-server) ☆`56`
-- Edits encrypted notes shared between iPhone and Mac [pinto-notes/pinto-notes](https://github.com/pinto-notes/pinto-notes) ☆`48`
+- Edits encrypted notes shared between iPhone and Mac [pinto-notes/pinto-notes](https://github.com/pinto-notes/pinto-notes) ☆`49`
 - Reads a Logseq graph and writes under an agent prefix [dailydaniel/logseq-mcp](https://github.com/dailydaniel/logseq-mcp) ☆`46`
 - Manages ONLYOFFICE rooms, files, and permissions [ONLYOFFICE/docspace-mcp](https://github.com/ONLYOFFICE/docspace-mcp) ☆`31`
 - Reads and edits Apple Notes through AppleScript [henilcalagiya/mcp-apple-notes](https://github.com/henilcalagiya/mcp-apple-notes) ☆`53`
@@ -2643,11 +2641,11 @@
 <a id="productivity--notion"></a>
 **Notion**
 
-- Reads and edits Notion pages as compact Markdown [suekou/mcp-notion-server](https://github.com/suekou/mcp-notion-server) ☆`927`
+- Reads and edits Notion pages as compact Markdown [suekou/mcp-notion-server](https://github.com/suekou/mcp-notion-server) ☆`925`
 - Adds, lists, and completes items in a fixed Notion list [danhilse/notion_mcp](https://github.com/danhilse/notion_mcp) ☆`211`
-- Edits Notion pages, databases, comments, and files [awkoy/notion-mcp-server](https://github.com/awkoy/notion-mcp-server) ☆`186`
+- Edits Notion pages, databases, comments, and files [awkoy/notion-mcp-server](https://github.com/awkoy/notion-mcp-server) ☆`185`
 - Searches and updates Notion pages, databases, and comments [v-3/notion-server](https://github.com/v-3/notion-server) ☆`117`
-- Reads and writes Notion as Markdown, with fewer tokens [Grey-Iris/easy-notion-mcp](https://github.com/Grey-Iris/easy-notion-mcp) ☆`57`
+- Reads and writes Notion as Markdown, with fewer tokens [Grey-Iris/easy-notion-mcp](https://github.com/Grey-Iris/easy-notion-mcp) ☆`58`
 - Manages Notion tasks, subtasks, and databases [pbohannon/notion-api-mcp](https://github.com/pbohannon/notion-api-mcp) ☆`29`
 - Lists, adds, and updates tasks on a Notion page [Badhansen/notion-mcp](https://github.com/Badhansen/notion-mcp) ☆`31`
 - Creates Notion pages and builds mdBooks [Harry-027/JotDown](https://github.com/Harry-027/JotDown) ☆`24`
@@ -2658,16 +2656,16 @@
 **Obsidian**
 
 - Reads and edits Obsidian notes via its REST plugin [MarkusPfundstein/mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) ☆`4,583`
-- Reads and edits Obsidian notes, keeping unchanged frontmatter [bitbonsai/mcpvault](https://github.com/bitbonsai/mcpvault) ☆`1,759`
-- Reads and edits Obsidian notes and updates backlinks [StevenStavrakis/obsidian-mcp](https://github.com/StevenStavrakis/obsidian-mcp) ☆`756`
-- Edits one Obsidian section through the REST plugin [cyanheads/obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) ☆`733`
+- Reads and edits Obsidian notes, keeping unchanged frontmatter [bitbonsai/mcpvault](https://github.com/bitbonsai/mcpvault) ☆`1,765`
+- Reads and edits Obsidian notes and updates backlinks [StevenStavrakis/obsidian-mcp](https://github.com/StevenStavrakis/obsidian-mcp) ☆`757`
+- Edits one Obsidian section through the REST plugin [cyanheads/obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) ☆`734`
 - Searches and edits an Obsidian vault, with tasks and OAuth [aliasunder/vault-cortex](https://github.com/aliasunder/vault-cortex) ☆`48`
 - Searches and edits Obsidian notes on disk, with no plugin [shaqmughal/seekstone](https://github.com/shaqmughal/seekstone) ☆`41`
 - Searches Obsidian read-only and cites paths and note age [oomkapwn/enquire-mcp](https://github.com/oomkapwn/enquire-mcp) ☆`38`
 - Reads and edits Obsidian notes, tags, links, and canvases [rps321321/obsidian-mcp-pro](https://github.com/rps321321/obsidian-mcp-pro) ☆`35`
 - Reads markdown notes on disk without opening Obsidian [Piotr1215/mcp-obsidian](https://github.com/Piotr1215/mcp-obsidian) ☆`25`
 - Builds a semantic graph over Markdown, Obsidian, and Logseq [Semiotronika/NOUZ-MCP](https://github.com/Semiotronika/NOUZ-MCP) ☆`26`
-- Searches and edits an Obsidian vault, with a change feed [maxkuminov/obsidian-mcp](https://github.com/maxkuminov/obsidian-mcp) ☆`21`
+- Searches and edits an Obsidian vault, with a change feed [maxkuminov/obsidian-mcp](https://github.com/maxkuminov/obsidian-mcp) ☆`22`
 - Reads and edits Obsidian notes on disk, by section [smith-and-web/obsidian-mcp-server](https://github.com/smith-and-web/obsidian-mcp-server) ☆`20`
 - Reads and edits Obsidian notes and Bases, with no plugin [aka-kika/kika-obsidian-mcp](https://github.com/aka-kika/kika-obsidian-mcp) ☆`20`
 - Gates Obsidian tools with auth, ACLs, and an audit log [The-40-Thieves/reliquary-tc](https://github.com/The-40-Thieves/reliquary-tc) ☆`19`
@@ -2680,8 +2678,8 @@
 
 - Reads and edits Trello cards, lists, and checklists [delorenj/mcp-server-trello](https://github.com/delorenj/mcp-server-trello) ☆`448`
 - Tracks agent projects, tasks, and notes in Neo4j [cyanheads/atlas-mcp-server](https://github.com/cyanheads/atlas-mcp-server) ☆`483`
-- Reads and updates monday.com boards and items [mondaycom/mcp](https://github.com/mondaycom/mcp) ☆`442`
-- Reads and manages Plane projects, cycles, and work items [makeplane/plane-mcp-server](https://github.com/makeplane/plane-mcp-server) ☆`382`
+- Reads and updates monday.com boards and items [mondaycom/mcp](https://github.com/mondaycom/mcp) ☆`443`
+- Reads and manages Plane projects, cycles, and work items [makeplane/plane-mcp-server](https://github.com/makeplane/plane-mcp-server) ☆`383`
 - Manages Backlog projects, issues, wiki, and Git [nulab/backlog-mcp-server](https://github.com/nulab/backlog-mcp-server) ☆`260`
 - Runs Taskade projects, agents, automations, and apps [taskade/mcp](https://github.com/taskade/mcp) ☆`175`
 - Reads and updates Linear issues, projects, and cycles [tacticlaunch/mcp-linear](https://github.com/tacticlaunch/mcp-linear) ☆`151`
@@ -2690,7 +2688,7 @@
 - Searches and updates YouTrack issues on Server and Cloud [tonyzorin/youtrack-mcp](https://github.com/tonyzorin/youtrack-mcp) ☆`100`
 - Edits Basecamp projects, to-dos, and messages [georgeantonopoulos/Basecamp-MCP-Server](https://github.com/georgeantonopoulos/Basecamp-MCP-Server) ☆`101`
 - Manages Huly work items and documents [dearlordylord/huly-mcp](https://github.com/dearlordylord/huly-mcp) ☆`64`
-- Manages ClickUp tasks, docs, sprints, and time [taazkareem/clickup-mcp-server](https://github.com/taazkareem/clickup-mcp-server) ☆`57`
+- Manages ClickUp tasks, docs, sprints, and time [taazkareem/clickup-mcp-server](https://github.com/taazkareem/clickup-mcp-server) ☆`58`
 - Puts teammates and their coding agents on one project [JoxoAI/joxo](https://github.com/JoxoAI/joxo) ☆`53`
 - Reads and updates OpenProject projects and work packages [jtauschl/openproject-ce-mcp](https://github.com/jtauschl/openproject-ce-mcp) ☆`48`
 - Tracks projects, epics, and tasks in a local SQLite file [spranab/saga-mcp](https://github.com/spranab/saga-mcp) ☆`45`
@@ -2718,7 +2716,7 @@
 <a id="productivity--tasks--calendar"></a>
 **Tasks & Calendar**
 
-- Reads and edits Google Calendar events across accounts [nspady/google-calendar-mcp](https://github.com/nspady/google-calendar-mcp) ☆`1,222`
+- Reads and edits Google Calendar events across accounts [nspady/google-calendar-mcp](https://github.com/nspady/google-calendar-mcp) ☆`1,224`
 - Reads and updates Todoist tasks for an agent [todoist/todoist-mcp](https://github.com/todoist/todoist-mcp) ☆`569`
 - Creates and completes Todoist tasks in plain language [abhiz123/todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server) ☆`392`
 - Reads and edits events in the Mac calendar [Omar-V2/mcp-ical](https://github.com/Omar-V2/mcp-ical) ☆`338`
@@ -2748,11 +2746,11 @@
 **Wiki & Collaboration**
 
 - Searches and edits Anytype objects and spaces [anyproto/anytype-mcp](https://github.com/anyproto/anytype-mcp) ☆`562`
-- Edits Nextcloud notes, files, calendars, and mail [cbcoutinho/nextcloud-mcp-server](https://github.com/cbcoutinho/nextcloud-mcp-server) ☆`440`
+- Edits Nextcloud notes, files, calendars, and mail [cbcoutinho/nextcloud-mcp-server](https://github.com/cbcoutinho/nextcloud-mcp-server) ☆`441`
 - Searches and edits Outline documents and comments [Vortiago/mcp-outline](https://github.com/Vortiago/mcp-outline) ☆`161`
-- Reads and edits pages on any MediaWiki wiki [ProfessionalWiki/MediaWiki-MCP-Server](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) ☆`157`
-- Hosts a Git-backed team wiki that people and agents edit [evergreen-it-dev/folio](https://github.com/evergreen-it-dev/folio) ☆`127`
-- Hosts a Markdown wiki that agents can read and edit [zcag/tela](https://github.com/zcag/tela) ☆`120`
+- Reads and edits pages on any MediaWiki wiki [ProfessionalWiki/MediaWiki-MCP-Server](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) ☆`156`
+- Hosts a Git-backed team wiki that people and agents edit [evergreen-it-dev/folio](https://github.com/evergreen-it-dev/folio) ☆`129`
+- Hosts a Markdown wiki that agents can read and edit [zcag/tela](https://github.com/zcag/tela) ☆`123`
 - Writes and searches notes for people and agents [HiAi-gg/docsmint](https://github.com/HiAi-gg/docsmint) ☆`73`
 - Searches a folder of Markdown posts by tag and text [lethain/library-mcp](https://github.com/lethain/library-mcp) ☆`92`
 - Searches and edits Yuque documents [HenryHaoson/Yuque-MCP-Server](https://github.com/HenryHaoson/Yuque-MCP-Server) ☆`69`
@@ -2772,17 +2770,17 @@
 - Reads SJTU schedules, grades, and library bookings [SJTU-Geek/sjtu-mcp-server](https://github.com/SJTU-Geek/sjtu-mcp-server) ☆`20`
 ## Research & Science
 
-- Writes cited research reports from web and local files [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,198`
+- Writes cited research reports from web and local files [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,215`
 - Checks Lean proofs and searches theorems [oOo0oOo/lean-lsp-mcp](https://github.com/oOo0oOo/lean-lsp-mcp) ☆`585`
 - Reads Overleaf projects and edits LaTeX through Git [mjyoo2/OverleafMCP](https://github.com/mjyoo2/OverleafMCP) ☆`387`
-- Turns evidence into a report and reviews the draft [rrrrrredy/research-toolkit](https://github.com/rrrrrredy/research-toolkit) ☆`300`
+- Turns evidence into a report and reviews the draft [rrrrrredy/research-toolkit](https://github.com/rrrrrredy/research-toolkit) ☆`302`
 - Runs PFC, FLAC, and other ITASCA simulations [yusong652/itasca-mcp](https://github.com/yusong652/itasca-mcp) ☆`252`
 - Solves SAT, SMT, and answer-set programs [szeider/mcp-solver](https://github.com/szeider/mcp-solver) ☆`189`
 - Writes a cited report for one question [reading-plus-ai/mcp-server-deep-research](https://github.com/reading-plus-ai/mcp-server-deep-research) ☆`213`
 - Diagnoses machine faults from vibration evidence [LGDiMaggio/predictive-maintenance-mcp](https://github.com/LGDiMaggio/predictive-maintenance-mcp) ☆`132`
 - Runs deep research via OpenAI, Gemini, Tavily, or local [pminervini/deep-research-mcp](https://github.com/pminervini/deep-research-mcp) ☆`120`
 - Reads imagery and other data from public NASA APIs [ProgramComputer/NASA-MCP-server](https://github.com/ProgramComputer/NASA-MCP-server) ☆`96`
-- Runs Octagon deep research across many sources [OctagonAI/octagon-deep-research-mcp](https://github.com/OctagonAI/octagon-deep-research-mcp) ☆`94`
+- Runs Octagon deep research across many sources [OctagonAI/octagon-deep-research-mcp](https://github.com/OctagonAI/octagon-deep-research-mcp) ☆`95`
 - Queries and creates NotebookLM notebooks [Pantheon-Security/notebooklm-mcp-secure](https://github.com/Pantheon-Security/notebooklm-mcp-secure) ☆`87`
 - Answers questions through the Wolfram Alpha API [SecretiveShell/MCP-wolfram-alpha](https://github.com/SecretiveShell/MCP-wolfram-alpha) ☆`76`
 - Surveys a simulated spectrum and writes GNU Radio graphs [yoelbassin/gr-mcp](https://github.com/yoelbassin/gr-mcp) ☆`58`
@@ -2810,9 +2808,9 @@
 <a id="sandboxing--execution--code-execution"></a>
 **Code Execution**
 
-- Runs untrusted workloads in fast local microVMs [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,467`
-- Runs WebAssembly components in a Wasmtime sandbox [microsoft/wassette](https://github.com/microsoft/wassette) ☆`987`
-- Runs local agents in a sandbox, with approvals and audit [sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness) ☆`642`
+- Runs untrusted workloads in fast local microVMs [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,481`
+- Runs WebAssembly components in a Wasmtime sandbox [microsoft/wassette](https://github.com/microsoft/wassette) ☆`988`
+- Runs local agents in a sandbox, with approvals and audit [sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness) ☆`643`
 - Checks agent actions and resumes a run after a crash [omnirexflora-labs/omnicoreagent](https://github.com/omnirexflora-labs/omnicoreagent) ☆`254`
 - Runs code snippets in many languages [formulahendry/mcp-server-code-runner](https://github.com/formulahendry/mcp-server-code-runner) ☆`240`
 - Runs stateful Python on hosted machines [jamsocket/forevervm](https://github.com/jamsocket/forevervm) ☆`231`
@@ -2833,11 +2831,11 @@
 <a id="search--extraction--academic-research"></a>
 **Academic Research**
 
-- Reads arXiv papers by LaTeX section and stores them [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) ☆`3,344`
-- Searches Anna's Archive and downloads books and articles [iosifache/annas-mcp](https://github.com/iosifache/annas-mcp) ☆`1,171`
-- Searches Google Scholar papers and authors [JackKuo666/Google-Scholar-MCP-Server](https://github.com/JackKuo666/Google-Scholar-MCP-Server) ☆`439`
+- Reads arXiv papers by LaTeX section and stores them [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) ☆`3,346`
+- Searches Anna's Archive and downloads books and articles [iosifache/annas-mcp](https://github.com/iosifache/annas-mcp) ☆`1,173`
+- Searches Google Scholar papers and authors [JackKuo666/Google-Scholar-MCP-Server](https://github.com/JackKuo666/Google-Scholar-MCP-Server) ☆`441`
 - Searches arXiv and reads papers as Markdown [andybrandt/mcp-simple-arxiv](https://github.com/andybrandt/mcp-simple-arxiv) ☆`203`
-- Searches PubMed and reads open-access full text [andybrandt/mcp-simple-pubmed](https://github.com/andybrandt/mcp-simple-pubmed) ☆`173`
+- Searches PubMed and reads open-access full text [andybrandt/mcp-simple-pubmed](https://github.com/andybrandt/mcp-simple-pubmed) ☆`174`
 - Searches arXiv and Google Scholar [adityak74/mcp-scholarly](https://github.com/adityak74/mcp-scholarly) ☆`185`
 - Searches a Zotero library and reads PDF text [kujenga/zotero-mcp](https://github.com/kujenga/zotero-mcp) ☆`163`
 - Reads arXiv papers from their LaTeX source [takashiishida/arxiv-latex-mcp](https://github.com/takashiishida/arxiv-latex-mcp) ☆`152`
@@ -2847,11 +2845,11 @@
 - Searches papers on Semantic Scholar and Crossref [afrise/academic-search-mcp-server](https://github.com/afrise/academic-search-mcp-server) ☆`119`
 - Links Zotero, Obsidian, and NotebookLM in one workspace [WenyuChiou/research-hub](https://github.com/WenyuChiou/research-hub) ☆`75`
 - Searches Zotero, adds by DOI, and quotes PDF pages [oscardvs/zoteus](https://github.com/oscardvs/zoteus) ☆`75`
-- Searches patents, PubMed, arXiv, and papers [patsnap/patent-literature-search-mcp](https://github.com/patsnap/patent-literature-search-mcp) ☆`89`
+- Searches patents, PubMed, arXiv, and papers [patsnap/patent-literature-search-mcp](https://github.com/patsnap/patent-literature-search-mcp) ☆`90`
 - Answers Wolfram Alpha queries from a Python client [akalaric/mcp-wolframalpha](https://github.com/akalaric/mcp-wolframalpha) ☆`88`
 - Searches and edits a Mendeley library [pallaprolus/mendeley-mcp](https://github.com/pallaprolus/mendeley-mcp) ☆`59`
 - Turns mixed references into BibTeX or CSL-JSON [HzaCode/OneCite](https://github.com/HzaCode/OneCite) ☆`68`
-- Searches a local DBLP copy and exports BibTeX [szeider/mcp-dblp](https://github.com/szeider/mcp-dblp) ☆`48`
+- Searches a local DBLP copy and exports BibTeX [szeider/mcp-dblp](https://github.com/szeider/mcp-dblp) ☆`49`
 - Searches PubMed, trials, drugs, and preprints [kidzik/other-public-mcps](https://github.com/kidzik/other-public-mcps) ☆`58`
 - Disambiguates OpenAlex authors and lists their papers [drAbreu/alex-mcp](https://github.com/drAbreu/alex-mcp) ☆`58`
 - Searches Semantic Scholar papers and citations [smaniches/semantic-scholar-mcp](https://github.com/smaniches/semantic-scholar-mcp) ☆`31`
@@ -2861,7 +2859,7 @@
 - Searches bioRxiv and stores papers locally [JackKuo666/bioRxiv-MCP-Server](https://github.com/JackKuo666/bioRxiv-MCP-Server) ☆`27`
 - Finds papers and the code repositories behind them [hbg/mcp-paperswithcode](https://github.com/hbg/mcp-paperswithcode) ☆`26`
 - Searches Google Scholar over HTTP [mochow13/google-scholar-mcp](https://github.com/mochow13/google-scholar-mcp) ☆`26`
-- Fetches OpenReview papers and saves PDF and JSON [anyakors/openreview-mcp-server](https://github.com/anyakors/openreview-mcp-server) ☆`16`
+- Fetches OpenReview papers and saves PDF and JSON [anyakors/openreview-mcp-server](https://github.com/anyakors/openreview-mcp-server) ☆`17`
 - Searches arXiv and exports papers in several formats [anuj0456/arxiv-mcp-server](https://github.com/anuj0456/arxiv-mcp-server) ☆`19`
 
 <a id="search--extraction--lookups"></a>
@@ -2869,13 +2867,13 @@
 
 - Calculates a Bazi chart from a solar or lunar date [cantian-ai/bazi-mcp](https://github.com/cantian-ai/bazi-mcp) ☆`437`
 - Searches Wikipedia and reads articles in many languages [Rudra-ravi/wikipedia-mcp](https://github.com/Rudra-ravi/wikipedia-mcp) ☆`316`
-- Free-tier LLM API providers, limits and OpenAI client configs [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) ☆`200`
-- Searches offline ZIM archives, including Wikipedia [cameronrye/openzim-mcp](https://github.com/cameronrye/openzim-mcp) ☆`167`
+- Free-tier LLM API providers, limits and OpenAI client configs [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) ☆`204`
+- Searches offline ZIM archives, including Wikipedia [cameronrye/openzim-mcp](https://github.com/cameronrye/openzim-mcp) ☆`169`
 - Searches Discogs and edits a music collection [cswkim/discogs-mcp-server](https://github.com/cswkim/discogs-mcp-server) ☆`138`
 - Reads public datasets and publishes new ones [OpenDataMCP/OpenDataMCP](https://github.com/OpenDataMCP/OpenDataMCP) ☆`156`
 - Searches Open Library books, authors, and covers [8enSmith/mcp-open-library](https://github.com/8enSmith/mcp-open-library) ☆`105`
+- Searches USPTO patents and trademarks [riemannzeta/patent_mcp_server](https://github.com/riemannzeta/patent_mcp_server) ☆`89`
 - Searches AniList anime, manga, and characters [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp) ☆`90`
-- Searches USPTO patents and trademarks [riemannzeta/patent_mcp_server](https://github.com/riemannzeta/patent_mcp_server) ☆`88`
 - Plans movies and TV and checks where they stream [Laksh-star/screenward](https://github.com/Laksh-star/screenward) ☆`78`
 - Checks whether a domain name is available [imprvhub/mcp-domain-availability](https://github.com/imprvhub/mcp-domain-availability) ☆`64`
 - Searches the Rijksmuseum collection and its images [r-huijts/rijksmuseum-mcp](https://github.com/r-huijts/rijksmuseum-mcp) ☆`74`
@@ -2894,14 +2892,14 @@
 <a id="search--extraction--news--content"></a>
 **News & Content**
 
-- Tracks live news, geopolitics, and infrastructure [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ☆`95,148`
-- Scores Chinese AI news and writes a daily digest [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ☆`12,258`
-- Reads news with impact scores and trading signals [6551Team/opennews-mcp](https://github.com/6551Team/opennews-mcp) ☆`2,451`
-- Reports new AI model and product names before keyword tools [zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) ☆`2,289`
+- Tracks live news, geopolitics, and infrastructure [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ☆`95,361`
+- Scores Chinese AI news and writes a daily digest [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ☆`12,294`
+- Reads news with impact scores and trading signals [6551Team/opennews-mcp](https://github.com/6551Team/opennews-mcp) ☆`2,452`
+- Reports new AI model and product names before keyword tools [zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) ☆`2,291`
 - Extracts text from pages, documents, and media [lfnovo/content-core](https://github.com/lfnovo/content-core) ☆`191`
 - Lists trending topics on Chinese platforms [wopal-cn/mcp-hotnews-server](https://github.com/wopal-cn/mcp-hotnews-server) ☆`201`
 - Searches Google News and sorts articles by topic [ChanMeng666/server-google-news](https://github.com/ChanMeng666/server-google-news) ☆`133`
-- Reads Hacker News stories, comments, and users [erithwik/mcp-hn](https://github.com/erithwik/mcp-hn) ☆`76`
+- Reads Hacker News stories, comments, and users [erithwik/mcp-hn](https://github.com/erithwik/mcp-hn) ☆`77`
 - Reads RSS feeds and groups them by category [imprvhub/mcp-rss-aggregator](https://github.com/imprvhub/mcp-rss-aggregator) ☆`27`
 - Ranks news stories by how positive they sound [VectorInstitute/mcp-goodnews](https://github.com/VectorInstitute/mcp-goodnews) ☆`48`
 - Scores a news domain against a credibility dataset [aloth/cred-1](https://github.com/aloth/cred-1) ☆`19`
@@ -2914,33 +2912,33 @@
 <a id="search--extraction--web-search-engines"></a>
 **Web Search Engines**
 
-- Searches the web and reads pages through Exa [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) ☆`5,337`
-- Searches the web and crawls sites through Tavily [tavily-ai/tavily-mcp](https://github.com/tavily-ai/tavily-mcp) ☆`2,530`
-- Searches several engines without an API key [Aas-ee/open-webSearch](https://github.com/Aas-ee/open-webSearch) ☆`1,950`
-- Searches Brave for web, news, images, and places [brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) ☆`1,636`
-- Searches DuckDuckGo and reads result pages [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) ☆`1,610`
+- Searches the web and reads pages through Exa [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) ☆`5,343`
+- Searches the web and crawls sites through Tavily [tavily-ai/tavily-mcp](https://github.com/tavily-ai/tavily-mcp) ☆`2,531`
+- Searches several engines without an API key [Aas-ee/open-webSearch](https://github.com/Aas-ee/open-webSearch) ☆`1,951`
+- Searches Brave for web, news, images, and places [brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) ☆`1,641`
+- Searches DuckDuckGo and reads result pages [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) ☆`1,611`
 - Searches the web through your own SearXNG [ihor-sokoliuk/mcp-searxng](https://github.com/ihor-sokoliuk/mcp-searxng) ☆`1,421`
-- Searches the web locally and reads full pages [mrkrsl/web-search-mcp](https://github.com/mrkrsl/web-search-mcp) ☆`1,222`
+- Searches the web locally and reads full pages [mrkrsl/web-search-mcp](https://github.com/mrkrsl/web-search-mcp) ☆`1,224`
 - Scans GitHub, Hacker News, npm, and PyPI for an idea [mnemox-ai/idea-reality-mcp](https://github.com/mnemox-ai/idea-reality-mcp) ☆`839`
-- Searches Kagi and reads pages as Markdown [kagisearch/kagimcp](https://github.com/kagisearch/kagimcp) ☆`586`
+- Searches Kagi and reads pages as Markdown [kagisearch/kagimcp](https://github.com/kagisearch/kagimcp) ☆`587`
 - Searches Google and needs no API key [pskill9/web-search](https://github.com/pskill9/web-search) ☆`471`
 - Searches Tavily, Brave, Kagi, Exa, and Firecrawl [spences10/mcp-omnisearch](https://github.com/spences10/mcp-omnisearch) ☆`361`
 - Runs several Google searches in one browser [jae-jae/g-search-mcp](https://github.com/jae-jae/g-search-mcp) ☆`274`
 - Searches, then crawls pages to Markdown [DasDigitaleMomentum/searxNcrawl](https://github.com/DasDigitaleMomentum/searxNcrawl) ☆`203`
-- Searches Google, Bing, and other engines through SerpApi [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp) ☆`197`
-- Searches the web and news through Search1API [superagents-lab/search1api-mcp](https://github.com/superagents-lab/search1api-mcp) ☆`178`
+- Searches Google, Bing, and other engines through SerpApi [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp) ☆`198`
+- Searches the web and news through Search1API [superagents-lab/search1api-mcp](https://github.com/superagents-lab/search1api-mcp) ☆`177`
 - Searches the web locally and ranks passages on device [nkapila6/mcpsurfr](https://github.com/nkapila6/mcpsurfr) ☆`153`
 - Searches the web, social, news, and academic sources [damionrashford/RivalSearchMCP](https://github.com/damionrashford/RivalSearchMCP) ☆`143`
 - Searches Brave for web, news, images, and video [mikechao/brave-search-mcp](https://github.com/mikechao/brave-search-mcp) ☆`134`
 - Scrapes pages through the ScrapeGraph API [ScrapeGraphAI/scrapegraph-mcp](https://github.com/ScrapeGraphAI/scrapegraph-mcp) ☆`127`
-- Searches the English and Chinese web without an API key [lennney/agent-search-mcp](https://github.com/lennney/agent-search-mcp) ☆`114`
+- Searches the English and Chinese web without an API key [lennney/agent-search-mcp](https://github.com/lennney/agent-search-mcp) ☆`115`
 - Searches the web through a SearXNG instance [SecretiveShell/MCP-searxng](https://github.com/SecretiveShell/MCP-searxng) ☆`131`
-- Searches the web, reads pages, and checks citations [zoharbabin/web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) ☆`107`
+- Searches the web, reads pages, and checks citations [zoharbabin/web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) ☆`108`
 - Searches Naver web, news, blogs, and shopping [isnow890/naver-search-mcp](https://github.com/isnow890/naver-search-mcp) ☆`91`
 - Searches Naver blogs, news, and books [pfldy2850/py-mcp-naver](https://github.com/pfldy2850/py-mcp-naver) ☆`115`
 - Searches Taobao, JD, Xiaohongshu, Zhihu, and Weibo [goesByhc/cn-scraper-mcp](https://github.com/goesByhc/cn-scraper-mcp) ☆`92`
 - Asks Perplexity and returns an answer with citations [tanigami/mcp-server-perplexity](https://github.com/tanigami/mcp-server-perplexity) ☆`95`
-- Searches the Wayback Machine and reads saved pages [Mearman/mcp-wayback-machine](https://github.com/Mearman/mcp-wayback-machine) ☆`72`
+- Searches the Wayback Machine and reads saved pages [Mearman/mcp-wayback-machine](https://github.com/Mearman/mcp-wayback-machine) ☆`71`
 - Searches the web through OpenAI reasoning models [ConechoAI/openai-websearch-mcp](https://github.com/ConechoAI/openai-websearch-mcp) ☆`93`
 - Searches DuckDuckGo and returns Markdown results [zhsama/duckduckgo-mcp-server](https://github.com/zhsama/duckduckgo-mcp-server) ☆`87`
 - Searches Bing for web pages, news, and images [leehanchung/bing-search-mcp](https://github.com/leehanchung/bing-search-mcp) ☆`82`
@@ -2952,11 +2950,12 @@
 - Forwards local MCP calls to the hosted You.com server [youdotcom-oss/mcp](https://github.com/youdotcom-oss/mcp) ☆`29`
 - Searches the web through the Tavily API [Tomatio13/mcp-server-tavily](https://github.com/Tomatio13/mcp-server-tavily) ☆`50`
 - Searches the web and images, and reads pages as Markdown [Role1776/mcp-retrieval](https://github.com/Role1776/mcp-retrieval) ☆`24`
-- Searches and summarizes Kagi with a session token [czottmann/kagi-ken-mcp](https://github.com/czottmann/kagi-ken-mcp) ☆`41`
+- Searches and summarizes Kagi with a session token [czottmann/kagi-ken-mcp](https://github.com/czottmann/kagi-ken-mcp) ☆`42`
 - Web search that returns citations and a confidence score [LastSearch-HQ/lastsearch](https://github.com/LastSearch-HQ/lastsearch) ☆`20`
 - Web search for agents, with no API key [wd041216-bit/zero-api-key-web-search](https://github.com/wd041216-bit/zero-api-key-web-search) ☆`20`
 - MCP server for web search integration [mnhlt/WebSearch-MCP](https://github.com/mnhlt/WebSearch-MCP) ☆`43`
 - A Serper MCP Server [garylab/serper-mcp-server](https://github.com/garylab/serper-mcp-server) ☆`41`
+- Model Context Protocol server for the Web Access API. [usestring/string-ai-mcp](https://github.com/usestring/string-ai-mcp) ☆`16`
 - Dreamwork MCP server: job search, tailored application materials [dreamworkhq/mcp](https://github.com/dreamworkhq/mcp) ☆`16`
 - Domains and DNS on Porkbun, Namecheap, GoDaddy and Cloudflare [oso95/domain-suite-mcp](https://github.com/oso95/domain-suite-mcp) ☆`25`
 ## Security
@@ -2965,7 +2964,7 @@
 <a id="security--identity--access"></a>
 **Identity & Access**
 
-- MCP server for interaction with Bitwarden. [bitwarden/mcp-server](https://github.com/bitwarden/mcp-server) ☆`351`
+- MCP server for interaction with Bitwarden. [bitwarden/mcp-server](https://github.com/bitwarden/mcp-server) ☆`353`
 - Auth0 tenant management via natural language [auth0/auth0-mcp-server](https://github.com/auth0/auth0-mcp-server) ☆`126`
 - Read secrets and manage HashiCorp Vault policies via MCP. [hashicorp/vault-mcp-server](https://github.com/hashicorp/vault-mcp-server) ☆`68`
 - MCP server for Keycloak identity and access management [sshaaf/keycloak-mcp-server](https://github.com/sshaaf/keycloak-mcp-server) ☆`50`
@@ -2983,13 +2982,13 @@
 <a id="security--mcp-security"></a>
 **MCP Security**
 
-- Red-team scans of agents, MCP servers and jailbreaks [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) ☆`7,974`
-- Security scanner for AI agents, MCP servers and agent skills. [snyk/agent-scan](https://github.com/snyk/agent-scan) ☆`3,361`
-- Damn Vulnerable MCP Server [harishsg993010/damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) ☆`1,392`
-- Block risky tools, secrets and prompt injection [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) ☆`1,153`
-- Scans MCP servers for security findings [cisco-ai-defense/mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) ☆`1,150`
-- Security and drift checks for OpenClaw-family agents [prompt-security/clawsec](https://github.com/prompt-security/clawsec) ☆`1,144`
-- Firewall for agent traffic: HTTP, MCP and WebSocket [pipelab-org/pipelock](https://github.com/pipelab-org/pipelock) ☆`1,058`
+- Red-team scans of agents, MCP servers and jailbreaks [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) ☆`7,986`
+- Security scanner for AI agents, MCP servers and agent skills. [snyk/agent-scan](https://github.com/snyk/agent-scan) ☆`3,364`
+- Damn Vulnerable MCP Server [harishsg993010/damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) ☆`1,393`
+- Block risky tools, secrets and prompt injection [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) ☆`1,155`
+- Scans MCP servers for security findings [cisco-ai-defense/mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) ☆`1,154`
+- Security and drift checks for OpenClaw-family agents [prompt-security/clawsec](https://github.com/prompt-security/clawsec) ☆`1,145`
+- Firewall for agent traffic: HTTP, MCP and WebSocket [pipelab-org/pipelock](https://github.com/pipelab-org/pipelock) ☆`1,059`
 - Security scanner for MCP servers [riseandignite/mcp-shield](https://github.com/riseandignite/mcp-shield) ☆`555`
 - Manage / Proxy / Secure your MCP Servers [eqtylab/mcp-guardian](https://github.com/eqtylab/mcp-guardian) ☆`205`
 - Security scanner for MCP servers [kapilduraphe/mcp-watch](https://github.com/kapilduraphe/mcp-watch) ☆`140`
@@ -3001,7 +3000,7 @@
 - The Privacy Firewall for LLMs [postralai/masquerade](https://github.com/postralai/masquerade) ☆`80`
 - Prompts that try to push a weaker model past its limits [pollinations/chucknorris](https://github.com/pollinations/chucknorris) ☆`70`
 - Inventory of agents, MCP servers and what they can reach [koda-ai-studio/agent-bom](https://github.com/koda-ai-studio/agent-bom) ☆`40`
-- CyberChef encode, hash and forensics operations as tools [doublegate/CyberChef-MCP](https://github.com/doublegate/CyberChef-MCP) ☆`40`
+- CyberChef encode, hash and forensics operations as tools [doublegate/CyberChef-MCP](https://github.com/doublegate/CyberChef-MCP) ☆`41`
 - Demo of securing MCP servers and clients with Pomerium [pomerium/mcp-app-demo](https://github.com/pomerium/mcp-app-demo) ☆`51`
 - Tamper-evident audit log and dashboard for agent events [agentkitai/agentlens](https://github.com/agentkitai/agentlens) ☆`31`
 - Block unsafe tool calls, require approval and keep an audit log [jamjet-labs/jamjet](https://github.com/jamjet-labs/jamjet) ☆`26`
@@ -3028,7 +3027,7 @@
 <a id="security--network--firewall"></a>
 **Network & Firewall**
 
-- Controls UniFi Network, Protect, and Access [sirkirby/unifi-mcp](https://github.com/sirkirby/unifi-mcp) ☆`1,296`
+- Controls UniFi Network, Protect, and Access [sirkirby/unifi-mcp](https://github.com/sirkirby/unifi-mcp) ☆`1,303`
 - MCP Server for OPNSense to act as IaC proxy [vespo92/OPNSenseMCP](https://github.com/vespo92/OPNSenseMCP) ☆`101`
 - Remote network commands for LLMs [jsdelivr/globalping-mcp-server](https://github.com/jsdelivr/globalping-mcp-server) ☆`70`
 - AI-accessible Check Point firewall and threat management. [CheckPointSW/mcp-servers](https://github.com/CheckPointSW/mcp-servers) ☆`49`
@@ -3040,19 +3039,19 @@
 <a id="security--pentesting--osint"></a>
 **Pentesting & OSINT**
 
-- Gives an agent a local pentest tool set [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) ☆`14,511`
-- Passive OSINT checks as a CLI, an MCP server and a web UI [OpenOSINT/OpenOSINT](https://github.com/OpenOSINT/OpenOSINT) ☆`2,098`
-- Autonomous pentest host for 80+ security tools [ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon) ☆`1,550`
-- Markets, filings, conflict and aviation from public APIs [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp) ☆`1,111`
-- Username, email and phone lookups with evidence [OSINT-Experts-Society/Consensus-OSINT](https://github.com/OSINT-Experts-Society/Consensus-OSINT) ☆`390`
+- Gives an agent a local pentest tool set [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) ☆`14,549`
+- Passive OSINT checks as a CLI, an MCP server and a web UI [OpenOSINT/OpenOSINT](https://github.com/OpenOSINT/OpenOSINT) ☆`2,106`
+- Autonomous pentest host for 80+ security tools [ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon) ☆`1,560`
+- Markets, filings, conflict and aviation from public APIs [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp) ☆`1,113`
+- Username, email and phone lookups with evidence [OSINT-Experts-Society/Consensus-OSINT](https://github.com/OSINT-Experts-Society/Consensus-OSINT) ☆`392`
 - Maigret OSINT user account collection [w0h1v/mcp-maigret](https://github.com/w0h1v/mcp-maigret) ☆`283`
 - Several OSINT tools behind one server [frishtik/osint-tools-mcp-server](https://github.com/frishtik/osint-tools-mcp-server) ☆`256`
 - MCP server for Shodan - device search, IP recon, CVE intel [w0h1v/mcp-shodan](https://github.com/w0h1v/mcp-shodan) ☆`198`
 - All-in-one security testing toolbox via MCP [securityfortech/secops-mcp](https://github.com/securityfortech/secops-mcp) ☆`220`
 - Open-source privacy testing for AI agents [yagobski/agentleak](https://github.com/yagobski/agentleak) ☆`171`
 - VirusTotal API queries [w0h1v/mcp-virustotal](https://github.com/w0h1v/mcp-virustotal) ☆`158`
-- Install security tools and run them in a disposable VM via MCP [26zl/cybersec-toolkit](https://github.com/26zl/cybersec-toolkit) ☆`124`
-- Check whether an email showed up in a breach [XposedOrNot/XposedOrNot-API](https://github.com/XposedOrNot/XposedOrNot-API) ☆`111`
+- Install security tools and run them in a disposable VM via MCP [26zl/cybersec-toolkit](https://github.com/26zl/cybersec-toolkit) ☆`125`
+- Check whether an email showed up in a breach [XposedOrNot/XposedOrNot-API](https://github.com/XposedOrNot/XposedOrNot-API) ☆`112`
 - A set of MCP servers aimed at Kali Linux [ccq1/awsome_kali_MCPServers](https://github.com/ccq1/awsome_kali_MCPServers) ☆`111`
 - CVE database security queries [roadwy/cve-search_mcp](https://github.com/roadwy/cve-search_mcp) ☆`111`
 - MCP server for ZoomEye network asset information [zoomeye-ai/mcp_zoomeye](https://github.com/zoomeye-ai/mcp_zoomeye) ☆`88`
@@ -3089,24 +3088,24 @@
 <a id="security--reverse-engineering"></a>
 **Reverse Engineering**
 
-- Local CLI and MCP server for agent-assisted reverse engineering. [morluto/rea](https://github.com/morluto/rea) ☆`501,120`
-- IDA Pro reverse engineering with AI [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) ☆`13,765`
-- MCP Server for Ghidra [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ☆`12,284`
-- Plugin for JADX to integrate MCP server [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) ☆`3,109`
+- Local CLI and MCP server for agent-assisted reverse engineering. [morluto/rea](https://github.com/morluto/rea) ☆`502,344`
+- IDA Pro reverse engineering with AI [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) ☆`13,782`
+- MCP Server for Ghidra [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ☆`12,308`
+- Plugin for JADX to integrate MCP server [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) ☆`3,110`
 - Model Context Protocol for WinDbg. [svnscha/mcp-windbg](https://github.com/svnscha/mcp-windbg) ☆`1,696`
-- Ghidra, Frida, x64dbg, Rizin, and YARA in one lab [LING71671/open-reverselab](https://github.com/LING71671/open-reverselab) ☆`1,433`
-- Reverse-engineering help inside Ghidra [cyberkaida/reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) ☆`1,010`
+- Ghidra, Frida, x64dbg, Rizin, and YARA in one lab [LING71671/open-reverselab](https://github.com/LING71671/open-reverselab) ☆`1,439`
+- Reverse-engineering help inside Ghidra [cyberkaida/reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) ☆`1,013`
 - MCP server for JADX-AI Plugin [zinja-coder/jadx-mcp-server](https://github.com/zinja-coder/jadx-mcp-server) ☆`874`
-- An native MCP server extension for Ghidra [symgraph/GhidrAssistMCP](https://github.com/symgraph/GhidrAssistMCP) ☆`825`
-- APK Tool for Android reverse engineering [zinja-coder/apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server) ☆`723`
+- An native MCP server extension for Ghidra [symgraph/GhidrAssistMCP](https://github.com/symgraph/GhidrAssistMCP) ☆`827`
+- APK Tool for Android reverse engineering [zinja-coder/apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server) ☆`725`
 - Model Context Protocol for x64dbg & x32dbg [Wasdubya/x64dbgMCP](https://github.com/Wasdubya/x64dbgMCP) ☆`618`
 - Binary Ninja plugin for LLM integration [fosdickio/binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp) ☆`493`
-- MCP stdio server for frida [dnakov/frida-mcp](https://github.com/dnakov/frida-mcp) ☆`511`
-- MCP stdio server for radare2 [radareorg/radare2-mcp](https://github.com/radareorg/radare2-mcp) ☆`398`
-- IDA Pro plugin that serves an MCP endpoint [taida957789/ida-mcp-server-plugin](https://github.com/taida957789/ida-mcp-server-plugin) ☆`189`
+- MCP stdio server for frida [dnakov/frida-mcp](https://github.com/dnakov/frida-mcp) ☆`513`
+- MCP stdio server for radare2 [radareorg/radare2-mcp](https://github.com/radareorg/radare2-mcp) ☆`400`
+- IDA Pro plugin that serves an MCP endpoint [taida957789/ida-mcp-server-plugin](https://github.com/taida957789/ida-mcp-server-plugin) ☆`190`
 - Active Socket based MCP Server for Ghidra [13bm/GhidraMCP](https://github.com/13bm/GhidraMCP) ☆`150`
 - Kernel debugging in WinDbg, driven from the editor [NadavLor/windbg-ext-mcp](https://github.com/NadavLor/windbg-ext-mcp) ☆`119`
-- Live access to code decompiled in jadx [mobilehackinglab/jadx-mcp-plugin](https://github.com/mobilehackinglab/jadx-mcp-plugin) ☆`107`
+- Live access to code decompiled in jadx [mobilehackinglab/jadx-mcp-plugin](https://github.com/mobilehackinglab/jadx-mcp-plugin) ☆`108`
 - Reverse-engineer a binary inside IDA Pro [fdrechsler/mcp-server-idapro](https://github.com/fdrechsler/mcp-server-idapro) ☆`103`
 - Talk to a Binary Ninja database from a model [Invoke-RE/binja-lattice-mcp](https://github.com/Invoke-RE/binja-lattice-mcp) ☆`67`
 - Analyzes a binary in headless IDA Pro [cnitlrt/headless-ida-mcp-server](https://github.com/cnitlrt/headless-ida-mcp-server) ☆`45`
@@ -3120,11 +3119,11 @@
 <a id="security--siem--secops"></a>
 **SIEM & SecOps**
 
-- Low-code honeypot with AI virtualization [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) ☆`2,302`
-- Chronicle and Mandiant tools for detection and response [google/mcp-security](https://github.com/google/mcp-security) ☆`554`
+- Low-code honeypot with AI virtualization [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) ☆`2,303`
+- Chronicle and Mandiant tools for detection and response [google/mcp-security](https://github.com/google/mcp-security) ☆`556`
 - BloodHound integration with AI through MCP [MorDavid/BloodHound-MCP-AI](https://github.com/MorDavid/BloodHound-MCP-AI) ☆`386`
 - CrowdStrike Falcon security analysis [CrowdStrike/falcon-mcp](https://github.com/CrowdStrike/falcon-mcp) ☆`293`
-- MCP Server for Wazuh SIEM [gbrigandi/mcp-server-wazuh](https://github.com/gbrigandi/mcp-server-wazuh) ☆`241`
+- MCP Server for Wazuh SIEM [gbrigandi/mcp-server-wazuh](https://github.com/gbrigandi/mcp-server-wazuh) ☆`242`
 - Parse, lint and evaluate Sigma detection rules [timescale/rsigma](https://github.com/timescale/rsigma) ☆`206`
 - Active Directory questions against BloodHound [stevenyu113228/BloodHound-MCP](https://github.com/stevenyu113228/BloodHound-MCP) ☆`165`
 - Detections, alerts, and log queries [panther-labs/mcp-panther](https://github.com/panther-labs/mcp-panther) ☆`50`
@@ -3145,7 +3144,7 @@
 <a id="social-media--twitterx"></a>
 **Twitter/X**
 
-- Scrape and automate X without paying for the API [nirholas/XActions](https://github.com/nirholas/XActions) ☆`689`
+- Scrape and automate X without paying for the API [nirholas/XActions](https://github.com/nirholas/XActions) ☆`690`
 - Post and search on Twitter [EnesCinr/twitter-mcp](https://github.com/EnesCinr/twitter-mcp) ☆`413`
 - X/Twitter search, profiles, posting, and media download [Xquik-dev/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) ☆`238`
 - Twitter interaction via MCP [adhikasp/mcp-twikit](https://github.com/adhikasp/mcp-twikit) ☆`237`
@@ -3158,7 +3157,7 @@
 
 - Clean Reddit data: posts, search, users [karanb192/reddit-mcp-buddy](https://github.com/karanb192/reddit-mcp-buddy) ☆`930`
 - Fetch and analyze Reddit posts and comments [adhikasp/mcp-reddit](https://github.com/adhikasp/mcp-reddit) ☆`449`
-- Reddit research with structured insights [dialog-tools/reddit-research-mcp](https://github.com/dialog-tools/reddit-research-mcp) ☆`288`
+- Reddit research with structured insights [dialog-tools/reddit-research-mcp](https://github.com/dialog-tools/reddit-research-mcp) ☆`291`
 
 <a id="social-media--instagram"></a>
 **Instagram**
@@ -3169,7 +3168,7 @@
 <a id="social-media--tiktok"></a>
 **TikTok**
 
-- Model Context Protocol (MCP) with TikTok integration [Seym0n/tiktok-mcp](https://github.com/Seym0n/tiktok-mcp) ☆`216`
+- Model Context Protocol (MCP) with TikTok integration [Seym0n/tiktok-mcp](https://github.com/Seym0n/tiktok-mcp) ☆`215`
 
 <a id="social-media--linkedin"></a>
 **LinkedIn**
@@ -3184,20 +3183,20 @@
 <a id="social-media--china-platforms"></a>
 **China Platforms**
 
-- MCP for xiaohongshu.com [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) ☆`17,750`
-- MCP server for accessing RedNote(XiaoHongShu, xhs). [iFurySt/RedNote-MCP](https://github.com/iFurySt/RedNote-MCP) ☆`1,136`
+- MCP for xiaohongshu.com [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) ☆`17,768`
+- MCP server for accessing RedNote(XiaoHongShu, xhs). [iFurySt/RedNote-MCP](https://github.com/iFurySt/RedNote-MCP) ☆`1,137`
 - Bilibili video search MCP service [34892002/bilibili-mcp-js](https://github.com/34892002/bilibili-mcp-js) ☆`199`
-- MCP server for Bilibili [XZXZZX-Ai/bilibili-mcp](https://github.com/XZXZZX-Ai/bilibili-mcp) ☆`58`
+- MCP server for Bilibili [XZXZZX-Ai/bilibili-mcp](https://github.com/XZXZZX-Ai/bilibili-mcp) ☆`59`
 
 <a id="social-media--multi"></a>
 **Multi**
 
-- Create, adapt, schedule and track social posts [getopenpost/openpost](https://github.com/getopenpost/openpost) ☆`1,086`
+- Create, adapt, schedule and track social posts [getopenpost/openpost](https://github.com/getopenpost/openpost) ☆`1,138`
 - Facebook posts, comments, insights automation [HagaiHen/facebook-mcp-server](https://github.com/HagaiHen/facebook-mcp-server) ☆`242`
 - Publish video to TikTok, Reels, Shorts, X and Facebook [taisly/agent](https://github.com/taisly/agent) ☆`214`
-- Social media agent skills and MCP config [ScrapeAtlas/social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills) ☆`111`
+- Social media agent skills and MCP config [ScrapeAtlas/social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills) ☆`114`
 - Draft Substack posts, Notes and consented subscriber tasks [conorbronsdon/substack-mcp](https://github.com/conorbronsdon/substack-mcp) ☆`54`
-- Schedule posts on 30-plus networks, with an API and SDK [lumizone/postsider](https://github.com/lumizone/postsider) ☆`39`
+- Schedule posts on 30-plus networks, with an API and SDK [lumizone/postsider](https://github.com/lumizone/postsider) ☆`40`
 - MCP server for Product Hunt data access [jaipandya/producthunt-mcp-server](https://github.com/jaipandya/producthunt-mcp-server) ☆`57`
 - Schedule posts across social networks [AstaBlackClove/posthive](https://github.com/AstaBlackClove/posthive) ☆`32`
 - Model Context Protocol (MCP) server for Upload-Post [Upload-Post/upload-post-mcp](https://github.com/Upload-Post/upload-post-mcp) ☆`24`
@@ -3231,7 +3230,7 @@
 **Sports**
 
 - Fantasy Premier League MCP Server [rishijatia/fantasy-pl-mcp](https://github.com/rishijatia/fantasy-pl-mcp) ☆`81`
-- ESPN fantasy drafts and lineups, with limits [krmisystems/fantasy-football-manager](https://github.com/krmisystems/fantasy-football-manager) ☆`45`
+- ESPN fantasy drafts and lineups, with limits [krmisystems/fantasy-football-manager](https://github.com/krmisystems/fantasy-football-manager) ☆`46`
 - MCP server for MLB baseball statistics [guillochon/mlb-api-mcp](https://github.com/guillochon/mlb-api-mcp) ☆`59`
 - Matches, venues and city guides for the 2026 FIFA World Cup [jordanlyall/wc26-mcp](https://github.com/jordanlyall/wc26-mcp) ☆`32`
 - Official TypeScript & Python SDKs + MCP integration [lumifyai/lumify](https://github.com/lumifyai/lumify) ☆`21`
@@ -3244,9 +3243,9 @@
 - Australian Football League data from Squiggle [willvelida/mcp-afl-server](https://github.com/willvelida/mcp-afl-server) ☆`18`
 ## Text-to-Speech
 
-- Natural voice conversations with Claude Code [mbailey/voicemode](https://github.com/mbailey/voicemode) ☆`1,521`
+- Natural voice conversations with Claude Code [mbailey/voicemode](https://github.com/mbailey/voicemode) ☆`1,523`
 - Kokoro Text to Speech (TTS) MCP Server [mberg/kokoro-tts-mcp](https://github.com/mberg/kokoro-tts-mcp) ☆`83`
-- Hear how developers pronounce kubectl, nginx and other terms [anzy-renlab-ai/pronounce](https://github.com/anzy-renlab-ai/pronounce) ☆`56`
+- Hear how developers pronounce kubectl, nginx and other terms [anzy-renlab-ai/pronounce](https://github.com/anzy-renlab-ai/pronounce) ☆`57`
 - The official Cartesia MCP Server [cartesia-ai/cartesia-mcp](https://github.com/cartesia-ai/cartesia-mcp) ☆`20`
 - Spoken feedback while Claude Code works [ybouhjira/claude-code-tts](https://github.com/ybouhjira/claude-code-tts) ☆`21`
 - Text-to-speech through the Fish Audio API [da-okazaki/mcp-fish-audio-server](https://github.com/da-okazaki/mcp-fish-audio-server) ☆`17`
@@ -3254,8 +3253,8 @@
 ## Translation
 
 - MCP server for Lingo localization platform [lingodotdev/lingo.dev](https://github.com/lingodotdev/lingo.dev) ☆`5,397`
-- Markdown formatting and translation to Chinese [caol64/wenyan-mcp](https://github.com/caol64/wenyan-mcp) ☆`1,371`
-- MCP server for Intlayer internationalization [aymericzip/intlayer](https://github.com/aymericzip/intlayer) ☆`871`
+- Markdown formatting and translation to Chinese [caol64/wenyan-mcp](https://github.com/caol64/wenyan-mcp) ☆`1,372`
+- MCP server for Intlayer internationalization [aymericzip/intlayer](https://github.com/aymericzip/intlayer) ☆`870`
 - Translation with DeepL API [DeepL/deepl-mcp-server](https://github.com/DeepL/deepl-mcp-server) ☆`125`
 - Lara Translate API with language detection [translated/lara-mcp](https://github.com/translated/lara-mcp) ☆`100`
 - Manage Weblate projects, components, and translations [mmntm/weblate-mcp](https://github.com/mmntm/weblate-mcp) ☆`24`
@@ -3265,7 +3264,7 @@
 <a id="travel--transport--flights"></a>
 **Flights**
 
-- Flight and hotel search and booking, with a reliability history [LetsFG/LetsFG](https://github.com/LetsFG/LetsFG) ☆`2,336`
+- Flight and hotel search and booking, with a reliability history [LetsFG/LetsFG](https://github.com/LetsFG/LetsFG) ☆`2,339`
 - Variflight services implementation [variflight/variflight-mcp](https://github.com/variflight/variflight-mcp) ☆`34`
 - MCP for AviationStack API - real-time flight data [Pradumnasaraf/aviationstack-mcp](https://github.com/Pradumnasaraf/aviationstack-mcp) ☆`31`
 - Model Context Protocol server for Flight Tracking [sunsetcoder/flightradar24-mcp-server](https://github.com/sunsetcoder/flightradar24-mcp-server) ☆`48`
@@ -3277,7 +3276,7 @@
 
 - Search train tickets on 12306 [Joooook/12306-mcp](https://github.com/Joooook/12306-mcp) ☆`2,569`
 - MCP server for Dutch Railways (NS) travel information [r-huijts/ns-mcp-server](https://github.com/r-huijts/ns-mcp-server) ☆`66`
-- MCP server for Chelaile realtime bus data [PeanutSplash/chelaile-mcp](https://github.com/PeanutSplash/chelaile-mcp) ☆`45`
+- MCP server for Chelaile realtime bus data [PeanutSplash/chelaile-mcp](https://github.com/PeanutSplash/chelaile-mcp) ☆`47`
 - Trains, seats, live status and delays on Indian Railways [amith-vp/indian-railway-mcp](https://github.com/amith-vp/indian-railway-mcp) ☆`28`
 
 <a id="travel--transport--travel"></a>
@@ -3297,13 +3296,13 @@
 <a id="web-scraping--crawl"></a>
 **Crawl**
 
-- Web scraping and search for LLM clients [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) ☆`8,071`
-- Local web search, fetch and crawl, with no API key [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) ☆`5,678`
-- Local web scraper and crawler with a CLI, REST API and MCP server [0xMassi/webclaw](https://github.com/0xMassi/webclaw) ☆`2,493`
-- Rust scraper, crawler and search API, with a Firecrawl-like API [fastcrw/crw](https://github.com/fastcrw/crw) ☆`1,389`
+- Web scraping and search for LLM clients [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) ☆`8,080`
+- Local web search, fetch and crawl, with no API key [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) ☆`5,704`
+- Local web scraper and crawler with a CLI, REST API and MCP server [0xMassi/webclaw](https://github.com/0xMassi/webclaw) ☆`2,497`
+- Rust scraper, crawler and search API, with a Firecrawl-like API [fastcrw/crw](https://github.com/fastcrw/crw) ☆`1,391`
 - Web crawler data and archives connection [pragmar/mcp-server-webcrawl](https://github.com/pragmar/mcp-server-webcrawl) ☆`47`
 - Crawl pages and hand the text to an assistant [laurentvv/crawl4ai-mcp-llm](https://github.com/laurentvv/crawl4ai-mcp-llm) ☆`46`
-- MCP server connecting AI agents with real-time web data [crawlbase/crawlbase-mcp](https://github.com/crawlbase/crawlbase-mcp) ☆`60`
+- MCP server connecting AI agents with real-time web data [crawlbase/crawlbase-mcp](https://github.com/crawlbase/crawlbase-mcp) ☆`61`
 - Live web scrape, crawl, batch extract, and search [olostep/olostep-mcp-server](https://github.com/olostep/olostep-mcp-server) ☆`25`
 - Self-hosted scrape, crawl, search and monitor, with no API key [SanggonBoy/PyreCrawl](https://github.com/SanggonBoy/PyreCrawl) ☆`26`
 - Acrawl - LLM-powered web crawler [Mingye-Lu/AgenticCrawler](https://github.com/Mingye-Lu/AgenticCrawler) ☆`23`
@@ -3312,13 +3311,13 @@
 <a id="web-scraping--scraping"></a>
 **Scraping**
 
-- Python scraper based on AI [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) ☆`33,151`
-- Self-hosted Douyin and TikTok download API [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) ☆`21,948`
-- MCP server for Apify web scraping and data extraction [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) ☆`21,077`
-- All-in-one public web access solution [brightdata/brightdata-mcp](https://github.com/brightdata/brightdata-mcp) ☆`2,806`
+- Python scraper based on AI [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) ☆`33,168`
+- Self-hosted Douyin and TikTok download API [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) ☆`21,956`
+- MCP server for Apify web scraping and data extraction [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) ☆`21,240`
+- All-in-one public web access solution [brightdata/brightdata-mcp](https://github.com/brightdata/brightdata-mcp) ☆`2,808`
 - AgentQL data extraction integration [tinyfish-io/agentql-mcp](https://github.com/tinyfish-io/agentql-mcp) ☆`186`
 - Fast webpage to markdown conversion [just-every/mcp-read-website-fast](https://github.com/just-every/mcp-read-website-fast) ☆`164`
-- Scrapeless Mcp Server [scrapeless-ai/scrapeless-mcp-server](https://github.com/scrapeless-ai/scrapeless-mcp-server) ☆`170`
+- Scrapeless Mcp Server [scrapeless-ai/scrapeless-mcp-server](https://github.com/scrapeless-ai/scrapeless-mcp-server) ☆`171`
 - MCP server to download entire websites [pskill9/website-downloader](https://github.com/pskill9/website-downloader) ☆`158`
 - Access bot-protected websites [cyberchitta/scrapling-fetch-mcp](https://github.com/cyberchitta/scrapling-fetch-mcp) ☆`131`
 - Fast webpage screenshots for LLMs [just-every/mcp-screenshot-website-fast](https://github.com/just-every/mcp-screenshot-website-fast) ☆`112`
@@ -3329,7 +3328,7 @@
 - MCP server for AI-powered web scraping [webscraping-ai/webscraping-ai-mcp-server](https://github.com/webscraping-ai/webscraping-ai-mcp-server) ☆`44`
 - Unblock, scrape, and search tools for MCP clients [puremd/puremd-mcp](https://github.com/puremd/puremd-mcp) ☆`60`
 - Save a web page as markdown for the editor [dazeb/markdown-downloader](https://github.com/dazeb/markdown-downloader) ☆`57`
-- MCP server for webpage screenshot capture [ananddtyagi/webpage-screenshot-mcp](https://github.com/ananddtyagi/webpage-screenshot-mcp) ☆`56`
+- MCP server for webpage screenshot capture [ananddtyagi/webpage-screenshot-mcp](https://github.com/ananddtyagi/webpage-screenshot-mcp) ☆`55`
 - Reads pages and search results locally, past anti-bot checks [illien-dev/svipall](https://github.com/illien-dev/svipall) ☆`24`
 - Fetch a URL as clean markdown, using real browser cookies [MikkoParkkola/nab](https://github.com/MikkoParkkola/nab) ☆`20`
 - MCP server for using ScrAPI to scrape web pages. [DevEnterpriseSoftware/scrapi-mcp](https://github.com/DevEnterpriseSoftware/scrapi-mcp) ☆`19`
@@ -3344,7 +3343,7 @@
 - Search Facebook Marketplace, eBay and Depop [jlsookiki/secondhand-mcp](https://github.com/jlsookiki/secondhand-mcp) ☆`116`
 - Reads merchant data from Chinese commerce platforms [TonyWang-hub/mcp-cn-commerce](https://github.com/TonyWang-hub/mcp-cn-commerce) ☆`115`
 - Shop groceries on Rohlik Group platforms [tomaspavlin/rohlik-mcp](https://github.com/tomaspavlin/rohlik-mcp) ☆`121`
-- Wildberries, Ozon, Yandex Market and Avito seller data [ilyautov/marketplaces-mcp-ru](https://github.com/ilyautov/marketplaces-mcp-ru) ☆`76`
+- Wildberries, Ozon, Yandex Market and Avito seller data [ilyautov/marketplaces-mcp-ru](https://github.com/ilyautov/marketplaces-mcp-ru) ☆`79`
 - Prices at Migros, Coop, Aldi, Denner and Lidl [nicktcode/swissgroceries-mcp](https://github.com/nicktcode/swissgroceries-mcp) ☆`54`
 - Order Yandex Lavka groceries, after you confirm [Dudude-bit/yandex-lavka-mcp](https://github.com/Dudude-bit/yandex-lavka-mcp) ☆`32`
 - Marketplace research, product images and video [nexscope-ai/nexscope-ecommerce-api](https://github.com/nexscope-ai/nexscope-ecommerce-api) ☆`19`
@@ -3356,7 +3355,7 @@
 - Search Coupang products, compare prices and see rocket delivery [uju777/coupang-mcp](https://github.com/uju777/coupang-mcp) ☆`19`
 ## Legal
 
-- MCP server for Korean statutes, precedents and ordinances [chrisryugj/korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp) ☆`3,013`
+- MCP server for Korean statutes, precedents and ordinances [chrisryugj/korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp) ☆`3,016`
 - Grounded lookup of Indonesian laws [ilhamfp/pasal](https://github.com/ilhamfp/pasal) ☆`295`
 - Query Taiwan court rulings and statutes over MCP [lawchat-oss/mcp-taiwan-legal-db](https://github.com/lawchat-oss/mcp-taiwan-legal-db) ☆`238`
 - Legal workspace for documents, reviewable edits and sources [AI-WorkDeck/aiworkdeck](https://github.com/AI-WorkDeck/aiworkdeck) ☆`199`
@@ -3367,8 +3366,8 @@
 - Search French and European case law and statutes [librejustice/librejustice](https://github.com/librejustice/librejustice) ☆`42`
 - An MCP server that provides comprehensive US legislation. [JamesANZ/us-legal-mcp](https://github.com/JamesANZ/us-legal-mcp) ☆`40`
 - Precedent, statute and contract tools for legal workflows [agentic-ops/legal-mcp](https://github.com/agentic-ops/legal-mcp) ☆`43`
-- Polish statutes from the Sejm API [numikel/law-scrapper-mcp](https://github.com/numikel/law-scrapper-mcp) ☆`24`
-- Austrian statutes and court decisions [Honeyfield-Org/ris-mcp-ts](https://github.com/Honeyfield-Org/ris-mcp-ts) ☆`24`
+- Polish statutes from the Sejm API [numikel/law-scrapper-mcp](https://github.com/numikel/law-scrapper-mcp) ☆`25`
+- Austrian statutes and court decisions [Honeyfield-Org/ris-mcp-ts](https://github.com/Honeyfield-Org/ris-mcp-ts) ☆`25`
 - Company profiles and filings from official registries [sophymarine/openregistry](https://github.com/sophymarine/openregistry) ☆`24`
 - US Congress data for AI agents [amurshak/congressMCP](https://github.com/amurshak/congressMCP) ☆`36`
 - Local workspace for law firms, with a hash-chained audit log [matematicsolutions/patron](https://github.com/matematicsolutions/patron) ☆`17`
@@ -3382,7 +3381,7 @@
 ## Speech-to-Text
 
 - YouTube video transcript downloader [kimtaeyoon83/mcp-server-youtube-transcript](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript) ☆`616`
-- Transcripts, frames and OCR from a video [guimatheus92/mcp-video-analyzer](https://github.com/guimatheus92/mcp-video-analyzer) ☆`148`
+- Transcripts, frames and OCR from a video [guimatheus92/mcp-video-analyzer](https://github.com/guimatheus92/mcp-video-analyzer) ☆`150`
 - YouTube video captions and summarization [nabid-pf/youtube-video-summarizer-mcp](https://github.com/nabid-pf/youtube-video-summarizer-mcp) ☆`62`
 - Transcripts, keyframes, OCR and speakers from a recording [korovin-aa97/talkthrough-mcp](https://github.com/korovin-aa97/talkthrough-mcp) ☆`36`
 - YouTube transcript search and monitoring for your AI: exact quotes [arcmira/mcp](https://github.com/arcmira/mcp) ☆`32`
@@ -3396,106 +3395,106 @@
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Local CLI and MCP server for agent-assisted reverse engineering. [morluto/rea](https://github.com/morluto/rea) ☆`501,120`
-1. Tracks live news, geopolitics, and infrastructure [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ☆`95,148`
-1. Adds agents to existing team chats and schedules their work [lobehub/lobehub](https://github.com/lobehub/lobehub) ☆`86,714`
-1. Memory that learns, rather than only storing chats [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ☆`73,857`
-1. Fetches current library docs and code examples [upstash/context7](https://github.com/upstash/context7) ☆`66,486`
-1. Lets a coding agent inspect and drive live Chrome [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`63,802`
-1. Runs a desktop and CLI agent and ships the oi-kit runtime [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,743`
-1. Chats with cloud and local models and runs agents [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,470`
-1. Indexes code, docs, and infrastructure in one graph [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ☆`50,076`
-1. Hosts a chat app with agents, MCP, and many models [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,275`
-1. Lets an agent drive pages through accessibility snapshots [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`41,114`
-1. Runs a trading agent for research, backtests, and orders [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`40,117`
-1. Runs an agent workspace for research, writing, and coding [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,916`
-1. Blender 3D modeling with Claude AI [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) ☆`39,444`
-1. Draws and edits draw.io diagrams from chat [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,596`
-1. Gives agents desktop drivers, sandboxes, and computer-use benchmarks [trycua/cua](https://github.com/trycua/cua) ☆`35,992`
-1. Manages GitHub repositories, issues, and pull requests [github/github-mcp-server](https://github.com/github/github-mcp-server) ☆`35,309`
-1. Runs a voice chatbot on ESP32 and controls devices over MCP [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ☆`34,703`
-1. Python scraper based on AI [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) ☆`33,151`
-1. AI browser agent as an MCP server and a web UI [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) ☆`32,863`
-1. Semantic code retrieval and editing toolkit [oraios/serena](https://github.com/oraios/serena) ☆`32,291`
-1. Writes cited research reports from web and local files [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,198`
-1. Builds TypeScript agents, workflows, and retrieval [mastra-ai/mastra](https://github.com/mastra-ai/mastra) ☆`30,223`
-1. Builds MCP servers, clients, and apps in Python [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`29,025`
-1. Edits 3D buildings in the browser and over MCP [pascalorg/editor](https://github.com/pascalorg/editor) ☆`26,254`
-1. Official Python SDK for MCP servers and clients [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ☆`25,174`
-1. Automates browser workflows with vision, on top of Playwright [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,693`
-1. Debugs, edits, and validates n8n workflows [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ☆`23,410`
-1. Records computer work locally and finds repeated workflows [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) ☆`22,783`
-1. Self-hosted Douyin and TikTok download API [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) ☆`21,948`
-1. MCP server for Apify web scraping and data extraction [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) ☆`21,077`
-1. Composes and deploys AI runtimes on a C++ engine [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) ☆`19,859`
-1. Teaches MCP through samples in six languages [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) ☆`17,877`
-1. MCP for xiaohongshu.com [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) ☆`17,750`
-1. Dynamic API gateway with an AI gateway as well [apache/apisix](https://github.com/apache/apisix) ☆`17,437`
-1. Connects agents to databases and hosts custom tools [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) ☆`17,267`
-1. Controls the Unity Editor from an AI assistant [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) ☆`16,731`
-1. Sends a simplified Figma layout to the coding agent [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) ☆`16,451`
-1. Gives an agent a local pentest tool set [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) ☆`14,511`
-1. Official TypeScript SDK for servers and clients [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) ☆`13,931`
-1. IDA Pro reverse engineering with AI [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) ☆`13,765`
-1. Organizes a Gmail or Outlook inbox and drafts replies [elie222/inbox-zero](https://github.com/elie222/inbox-zero) ☆`13,391`
-1. Lets an agent use the Windows desktop, files, and apps [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ☆`12,980`
-1. Searches a codebase semantically for coding agents [zilliztech/claude-context](https://github.com/zilliztech/claude-context) ☆`12,778`
-1. Chrome extension that gives an agent the open browser [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) ☆`12,594`
-1. MCP Server for Ghidra [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ☆`12,284`
-1. Scores Chinese AI news and writes a daily digest [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ☆`12,258`
-1. Exposes FastAPI endpoints as MCP tools, with auth and schemas [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) ☆`12,037`
-1. Inspects MCP servers in a browser, CLI, or TUI [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) ☆`11,501`
-1. Drives iOS and Android apps on virtual and real devices [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) ☆`11,391`
-1. Builds MCP apps and servers for agents [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) ☆`11,079`
+1. Local CLI and MCP server for agent-assisted reverse engineering. [morluto/rea](https://github.com/morluto/rea) ☆`502,344`
+1. Tracks live news, geopolitics, and infrastructure [koala73/worldmonitor](https://github.com/koala73/worldmonitor) ☆`95,361`
+1. Adds agents to existing team chats and schedules their work [lobehub/lobehub](https://github.com/lobehub/lobehub) ☆`86,733`
+1. Memory that learns, rather than only storing chats [hindsightai/hindsight](https://github.com/hindsightai/hindsight) ☆`74,292`
+1. Fetches current library docs and code examples [upstash/context7](https://github.com/upstash/context7) ☆`66,538`
+1. Lets a coding agent inspect and drive live Chrome [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ☆`63,865`
+1. Runs a desktop and CLI agent and ships the oi-kit runtime [aaif-goose/goose](https://github.com/aaif-goose/goose) ☆`57,807`
+1. Chats with cloud and local models and runs agents [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ☆`54,506`
+1. Indexes code, docs, and infrastructure in one graph [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ☆`50,105`
+1. Hosts a chat app with agents, MCP, and many models [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,316`
+1. Lets an agent drive pages through accessibility snapshots [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ☆`41,156`
+1. Runs a trading agent for research, backtests, and orders [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ☆`40,182`
+1. Runs an agent workspace for research, writing, and coding [mindsdb/mindshub](https://github.com/mindsdb/mindshub) ☆`39,914`
+1. Blender 3D modeling with Claude AI [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) ☆`39,653`
+1. Draws and edits draw.io diagrams from chat [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) ☆`37,610`
+1. Gives agents desktop drivers, sandboxes, and computer-use benchmarks [trycua/cua](https://github.com/trycua/cua) ☆`36,156`
+1. Manages GitHub repositories, issues, and pull requests [github/github-mcp-server](https://github.com/github/github-mcp-server) ☆`35,339`
+1. Runs a voice chatbot on ESP32 and controls devices over MCP [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) ☆`34,745`
+1. Python scraper based on AI [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) ☆`33,168`
+1. AI browser agent as an MCP server and a web UI [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) ☆`32,875`
+1. Semantic code retrieval and editing toolkit [oraios/serena](https://github.com/oraios/serena) ☆`32,311`
+1. Writes cited research reports from web and local files [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,215`
+1. Builds TypeScript agents, workflows, and retrieval [mastra-ai/mastra](https://github.com/mastra-ai/mastra) ☆`30,246`
+1. Builds MCP servers, clients, and apps in Python [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`29,046`
+1. Edits 3D buildings in the browser and over MCP [pascalorg/editor](https://github.com/pascalorg/editor) ☆`26,268`
+1. Official Python SDK for MCP servers and clients [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ☆`25,186`
+1. Automates browser workflows with vision, on top of Playwright [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,703`
+1. Debugs, edits, and validates n8n workflows [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ☆`23,413`
+1. Records computer work locally and finds repeated workflows [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) ☆`22,796`
+1. Self-hosted Douyin and TikTok download API [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) ☆`21,956`
+1. MCP server for Apify web scraping and data extraction [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) ☆`21,240`
+1. Composes and deploys AI runtimes on a C++ engine [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) ☆`19,848`
+1. Teaches MCP through samples in six languages [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) ☆`17,887`
+1. MCP for xiaohongshu.com [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) ☆`17,768`
+1. Dynamic API gateway with an AI gateway as well [apache/apisix](https://github.com/apache/apisix) ☆`17,443`
+1. Connects agents to databases and hosts custom tools [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) ☆`17,280`
+1. Controls the Unity Editor from an AI assistant [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) ☆`16,768`
+1. Sends a simplified Figma layout to the coding agent [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) ☆`16,458`
+1. Gives an agent a local pentest tool set [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) ☆`14,549`
+1. Official TypeScript SDK for servers and clients [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) ☆`13,933`
+1. IDA Pro reverse engineering with AI [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) ☆`13,782`
+1. Organizes a Gmail or Outlook inbox and drafts replies [elie222/inbox-zero](https://github.com/elie222/inbox-zero) ☆`13,392`
+1. Lets an agent use the Windows desktop, files, and apps [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ☆`13,019`
+1. Searches a codebase semantically for coding agents [zilliztech/claude-context](https://github.com/zilliztech/claude-context) ☆`12,787`
+1. Chrome extension that gives an agent the open browser [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) ☆`12,600`
+1. MCP Server for Ghidra [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ☆`12,308`
+1. Scores Chinese AI news and writes a daily digest [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ☆`12,294`
+1. Exposes FastAPI endpoints as MCP tools, with auth and schemas [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) ☆`12,038`
+1. Inspects MCP servers in a browser, CLI, or TUI [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) ☆`11,517`
+1. Drives iOS and Android apps on virtual and real devices [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) ☆`11,429`
+1. Builds MCP apps and servers for agents [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) ☆`11,081`
 1. API gateway for REST, GraphQL, gRPC, and MCP [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) ☆`10,911`
-1. Searches files, edits them, and runs commands [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,627`
-1. Provides a realtime database, auth, storage, and presence [instantdb/instant](https://github.com/instantdb/instant) ☆`10,592`
-1. Gateway for models, MCP, and agents, with failover [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,479`
-1. Collects specialized MCP servers for AWS services [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,035`
-1. Holds the MCP specification and schema [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,937`
-1. Runs untrusted workloads in fast local microVMs [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,467`
+1. Searches files, edits them, and runs commands [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ☆`10,639`
+1. Provides a realtime database, auth, storage, and presence [instantdb/instant](https://github.com/instantdb/instant) ☆`10,591`
+1. Gateway for models, MCP, and agents, with failover [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,501`
+1. Collects specialized MCP servers for AWS services [awslabs/mcp](https://github.com/awslabs/mcp) ☆`10,039`
+1. Holds the MCP specification and schema [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) ☆`9,948`
+1. Runs untrusted workloads in fast local microVMs [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) ☆`9,481`
 1. Builds MCP servers in Go with tools, resources, and prompts [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) ☆`9,293`
-1. Indexes a repo for callers, health, and dead code [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ☆`8,617`
-1. Builds agents from MCP tools and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,606`
-1. Serves documentation for any GitHub project [idosal/git-mcp](https://github.com/idosal/git-mcp) ☆`8,565`
-1. Manages a Home Assistant instance from an agent [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,455`
-1. Web scraping and search for LLM clients [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) ☆`8,071`
-1. Builds autonomous agents in Python [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) ☆`7,976`
-1. Red-team scans of agents, MCP servers and jailbreaks [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) ☆`7,974`
-1. Community registry of MCP servers [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) ☆`7,572`
-1. Lets an AI app drive the signed-in Chrome on this computer [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) ☆`7,497`
-1. Streams console, network, and screenshots from Chrome [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) ☆`7,348`
-1. Reads and edits a Figma file through its plugin [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) ☆`7,168`
-1. Launches Godot, runs the project, and reads debug output [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) ☆`7,113`
-1. Searches and sends personal WhatsApp chats, including media [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) ☆`7,068`
-1. Stores metrics, logs, and traces in one engine [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) ☆`6,902`
-1. Proxy in front of AI agents and MCP servers [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ☆`6,861`
-1. Builds AI apps in JavaScript and Go; Python is beta, Dart is preview [genkit-ai/genkit](https://github.com/genkit-ai/genkit) ☆`6,723`
-1. Finds duplicated code across more than 200 languages [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ☆`6,704`
-1. Builds and tests iOS and macOS apps and captures their logs [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) ☆`6,656`
-1. Builds no-code databases, apps, and agents on shared data [baserow/baserow](https://github.com/baserow/baserow) ☆`6,561`
-1. Asks until the goal is a spec, then checks the agent's work [Q00/ouroboros](https://github.com/Q00/ouroboros) ☆`6,449`
-1. Runs local agents with MCP and remote chat control [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,445`
-1. Searches and edits Jira and Confluence on Cloud or Server [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,221`
-1. Controls mobile, web, TV, and desktop apps locally or remotely [callstack/agent-device](https://github.com/callstack/agent-device) ☆`5,775`
+1. Indexes a repo for callers, health, and dead code [repowise-dev/repowise](https://github.com/repowise-dev/repowise) ☆`8,634`
+1. Builds agents from MCP tools and workflow patterns [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) ☆`8,608`
+1. Serves documentation for any GitHub project [idosal/git-mcp](https://github.com/idosal/git-mcp) ☆`8,569`
+1. Manages a Home Assistant instance from an agent [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,471`
+1. Web scraping and search for LLM clients [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) ☆`8,080`
+1. Red-team scans of agents, MCP servers and jailbreaks [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) ☆`7,986`
+1. Builds autonomous agents in Python [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) ☆`7,978`
+1. Community registry of MCP servers [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) ☆`7,578`
+1. Lets an AI app drive the signed-in Chrome on this computer [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) ☆`7,499`
+1. Streams console, network, and screenshots from Chrome [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) ☆`7,349`
+1. Reads and edits a Figma file through its plugin [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) ☆`7,170`
+1. Launches Godot, runs the project, and reads debug output [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) ☆`7,137`
+1. Searches and sends personal WhatsApp chats, including media [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) ☆`7,081`
+1. Stores metrics, logs, and traces in one engine [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) ☆`6,903`
+1. Proxy in front of AI agents and MCP servers [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ☆`6,891`
+1. Builds AI apps in JavaScript and Go; Python is beta, Dart is preview [genkit-ai/genkit](https://github.com/genkit-ai/genkit) ☆`6,726`
+1. Finds duplicated code across more than 200 languages [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ☆`6,706`
+1. Builds and tests iOS and macOS apps and captures their logs [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) ☆`6,662`
+1. Connects trusted custom MCP servers to desktop project agents [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) ☆`6,632`
+1. Builds no-code databases, apps, and agents on shared data [baserow/baserow](https://github.com/baserow/baserow) ☆`6,567`
+1. Asks until the goal is a spec, then checks the agent's work [Q00/ouroboros](https://github.com/Q00/ouroboros) ☆`6,451`
+1. Runs local agents with MCP and remote chat control [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,446`
+1. Searches and edits Jira and Confluence on Cloud or Server [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,224`
+1. Controls mobile, web, TV, and desktop apps locally or remotely [callstack/agent-device](https://github.com/callstack/agent-device) ☆`5,790`
+1. Local web search, fetch and crawl, with no API key [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) ☆`5,704`
 1. Drives pages with Playwright and can emit test code [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) ☆`5,685`
-1. Local web search, fetch and crawl, with no API key [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) ☆`5,678`
-1. Captures the macOS screen and drives clicks and typing [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) ☆`5,629`
-1. Official Go SDK for MCP servers and clients [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) ☆`5,480`
-1. Screens and backtests stocks, crypto, FX, and metals [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) ☆`5,414`
+1. Captures the macOS screen and drives clicks and typing [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) ☆`5,635`
+1. Official Go SDK for MCP servers and clients [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) ☆`5,485`
+1. Screens and backtests stocks, crypto, FX, and metals [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) ☆`5,415`
 1. MCP server for Lingo localization platform [lingodotdev/lingo.dev](https://github.com/lingodotdev/lingo.dev) ☆`5,397`
-1. Runs a desktop assistant with MCP tools and a local knowledge base [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) ☆`5,383`
-1. Workbench for evals, RAG, agents, and fine-tuning [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln) ☆`5,341`
-1. Searches the web and reads pages through Exa [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) ☆`5,337`
-1. Creates MCP app interfaces in TypeScript, Python, and Ruby [MCP-UI-Org/mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) ☆`5,297`
-1. Calls MCP servers from TypeScript or the command line [openclaw/mcporter](https://github.com/openclaw/mcporter) ☆`5,171`
-1. Gateway and registry in front of MCP, A2A and REST APIs [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) ☆`5,015`
-1. AI conversations that remember context [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) ☆`4,975`
-1. Edits Unity scenes and C#, runs tests, and takes screenshots [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) ☆`4,859`
-1. Edits and grades a DaVinci Resolve Studio project [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,826`
-1. Lists Google's official MCP servers and Cloud examples [google/mcp](https://github.com/google/mcp) ☆`4,776`
-1. Official C# SDK for MCP servers and clients [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) ☆`4,691`
-1. Serves REST and MCP on an existing Postgres or MySQL [prest/prest](https://github.com/prest/prest) ☆`4,643`
+1. Runs a desktop assistant with MCP tools and a local knowledge base [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) ☆`5,382`
+1. Searches the web and reads pages through Exa [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) ☆`5,343`
+1. Workbench for evals, RAG, agents, and fine-tuning [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln) ☆`5,342`
+1. Creates MCP app interfaces in TypeScript, Python, and Ruby [MCP-UI-Org/mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) ☆`5,299`
+1. Calls MCP servers from TypeScript or the command line [openclaw/mcporter](https://github.com/openclaw/mcporter) ☆`5,173`
+1. Gateway and registry in front of MCP, A2A and REST APIs [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) ☆`5,024`
+1. AI conversations that remember context [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) ☆`4,993`
+1. Edits Unity scenes and C#, runs tests, and takes screenshots [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) ☆`4,867`
+1. Edits and grades a DaVinci Resolve Studio project [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,849`
+1. Lists Google's official MCP servers and Cloud examples [google/mcp](https://github.com/google/mcp) ☆`4,780`
+1. Official C# SDK for MCP servers and clients [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) ☆`4,696`
 
 
 ---
@@ -3506,54 +3505,54 @@
 
 1. Runs agents on business records and workflows, with approval steps [TulipFarm/tulipfarm](https://github.com/TulipFarm/tulipfarm) ☆`14`
 1. Rust binary MCP for signed-in Chrome, PTY, files, desktop [joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini) ☆`5`
-1. Audits EVM/EIP-7702 bytecode and 12 x402 DeFi APIs [95xp4qk8y5-code/axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) ☆`0`
-1. Hands a task to an agent in Rush's cloud, returns a PR or a report [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp) ☆`0`
-1. Queries travel fees, tourist taxes, and transfer bonuses [DPWonder/pointsandstays-mcp](https://github.com/DPWonder/pointsandstays-mcp) ☆`0`
-1. An MCP (Model Context Protocol) server that provides tools [StacklokLabs/ocireg-mcp](https://github.com/StacklokLabs/ocireg-mcp) ☆`13`
-1. MCP server for Topolograph service to talk [Vadims06/topolograph-mcp-server](https://github.com/Vadims06/topolograph-mcp-server) ☆`6`
-1. Higher-ed IR requests plus IPEDS and College Scorecard SQL [wilsonbright/clema-mcp](https://github.com/wilsonbright/clema-mcp) ☆`0`
-1. JSON scenes to MP4 on the GPU, with an MCP server for agents [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) ☆`15`
-1. Pre-launch security headers, SPF/DKIM/DMARC DNS [zColdWater/mcp-launch-audit](https://github.com/zColdWater/mcp-launch-audit) ☆`0`
-1. Read-only GPU rental prices across providers [connormatthewdouglas/agent-work-stack-deals](https://github.com/connormatthewdouglas/agent-work-stack-deals) ☆`3`
-1. Hosted MCP for free website traffic lookups (monthly visits [vaneform/vaneform-mcp](https://github.com/vaneform/vaneform-mcp) ☆`2`
-1. Offline SHA-256/Ed25519 verifier and free audit MCP [Quorum-Proof/quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) ☆`0`
-1. A Model Context Protocol (MCP) server that provides AI [molanojustin/smithsonian-mcp](https://github.com/molanojustin/smithsonian-mcp) ☆`11`
-1. Web search and page fetch as clean Markdown [keenableai/keenable-mcp](https://github.com/keenableai/keenable-mcp) ☆`11`
-1. Signed, verifiable safety grades for the tools your AI agents [AgentAvow/AgentAvow](https://github.com/AgentAvow/AgentAvow) ☆`7`
-1. Official Talonic MCP server [talonicdev/talonic-mcp](https://github.com/talonicdev/talonic-mcp) ☆`5`
-1. Model Context Protocol server for AetherWave Studio [AetherWave-Studio/aetherwave-mcp](https://github.com/AetherWave-Studio/aetherwave-mcp) ☆`7`
-1. Hosted MCP server that posts and schedules to social networks. [postgale/postgale-mcp](https://github.com/postgale/postgale-mcp) ☆`0`
-1. Spend tokens on judgment, not typing [motock/fagan](https://github.com/motock/fagan) ☆`4`
 1. Google, Amazon, YouTube, TikTok and X data as JSON [scrapingrabbit/scrapingrabbit-mcp](https://github.com/scrapingrabbit/scrapingrabbit-mcp) ☆`0`
-1. Pay-per-call x402 v2 RPC/WSS/gRPC across Solana and 13 EVM chains [staccDOTsol/holosol-iaas](https://github.com/staccDOTsol/holosol-iaas) ☆`0`
-1. MCP server for Microsoft Patch Tuesday [jonnybottles/patch-tuesday-mcp](https://github.com/jonnybottles/patch-tuesday-mcp) ☆`5`
-1. Books, invoices and month close, with no payment tools [cheetah-trade/orla-cli](https://github.com/cheetah-trade/orla-cli) ☆`1`
-1. 218 silent contract changes found in the npm MCP top [Paraphern/rugsnare](https://github.com/Paraphern/rugsnare) ☆`6`
-1. Human-in-the-loop approval inbox for AI agents [sekera-radim/impri](https://github.com/sekera-radim/impri) ☆`6`
-1. Collect medical records from Gmail and Google Drive [peter-fusek/oncofiles](https://github.com/peter-fusek/oncofiles) ☆`5`
-1. Convert local text PDFs and HTML into clean Markdown [tidybytetools/doc2md-lite](https://github.com/tidybytetools/doc2md-lite) ☆`0`
+1. Generates images and GIF animations in the Codex app from Claude [x0doit/claude-codex-mcp](https://github.com/x0doit/claude-codex-mcp) ☆`3`
+1. Romanizes Korean addresses and place names (Revised Romanization) [GeunwooH/korean-romanize](https://github.com/GeunwooH/korean-romanize) ☆`0`
+1. Kash.click MCP server [Official] [paracetamol951/caisse-enregistreuse-mcp-server](https://github.com/paracetamol951/caisse-enregistreuse-mcp-server) ☆`3`
+1. MCP Server for Mifos X - Self Service [openMF/mcp-mifosx-self-service](https://github.com/openMF/mcp-mifosx-self-service) ☆`9`
+1. MCP server for Topolograph service to talk [Vadims06/topolograph-mcp-server](https://github.com/Vadims06/topolograph-mcp-server) ☆`6`
+1. Create editable videos from storyboards and scripts [video-gen/videogen-mcp](https://github.com/video-gen/videogen-mcp) ☆`4`
+1. Hands a task to an agent in Rush's cloud, returns a PR or a report [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp) ☆`0`
+1. Production errors with stack traces, logs, and traces for agents [LogBrewCo/mcp](https://github.com/LogBrewCo/mcp) ☆`5`
+1. Tako MCP gives your agent industry-leading live web search [TakoData/tako-mcp](https://github.com/TakoData/tako-mcp) ☆`7`
+1. Local finite-element project creation, validation [haoming-luo/agentfem-mcp](https://github.com/haoming-luo/agentfem-mcp) ☆`1`
+1. Read-only GPU rental prices across providers [connormatthewdouglas/agent-work-stack-deals](https://github.com/connormatthewdouglas/agent-work-stack-deals) ☆`3`
+1. Shares opt-in Chrome tabs with local secret redaction [Juanwar89/tablens-mcp](https://github.com/Juanwar89/tablens-mcp) ☆`0`
+1. Accountability infrastructure for long-running AI agents [cirwel/unitares](https://github.com/cirwel/unitares) ☆`6`
+1. Shares a team's fixes and decisions with every AI coding tool [cachly-dev/cachly-mcp](https://github.com/cachly-dev/cachly-mcp) ☆`2`
+1. MariaDB Shell MCP server and agent plugins [mariadb-corporation/ai-plugins](https://github.com/mariadb-corporation/ai-plugins) ☆`8`
+1. Local firewall for text, code, and files sent to agents [sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses) ☆`11`
 1. Production ready MCP server with real-time search & extract [scavio-ai/scavio-mcp](https://github.com/scavio-ai/scavio-mcp) ☆`10`
-1. An unofficial MCP server for YNAB, built for agents [mathbeal/avenir-mcp](https://github.com/mathbeal/avenir-mcp) ☆`6`
-1. Prechecks Reddit rules and verifies logged-out visibility [Pocketaigc/seedtopic-mcp](https://github.com/Pocketaigc/seedtopic-mcp) ☆`0`
-1. Codex skill and MCP server for operating Docker-based local [astandrik/local-ydb-toolkit](https://github.com/astandrik/local-ydb-toolkit) ☆`4`
+1. Smart git diff context for LLMs and AI agents [nikolay-e/diffctx](https://github.com/nikolay-e/diffctx) ☆`8`
+1. Spend tokens on judgment, not typing [motock/fagan](https://github.com/motock/fagan) ☆`4`
+1. Access SODAX API data and the SDK from an agent [gosodax/sodax-mcp](https://github.com/gosodax/sodax-mcp) ☆`9`
+1. Calls 1,100+ x402 data APIs for finance and compliance [Radarbg/radar-mcp-server](https://github.com/Radarbg/radar-mcp-server) ☆`0`
 1. Cambio-uruguay.com: Uruguay exchange rates, rentals [eduair94/cambio-uruguay](https://github.com/eduair94/cambio-uruguay) ☆`11`
-1. Read public WeChat Official Account articles as Markdown [sweesama/readgzh](https://github.com/sweesama/readgzh) ☆`10`
-1. Open, real-time, fully-sourced intelligence on AI startups [Avierovich/openpitch](https://github.com/Avierovich/openpitch) ☆`15`
-1. Give your agent the web as real sources [robbyczgw-cla/web-search-plus-mcp](https://github.com/robbyczgw-cla/web-search-plus-mcp) ☆`6`
-1. ATS jobs, salaries, and hiring tech stack signals [tuan10208-prog/ats-hiring-signals-mcp](https://github.com/tuan10208-prog/ats-hiring-signals-mcp) ☆`0`
-1. MCP server for account verification: SMS verification [virtualsms-io/mcp-server](https://github.com/virtualsms-io/mcp-server) ☆`9`
-1. Portkey Admin API control-plane MCP server [CodesWhat/portkey-admin-mcp](https://github.com/CodesWhat/portkey-admin-mcp) ☆`6`
-1. AI writes. SPARDA proves. A deterministic [zakariagharzouli/sparda](https://github.com/zakariagharzouli/sparda) ☆`9`
-1. Find and download the best-quality favicon of any website [sweesama/favicondl.com](https://github.com/sweesama/favicondl.com) ☆`6`
-1. The self-correcting memory layer for AI agents [DanceNitra/inspeximus](https://github.com/DanceNitra/inspeximus) ☆`9`
-1. B2B domain contacts, DNS, and tech signals [tuan10208-prog/b2b-domain-lead-enricher-mcp](https://github.com/tuan10208-prog/b2b-domain-lead-enricher-mcp) ☆`0`
-1. Shopify product prices, stock, and drift [tuan10208-prog/shopify-products-price-drift-mcp](https://github.com/tuan10208-prog/shopify-products-price-drift-mcp) ☆`0`
-1. MCP server for Social Neuron - Content that learns what works [socialneuron/mcp-server](https://github.com/socialneuron/mcp-server) ☆`5`
-1. Context infrastructure for AI-assisted development [mlorentedev/hive](https://github.com/mlorentedev/hive) ☆`10`
-1. Philippine civic data as MCP tools [xmpuspus/ph-civic-data-mcp](https://github.com/xmpuspus/ph-civic-data-mcp) ☆`4`
-1. Fuel prices, station search and route planning via Pumperly [GeiserX/pumperly-mcp](https://github.com/GeiserX/pumperly-mcp) ☆`2`
+1. Self-hostable GPU-aware job broker for your own machines [musharna/jobd](https://github.com/musharna/jobd) ☆`10`
+1. An unofficial MCP server for YNAB, built for agents [mathbeal/avenir-mcp](https://github.com/mathbeal/avenir-mcp) ☆`6`
+1. The first MCP server for cybersecurity [alexgoller/illumio-mcp-server](https://github.com/alexgoller/illumio-mcp-server) ☆`13`
 1. Hosted email MCP server for AI agents [Albretsen/MCPEmails](https://github.com/Albretsen/MCPEmails) ☆`15`
-1. Educational MCP server with math operations [clouatre-labs/math-mcp-learning-server](https://github.com/clouatre-labs/math-mcp-learning-server) ☆`7`
+1. Books, invoices and month close, with no payment tools [cheetah-trade/orla-cli](https://github.com/cheetah-trade/orla-cli) ☆`1`
+1. MCP server for instant static site deploys from AI agents - free [shipstatic/mcp](https://github.com/shipstatic/mcp) ☆`7`
+1. MCP server for Perspective AI [Perspective-AI/mcp](https://github.com/Perspective-AI/mcp) ☆`6`
+1. 218 silent contract changes found in the npm MCP top [Paraphern/rugsnare](https://github.com/Paraphern/rugsnare) ☆`6`
+1. Streamable HTTP MCP: 8 read-only AI news tools, no auth, MIT [AIDriveLab AI News MCP](https://github.com/aidrivelab/ai-news-mcp) ☆`0`
+1. Collect medical records from Gmail and Google Drive [peter-fusek/oncofiles](https://github.com/peter-fusek/oncofiles) ☆`5`
+1. Find a retrieval MCP server that works today [khalidsaidi/ragmap](https://github.com/khalidsaidi/ragmap) ☆`8`
+1. Open, real-time, fully-sourced intelligence on AI startups [Avierovich/openpitch](https://github.com/Avierovich/openpitch) ☆`15`
+1. EU C&I battery grid compliance & sizing API [Linker-Technology-GmbH/eu-bess-grid-mcp](https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp) ☆`0`
+1. Official Talonic MCP server [talonicdev/talonic-mcp](https://github.com/talonicdev/talonic-mcp) ☆`5`
+1. Human-in-the-loop approval inbox for AI agents [sekera-radim/impri](https://github.com/sekera-radim/impri) ☆`6`
+1. Self-hosted MCP server for live documentation, code audits [rm-rf-prod/GroundTruth-MCP](https://github.com/rm-rf-prod/GroundTruth-MCP) ☆`7`
+1. MCP server for IT Glue - semantic search, documents [mspstack/mcp-itglue](https://github.com/mspstack/mcp-itglue) ☆`6`
+1. One browser shared by a human and an AI: visual for the human [Eric-huang799/duplex](https://github.com/Eric-huang799/duplex) ☆`9`
+1. Natural-language Hadoop cluster management via MCP [call518/MCP-Ambari-API](https://github.com/call518/MCP-Ambari-API) ☆`1`
+1. Equip once. Run anywhere. Portable AI agents [matebenyovszky/agentplaybooks](https://github.com/matebenyovszky/agentplaybooks) ☆`12`
+1. Manage Scanova QR codes, designs, folders, and analytics [trycon/qcg-mcp](https://github.com/trycon/qcg-mcp) ☆`0`
+1. Free equity-compensation tax optimizer for AI agents [AlvisoOculus/optionsahoy-mcp](https://github.com/AlvisoOculus/optionsahoy-mcp) ☆`6`
+1. MCP server for Postcard.bot [PostcardBot/mcp-server](https://github.com/PostcardBot/mcp-server) ☆`5`
+1. Open catalog of AI-enabled scientific discoveries. [marcello-pichini/ai-science-tracker](https://github.com/marcello-pichini/ai-science-tracker) ☆`3`
+1. Open source natural language to SQL (NL2SQL) engine [nlqueries/nlqueries](https://github.com/nlqueries/nlqueries) ☆`6`
 
 
 
