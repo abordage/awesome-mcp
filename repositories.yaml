@@ -7006,6 +7006,8 @@ categories:
             description: "MCP server for RSS feed aggregation and article content extraction"
       - name: Web Search Engines
         repos:
+          - url: https://github.com/O-mega-Enterprise/suprsonic-mcp
+            description: "26 web search, scraping, Maps, media, and x402 API tools"
           - url: https://github.com/Aas-ee/open-webSearch
             description: "Searches several engines without an API key"
           - url: https://github.com/damionrashford/RivalSearchMCP
