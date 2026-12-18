@@ -301,6 +301,8 @@ categories:
             description: "Git-native memory for context across agent sessions."
           - url: https://github.com/membaseai/membase
             description: "One hosted memory that every connected agent reads"
+          - url: https://github.com/DomiAi2026/memory-cloud
+            description: "Shares cloud memory across Agents, computers, and sessions"
           - url: https://github.com/Beever-AI/beever-atlas
             description: LLM Wiki memory for team chat (Slack, Discord, Teams)
           - url: https://github.com/jaybro2042-alt/liminality-mcp
