@@ -6488,6 +6488,8 @@ categories:
         repos:
           - url: https://github.com/IRL-MCPs/overseas-salary-mcp
             description: "Estimates offshore salaries and drafts hiring plans"
+          - url: https://github.com/Hire-Overseas/hire-overseas-mcp
+            description: "Searches remote professionals and salary benchmarks"
           - url: https://github.com/workopia/workopia-mcp
             description: "Searches jobs, tailors resumes, and tracks applications"
           - url: https://github.com/6figr-com/jobgpt-mcp-server
