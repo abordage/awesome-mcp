@@ -4950,6 +4950,12 @@ categories:
             description: "Self-hosted mirror of your Apple Health data for AI agents"
           - url: https://github.com/healthvietnam/healthvietnam.com
             description: "Searches 15-language medical guides and WHO calculators"
+          - url: https://github.com/neiltron/apple-health-mcp
+            description: "Queries a Health CSV export with DuckDB"
+          - url: https://github.com/roian6/apple-health-ai-bridge
+            description: "Syncs Apple Health to a computer for MCP queries"
+          - url: https://github.com/thetahealth/mirobody
+            description: "Self-hosted health record from labs and wearables"
   - name: LLM Bridges
     repos:
       - url: https://github.com/perplexityai/modelcontextprotocol
