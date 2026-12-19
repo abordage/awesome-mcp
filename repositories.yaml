@@ -1836,6 +1836,8 @@ categories:
             description: "Calls via Telnyx and a live voice model and returns a transcript"
           - url: https://github.com/ictinnovations/ictfax-mcp
             description: "Lists ICTFax status and can send a fax when writes are on"
+          - url: https://github.com/faxforagents/mcp
+            description: "Sends and receives faxes with exact quotes and human approval"
   - name: Data & Analytics
     subcategories:
       - name: AI/ML Platforms
