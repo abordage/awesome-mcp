@@ -6129,6 +6129,8 @@ categories:
             description: "Shared project and task board for coding agents, on desktop and iPhone"
       - name: Jobs
         repos:
+          - url: https://github.com/Hire-Overseas/hire-overseas-mcp
+            description: "Search 78,000+ vetted remote professionals, benchmark global salaries, estimate US hiring savings, and request intros (remote at https://api.hireoverseas.com/mcp)"
           - url: https://github.com/workopia/workopia-mcp
             description: "Job search, a resume builder and career advice"
           - url: https://github.com/6figr-com/jobgpt-mcp-server
