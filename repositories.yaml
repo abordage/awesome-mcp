@@ -80,6 +80,12 @@ categories:
             description: "Verifiable AI coding agent harness with an evidence hash-chain"
       - name: Human-in-the-Loop
         repos:
+          - url: https://github.com/IRL-MCPs/real-user-qa-mcp
+            description: "Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video (remote Streamable HTTP at https://realuserqa.com/mcp)"
+          - url: https://github.com/IRL-MCPs/get-real-quotes-mcp
+            description: "Real human operators call local vendors and return 3 itemized quotes (remote Streamable HTTP at https://getrealquotes.com/mcp)"
+          - url: https://github.com/IRL-MCPs/book-with-human-mcp
+            description: "Real human assistants call venues that do not offer online booking and lock in your slot (remote Streamable HTTP at https://bookwithhuman.com/mcp)"
           - url: https://github.com/ttommyth/interactive-mcp
             description: Interactive MCP server for human-in-the-loop AI
           - url: https://github.com/GongRzhe/Human-In-the-Loop-MCP-Server
@@ -1556,6 +1562,12 @@ categories:
             description: "Reach Mail, chat, files and Office on your Mac or PC"
       - name: Messengers
         repos:
+          - url: https://github.com/IRL-MCPs/usps-proof-mcp
+            description: "Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat (remote Streamable HTTP at https://uspsproof.com/mcp)"
+          - url: https://github.com/IRL-MCPs/send-real-ink-mcp
+            description: "Send real handwritten letters on heavy stationery with real pen ink and postage stamps (remote Streamable HTTP at https://sendrealink.com/mcp)"
+          - url: https://github.com/IRL-MCPs/ink-card-mcp
+            description: "Real pen-written cards and physical gift cards, mailed from our card desk (remote Streamable HTTP at https://inkcardhq.com/mcp)"
           - url: https://github.com/areweai/tsgram-mcp
             description: Telegram for local Claude Code debug
           - url: https://github.com/chaindead/telegram-mcp
@@ -5095,6 +5107,12 @@ categories:
         description: Web UI to manage MCP servers in Claude
   - name: Marketing & Analytics
     repos:
+      - url: https://github.com/IRL-MCPs/submit-my-dir-mcp
+        description: "Launch your product across 50+ startup & AI directories (remote Streamable HTTP at https://submitmydir.com/mcp)"
+      - url: https://github.com/IRL-MCPs/post-escrow-mcp
+        description: "Direct-publisher guest posts backed by 12-month live escrow (remote Streamable HTTP at https://postescrow.com/mcp)"
+      - url: https://github.com/IRL-MCPs/human-secret-shop-mcp
+        description: "Real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding (remote Streamable HTTP at https://humansecretshop.com/mcp)"
       - url: https://github.com/AdsMCP/tiktok-ads-mcp-server
         description: TikTok Ads Marketing API integration via MCP
       - url: https://github.com/louis030195/apollo-io-mcp
@@ -5574,6 +5592,8 @@ categories:
             description: "JSON scenes to MP4 on the GPU, with an MCP server for agents"
   - name: Monitoring & Observability
     repos:
+      - url: https://github.com/IRL-MCPs/stayed-live-mcp
+        description: "24/7 website, competitor change, restock, and backlink takedown monitor (remote Streamable HTTP at https://stayedlive.com/mcp)"
       - url: https://github.com/edgedelta/edgedelta-mcp-server
       - url: https://github.com/grafana/mcp-grafana
       - url: https://github.com/inventer-dev/mcp-internet-speed-test
@@ -5791,6 +5811,8 @@ categories:
             description: "MCP server for Tribeunal"
       - name: Documents
         repos:
+          - url: https://github.com/IRL-MCPs/share-my-report-mcp
+            description: "Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages (remote Streamable HTTP at https://sharemyreport.com/mcp)"
           - url: https://github.com/Wooonster/hocr_mcp_server
           - url: https://github.com/PSPDFKit/nutrient-dws-mcp-server
             description: Nutrient Document Web Services
@@ -5878,6 +5900,8 @@ categories:
             description: MCP server built with Google Apps Script for Gemini CLI
       - name: Helpdesk & Support
         repos:
+          - url: https://github.com/IRL-MCPs/human-cancel-mcp
+            description: "Real human advocates sit on hold to cancel subscriptions and negotiate lower bills (remote Streamable HTTP at https://humancancel.com/mcp)"
           - url: https://github.com/effytech/freshdesk_mcp
             description: Freshdesk support ticket integration
           - url: https://github.com/quickchatai/quickchat-ai-mcp
@@ -6129,6 +6153,8 @@ categories:
             description: "Shared project and task board for coding agents, on desktop and iPhone"
       - name: Jobs
         repos:
+          - url: https://github.com/IRL-MCPs/overseas-salary-mcp
+            description: "Global 2026 offshore salary benchmark estimates and hiring plans (remote Streamable HTTP at https://overseassalary.com/mcp)"
           - url: https://github.com/workopia/workopia-mcp
             description: "Job search, a resume builder and career advice"
           - url: https://github.com/6figr-com/jobgpt-mcp-server
@@ -7592,6 +7618,10 @@ categories:
         description: "Fetch a page as HTML, JSON, markdown or plain text"
   - name: E-Commerce
     repos:
+      - url: https://github.com/IRL-MCPs/print-drop-mcp
+        description: "Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets (remote Streamable HTTP at https://printdrophq.com/mcp)"
+      - url: https://github.com/IRL-MCPs/florist-drop-mcp
+        description: "Same-day local flower delivery arranged directly with top-rated neighborhood florists (remote Streamable HTTP at https://floristdrop.com/mcp)"
       - url: https://github.com/Azure-Samples/eShopLite
         description: ".NET reference store with semantic search and reasoning"
       - url: https://github.com/nicktcode/swissgroceries-mcp
@@ -7625,6 +7655,8 @@ categories:
       - url: https://github.com/rafaelstz/adobe-commerce-dev-mcp
   - name: Legal
     repos:
+      - url: https://github.com/IRL-MCPs/file-it-mcp
+        description: "Submit legacy web forms and business or civic portals with verified confirmation proof (remote Streamable HTTP at https://portalfiler.com/mcp)"
       - url: https://github.com/chrisryugj/korean-law-mcp
         description: "MCP server for Korean statutes, precedents and ordinances"
       - url: https://github.com/ilhamfp/pasal
