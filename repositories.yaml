@@ -4158,6 +4158,8 @@ categories:
             description: "Reads a local TallyPrime company and prepares vouchers"
           - url: https://github.com/cheetah-trade/orla-cli
             description: "Books, invoices and month close, with no payment tools"
+          - url: https://github.com/Etchedy/acquill-canadian-tax
+            description: "Searches Canadian tax law, CRA guidance and dated tax rates"
       - name: Crypto & Blockchain
         repos:
           - url: https://github.com/staccDOTsol/holosol-iaas
