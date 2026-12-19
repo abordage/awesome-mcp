@@ -81,6 +81,14 @@ categories:
             description: "Writes business rules to files and audits agent changes"
       - name: Human-in-the-Loop
         repos:
+          - url: https://github.com/IRL-MCPs/real-user-qa-mcp
+            description: "Has people test a URL, signup, or checkout and film bugs"
+          - url: https://github.com/IRL-MCPs/get-real-quotes-mcp
+            description: "Has operators call vendors and return itemized quotes"
+          - url: https://github.com/IRL-MCPs/book-with-human-mcp
+            description: "Has assistants book venues that lack online booking"
+          - url: https://github.com/IRL-MCPs/human-cancel-mcp
+            description: "Has advocates cancel subscriptions and negotiate bills"
           - url: https://github.com/ttommyth/interactive-mcp
             description: "Local prompts and OS notifications for the user"
           - url: https://github.com/GongRzhe/Human-In-the-Loop-MCP-Server
@@ -1603,6 +1611,12 @@ categories:
         repos:
           - url: https://github.com/elie222/inbox-zero
             description: "Organizes a Gmail or Outlook inbox and drafts replies"
+          - url: https://github.com/IRL-MCPs/usps-proof-mcp
+            description: "Sends USPS First-Class and Certified Mail with receipts"
+          - url: https://github.com/IRL-MCPs/send-real-ink-mcp
+            description: "Mails handwritten letters on stationery with stamps"
+          - url: https://github.com/IRL-MCPs/ink-card-mcp
+            description: "Mails pen-written cards and physical gift cards"
           - url: https://github.com/mailtrap/mailtrap-mcp
             description: "Sends and tests mail through Mailtrap, including sandboxes"
           - url: https://github.com/Shy2593666979/mcp-server-email
@@ -5299,6 +5313,8 @@ categories:
             description: "Calls the DataForSEO API and reads its docs"
       - name: SEO
         repos:
+          - url: https://github.com/IRL-MCPs/post-escrow-mcp
+            description: "Places publisher guest posts backed by live escrow"
           - url: https://github.com/robot-speed/mcp
             description: "Hosted SEO audits, Core Web Vitals, keywords"
           - url: https://github.com/lognorm/lognorm-mcp
@@ -5350,6 +5366,10 @@ categories:
             description: "Queries GA4 reports with schema lookup and totals"
       - name: Marketing
         repos:
+          - url: https://github.com/IRL-MCPs/submit-my-dir-mcp
+            description: "Submits a product listing to startup and AI directories"
+          - url: https://github.com/IRL-MCPs/human-secret-shop-mcp
+            description: "Has shoppers audit competitor funnels and demos"
           - url: https://github.com/open-strategy-partners/osp_marketing_tools
             description: "Builds value maps and edits marketing copy"
           - url: https://github.com/Parsegl/parse-mcp
@@ -5998,6 +6018,8 @@ categories:
             description: "Queries Zabbix problems, triggers and history and acknowledges events"
       - name: Uptime
         repos:
+          - url: https://github.com/IRL-MCPs/stayed-live-mcp
+            description: "Watches sites, competitors, restocks, and backlinks"
           - url: https://github.com/prodbat/prodbat
             description: "Error tracking and uptime your coding agent runs, fixes re-checked live"
           - url: https://github.com/imprvhub/mcp-status-observer
@@ -6081,6 +6103,10 @@ categories:
             description: "MCP server for Tribeunal"
       - name: Documents
         repos:
+          - url: https://github.com/IRL-MCPs/share-my-report-mcp
+            description: "Publishes HTML and Markdown reports as tracked pages"
+          - url: https://github.com/IRL-MCPs/file-it-mcp
+            description: "Submits web forms and civic portals with confirmation"
           - url: https://github.com/Wooonster/hocr_mcp_server
           - url: https://github.com/contentful/contentful-mcp-server
             description: "Creates and publishes Contentful entries"
@@ -6460,6 +6486,8 @@ categories:
             description: "Manages Backlog projects, issues, wiki, and Git"
       - name: Jobs
         repos:
+          - url: https://github.com/IRL-MCPs/overseas-salary-mcp
+            description: "Estimates offshore salaries and drafts hiring plans"
           - url: https://github.com/workopia/workopia-mcp
             description: "Searches jobs, tailors resumes, and tracks applications"
           - url: https://github.com/6figr-com/jobgpt-mcp-server
@@ -8083,6 +8111,10 @@ categories:
             description: "Google, Amazon, YouTube, TikTok and X data as JSON"
   - name: E-Commerce
     repos:
+      - url: https://github.com/IRL-MCPs/print-drop-mcp
+        description: "Prints and ships menus, flyers, posters, and cards"
+      - url: https://github.com/IRL-MCPs/florist-drop-mcp
+        description: "Arranges same-day flower delivery from local florists"
       - url: https://github.com/bittee/packopt-mcp
         description: "Remote MCP for 3D cartonization, 2027 carrier DIM rates, and EU PPWR."
       - url: https://github.com/ecom-crawl/amzdownloader-mcp
