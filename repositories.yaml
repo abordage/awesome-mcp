@@ -426,7 +426,7 @@ categories:
           - url: https://github.com/STiFLeR7/memex
             description: "Open-source MCP server and hook service that keeps Claude Code"
           - url: https://github.com/hyunjae-labs/lore
-            description: "Semantic search MCP server for Claude Code conversations. Hybrid vector + keyword search across all your sessions, fully local."
+            description: "Searches Claude Code, Codex, and Antigravity chats locally"
           - url: https://github.com/TeamSafeAI/LIFE
             description: "LIFE - Persistent identity architecture for AI agents. 16 MCP servers: drives, heart, memory, patterns, journal, genesis, garden, vision, voice, and more. Zero dependencies."
           - url: https://github.com/billy12151/memory-arbiter-mcp
@@ -1109,7 +1109,7 @@ categories:
           - url: https://github.com/segentic-lab/periscope-mcp
             description: "Web-app QA, testing & analysis for AI agents"
           - url: https://github.com/karyaboyraz/mockit-mcp
-            description: "MCP server that turns text prompts into premium iOS mobile UI mockups (PNG + HTML). Powered by Claude (Opus 4.7) + Playwright. Two backends: local CLI or Anthropic API. MIT."
+            description: "Turns text prompts into iOS UI mockups as PNG and HTML"
           - url: https://github.com/swimmwatch/cloakbrowser-mcp
             description: "Runs Playwright MCP tools on CloakBrowser Chromium"
   - name: CLI Tools
@@ -1892,6 +1892,7 @@ categories:
           - url: https://github.com/davidf9999/gx-mcp-server
           - url: https://github.com/jwaxman19/qlik-mcp
           - url: https://github.com/Coresignal-com/coresignal-mcp
+            description: "Searches company, employee, and job records from Coresignal"
           - url: https://github.com/YangLiangwei/PersonalizationMCP
             description: "Reads Steam, YouTube, Bilibili, Spotify, and Reddit"
           - url: https://github.com/cbinsights/cbi-mcp-server
@@ -3730,7 +3731,7 @@ categories:
           - url: https://github.com/Zeptap/mcp
             description: "MCP server configs, skill and stdio relay for Zeptap"
           - url: https://github.com/AIStoryHub/etincel
-            description: "Find the AI tells in your prose. Deterministic, local, runs in CI. MCP server + CLI + Action."
+            description: "Finds AI-writing tells in prose locally, in CI, and over MCP"
           - url: https://github.com/AKzar1el/mcp-web-validator
             description: "W3C HTML/CSS Validator and Technical SEO Audit MCP Server"
           - url: https://github.com/ayhammouda/python-docs-mcp-server
