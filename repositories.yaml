@@ -4164,6 +4164,8 @@ categories:
             description: "Books, invoices and month close, with no payment tools"
           - url: https://github.com/Etchedy/acquill-canadian-tax
             description: "Searches Canadian tax law, CRA guidance and dated tax rates"
+          - url: https://github.com/jeremy665/au-compliance-mcp
+            description: "Validates Australian ABN, GST and Privacy Act ADM rules"
       - name: Crypto & Blockchain
         repos:
           - url: https://github.com/staccDOTsol/holosol-iaas
