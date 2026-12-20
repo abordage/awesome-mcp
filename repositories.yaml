@@ -250,6 +250,8 @@ categories:
             description: "Turns a prompt into a flowchart, then compiles it"
           - url: https://github.com/cyanheads/mentor-mcp-server
             description: "Second-opinion review from a DeepSeek reasoning model"
+          - url: https://github.com/Joaquincuevas/clarent
+            description: "Scores rival bug causes with ACH, Kepner-Tregoe and TRIZ engines"
   - name: AI Memory & RAG
     subcategories:
       - name: Memory
