@@ -1250,6 +1250,8 @@ categories:
             description: "Calls MCP servers from TypeScript or the command line"
           - url: https://github.com/knowsuchagency/mcp2cli
             description: "Turns an MCP, OpenAPI, or GraphQL server into a CLI"
+          - url: https://github.com/shareefsakk2/shellleap
+            description: "Lets agents use saved SSH servers without seeing passwords or keys"
       - name: Local Mac
         repos:
           - url: https://github.com/mattt/iMCP
