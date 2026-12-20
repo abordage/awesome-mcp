@@ -254,6 +254,9 @@ categories:
     subcategories:
       - name: Memory
         repos:
+          - url: https://github.com/antofallea/relational-identity-structure
+            name: Relational Identity Structure
+            description: "Entity-resolution graph with relational hash signatures"
           - url: https://github.com/ai-council-io/ai-council
             description: "Keeps code-linked project memory across coding agent sessions"
           - url: https://github.com/agentic-box/memora
