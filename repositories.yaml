@@ -732,6 +732,9 @@ categories:
             description: "Infrastructure for building apps and AI agents with integrations"
       - name: Gateways & Proxies
         repos:
+          - url: https://github.com/antofallea/nexus-ai
+            name: NEXUS AI
+            description: "Budget-aware AI gateway for preflight routing, local inference, and memory"
           - url: https://github.com/HelpCode-ai/anythingmcp
             description: Self-hosted gateway from REST, SOAP, GraphQL, and SQL
           - url: https://github.com/fastn-ai/fastn-mcp
