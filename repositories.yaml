@@ -4964,6 +4964,9 @@ categories:
             description: "Self-hosted health record from labs and wearables"
   - name: LLM Bridges
     repos:
+      - url: https://github.com/sealedin/sealedin.github.io
+        name: SealedIn
+        description: "Finds private no-signup uncensored and abliterated AI routes"
       - url: https://github.com/perplexityai/modelcontextprotocol
         description: "Runs official Perplexity search and research"
       - url: https://github.com/jamubc/gemini-mcp-tool
