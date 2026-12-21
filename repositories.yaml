@@ -112,6 +112,8 @@ categories:
             description: "Asks the user for feedback before continuing"
       - name: Multi-Agent
         repos:
+          - url: https://github.com/amirrezaardebili/agent-roundtable
+            description: "Renders roundtable plans and decision reports locally"
           - url: https://github.com/rinadelph/Agent-MCP
             description: "Coordinates several agents on one software task"
           - url: https://github.com/yylo-dev/roundtable
