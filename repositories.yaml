@@ -8075,6 +8075,8 @@ categories:
             description: "Local scrape, search and crawl, with a Firecrawl fallback"
           - url: https://github.com/quality-network/finedata-mcp
             description: "Scrapes JS-rendered pages and returns markdown or JSON"
+          - url: https://github.com/replynodes/replynodes-mcp
+            description: "Turns URLs into Markdown and researches companies and brands"
       - name: Scraping
         repos:
           - url: https://github.com/illien-dev/svipall
