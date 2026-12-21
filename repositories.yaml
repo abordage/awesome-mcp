@@ -5463,7 +5463,7 @@ categories:
           - url: https://github.com/wavegrain/wavegrain-mcp
             description: "Wavegrain - curated slideshows and carousels"
           - url: https://github.com/shensi8312/blogburst-mcp-server
-            description: "Official MCP server for BlogBurst - AI content generation, repurposing, and multi-platform publishing"
+            description: "Reads semiconductor digests, H20 benchmarks, and BOM data"
           - url: https://github.com/dkships/substack-publisher-mcp
             description: "MCP server for Substack's official Publisher API"
           - url: https://github.com/socialityio/sociality-mcp
