@@ -4458,6 +4458,8 @@ categories:
             description: "Payment links and checkout for AI agents"
       - name: Stock Data & Analytics
         repos:
+          - url: https://github.com/OpenByteInc/QuantDinger
+            description: "Compares saved backtests and their cost assumptions"
           - url: https://github.com/anirbanbasu/frankfurtermcp
             description: "A MCP server for the Frankfurter API"
           - url: https://github.com/stefanoamorelli/fred-mcp-server
