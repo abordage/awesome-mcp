@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-mcp?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-2,535-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-2,536-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-mcp?color=blue)](https://github.com/abordage/awesome-mcp/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-3,069,204-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-3,083,786-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-mcp)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -1896,6 +1896,7 @@
 <a id="finance--stock-data--analytics"></a>
 **Stock Data & Analytics**
 
+- Compares saved backtests and their cost assumptions [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) ☆`14,582`
 - Reads income statements, prices, and market news [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) ☆`2,340`
 - Reads A-share, Hong Kong, and US market data [chengzuopeng/stock-sdk](https://github.com/chengzuopeng/stock-sdk) ☆`2,039`
 - Stores a local China A-share data lake for research [rootSunc/CNEquity](https://github.com/rootSunc/CNEquity) ☆`1,212`
@@ -3433,6 +3434,7 @@
 1. Controls the Unity Editor from an AI assistant [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) ☆`16,846`
 1. Sends a simplified Figma layout to the coding agent [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) ☆`16,464`
 1. Gives an agent a local pentest tool set [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) ☆`16,097`
+1. Compares saved backtests and their cost assumptions [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) ☆`14,582`
 1. Official TypeScript SDK for servers and clients [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) ☆`13,953`
 1. IDA Pro reverse engineering with AI [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) ☆`13,825`
 1. Organizes a Gmail or Outlook inbox and drafts replies [elie222/inbox-zero](https://github.com/elie222/inbox-zero) ☆`13,420`
@@ -3473,8 +3475,8 @@
 1. Builds and tests iOS and macOS apps and captures their logs [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) ☆`6,672`
 1. Builds no-code databases, apps, and agents on shared data [baserow/baserow](https://github.com/baserow/baserow) ☆`6,582`
 1. Runs local agents with MCP and remote chat control [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) ☆`6,457`
-1. Connects trusted custom MCP servers to desktop project agents [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) ☆`6,452`
 1. Asks until the goal is a spec, then checks the agent's work [Q00/ouroboros](https://github.com/Q00/ouroboros) ☆`6,452`
+1. Connects trusted custom MCP servers to desktop project agents [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) ☆`6,452`
 1. Searches and edits Jira and Confluence on Cloud or Server [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) ☆`6,229`
 1. Controls mobile, web, TV, and desktop apps locally or remotely [callstack/agent-device](https://github.com/callstack/agent-device) ☆`5,820`
 1. Local web search, fetch and crawl, with no API key [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) ☆`5,732`
@@ -3493,7 +3495,6 @@
 1. Edits and grades a DaVinci Resolve Studio project [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,898`
 1. Edits Unity scenes and C#, runs tests, and takes screenshots [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) ☆`4,876`
 1. Lists Google's official MCP servers and Cloud examples [google/mcp](https://github.com/google/mcp) ☆`4,791`
-1. Official C# SDK for MCP servers and clients [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) ☆`4,703`
 
 
 ---
@@ -3502,6 +3503,7 @@
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
+1. Renders roundtable plans and decision reports locally [amirrezaardebili/agent-roundtable](https://github.com/amirrezaardebili/agent-roundtable) ☆`1`
 1. Sends and receives faxes with exact quotes and human approval [faxforagents/mcp](https://github.com/faxforagents/mcp) ☆`0`
 1. Lets agents use saved SSH servers without seeing passwords or keys [shareefsakk2/shellleap](https://github.com/shareefsakk2/shellleap) ☆`9`
 1. Romanizes Korean addresses and place names (Revised Romanization) [GeunwooH/korean-romanize](https://github.com/GeunwooH/korean-romanize) ☆`0`
@@ -3551,7 +3553,6 @@
 1. Connect AI tools like Cursor, VS Code [TechDocsStudio/biel-mcp](https://github.com/TechDocsStudio/biel-mcp) ☆`5`
 1. Runs agents on business records and workflows, with approval steps [TulipFarm/tulipfarm](https://github.com/TulipFarm/tulipfarm) ☆`14`
 1. Official BestPrice.gr shopping search, live offers [TheBestCo/bestprice-mcp](https://github.com/TheBestCo/bestprice-mcp) ☆`9`
-1. Open source natural language to SQL (NL2SQL) engine [nlqueries/nlqueries](https://github.com/nlqueries/nlqueries) ☆`6`
 
 
 
