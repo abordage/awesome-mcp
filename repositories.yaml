@@ -256,6 +256,8 @@ categories:
     subcategories:
       - name: Memory
         repos:
+          - url: https://github.com/antofallea/ChronoWeave
+            description: "Local Python vector memory with recency and corroboration"
           - url: https://github.com/antofallea/relational-identity-structure
             name: Relational Identity Structure
             description: "Entity-resolution graph with relational hash signatures"
