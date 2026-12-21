@@ -1889,6 +1889,8 @@ categories:
             description: "Reads ClearML experiments, metrics, and models"
       - name: Data APIs
         repos:
+          - url: https://github.com/Weld00/open-aso
+            description: "App Store charts, reviews, and keyword data API & remote MCP server"
           - url: https://github.com/BlockRunAI/blockrun-mcp
             description: "Paid tools for search, markets, crypto, and trades"
           - url: https://github.com/FlicLabs/creditable-mcp
