@@ -8139,6 +8139,8 @@ categories:
             description: "Self-hosted Douyin and TikTok download API"
           - url: https://github.com/scrapingrabbit/scrapingrabbit-mcp
             description: "Google, Amazon, YouTube, TikTok and X data as JSON"
+          - url: https://github.com/DavidVoitenko/proxy-workbench
+            description: "Reports proxy pool health and starts approved proxy checks"
   - name: E-Commerce
     repos:
       - url: https://github.com/IRL-MCPs/print-drop-mcp
