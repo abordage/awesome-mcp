@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-mcp?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-2,537-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-2,538-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-mcp?color=blue)](https://github.com/abordage/awesome-mcp/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-3,088,556-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-3,117,198-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-mcp)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -2675,6 +2675,7 @@
 <a id="productivity--project-management"></a>
 **Project Management**
 
+- Parses a PRD into tasks and tracks the next step [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) ☆`28,642`
 - Reads and edits Trello cards, lists, and checklists [delorenj/mcp-server-trello](https://github.com/delorenj/mcp-server-trello) ☆`448`
 - Tracks agent projects, tasks, and notes in Neo4j [cyanheads/atlas-mcp-server](https://github.com/cyanheads/atlas-mcp-server) ☆`483`
 - Reads and updates monday.com boards and items [mondaycom/mcp](https://github.com/mondaycom/mcp) ☆`443`
@@ -3420,6 +3421,7 @@
 1. Writes cited research reports from web and local files [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ☆`31,275`
 1. Builds TypeScript agents, workflows, and retrieval [mastra-ai/mastra](https://github.com/mastra-ai/mastra) ☆`30,321`
 1. Builds MCP servers, clients, and apps in Python [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ☆`29,077`
+1. Parses a PRD into tasks and tracks the next step [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) ☆`28,642`
 1. Edits 3D buildings in the browser and over MCP [pascalorg/editor](https://github.com/pascalorg/editor) ☆`26,604`
 1. Official Python SDK for MCP servers and clients [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ☆`25,213`
 1. Automates browser workflows with vision, on top of Playwright [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) ☆`23,734`
@@ -3495,7 +3497,6 @@
 1. AI conversations that remember context [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) ☆`5,047`
 1. Edits and grades a DaVinci Resolve Studio project [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ☆`4,919`
 1. Edits Unity scenes and C#, runs tests, and takes screenshots [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) ☆`4,883`
-1. Lists Google's official MCP servers and Cloud examples [google/mcp](https://github.com/google/mcp) ☆`4,794`
 
 
 ---
@@ -3504,6 +3505,9 @@
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
+1. Finds ICP-matched B2B leads and drafts LinkedIn and email outbound [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) ☆`0`
+1. Lets agents use saved SSH servers without seeing passwords or keys [shareefsakk2/shellleap](https://github.com/shareefsakk2/shellleap) ☆`9`
+1. Validates Australian ABN, GST and Privacy Act ADM rules [jeremy665/au-compliance-mcp](https://github.com/jeremy665/au-compliance-mcp) ☆`0`
 1. MCP Server for Mifos X - Self Service [openMF/mcp-mifosx-self-service](https://github.com/openMF/mcp-mifosx-self-service) ☆`9`
 1. Logged-in tab tools for agents, approved in page, WebSocket bridge. [hon2be/webmcp-gate](https://github.com/hon2be/webmcp-gate) ☆`1`
 1. Offline Minecraft Paper, Folia and RPG plugin bytecode API catalog [SalyyS1/minecraftkit](https://github.com/SalyyS1/minecraftkit) ☆`12`
@@ -3551,9 +3555,6 @@
 1. Streamable HTTP MCP: 8 read-only AI news tools, no auth, MIT [AIDriveLab AI News MCP](https://github.com/aidrivelab/ai-news-mcp) ☆`0`
 1. Free, open-source, token-efficient local alternative [lucasmartins-ai/lookacrawler](https://github.com/lucasmartins-ai/lookacrawler) ☆`6`
 1. MariaDB Shell MCP server and agent plugins [mariadb-corporation/ai-plugins](https://github.com/mariadb-corporation/ai-plugins) ☆`9`
-1. FinBrain MCP server: expose FinBrain datasets [ahmetsbilgin/finbrain-mcp](https://github.com/ahmetsbilgin/finbrain-mcp) ☆`9`
-1. Find broken references, mismatched quotes [vassiliylakhonin/agenda-intelligence-md](https://github.com/vassiliylakhonin/agenda-intelligence-md) ☆`7`
-1. Turns URLs into Markdown and researches companies and brands [replynodes/replynodes-mcp](https://github.com/replynodes/replynodes-mcp) ☆`4`
 
 
 
