@@ -1278,6 +1278,8 @@ categories:
             description: "Lists and launches macOS apps, and opens files in them"
           - url: https://github.com/peakmojo/applescript-mcp
             description: "Runs AppleScript to control the Mac"
+          - url: https://github.com/Undertone0809/Cublet
+            description: "Analyzes Mac disk space and cleans rebuildable caches"
           - url: https://github.com/baryhuang/mcp-remote-macos-use
             description: "Controls a local or remote Mac desktop"
           - url: https://github.com/8itlab/reflex-computer-use
