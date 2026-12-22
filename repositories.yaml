@@ -6460,6 +6460,8 @@ categories:
             description: "Lists Plane projects and creates or updates issues"
           - url: https://github.com/khaoss85/mcp-orchestro
             description: "Breaks product work into tasks and tracks dependencies"
+          - url: https://github.com/eyaltoledano/claude-task-master
+            description: "Parses a PRD into tasks and tracks the next step"
           - url: https://github.com/kocakli/Trello-Desktop-MCP
             description: "Searches and edits Trello boards, cards, and lists"
           - url: https://github.com/m0xai/trello-mcp-server
