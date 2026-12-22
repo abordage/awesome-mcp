@@ -1342,6 +1342,8 @@ categories:
             description: "Reads and edits Dynamics 365 accounts"
           - url: https://github.com/relaticle/relaticle
             description: "CRM for companies, people and deals that an agent can update"
+          - url: https://github.com/customermates/customermates
+            description: "CRM for contacts, deals and follow-ups an agent can update"
           - url: https://github.com/baryhuang/mcp-hubspot
             description: "Creates and reads HubSpot contacts, companies, and activity"
           - url: https://github.com/Eventtia/connect-mcp-server
