@@ -7050,6 +7050,8 @@ categories:
           - url: https://github.com/FlicLabs/domainsense-mcp
             name: DomainSense
             description: "Remote MCP for live RDAP/DNS domain lookups, a 1,435+ TLD atlas & market stats"
+          - url: https://github.com/aifusionone/aifusionone-mcp
+            description: "Pay-per-call lookups and public-data checks for agents"
       - name: News & Content
         repos:
           - url: https://github.com/zhuyansen/new-term-radar
