@@ -4065,6 +4065,8 @@ categories:
             description: "Compresses and decompresses ZIP files"
           - url: https://github.com/context-hub/generator
             description: "Reads and edits project files from one binary"
+          - url: https://github.com/leonvarga-dev/formise-pdf-mcp
+            description: "Checks local PDFs for XFA, leaked redactions, and scripts"
           - url: https://github.com/tidybytetools/pdf-table-pull-lite
             description: "Pull tables from local text PDFs into CSV files (CLI +"
           - url: https://github.com/tidybytetools/doc2md-lite
@@ -6282,6 +6284,8 @@ categories:
             description: "Reads, creates and answers osTicket tickets via its API plugin"
       - name: Learning & Flashcards
         repos:
+          - url: https://github.com/leonvarga-dev/contextcat-stories-mcp
+            description: "Fetches CEFR graded mystery stories in 39 languages"
           - url: https://github.com/ankimcp/anki-mcp-server
             description: "Reviews due Anki cards and creates notes over stdio"
           - url: https://github.com/rember/rember-mcp
