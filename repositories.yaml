@@ -79,6 +79,8 @@ categories:
             description: "Verifiable AI coding agent harness with an evidence hash-chain"
           - url: https://github.com/KongFangXun/sofagent
             description: "Writes business rules to files and audits agent changes"
+          - url: https://github.com/trustabl/agent-reliability-skills
+            description: "Writes a reliability SKILL.md for a repo's agent SDKs"
       - name: Human-in-the-Loop
         repos:
           - url: https://github.com/IRL-MCPs/real-user-qa-mcp
@@ -7451,6 +7453,8 @@ categories:
             description: "AI governance measurement MCP: governance/safety/provenance/continuity axes, signed measurement cards"
           - url: https://github.com/Santiago1971/botvow
             description: "Create and verify co-signed hash-chained receipts between agents."
+          - url: https://github.com/trustabl/agent-reliability-analyzer
+            description: "Scans agent and MCP server code and applies fixes"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
@@ -7476,6 +7480,8 @@ categories:
             description: "AI-accessible Check Point firewall and threat management."
           - url: https://github.com/sirkirby/unifi-mcp
             description: "Controls UniFi Network, Protect, and Access"
+          - url: https://github.com/trustabl/agent-network-access-probe
+            description: "Drafts egress policy from a tool's sandboxed run"
       - name: Pentesting & OSINT
         repos:
           - url: https://github.com/renduples/sitepassport-mcp
