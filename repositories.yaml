@@ -5408,6 +5408,8 @@ categories:
             description: "B2B domain contacts, DNS, and tech signals"
           - url: https://github.com/traxy-ai/traxy-plugin
             description: "Finds ICP-matched B2B leads and drafts LinkedIn and email outbound"
+          - url: https://github.com/Autotouch-AI/autotouch-mcp
+            description: "Finds leads and runs Autotouch outreach sequences"
       - name: Analytics
         repos:
           - url: https://github.com/mackenly/mcp-fathom-analytics
