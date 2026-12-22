@@ -3417,6 +3417,8 @@ categories:
             description: "Builds and tests iOS and macOS apps and captures their logs"
           - url: https://github.com/LambdaTest/embody
             description: "Leases real phones, emulators, Macs and Linux desktops to AI agents"
+          - url: https://github.com/hsd221/android-phone-bridge
+            description: "Controls Android 11+ over outbound WebSocket without root"
       - name: OpenAPI
         repos:
           - url: https://github.com/bbonnin/openapi-to-mcp
