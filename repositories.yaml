@@ -4218,6 +4218,8 @@ categories:
           - url: https://github.com/coinpaprika/dexpaprika-mcp
             description: "Reads DEX pools, tokens, and trading activity"
           - url: https://github.com/CryptoRadi/schemaflow-mcp-server
+          - url: https://github.com/Feeless402/feeless402
+            description: "Pays x402 calls in feeless Nano (XNO) from a local, capped wallet"
           - url: https://github.com/finmap-org/mcp-server
             description: "The finmap.org MCP server provides comprehensive historical data"
           - url: https://github.com/getAlby/mcp
