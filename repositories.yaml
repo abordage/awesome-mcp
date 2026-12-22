@@ -5525,6 +5525,8 @@ categories:
             description: "Helps agents build Three.js apps with Mint 3D models"
           - url: https://github.com/ThreeNativeHQ/threenative-sculpt-mcp
             description: "Gated reference-image to Three.js workflow"
+          - url: https://github.com/BlenderAPI/blenderapi-mcp
+            description: "Cloud Cycles GPU rendering for Blender over Remote HTTP MCP"
       - name: 3D Printing
         repos:
           - url: https://github.com/stlify/stlify-mcp
