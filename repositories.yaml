@@ -5660,6 +5660,8 @@ categories:
             description: "Generates images with Google Imagen 3"
           - url: https://github.com/awkoy/replicate-flux-mcp
             description: "Generates images and SVG files through Replicate"
+          - url: https://github.com/Tagshop-Team/mcp
+            description: "Images, videos, voiceovers and avatar videos via a hosted OAuth MCP"
           - url: https://github.com/apinetwork/piapi-mcp-server
             description: "Generates images, video, and music through PiAPI"
           - url: https://github.com/zxkane/mcp-server-amazon-bedrock
