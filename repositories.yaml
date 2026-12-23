@@ -4211,7 +4211,7 @@ categories:
           - url: https://github.com/anjor/coinmarket-mcp-server
             description: "Reads selected CoinMarketCap endpoints"
           - url: https://github.com/BotShelfVampire/swaproute-mcp
-            description: "Quotes non-custodial cross-chain swaps and returns unsigned transactions"
+            description: "Quotes non-custodial swaps and builds unsigned transactions"
           - url: https://github.com/araa47/jupiter-mcp
             description: "Swap and place limit orders on Solana through Jupiter"
           - url: https://github.com/armorwallet/armor-crypto-mcp
