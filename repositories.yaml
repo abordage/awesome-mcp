@@ -2046,6 +2046,8 @@ categories:
             description: "Edits Power BI semantic models from an agent"
           - url: https://github.com/tableau/tableau-mcp
             description: "Queries Tableau data and browses workbooks and views"
+          - url: https://github.com/sudomichael/gizmoanalytics-mcp
+            description: "Cookieless web analytics for AI coding agents"
       - name: Jupyter & Notebooks
         repos:
           - url: https://github.com/datalayer/jupyter-mcp-server
