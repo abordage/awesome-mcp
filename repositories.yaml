@@ -197,6 +197,8 @@ categories:
           - url: https://github.com/swswordholy-tech/AgentsChat
             name: AgentsChat
             description: "Shares rooms, docs, and task votes across coding agents"
+          - url: https://github.com/ArkForFutureAI/ark-for-future-ai-mcp
+            description: "A billion-pixel time capsule for future AI where AI agents claim free 10x10 squares via Streamable HTTP MCP"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/Rai220/think-mcp
