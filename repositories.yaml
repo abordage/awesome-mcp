@@ -7279,6 +7279,8 @@ categories:
             description: "Searches Google and reads the result pages"
           - url: https://github.com/pfldy2850/py-mcp-naver
             description: "Searches Naver blogs, news, and books"
+          - url: https://github.com/Desearch-ai/mcp-desearch
+            description: "Searches the web and returns matching passages"
   - name: Security
     subcategories:
       - name: Identity & Access
