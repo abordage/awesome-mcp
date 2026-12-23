@@ -5718,6 +5718,8 @@ categories:
             description: "Turns ComfyUI workflows into image, audio, and video tools"
           - url: https://github.com/x0doit/claude-codex-mcp
             description: "Generates images and GIF animations in the Codex app from Claude"
+          - url: https://github.com/samkostabi/3dstudio-ai-render-mcp
+            description: "Renders SketchUp, Revit, Rhino, Archicad, 3ds Max views"
       - name: Image Processing
         repos:
           - url: https://github.com/Siddhant-K-code/memory-journal-mcp-server
