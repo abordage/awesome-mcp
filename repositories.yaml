@@ -4629,6 +4629,8 @@ categories:
             description: "Designs, backtests, and submits factors to WorldQuant BRAIN"
       - name: Trading & Exchanges
         repos:
+          - url: https://github.com/signalcheckerhq/mcp-server
+            description: "Replays crypto signal calls on real exchange prices after fees"
           - url: https://github.com/ariadng/metatrader-mcp-server
             description: "Lets an agent trade through the MetaTrader platform"
           - url: https://github.com/doggybee/mcp-server-ccxt
