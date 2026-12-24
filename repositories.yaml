@@ -8190,7 +8190,7 @@ categories:
           - url: https://github.com/emirmrkaljevic/tinyrex-mcp
             description: "Scrapes jobs, Shopify products, tech stacks and EU tenders."
           - url: https://github.com/omeir831/appify-gtm
-            description: "Runnable examples for store leads, B2B enrichment, ATS jobs and RAG Markdown"
+            description: "Store leads, B2B enrichment, ATS jobs and RAG Markdown examples"
           - url: https://github.com/wukan1986/mcp_query_table
             description: "query table from some websites, support MCP"
           - url: https://github.com/MikkoParkkola/nab
