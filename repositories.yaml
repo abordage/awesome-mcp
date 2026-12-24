@@ -6587,6 +6587,8 @@ categories:
             description: "Lists jobs by keyword, date, and remote work"
           - url: https://github.com/Himalayas-App/himalayas-mcp
             description: "Searches remote jobs, salaries, and candidates"
+          - url: https://github.com/arpitpatel25/openingsfirst-mcp
+            description: "Searches jobs read daily from US and India career pages"
           - url: https://github.com/KyuRish/mcp-server-for-fiverr-unofficial
             description: "Searches public Fiverr gigs and sellers"
           - url: https://github.com/MadGapun/PBP
