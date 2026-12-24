@@ -794,7 +794,6 @@
 ## Communication & Messaging
 
 
-- [number9-mcp-server](https://github.com/MCPNumberPhone/number9-mcp-server) - Remote Streamable HTTP MCP server (mcp.number9.online) giving AI agents private SMS/Voice OTP numbers and disposable temp email with spend caps and prompt-injection protection.
 <a id="communication--messaging--apple-messages"></a>
 **Apple Messages**
 
