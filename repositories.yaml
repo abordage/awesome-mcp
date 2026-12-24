@@ -7369,6 +7369,8 @@ categories:
           - url: https://github.com/bitwarden/mcp-server
       - name: MCP Security
         repos:
+          - url: https://github.com/claytoncybersecurity/claytoncyber-mcp
+            description: "Audits MCP configs, skills, cloud IaC, CI/CD, DNS/DMARC and OSINT over remote HTTP"
           - url: https://github.com/Sophon-LLC/sophon-mcp
             description: "Audits PDF redaction leaks and voice-agent benchmarks"
           - url: https://github.com/tidybytetools/mcp-tool-lint
