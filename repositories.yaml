@@ -1787,8 +1787,6 @@ categories:
             description: "MSG91 is a cloud communication platform that helps businesses improve"
           - url: https://github.com/amornpan/py-mcp-line
             description: "Reads LINE bot messages, including text, stickers, and images"
-          - url: https://github.com/MCPNumberPhone/number9-mcp-server
-            description: "Remote MCP server giving AI agents private SMS/Voice OTP numbers and disposable temp email"
       - name: Notifications
         repos:
           - url: https://github.com/Cactusinhand/mcp_server_notify
@@ -1866,6 +1864,8 @@ categories:
             description: "Lists ICTFax status and can send a fax when writes are on"
           - url: https://github.com/faxforagents/mcp
             description: "Sends and receives faxes with exact quotes and human approval"
+          - url: https://github.com/MCPNumberPhone/number9-mcp-server
+            description: "Buys SMS and voice OTP numbers and temp email"
   - name: Data & Analytics
     subcategories:
       - name: AI/ML Platforms
