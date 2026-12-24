@@ -8333,6 +8333,8 @@ categories:
         description: "Point-in-time Luxembourg and reviewed EU law: exact article history"
       - url: https://github.com/pjrpjr/sovereign-tariff-fleet
         description: "USITC HTS2026 Z3 tariff, drawback, and CBP/CIT compliance"
+      - url: https://github.com/exhibitview-net/legaltech-intelligence
+        description: "Legaltech funding, acquisitions and legal events"
   - name: Real Estate
     repos:
       - url: https://github.com/HasData/redfin-mcp
