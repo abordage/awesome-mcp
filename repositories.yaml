@@ -7659,6 +7659,8 @@ categories:
             description: "Query Shodan for host and search reconnaissance"
           - url: https://github.com/0x4m4/hexstrike-ai
             description: "Gives an agent a local pentest tool set"
+          - url: https://github.com/coderockers/netapi-mcp
+            description: "Domain and IP blocklist checks, new domains, popularity ranks"
       - name: Reverse Engineering
         repos:
           - url: https://github.com/morluto/rea
