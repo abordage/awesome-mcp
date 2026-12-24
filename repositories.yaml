@@ -4634,7 +4634,7 @@ categories:
           - url: https://github.com/Miasyster/QuantGPT
             description: "Designs, backtests, and submits factors to WorldQuant BRAIN"
           - url: https://github.com/na77tech-creator/aikstockdata
-            description: "Keyless Korean equity closes, DART filing receipt times, and financials (12 MCP tools)"
+            description: "Reads Korean closes, DART filing times, and financials"
       - name: Trading & Exchanges
         repos:
           - url: https://github.com/signalcheckerhq/mcp-server
