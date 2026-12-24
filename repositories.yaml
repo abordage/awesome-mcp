@@ -5924,6 +5924,8 @@ categories:
             description: "Edits a Premiere Pro timeline from an agent"
           - url: https://github.com/abirhasan7636/movoa-ugc-ad-mcp
             description: "Plans UGC storyboards and generates AI clips via Movoa"
+          - url: https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts
+            description: "Searches 22,816 AI video prompts across 30 models"
   - name: Monitoring & Observability
     subcategories:
       - name: APM
