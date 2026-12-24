@@ -3892,6 +3892,8 @@ categories:
             description: "Provides badges for MCP servers, clients, and developers"
           - url: https://github.com/screenpipe/screenpipe
             description: "Records computer work locally and finds repeated workflows"
+          - url: https://github.com/pslscore/pslscore-mcp
+            description: "Face shape, hairstyle, PSL tier, and facial ratio tools"
       - name: Version Control
         repos:
           - url: https://github.com/adhikasp/mcp-git-ingest
