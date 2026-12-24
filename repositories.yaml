@@ -1520,6 +1520,8 @@ categories:
             description: "Searches and orders VPS servers and manages DNS on NodeRings"
           - url: https://github.com/ximmit/tihub-mcp
             description: "Estimates Databricks, Snowflake, Redshift, Glue and AWS monthly costs"
+          - url: https://github.com/apidly-ltd/apidly-mcp
+            description: "Launches and manages GPU servers on Apidly Cloud"
       - name: Kubernetes
         repos:
           - url: https://github.com/alexei-led/k8s-mcp-server
