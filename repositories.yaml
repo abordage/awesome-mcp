@@ -4633,6 +4633,8 @@ categories:
             description: "Hosted MCP: Wall Street equity research & targets"
           - url: https://github.com/Miasyster/QuantGPT
             description: "Designs, backtests, and submits factors to WorldQuant BRAIN"
+          - url: https://github.com/na77tech-creator/aikstockdata
+            description: "Reads Korean closes, DART filing times, and financials"
       - name: Trading & Exchanges
         repos:
           - url: https://github.com/signalcheckerhq/mcp-server
