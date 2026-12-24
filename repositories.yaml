@@ -7497,6 +7497,8 @@ categories:
             description: "Create and verify co-signed hash-chained receipts between agents."
           - url: https://github.com/trustabl/agent-reliability-analyzer
             description: "Scans agent and MCP server code and applies fixes"
+          - url: https://github.com/idioma/txguard
+            description: "Checks unsigned Web3 transactions and EIP-712 signatures before agents sign"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
