@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-mcp?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-2,543-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-2,544-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-mcp?color=blue)](https://github.com/abordage/awesome-mcp/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-3,130,043-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-3,130,120-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-mcp)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -729,6 +729,7 @@
 - Manages Hetzner servers, volumes, firewalls, and SSH keys [dkruyt/mcp-hetzner](https://github.com/dkruyt/mcp-hetzner) ☆`163`
 - Manages Heroku apps through the Heroku CLI [heroku/heroku-mcp-server](https://github.com/heroku/heroku-mcp-server) ☆`83`
 - Queries cloud costs, tags, and usage in Vantage [vantage-sh/vantage-mcp-server](https://github.com/vantage-sh/vantage-mcp-server) ☆`86`
+- Official Netlify MCP server for sites, deploys, and build logs [netlify/netlify-mcp](https://github.com/netlify/netlify-mcp) ☆`77`
 - Answers cloud cost questions from FinOps playbooks [OptimNow/cloud-finops-skills](https://github.com/OptimNow/cloud-finops-skills) ☆`80`
 - Manages Backblaze B2 buckets, objects, and keys [Backblaze/b2-mcp](https://github.com/Backblaze/b2-mcp) ☆`52`
 - Lets a coding agent add auth, a database, storage, and functions [InsForge/insforge-mcp](https://github.com/InsForge/insforge-mcp) ☆`38`
@@ -3507,6 +3508,7 @@
 
 1. Zero-dep Python MCP and HTTP 402 SDK with spend caps and SQLite WAL [NyxSynth/nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) ☆`0`
 1. MCP Server for Mifos X - Self Service [openMF/mcp-mifosx-self-service](https://github.com/openMF/mcp-mifosx-self-service) ☆`9`
+1. Quotes non-custodial swaps and builds unsigned transactions [BotShelfVampire/swaproute-mcp](https://github.com/BotShelfVampire/swaproute-mcp) ☆`0`
 1. Audits PDF redaction leaks and voice-agent benchmarks [Sophon-LLC/sophon-mcp](https://github.com/Sophon-LLC/sophon-mcp) ☆`0`
 1. Shares opt-in Chrome tabs with local secret redaction [Juanwar89/tablens-mcp](https://github.com/Juanwar89/tablens-mcp) ☆`0`
 1. Read-only GPU rental prices across providers [connormatthewdouglas/agent-work-stack-deals](https://github.com/connormatthewdouglas/agent-work-stack-deals) ☆`3`
@@ -3554,7 +3556,6 @@
 1. Official Talonic MCP server [talonicdev/talonic-mcp](https://github.com/talonicdev/talonic-mcp) ☆`5`
 1. Books, invoices and month close, with no payment tools [cheetah-trade/orla-cli](https://github.com/cheetah-trade/orla-cli) ☆`1`
 1. Remote MCP server: cross-AI continuity with a verifiable receipt [zambodotdev/zambo-mcp](https://github.com/zambodotdev/zambo-mcp) ☆`1`
-1. Create and verify co-signed hash-chained receipts between agents. [Santiago1971/botvow](https://github.com/Santiago1971/botvow) ☆`0`
 
 
 
