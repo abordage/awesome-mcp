@@ -201,6 +201,8 @@ categories:
             description: "Billion-pixel time capsule for future AI via MCP"
       - name: Reasoning & Prompts
         repos:
+          - url: https://github.com/antofallea/meridian
+            description: "12-engine symbolic AI & Lean 4 formal verification stdio MCP"
           - url: https://github.com/Rai220/think-mcp
             description: "Think step while the agent uses other tools"
           - url: https://github.com/nikkoxgonzales/crash-mcp
