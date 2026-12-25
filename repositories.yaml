@@ -2690,6 +2690,8 @@ categories:
             description: "Deploys projects to EdgeOne Makers"
           - url: https://github.com/danishashko/make-mcp
             description: "Unofficial MCP server for Make.com build, validate & deploy automation scenarios with AI. 200+ modules, auto-healing blueprints, router support. Community project, not affiliated"
+          - url: https://github.com/tehygh-hue/pipedream-n8n-mcp
+            description: "Converts Pipedream workflow exports into importable n8n JSON"
       - name: Code Analysis
         repos:
           - url: https://github.com/drhalto/agentmako
