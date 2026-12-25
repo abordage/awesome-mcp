@@ -7769,6 +7769,8 @@ categories:
             description: "Chronicle and Mandiant tools for detection and response"
           - url: https://github.com/HailBytes/security-mcp
             description: "Scores CVSS, checks CVEs against KEV and EPSS, and scans SBOMs"
+          - url: https://github.com/claytoncybersecurity/claytoncyber-mcp
+            description: "Audits DNS, MCP configs, IaC, CI/CD, and OSINT"
   - name: Social Media
     subcategories:
       - name: Twitter/X
