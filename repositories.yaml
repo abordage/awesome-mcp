@@ -1409,6 +1409,8 @@ categories:
             description: "Lists and rents Hyperbolic GPU instances"
           - url: https://github.com/cloudflare/mcp-server-cloudflare
             description: "Exposes separate MCP servers for Cloudflare products"
+          - url: https://github.com/netlify/netlify-mcp
+            description: "Official Netlify MCP server for sites, deploys, and build logs"
           - url: https://github.com/cohesivity-org/cohesivity-plugin
             description: "cohesivity.ai offers free agent native backend services"
           - url: https://github.com/erikhoward/adls-mcp-server
