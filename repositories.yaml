@@ -5917,7 +5917,7 @@ categories:
           - url: https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP
             description: "Edits a Premiere Pro timeline from an agent"
           - url: https://github.com/abirhasan7636/movoa-ugc-ad-mcp
-            description: "Plans UGC video storyboards and generates native-audio AI clips via Movoa"
+            description: "Plans UGC storyboards and generates AI clips via Movoa"
   - name: Monitoring & Observability
     subcategories:
       - name: APM
