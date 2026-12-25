@@ -527,7 +527,7 @@ categories:
           - url: https://github.com/ctxfile/ctxfile
             description: "Local-first MCP server that snapshots your project's working state"
           - url: https://github.com/davidgut1982/lore-mcp
-            description: "Advanced MCP server for unified knowledge management with PostgreSQL+pgvector, knowledge graphs, research workflows, and Claude Code integration"
+            description: "Stores runbooks, incidents, and system knowledge for agents"
           - url: https://github.com/eidetic-works/nucleus-mcp
             description: "Nucleus MCP server by Eidetic Works"
           - url: https://github.com/liftkkkk/owl-mcp
@@ -1373,6 +1373,7 @@ categories:
       - name: AWS
         repos:
           - url: https://github.com/aashari/mcp-server-aws-sso
+            description: "Lets an assistant list AWS accounts and run CLI commands"
           - url: https://github.com/alexei-led/cloud-mcp-server
             description: AWS CLI in containerized environment
           - url: https://github.com/awslabs/mcp
@@ -1652,7 +1653,7 @@ categories:
           - url: https://github.com/mailgun/mailgun-mcp-server
             description: "Sends Mailgun mail and manages domains, routes, and templates"
           - url: https://github.com/mailveri/mailveri-mcp
-            description: "Email verification for AI agents via the MailVeri API: SMTP, catch-all, disposable and role detection"
+            description: "Verifies email deliverability for AI agents"
           - url: https://github.com/egyptianego17/email-mcp-server
             description: "Sends plain or HTML email with attachments over SMTP"
           - url: https://github.com/MadLlama25/fastmail-mcp
@@ -3283,7 +3284,7 @@ categories:
           - url: https://github.com/yaniv-golan/mcp-bash-framework
             description: "Portable Bash-only framework for building stdio Model"
           - url: https://github.com/jsulmont/mcp-lisp
-            description: "Common Lisp SDK for Model Context Protocol (MCP) and Agent-to-Agent Protocol (A2A)"
+            description: "Builds MCP and A2A servers and clients in Common Lisp"
           - url: https://github.com/modelcontextprotocol/ext-apps
             description: "Spec and SDK for MCP apps embedded in a chat"
           - url: https://github.com/php-mcp/client
@@ -4333,7 +4334,7 @@ categories:
           - url: https://github.com/RomThpt/mcp-xrpl
             description: "MCP server for the XRP Ledger on MainNet, TestNet, and DevNet"
           - url: https://github.com/tanod-labs/tanod-mcp
-            description: Hosted MCP server, 140+ tools for chain reads, OFAC and phishing checks, PDF and OCR
+            description: "Checks phishing, OFAC, chain data, PDFs, and OCR"
           - url: https://github.com/tatumio/blockchain-mcp
           - url: https://github.com/ThomasMarches/substrate-mcp-rs
           - url: https://github.com/tumf/web3-mcp
@@ -4590,7 +4591,7 @@ categories:
           - url: https://github.com/AlvisoOculus/optionsahoy-mcp
             description: "Free equity-compensation tax optimizer for AI agents"
           - url: https://github.com/aranjan/kite-mcp
-            description: "MCP server for Zerodha Kite -- trade Indian stocks via any MCP-compatible AI assistant"
+            description: "Trades Indian stocks on Zerodha Kite from chat"
           - url: https://github.com/IndigoProtocol/indigo-mcp
             description: "MCP for connecting LLMs to Indigo Protocol data"
           - url: https://github.com/yli769227-jpg/ashare-mcp
@@ -4602,7 +4603,7 @@ categories:
           - url: https://github.com/zemloai-ctrl/elecz-api
             description: "Real-time electricity price signal API for AI agents"
           - url: https://github.com/loyt1/flowfeed-mcp
-            description: Real-time macro, forex and crypto news and economic calendar for AI agents.
+            description: "Feeds live macro, forex, and market news to agents"
           - url: https://github.com/guangxiangdebizi/FinanceMCP
             description: "Reads stocks, funds, bonds, and crypto from Tushare"
           - url: https://github.com/chengzuopeng/stock-sdk
@@ -4856,6 +4857,7 @@ categories:
           - url: https://github.com/tomholford/mcp-tic-tac-toe
           - url: https://github.com/skullzarmy/vibealive
           - url: https://github.com/Wolfe-Jam/claude-faf-mcp
+            description: "Lets Claude write project.faf from the repository"
           - url: https://github.com/Roblox/studio-rust-mcp-server
           - url: https://github.com/playcanvas/editor-mcp-server
             description: "Automates the PlayCanvas Editor and checks that scenes run"
@@ -5340,7 +5342,7 @@ categories:
           - url: https://github.com/amekala/ads-mcp
             description: "Manages Google, Meta, Amazon, LinkedIn, TikTok, and ChatGPT ads"
           - url: https://github.com/Teralabsx/meta-ads-mcp
-            description: Tera Ads - hosted MCP server for Meta Ads with approval before changes, undo for pauses and budgets, and Shopify profit after returns (OAuth)
+            description: "Reads Meta ads and changes them after approval"
           - url: https://github.com/GeminiGeorge22/google-ads-transparency-mcp
             description: "Competitor Google ads: new, running, stopped"
           - url: https://github.com/burmanharry/spillmark-mcp
@@ -5360,7 +5362,7 @@ categories:
           - url: https://github.com/askads/mcp-yandex-wordstat
             description: "MCP server for Yandex Wordstat: search query volume"
           - url: https://github.com/fly0pants/admapix
-            description: "AdMapix - AI ad creative intelligence for mobile games & apps. Search 200M+ ads, competitor creatives, app rankings, downloads & revenue. MCP server + agent skill."
+            description: "Searches competitor ad creatives and returns raw records"
           - url: https://github.com/saurabhsharma2u/search-console-mcp
             description: "Reads Search Console, Bing, AdSense, and GA4"
           - url: https://github.com/needle-ai/needle-mcp
@@ -7178,6 +7180,7 @@ categories:
           - url: https://github.com/nkapila6/mcpsurfr
             description: "Searches the web locally and ranks passages on device"
           - url: https://github.com/parallel-web/search-mcp
+            description: "Searches the web and fetches pages for coding agents"
           - url: https://github.com/Pearch-ai/mcp_pearch
             description: "The most accurate people search API/MCP"
           - url: https://github.com/searchcraft-inc/searchcraft-mcp-server
@@ -7502,7 +7505,7 @@ categories:
           - url: https://github.com/getgapup/gapup-mcp-public
             description: "100+ agent-payable C-suite expertises in one MCP"
           - url: https://github.com/CSOAI-ORG/councilof-ai
-            description: "AI governance measurement MCP: governance/safety/provenance/continuity axes, signed measurement cards"
+            description: "Measures AI governance and publishes signed cards"
           - url: https://github.com/Santiago1971/botvow
             description: "Create and verify co-signed hash-chained receipts between agents."
           - url: https://github.com/trustabl/agent-reliability-analyzer
@@ -7927,7 +7930,7 @@ categories:
       - name: Odds
         repos:
           - url: https://github.com/JacobiusMakes/parlay-api-mcp
-            description: Sports odds and player props using your own API key and account allowances
+            description: "Reads sports odds and player props from sportsbooks"
           - url: https://github.com/GeminiGeorge22/sports-odds-mcp
             description: "Live odds from Kambi books incl. BetRivers and Unibet"
           - url: https://github.com/livetennisapi/livetennisapi-mcp
