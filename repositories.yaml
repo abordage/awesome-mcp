@@ -8347,6 +8347,8 @@ categories:
         description: "USITC HTS2026 Z3 tariff, drawback, and CBP/CIT compliance"
       - url: https://github.com/exhibitview-net/legaltech-intelligence
         description: "Legaltech funding, acquisitions and legal events"
+      - url: https://github.com/tehygh-hue/regulatory-recall-mcp
+        description: "Searches US Federal Register and FDA, CPSC, NHTSA recalls"
   - name: Real Estate
     repos:
       - url: https://github.com/HasData/redfin-mcp
