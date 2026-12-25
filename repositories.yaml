@@ -7369,8 +7369,6 @@ categories:
           - url: https://github.com/bitwarden/mcp-server
       - name: MCP Security
         repos:
-          - url: https://github.com/claytoncybersecurity/claytoncyber-mcp
-            description: "Audits MCP configs, skills, cloud IaC, CI/CD, DNS/DMARC and OSINT over remote HTTP"
           - url: https://github.com/Sophon-LLC/sophon-mcp
             description: "Audits PDF redaction leaks and voice-agent benchmarks"
           - url: https://github.com/tidybytetools/mcp-tool-lint
@@ -7771,6 +7769,8 @@ categories:
             description: "Chronicle and Mandiant tools for detection and response"
           - url: https://github.com/HailBytes/security-mcp
             description: "Scores CVSS, checks CVEs against KEV and EPSS, and scans SBOMs"
+          - url: https://github.com/claytoncybersecurity/claytoncyber-mcp
+            description: "Audits DNS, MCP configs, IaC, CI/CD, and OSINT"
   - name: Social Media
     subcategories:
       - name: Twitter/X
