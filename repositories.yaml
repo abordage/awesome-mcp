@@ -4488,6 +4488,8 @@ categories:
             description: ERC-8004 agent passports, x402 USDC on Base, MASSAT audits
           - url: https://github.com/yolfinance/yolfi-agent
             description: "Payment links and checkout for AI agents"
+          - url: https://github.com/NyxSynth/nyxsynth-mcp
+            description: Zero-dep Python MCP and HTTP 402 SDK with spend caps and SQLite WAL
       - name: Stock Data & Analytics
         repos:
           - url: https://github.com/OpenByteInc/QuantDinger
