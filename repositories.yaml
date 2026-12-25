@@ -576,6 +576,8 @@ categories:
             description: "Searches past coding-agent sessions in a local SQLite FTS5 index"
           - url: https://github.com/ClickHouse/loom
             description: "Self-hosted team memory linked to code, with a code index and doc search"
+          - url: https://github.com/DreamArkInc/remembrance-skills
+            description: "Searches hosted memory for reviewed coding skills"
       - name: RAG
         repos:
 
