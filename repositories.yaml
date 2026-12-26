@@ -7965,6 +7965,8 @@ categories:
             description: "The first MCP server for sports betting - 9 tools, live odds, AI picks, 59.6% win rate across 1,353+ picks"
           - url: https://github.com/pinnfeed/pinnfeed-mcp
             description: "Pinnacle odds with no-vig fair prices via a hosted MCP server"
+          - url: https://github.com/oddssocket/oddssocket-examples
+            description: "Reads sports odds from 765 bookmakers via hosted MCP"
       - name: Fitness
         repos:
           - url: https://github.com/r-huijts/strava-mcp
