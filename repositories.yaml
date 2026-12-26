@@ -5632,7 +5632,7 @@ categories:
       - name: Audio & Music
         repos:
           - url: https://github.com/BumpIntoPresent/bump-tools-mcp
-            description: "Audio mastering, LUFS, BPM/key & music rig tools"
+            description: "Masters audio, measures LUFS, and finds BPM and key"
           - url: https://github.com/Tommertom/sonos-ts-mcp
           - url: https://github.com/elevenlabs/elevenlabs-mcp
           - url: https://github.com/SkyworkAI/Mureka-mcp
