@@ -5401,6 +5401,8 @@ categories:
             description: "Calls the DataForSEO API and reads its docs"
       - name: SEO
         repos:
+          - url: https://github.com/aliarifsoydas/gsc-pap-claude-plugin
+            description: "Reads Search Console, GA4, Bing, and PageSpeed"
           - url: https://github.com/IRL-MCPs/post-escrow-mcp
             description: "Places publisher guest posts backed by live escrow"
           - url: https://github.com/robot-speed/mcp
