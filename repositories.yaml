@@ -8297,6 +8297,8 @@ categories:
         description: "EV lease, salary sacrifice and EV loan offers in 14 countries"
       - url: https://github.com/tuan10208-prog/shopify-products-price-drift-mcp
         description: "Shopify product prices, stock, and drift"
+      - url: https://github.com/xozxro/dropify-mcp
+        description: "Reads merch prices, stock, restocks, and new drops"
   - name: Legal
     repos:
       - url: https://github.com/onesixbrands/biznamechecker-mcp
