@@ -1982,6 +1982,8 @@ categories:
             description: "EU C&I battery grid compliance & sizing API"
           - url: https://github.com/lorquaid/black-flag-alert-mcp
             description: "England & Wales company credit risk, accounts, CCJs"
+          - url: https://github.com/pandadad0214/panda-federation-tools
+            description: "Looks up papers, grants, leads and domain security"
       - name: Data Exploration
         repos:
           - url: https://github.com/phisanti/MCPR
