@@ -89,7 +89,8 @@ categories:
 - **Active projects**: The project should still be maintained
 - **Quality**: High-quality, useful projects
 - **Relevant**: Must fit the theme of the awesome list
-- **Open source**: The project is open source, and the code is in a public GitHub repository
+- **Official home**: The GitHub repository is the project's official home
+- **Connect**: The README shows how to connect the server, including a hosted or remote endpoint when that is how the project runs
 
 ### Quality Standards
 
