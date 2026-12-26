@@ -6281,6 +6281,8 @@ categories:
             description: "Searches and edits Feishu document blocks"
           - url: https://github.com/levz0r/html-to-markdown-mcp
             description: "Fetches a page and converts its HTML to Markdown"
+          - url: https://github.com/arpitpatel25/ReadAnyDoc
+            description: "Reads PDFs and scans into schema fields with page boxes"
           - url: https://github.com/PSPDFKit/nutrient-document-engine-mcp-server
             description: "Extracts and redacts on-prem documents"
           - url: https://github.com/dejuknow/md-redline
