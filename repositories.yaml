@@ -4509,6 +4509,8 @@ categories:
             description: Zero-dep Python MCP and HTTP 402 SDK with spend caps and SQLite WAL
       - name: Stock Data & Analytics
         repos:
+          - url: https://github.com/BergerBerger/visionboard-finance-mcp
+            description: "Reads US macro, oil spreads, trials, and options"
           - url: https://github.com/OpenByteInc/QuantDinger
             description: "Compares saved backtests and their cost assumptions"
           - url: https://github.com/anirbanbasu/frankfurtermcp
