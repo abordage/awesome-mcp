@@ -4960,6 +4960,8 @@ categories:
             description: "Analyzes protein active sites and finds disease-related proteins"
       - name: Healthcare
         repos:
+          - url: https://github.com/blureshot/npipulse-mcp
+            description: "Looks up NPI providers and checks the OIG exclusion list"
           - url: https://github.com/zhaoyouj/mcp-slicer
             description: "Drives 3D Slicer from an agent"
           - url: https://github.com/costkits/costkits-mcp
