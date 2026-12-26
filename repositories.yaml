@@ -707,7 +707,7 @@ categories:
           - url: https://github.com/glenngillen/mcpmcp-server
             description: "Discovers MCP servers and how to connect them"
           - url: https://github.com/FlicLabs/awesome-mcp-and-skills
-            description: "Zero-auth MCP directory server (mcpmails.com/mcp/directory) and open ledger of 470+ MCP servers, Agent Skills, and x402 APIs"
+            description: "Zero-auth MCP directory server for 470+ MCPs & skills"
           - url: https://github.com/metatool-ai/metamcp
           - url: https://github.com/portel-dev/ncp
             description: "Finds and runs tools across many MCP servers"
