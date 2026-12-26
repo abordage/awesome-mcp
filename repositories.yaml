@@ -5369,8 +5369,6 @@ categories:
             description: "Searches competitor ad creatives and returns raw records"
           - url: https://github.com/saurabhsharma2u/search-console-mcp
             description: "Reads Search Console, Bing, AdSense, and GA4"
-          - url: https://github.com/aliarifsoydas/gsc-pap-claude-plugin
-            description: "Hosted: reads Search Console, GA4, Bing, and PageSpeed"
           - url: https://github.com/needle-ai/needle-mcp
             description: "Builds leads and runs LinkedIn, Instagram, and email outreach"
           - url: https://github.com/ictinnovations/ictbroadcast-mcp
@@ -5393,6 +5391,8 @@ categories:
             description: "Calls the DataForSEO API and reads its docs"
       - name: SEO
         repos:
+          - url: https://github.com/aliarifsoydas/gsc-pap-claude-plugin
+            description: "Reads Search Console, GA4, Bing, and PageSpeed"
           - url: https://github.com/IRL-MCPs/post-escrow-mcp
             description: "Places publisher guest posts backed by live escrow"
           - url: https://github.com/robot-speed/mcp
