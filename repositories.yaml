@@ -1881,6 +1881,8 @@ categories:
             description: "Sends and receives faxes with exact quotes and human approval"
           - url: https://github.com/MCPNumberPhone/number9-mcp-server
             description: "Buys SMS and voice OTP numbers and temp email"
+          - url: https://github.com/emreocell/Open-Translate-Meet
+            description: "Hosts translated video meetings that AI agents can join"
   - name: Data & Analytics
     subcategories:
       - name: AI/ML Platforms
