@@ -4785,7 +4785,7 @@ categories:
           - url: https://github.com/Liquidiction/liquidiction-mcp
             description: "MCP server for Hyperliquid HIP-4 prediction markets"
           - url: https://github.com/adityawirawan002/crossarb
-            description: "Polymarket vs Kalshi live spread and arbitrage radar MCP"
+            description: "Scans Polymarket and Kalshi for live spreads and arbitrage"
   - name: Gaming
     subcategories:
       - name: Engines
