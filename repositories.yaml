@@ -8298,7 +8298,7 @@ categories:
       - url: https://github.com/tuan10208-prog/shopify-products-price-drift-mcp
         description: "Shopify product prices, stock, and drift"
       - url: https://github.com/xozxro/dropify-mcp
-        description: "Merch drop, restock and sell-out alerts from official artist and brand stores, with an MCP server"
+        description: "Reads merch prices, stock, restocks, and new drops"
   - name: Legal
     repos:
       - url: https://github.com/onesixbrands/biznamechecker-mcp
