@@ -3831,6 +3831,8 @@ categories:
             description: "A Fuel MCP server which provides support"
           - url: https://github.com/gibbrdev/gibs-mcp
             description: "Gibs MCP Server - EU regulatory compliance for AI agents (AI Act, GDPR, DORA)"
+          - url: https://github.com/Liebreich-Software/liebreich-mcp-compliance
+            description: "Checks e-invoices, VAT, GDPR, and NIS2"
           - url: https://github.com/JerrettDavis/McpManager
             description: "MCP Manager is a dashboard for discovering, installing"
           - url: https://github.com/KyaniteLabs/checkyourself
