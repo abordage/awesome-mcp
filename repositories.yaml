@@ -706,6 +706,8 @@ categories:
             description: "Runs many MCP servers behind one endpoint"
           - url: https://github.com/glenngillen/mcpmcp-server
             description: "Discovers MCP servers and how to connect them"
+          - url: https://github.com/FlicLabs/awesome-mcp-and-skills
+            description: "Zero-auth MCP directory server for 470+ MCPs & skills"
           - url: https://github.com/metatool-ai/metamcp
           - url: https://github.com/portel-dev/ncp
             description: "Finds and runs tools across many MCP servers"
