@@ -4160,6 +4160,8 @@ categories:
     subcategories:
       - name: Accounting & Budgeting
         repos:
+          - url: https://github.com/Liebreich-Software/liebreich-mcp-compliance
+            description: "14 zero-storage KoSIT XRechnung/ZUGFeRD, VAT & GDPR MCP tools"
           - url: https://github.com/IMBAwallet/agent-mcp
             description: "Keyless docs & Ed25519 spend MCP for cards, eSIM, gift cards"
           - url: https://github.com/akutishevsky/lunchmoney-mcp
