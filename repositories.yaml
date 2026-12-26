@@ -336,6 +336,8 @@ categories:
             description: Offline AEAD-encrypted vector memory without network
           - url: https://github.com/louis030195/hyperconsciousness
             description: "Developer-alpha encrypted"
+          - url: https://github.com/superaligned-to/superaligned
+            description: "Keeps one memory for Claude Code, Codex and Cursor in sync"
           - url: https://github.com/vshulcz/deja-vu
             description: "Shared memory of coding-agent history across many clients"
           - url: https://github.com/shaneholloman/mcp-knowledge-graph
