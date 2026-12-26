@@ -916,6 +916,8 @@ categories:
             description: "Installs and configures MCP servers from one command"
           - url: https://github.com/modelcontextprotocol/registry
             description: "Community registry of MCP servers"
+          - url: https://github.com/nodewright-llc/mcp-registry
+            description: "Searches the MCP Registry and checks if remote servers are up"
           - url: https://github.com/f-o-x11/perq-skill
             description: "Verified free AI credits and startup perks directory"
           - url: https://github.com/microsoft/mcp
