@@ -8064,6 +8064,8 @@ categories:
         description: "MCP server for macOS text-to-speech functionality"
       - url: https://github.com/anzy-renlab-ai/pronounce
         description: "Hear how developers pronounce kubectl, nginx and other terms"
+      - url: https://github.com/60db-ai/mcp
+        description: "Speech, transcription, voice and phone call tools for agents"
   - name: Translation
     repos:
       - url: https://github.com/mmntm/weblate-mcp
