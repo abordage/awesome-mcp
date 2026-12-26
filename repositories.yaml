@@ -5476,6 +5476,8 @@ categories:
             description: "Submits a product listing to startup and AI directories"
           - url: https://github.com/IRL-MCPs/human-secret-shop-mcp
             description: "Has shoppers audit competitor funnels and demos"
+          - url: https://github.com/heyalizaid/supermacaw-plugin
+            description: "Tracks partner referrals, sales and commissions"
           - url: https://github.com/open-strategy-partners/osp_marketing_tools
             description: "Builds value maps and edits marketing copy"
           - url: https://github.com/Parsegl/parse-mcp
