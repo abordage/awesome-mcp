@@ -5710,6 +5710,8 @@ categories:
             description: "Deterministic music-theory MCP server & API - chord analysis"
           - url: https://github.com/sfxmint/sfxmint-mcp
             description: "Free CC0 sound effects - describe a sound to find it, preview"
+          - url: https://github.com/haidood/chroma-audio-mcp
+            description: "Catalogs Chroma Audio VST3/AU plugins, CC0 packs, and tools"
       - name: Image Generation
         repos:
           - url: https://github.com/hamflx/imagen3-mcp
