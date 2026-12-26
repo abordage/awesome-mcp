@@ -5631,6 +5631,8 @@ categories:
             description: "Builds PLAXIS 3D models, calculates, and reads results"
       - name: Audio & Music
         repos:
+          - url: https://github.com/BumpIntoPresent/bump-tools-mcp
+            description: "Audio mastering, LUFS, BPM/key, royalty & rig tools MCP"
           - url: https://github.com/Tommertom/sonos-ts-mcp
           - url: https://github.com/elevenlabs/elevenlabs-mcp
           - url: https://github.com/SkyworkAI/Mureka-mcp
