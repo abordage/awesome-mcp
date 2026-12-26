@@ -690,6 +690,8 @@ categories:
         description: "Client for Baidu AppBuilder models, components, RAG, and workflows"
       - url: https://github.com/phnx-labs/rush-mcp
         description: "Hands a task to an agent in Rush's cloud, returns a PR or a report"
+      - url: https://github.com/apexfaucet-hub/apex-x1-mcp
+        description: "Forwards local MCP calls to a hosted paid tool hub"
   - name: Aggregators & Gateways
     subcategories:
       - name: Aggregators
@@ -8236,8 +8238,6 @@ categories:
             description: "Google, Amazon, YouTube, TikTok and X data as JSON"
           - url: https://github.com/DavidVoitenko/proxy-workbench
             description: "Reports proxy pool health and starts approved proxy checks"
-          - url: https://github.com/apexfaucet-hub/apex-x1-mcp
-            description: "Extracts JS pages, markdown, tokens and NFTs over x402"
   - name: E-Commerce
     repos:
       - url: https://github.com/IRL-MCPs/print-drop-mcp
