@@ -766,6 +766,8 @@ categories:
             description: "Turns an existing HTTP service into an MCP endpoint"
           - url: https://github.com/AL-Global-Org/martllm
             description: "Open market API with per-request routing and price quotes"
+          - url: https://github.com/Lore-Hex/quill-router
+            description: "Encrypts and routes LLM prompts through a verified gateway"
           - url: https://github.com/VeriTeknik/pluggedin-mcp-proxy
             description: "Aggregates other MCP servers into one plugged.in proxy"
           - url: https://github.com/ssut/Remote-MCP
