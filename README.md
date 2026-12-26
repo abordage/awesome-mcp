@@ -4,12 +4,14 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-mcp?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-2,545-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-mcp?color=blue)](https://github.com/abordage/awesome-mcp/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-3,134,955-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-3,134,964-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-mcp)](LICENSE)
 
 **Automated. Curated. Ranked.**
 
 [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) servers, clients, and frameworks - the open standard for connecting AI assistants to external data sources and tools. This awesome list is automatically maintained with daily GitHub API updates. Projects are re-ranked daily based on current activity metrics.
+
+The list selects live projects by topic and activity. Repository code, dependencies, and behavior are not checked for security or vulnerabilities. Evaluate a project yourself before installing or connecting it.
 
 **Daily process:** Merge community PRs -> Scan repos -> Filter stale projects -> Recalculate scores -> Rebuild list
 
@@ -3327,7 +3329,7 @@
 - Query table from some websites, support MCP [wukan1986/mcp_query_table](https://github.com/wukan1986/mcp_query_table) ☆`61`
 - Scrape sites, search and shops into structured results [Decodo/mcp-server](https://github.com/Decodo/mcp-server) ☆`46`
 - MCP server for AI-powered web scraping [webscraping-ai/webscraping-ai-mcp-server](https://github.com/webscraping-ai/webscraping-ai-mcp-server) ☆`44`
-- Reports proxy pool health and starts approved proxy checks [DavidVoitenko/proxy-workbench](https://github.com/DavidVoitenko/proxy-workbench) ☆`34`
+- Reports proxy pool health and starts approved proxy checks [DavidVoitenko/proxy-workbench](https://github.com/DavidVoitenko/proxy-workbench) ☆`43`
 - Unblock, scrape, and search tools for MCP clients [puremd/puremd-mcp](https://github.com/puremd/puremd-mcp) ☆`60`
 - Save a web page as markdown for the editor [dazeb/markdown-downloader](https://github.com/dazeb/markdown-downloader) ☆`57`
 - MCP server for webpage screenshot capture [ananddtyagi/webpage-screenshot-mcp](https://github.com/ananddtyagi/webpage-screenshot-mcp) ☆`54`
@@ -3531,6 +3533,7 @@
 1. MCP server for discovering other MCP servers via a catalog synced [agentage/find-mcp](https://github.com/agentage/find-mcp) ☆`6`
 1. Searches 22,816 AI video prompts across 30 models [dxstudiobiz-oss/awesome-ai-video-prompts](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) ☆`0`
 1. MCP Server for Plex + the *arr suite of media server [shaktech786/arr-suite-mcp-server](https://github.com/shaktech786/arr-suite-mcp-server) ☆`10`
+1. Scores rival bug causes with ACH, Kepner-Tregoe and TRIZ engines [Joaquincuevas/clarent](https://github.com/Joaquincuevas/clarent) ☆`2`
 1. MCP server for MolTrust - Trust Infrastructure [MoltyCel/moltrust-mcp-server](https://github.com/MoltyCel/moltrust-mcp-server) ☆`5`
 1. Production errors with stack traces, logs, and traces for agents [LogBrewCo/mcp](https://github.com/LogBrewCo/mcp) ☆`5`
 1. Cambio-uruguay.com: Uruguay exchange rates, rentals [eduair94/cambio-uruguay](https://github.com/eduair94/cambio-uruguay) ☆`12`
@@ -3556,7 +3559,6 @@
 1. Hosted Apify MCP servers for jobs, domains, Shopify, SEO [CraftCamp1/apify-mcp-servers](https://github.com/CraftCamp1/apify-mcp-servers) ☆`0`
 1. Zero-dep security linter CLI & Action for MCP configs [CraftCamp1/mcp-config-guard](https://github.com/CraftCamp1/mcp-config-guard) ☆`0`
 1. Self-hosted MCP server for live documentation, code audits [rm-rf-prod/GroundTruth-MCP](https://github.com/rm-rf-prod/GroundTruth-MCP) ☆`7`
-1. Build MCP servers in plain PHP [polygonlab-ai/mcp-php-kit](https://github.com/polygonlab-ai/mcp-php-kit) ☆`0`
 
 
 
