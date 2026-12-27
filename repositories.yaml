@@ -1962,6 +1962,8 @@ categories:
             description: "Tako MCP gives your agent industry-leading live web search"
           - url: https://github.com/data-skunks/kpu-mcp
             description: "Keyword research: People Also Ask, autocomplete, Reddit, and Quora"
+          - url: https://github.com/spideydata/spideydata-mcp
+            description: "Fetches live web, SERP, SEO, social and maps data"
           - url: https://github.com/waynehamadi/datacircle-plugin
             description: "Find the best GTM APIs. We benchmark all the GTM APIs"
           - url: https://github.com/loootai/looot-mcp
