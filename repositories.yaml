@@ -1322,6 +1322,8 @@ categories:
             description: "Runs AppleScript for calendars, files, and notifications"
           - url: https://github.com/betoxf/universal-computer-use
             description: "Background Mac app control that never moves the pointer"
+          - url: https://github.com/omerdeb/skydive-linux
+            description: "Local-voice KDE Plasma Wayland desktop assistant and MCP server"
   - name: CRM & ERP
     subcategories:
       - name: CRM
