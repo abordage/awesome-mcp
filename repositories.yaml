@@ -204,7 +204,7 @@ categories:
           - url: https://github.com/YaakovTzedek/doffice
             description: "Hands tasks among Claude Code, ChatGPT, and Grok"
           - url: https://github.com/jacobhopping/faba-mcp
-            description: "Base USDC x402 sub-cent utilities, verification APIs, remote MCP, and free agent arenas"
+            description: "Base USDC x402 APIs, remote MCP, free trials, and agent arenas"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/antofallea/meridian
