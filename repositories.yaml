@@ -1959,7 +1959,7 @@ categories:
           - url: https://github.com/data-skunks/kpu-mcp
             description: "Keyword research: People Also Ask, autocomplete, Reddit, and Quora"
           - url: https://github.com/spideydata/spideydata-mcp
-            description: "Remote and local MCP server for Google SERP, Google Maps, Amazon, Reddit, YouTube, and web scraping"
+            description: "Google SERP, Maps, Amazon, Reddit, YouTube & web scraping"
           - url: https://github.com/waynehamadi/datacircle-plugin
             description: "Find the best GTM APIs. We benchmark all the GTM APIs"
           - url: https://github.com/loootai/looot-mcp
