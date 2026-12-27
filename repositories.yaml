@@ -6221,7 +6221,7 @@ categories:
             description: "MCP server for Tribeunal"
           - url: https://github.com/offhandapp/offhand-mcp
             description: "Hands tasks between Claude, ChatGPT, Gemini, Codex and Grok Bot"
-- name: Documents
+      - name: Documents
         repos:
           - url: https://github.com/IRL-MCPs/share-my-report-mcp
             description: "Publishes HTML and Markdown reports as tracked pages"
