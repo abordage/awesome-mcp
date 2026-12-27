@@ -1994,6 +1994,8 @@ categories:
             description: "England & Wales company credit risk, accounts, CCJs"
           - url: https://github.com/pandadad0214/panda-federation-tools
             description: "Looks up papers, grants, leads and domain security"
+          - url: https://github.com/dataroute-dev/dataroute-mcp
+            description: "Fetches social, site, web capture and Google SERP data"
       - name: Data Exploration
         repos:
           - url: https://github.com/phisanti/MCPR
