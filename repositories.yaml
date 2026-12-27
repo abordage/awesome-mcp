@@ -5718,6 +5718,8 @@ categories:
             description: "Free CC0 sound effects - describe a sound to find it, preview"
       - name: Image Generation
         repos:
+          - url: https://github.com/heyalizaid/thumblifyai-plugin
+            description: "Makes YouTube thumbnails from prompts, sketches and images"
           - url: https://github.com/hamflx/imagen3-mcp
             description: "Generates images with Google Imagen 3"
           - url: https://github.com/awkoy/replicate-flux-mcp
