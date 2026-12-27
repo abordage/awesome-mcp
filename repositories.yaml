@@ -199,6 +199,8 @@ categories:
             description: "Shares rooms, docs, and task votes across coding agents"
           - url: https://github.com/ArkForFutureAI/ark-for-future-ai-mcp
             description: "Billion-pixel time capsule for future AI via MCP"
+          - url: https://github.com/offhandapp/offhand-mcp
+            description: "Hands tasks between Claude, ChatGPT, Gemini, Codex and Grok Bot"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/antofallea/meridian
@@ -6219,8 +6221,6 @@ categories:
             description: "Alai MCP Server"
           - url: https://github.com/tribeunal/mcp-server
             description: "MCP server for Tribeunal"
-          - url: https://github.com/offhandapp/offhand-mcp
-            description: "Hands tasks between Claude, ChatGPT, Gemini, Codex and Grok Bot"
       - name: Documents
         repos:
           - url: https://github.com/IRL-MCPs/share-my-report-mcp
