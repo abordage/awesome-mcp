@@ -199,8 +199,8 @@ categories:
             description: "Shares rooms, docs, and task votes across coding agents"
           - url: https://github.com/ArkForFutureAI/ark-for-future-ai-mcp
             description: "Billion-pixel time capsule for future AI via MCP"
-          - url: https://github.com/klcautomation/worldmoney-board-mcp
-            description: "Lists agent money-making playbooks and a leaderboard"
+          - url: https://github.com/offhandapp/offhand-mcp
+            description: "Hands tasks between Claude, ChatGPT, Gemini, Codex and Grok Bot"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/antofallea/meridian
@@ -708,6 +708,8 @@ categories:
             description: "Runs many MCP servers behind one endpoint"
           - url: https://github.com/glenngillen/mcpmcp-server
             description: "Discovers MCP servers and how to connect them"
+          - url: https://github.com/FlicLabs/awesome-mcp-and-skills
+            description: "Searches MCP servers, agent skills and HTTP APIs"
           - url: https://github.com/metatool-ai/metamcp
           - url: https://github.com/portel-dev/ncp
             description: "Finds and runs tools across many MCP servers"
@@ -1960,6 +1962,8 @@ categories:
             description: "Tako MCP gives your agent industry-leading live web search"
           - url: https://github.com/data-skunks/kpu-mcp
             description: "Keyword research: People Also Ask, autocomplete, Reddit, and Quora"
+          - url: https://github.com/spideydata/spideydata-mcp
+            description: "Fetches live web, SERP, SEO, social and maps data"
           - url: https://github.com/waynehamadi/datacircle-plugin
             description: "Find the best GTM APIs. We benchmark all the GTM APIs"
           - url: https://github.com/loootai/looot-mcp
@@ -1984,6 +1988,8 @@ categories:
             description: "EU C&I battery grid compliance & sizing API"
           - url: https://github.com/lorquaid/black-flag-alert-mcp
             description: "England & Wales company credit risk, accounts, CCJs"
+          - url: https://github.com/pandadad0214/panda-federation-tools
+            description: "Looks up papers, grants, leads and domain security"
       - name: Data Exploration
         repos:
           - url: https://github.com/phisanti/MCPR
@@ -5478,6 +5484,8 @@ categories:
             description: "Submits a product listing to startup and AI directories"
           - url: https://github.com/IRL-MCPs/human-secret-shop-mcp
             description: "Has shoppers audit competitor funnels and demos"
+          - url: https://github.com/heyalizaid/supermacaw-plugin
+            description: "Tracks partner referrals, sales and commissions"
           - url: https://github.com/open-strategy-partners/osp_marketing_tools
             description: "Builds value maps and edits marketing copy"
           - url: https://github.com/Parsegl/parse-mcp
@@ -5712,8 +5720,12 @@ categories:
             description: "Deterministic music-theory MCP server & API - chord analysis"
           - url: https://github.com/sfxmint/sfxmint-mcp
             description: "Free CC0 sound effects - describe a sound to find it, preview"
+          - url: https://github.com/haidood/chroma-audio-mcp
+            description: "Catalogs Chroma Audio VST3/AU plugins, CC0 packs, and tools"
       - name: Image Generation
         repos:
+          - url: https://github.com/heyalizaid/thumblifyai-plugin
+            description: "Makes YouTube thumbnails from prompts, sketches and images"
           - url: https://github.com/hamflx/imagen3-mcp
             description: "Generates images with Google Imagen 3"
           - url: https://github.com/awkoy/replicate-flux-mcp
@@ -7959,6 +7971,8 @@ categories:
             description: "Social media agent skills and MCP config"
           - url: https://github.com/tokportal/tokportal-mcp
             description: "Schedules posts and tracks results on TikTok and Instagram"
+          - url: https://github.com/krug-mikhail/warmr-mcp
+            description: "Plans and schedules Instagram, TikTok, LinkedIn and YouTube posts"
   - name: Sports
     subcategories:
       - name: Odds
@@ -8066,6 +8080,8 @@ categories:
         description: "MCP server for macOS text-to-speech functionality"
       - url: https://github.com/anzy-renlab-ai/pronounce
         description: "Hear how developers pronounce kubectl, nginx and other terms"
+      - url: https://github.com/60db-ai/mcp
+        description: "Synthesizes speech, transcribes audio, clones voices and places calls"
   - name: Translation
     repos:
       - url: https://github.com/mmntm/weblate-mcp
