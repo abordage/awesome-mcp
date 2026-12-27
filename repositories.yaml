@@ -5713,7 +5713,7 @@ categories:
       - name: Image Generation
         repos:
           - url: https://github.com/heyalizaid/thumblifyai-plugin
-            description: "Creates and edits YouTube thumbnails from prompts, sketches and reference images"
+            description: "Makes YouTube thumbnails from prompts, sketches and images"
           - url: https://github.com/hamflx/imagen3-mcp
             description: "Generates images with Google Imagen 3"
           - url: https://github.com/awkoy/replicate-flux-mcp
