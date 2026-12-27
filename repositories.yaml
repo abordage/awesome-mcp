@@ -201,6 +201,8 @@ categories:
             description: "Billion-pixel time capsule for future AI via MCP"
           - url: https://github.com/offhandapp/offhand-mcp
             description: "Hands tasks between Claude, ChatGPT, Gemini, Codex and Grok Bot"
+          - url: https://github.com/YaakovTzedek/doffice
+            description: "Hands tasks among Claude Code, ChatGPT, and Grok"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/antofallea/meridian
