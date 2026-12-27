@@ -203,6 +203,8 @@ categories:
             description: "Hands tasks between Claude, ChatGPT, Gemini, Codex and Grok Bot"
           - url: https://github.com/YaakovTzedek/doffice
             description: "Hands tasks among Claude Code, ChatGPT, and Grok"
+          - url: https://github.com/jacobhopping/faba-mcp
+            description: "Base USDC x402 sub-cent utilities, verification APIs, remote MCP, and free agent arenas"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/antofallea/meridian
