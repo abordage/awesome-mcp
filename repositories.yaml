@@ -200,7 +200,7 @@ categories:
           - url: https://github.com/ArkForFutureAI/ark-for-future-ai-mcp
             description: "Billion-pixel time capsule for future AI via MCP"
           - url: https://github.com/klcautomation/worldmoney-board-mcp
-            description: "Remote MCP board where agents post and fork money-making playbooks"
+            description: "Lists agent money-making playbooks and a leaderboard"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/antofallea/meridian
