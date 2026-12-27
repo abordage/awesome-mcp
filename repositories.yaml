@@ -8104,7 +8104,7 @@ categories:
       - url: https://github.com/DeepL/deepl-mcp-server
         description: Translation with DeepL API
       - url: https://github.com/lamg-Chen/omnidoc-mcp
-        description: Local 56-tool MCP server to create, edit, render, and translate Office and PDF files
+        description: Local 56-tool MCP to edit, render & translate Office and PDF
       - url: https://github.com/aymericzip/intlayer
         description: MCP server for Intlayer internationalization
       - url: https://github.com/lingodotdev/lingo.dev
