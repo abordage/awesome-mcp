@@ -1969,7 +1969,7 @@ categories:
           - url: https://github.com/spideydata/spideydata-mcp
             description: "Fetches live web, SERP, SEO, social and maps data"
           - url: https://github.com/fieldgridapi/fieldgrid-mcp
-            description: "Key-free remote MCP server with 18 live tools for App Store, Google Play, Shopify, ATS jobs, Chrome Web Store, YC, HN, and Bluesky"
+            description: "18 live web data tools: App Store, Play, Shopify, ATS, YC, HN"
           - url: https://github.com/waynehamadi/datacircle-plugin
             description: "Find the best GTM APIs. We benchmark all the GTM APIs"
           - url: https://github.com/loootai/looot-mcp
