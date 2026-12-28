@@ -887,6 +887,8 @@ categories:
             description: Agent-native API discovery, spend caps, and pay-per-call MCP gateway
           - url: https://github.com/TykTechnologies/tyk
             description: "API gateway for REST, GraphQL, gRPC, and MCP"
+          - url: https://github.com/logicplanes/kaeso
+            description: "Serves app SDKs and an MCP portal, with budgets and audit logs"
       - name: Platforms & Registries
         repos:
           - url: https://github.com/Bevel-Software/Hexis
@@ -1380,6 +1382,8 @@ categories:
             description: "Creates and reads HubSpot contacts, companies, and activity"
           - url: https://github.com/Eventtia/connect-mcp-server
             description: "Manage events and attendees on Eventtia from any AI"
+          - url: https://github.com/pareen/raisekit-claude-plugin
+            description: "Finds investors and tracks a fundraising pipeline"
       - name: ERP
         repos:
           - url: https://github.com/ivnvxd/mcp-server-odoo
@@ -1970,6 +1974,8 @@ categories:
             description: "Keyword research: People Also Ask, autocomplete, Reddit, and Quora"
           - url: https://github.com/spideydata/spideydata-mcp
             description: "Fetches live web, SERP, SEO, social and maps data"
+          - url: https://github.com/fieldgridapi/fieldgrid-mcp
+            description: "Fetches App Store, Play, Shopify, job, and startup data"
           - url: https://github.com/waynehamadi/datacircle-plugin
             description: "Find the best GTM APIs. We benchmark all the GTM APIs"
           - url: https://github.com/loootai/looot-mcp
@@ -1996,6 +2002,8 @@ categories:
             description: "England & Wales company credit risk, accounts, CCJs"
           - url: https://github.com/pandadad0214/panda-federation-tools
             description: "Looks up papers, grants, leads and domain security"
+          - url: https://github.com/dataroute-dev/dataroute-mcp
+            description: "Fetches social, site, web capture and Google SERP data"
       - name: Data Exploration
         repos:
           - url: https://github.com/phisanti/MCPR
@@ -3570,6 +3578,8 @@ categories:
             description: "Queries robotics, drone, and IoT logs in plain language"
           - url: https://github.com/vishalmysore/choturobo
             description: "Drives motors and servos on an Arduino or ESP32 robot"
+          - url: https://github.com/abdumutalipabay0/itwalks
+            description: "Makes a 3D-printable robot dog and finds gaits for legged robots"
           - url: https://github.com/stack-chan/stack-chan
             description: "Ships JavaScript firmware and mods for an M5Stack robot"
           - url: https://github.com/johannesPettersson80/codesys-mcp-toolkit
@@ -3933,6 +3943,8 @@ categories:
             description: "Records computer work locally and finds repeated workflows"
           - url: https://github.com/pslscore/pslscore-mcp
             description: "Face shape, hairstyle, PSL tier, and facial ratio tools"
+          - url: https://github.com/TaroSchenker/the-face-report-mcp
+            description: "Classifies face shapes, hair, eyewear, and 2M+ stats"
       - name: Version Control
         repos:
           - url: https://github.com/adhikasp/mcp-git-ingest
@@ -4211,6 +4223,8 @@ categories:
             description: "Deposit by Ouroboros Apps"
           - url: https://github.com/openaccountants/openaccountants
             description: "Serves tax figures for many countries, cited to law"
+          - url: https://github.com/ricco020/vat-number-mcp
+            description: "Checks EU VAT numbers against live VIES, with company name"
           - url: https://github.com/intuit/quickbooks-online-mcp-server
             description: "Reads and updates QuickBooks Online"
           - url: https://github.com/ignaciohermosillacornejo/copilot-money-mcp
@@ -4812,6 +4826,8 @@ categories:
     repos:
       - url: https://github.com/klcautomation/worldmoney-board-mcp
         description: "Lists agent money-making playbooks and a leaderboard"
+      - url: https://github.com/remtion/payout-skip-index
+        description: "Finds paid AI-agent contests, bounties, and payout evidence"
   - name: Gaming
     subcategories:
       - name: Engines
@@ -5494,6 +5510,10 @@ categories:
         repos:
           - url: https://github.com/IRL-MCPs/submit-my-dir-mcp
             description: "Submits a product listing to startup and AI directories"
+          - url: https://github.com/rbreen983/stepthrough-mcp
+            description: "Submits an AI tool to a free directory; finds launch directories"
+          - url: https://github.com/rbreen983/stepthrough-saas-mcp
+            description: "Submits a SaaS product to a free directory listing"
           - url: https://github.com/IRL-MCPs/human-secret-shop-mcp
             description: "Has shoppers audit competitor funnels and demos"
           - url: https://github.com/heyalizaid/supermacaw-plugin
@@ -6399,6 +6419,8 @@ categories:
             description: "Lists Anki decks and adds notes through AnkiConnect"
           - url: https://github.com/jasperket/clanki
             description: "Creates and searches Anki notes, including cloze cards"
+          - url: https://github.com/h3bp6d/lernoa-mcp
+            description: "Builds courses and spaced-repetition flashcard decks from PDFs or topics"
       - name: Microsoft 365
         repos:
           - url: https://github.com/InditexTech/mcp-teams-server
@@ -7570,6 +7592,8 @@ categories:
             description: "Scans agent and MCP server code and applies fixes"
           - url: https://github.com/idioma/txguard
             description: "Checks unsigned Web3 transactions and EIP-712 signatures before agents sign"
+          - url: https://github.com/sangop-dev/sangop
+            description: "Masks Indian IDs and API keys in tool results and blocks risky SQL"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
@@ -8359,6 +8383,8 @@ categories:
         description: "Shopify product prices, stock, and drift"
       - url: https://github.com/xozxro/dropify-mcp
         description: "Reads merch prices, stock, restocks, and new drops"
+      - url: https://github.com/nick-vanslooten/statedprice-mcp
+        description: "Compares phone-verified local service prices online"
   - name: Legal
     repos:
       - url: https://github.com/onesixbrands/biznamechecker-mcp
