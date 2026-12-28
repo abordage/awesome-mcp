@@ -2985,7 +2985,7 @@ categories:
       - name: Diagrams
         repos:
           - url: https://github.com/tonyzedginidze/svgdiagram
-            description: "Editable SVG diagrams from 1,073 templates, zero API keys."
+            description: "Renders SVG diagrams from JSON and templates"
           - url: https://github.com/Narasimhaponnada/mermaid-mcp
             description: "Draws Mermaid diagrams from built-in templates"
           - url: https://github.com/abrinsmead/mindpilot-mcp
