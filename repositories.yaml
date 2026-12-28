@@ -3941,6 +3941,8 @@ categories:
             description: "Records computer work locally and finds repeated workflows"
           - url: https://github.com/pslscore/pslscore-mcp
             description: "Face shape, hairstyle, PSL tier, and facial ratio tools"
+          - url: https://github.com/TaroSchenker/the-face-report-mcp
+            description: "Classifies face shapes, hair, eyewear, and 2M+ stats"
       - name: Version Control
         repos:
           - url: https://github.com/adhikasp/mcp-git-ingest
