@@ -4812,6 +4812,8 @@ categories:
     repos:
       - url: https://github.com/klcautomation/worldmoney-board-mcp
         description: "Lists agent money-making playbooks and a leaderboard"
+      - url: https://github.com/remtion/payout-skip-index
+        description: "Finds paid AI-agent contests, bounties, and payout evidence"
   - name: Gaming
     subcategories:
       - name: Engines
