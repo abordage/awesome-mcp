@@ -5768,8 +5768,6 @@ categories:
             description: "Catalogs Chroma Audio VST3/AU plugins, CC0 packs, and tools"
       - name: Image Generation
         repos:
-          - url: https://github.com/tengbot/claude-motion-mcp
-            description: "60fps code motion graphics MCP (MP4/WebM)"
           - url: https://github.com/BAESY2/adclaw-mcp
             description: "Generates product shots, ad creatives, and campaign packs"
           - url: https://github.com/heyalizaid/thumblifyai-plugin
@@ -5913,6 +5911,8 @@ categories:
             description: "Paid media tasks, status polling and usage via Kunavo."
       - name: Video
         repos:
+          - url: https://github.com/tengbot/claude-motion-mcp
+            description: "Generates 4K 60fps MP4 and Alpha WebM motion graphics"
           - url: https://github.com/liufeng124lwx-ux/video2mp4-mcp
             description: "Turns a public video link into an MP4 or MP3 download"
           - url: https://github.com/klingai-tech/claude-plugin
