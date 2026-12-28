@@ -5387,6 +5387,8 @@ categories:
     subcategories:
       - name: Ads
         repos:
+          - url: https://github.com/BAESY2/adclaw-mcp
+            description: "Generates product shots, ad creatives, and campaign packs"
           - url: https://github.com/AdsMCP/tiktok-ads-mcp-server
             description: "Reads TikTok Ads campaigns, audiences, and spend"
           - url: https://github.com/gomarble-ai/facebook-ads-mcp-server
