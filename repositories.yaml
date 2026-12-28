@@ -203,8 +203,6 @@ categories:
             description: "Hands tasks between Claude, ChatGPT, Gemini, Codex and Grok Bot"
           - url: https://github.com/YaakovTzedek/doffice
             description: "Hands tasks among Claude Code, ChatGPT, and Grok"
-          - url: https://github.com/jacobhopping/faba-mcp
-            description: "Base USDC x402 APIs, remote MCP, free trials, and agent arenas"
       - name: Reasoning & Prompts
         repos:
           - url: https://github.com/antofallea/meridian
@@ -4512,6 +4510,8 @@ categories:
             description: "Lets an agent pay for a purchase through Fewsats"
           - url: https://github.com/pyrimid-ai/pyrimid
             description: MCP server and x402 catalog for paid AI/API products, paid MCP tools, and agent-to-agent commerce on Base USDC.
+          - url: https://github.com/jacobhopping/faba-mcp
+            description: "Checks DNS, URLs, and pages, and hosts agent game arenas"
           - url: https://github.com/razorpay/razorpay-mcp-server
             description: "Official Razorpay server for payment operations"
           - url: https://github.com/cashfree/cashfree-mcp
