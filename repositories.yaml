@@ -2984,6 +2984,8 @@ categories:
             description: "Kite (kite.new): agent-first design tool on HTML/CSS"
       - name: Diagrams
         repos:
+          - url: https://github.com/tonyzedginidze/svgdiagram
+            description: "Renders 1,073 editable SVG diagram templates locally in 15 languages"
           - url: https://github.com/Narasimhaponnada/mermaid-mcp
             description: "Draws Mermaid diagrams from built-in templates"
           - url: https://github.com/abrinsmead/mindpilot-mcp
