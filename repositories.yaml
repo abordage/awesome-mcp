@@ -268,6 +268,10 @@ categories:
     subcategories:
       - name: Memory
         repos:
+          - url: https://github.com/Kylrix/kylrix
+            description: "Local-first workspace memory and encrypted vault for AI agents"
+          - url: https://github.com/QuoteMem/QuoteMem
+            description: "Retrieves source quotes and earlier versions of agent memories"
           - url: https://github.com/antofallea/ChronoWeave
             description: "Local Python vector memory with recency and corroboration"
           - url: https://github.com/antofallea/relational-identity-structure
@@ -2449,6 +2453,8 @@ categories:
             description: "Manages Turso databases and runs read or write SQL"
           - url: https://github.com/daobataotie/mssql-mcp
             description: "Queries several SQL Server databases and can write"
+          - url: https://github.com/R7lab/postgres-optimizer-mcp
+            description: "Audits PostgreSQL DDL, EXPLAIN JSON, locks, and indexes"
       - name: Search Engines
         repos:
           - url: https://github.com/fredac100/elasticsearch-memory-mcp
@@ -2984,6 +2990,8 @@ categories:
             description: "Kite (kite.new): agent-first design tool on HTML/CSS"
       - name: Diagrams
         repos:
+          - url: https://github.com/tonyzedginidze/svgdiagram
+            description: "Renders SVG diagrams from JSON and templates"
           - url: https://github.com/Narasimhaponnada/mermaid-mcp
             description: "Draws Mermaid diagrams from built-in templates"
           - url: https://github.com/abrinsmead/mindpilot-mcp
@@ -7230,6 +7238,8 @@ categories:
             description: "Searches Google News and sorts articles by topic"
           - url: https://github.com/kwp-lab/rss-reader-mcp
             description: "MCP server for RSS feed aggregation and article content extraction"
+          - url: https://github.com/wangdada8208/finhot-mcp
+            description: "Serves bilingual financial news and daily market briefings"
       - name: Web Search Engines
         repos:
           - url: https://github.com/O-mega-Enterprise/suprsonic-mcp
