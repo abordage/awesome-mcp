@@ -4256,6 +4256,7 @@ categories:
       - name: Crypto & Blockchain
         repos:
           - url: https://github.com/satohubai/sato-agent
+            description: "Gives an agent a wallet, token swaps, and Hyperliquid perps"
           - url: https://github.com/staccDOTsol/holosol-iaas
             description: "Pay-per-call x402 v2 RPC/WSS/gRPC across Solana and 13 EVM chains"
           - url: https://github.com/staccDOTsol/ftl
