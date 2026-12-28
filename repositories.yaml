@@ -4255,6 +4255,7 @@ categories:
             description: "Validates Australian ABN, GST and Privacy Act ADM rules"
       - name: Crypto & Blockchain
         repos:
+          - url: https://github.com/satohubai/sato-agent
           - url: https://github.com/staccDOTsol/holosol-iaas
             description: "Pay-per-call x402 v2 RPC/WSS/gRPC across Solana and 13 EVM chains"
           - url: https://github.com/staccDOTsol/ftl
