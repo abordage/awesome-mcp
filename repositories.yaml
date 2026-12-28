@@ -5395,6 +5395,8 @@ categories:
     subcategories:
       - name: Ads
         repos:
+          - url: https://github.com/plindacom/plinda-mcp
+            description: "AI Visibility (GEO/AEO) monitoring across 9 AI engines via remote Streamable HTTP MCP (59 tools, OAuth 2.1)"
           - url: https://github.com/AdsMCP/tiktok-ads-mcp-server
             description: "Reads TikTok Ads campaigns, audiences, and spend"
           - url: https://github.com/gomarble-ai/facebook-ads-mcp-server
