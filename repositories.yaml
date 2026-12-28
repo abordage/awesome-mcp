@@ -7230,6 +7230,8 @@ categories:
             description: "Searches Google News and sorts articles by topic"
           - url: https://github.com/kwp-lab/rss-reader-mcp
             description: "MCP server for RSS feed aggregation and article content extraction"
+          - url: https://github.com/wangdada8208/finhot-mcp
+            description: "Serves bilingual financial news and daily market briefings"
       - name: Web Search Engines
         repos:
           - url: https://github.com/O-mega-Enterprise/suprsonic-mcp
