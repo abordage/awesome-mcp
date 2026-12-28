@@ -6351,6 +6351,8 @@ categories:
             description: "Publish docs as links with analytics; team skill registry"
           - url: https://github.com/SlideSpeak/slidespeak-mcp
             description: "Creates PowerPoint presentations through SlideSpeak."
+          - url: https://github.com/lamg-Chen/omnidoc-mcp
+            description: "Creates, edits, renders, and translates Office and PDF files"
       - name: Google Workspace
         repos:
           - url: https://github.com/giuseppe-coco/Google-Workspace-MCP-Server
@@ -8129,8 +8131,6 @@ categories:
         description: Markdown formatting and translation to Chinese
       - url: https://github.com/DeepL/deepl-mcp-server
         description: Translation with DeepL API
-      - url: https://github.com/lamg-Chen/omnidoc-mcp
-        description: Local 56-tool MCP to edit, render & translate Office and PDF
       - url: https://github.com/aymericzip/intlayer
         description: MCP server for Intlayer internationalization
       - url: https://github.com/lingodotdev/lingo.dev
