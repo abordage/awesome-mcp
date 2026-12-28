@@ -1380,6 +1380,8 @@ categories:
             description: "Creates and reads HubSpot contacts, companies, and activity"
           - url: https://github.com/Eventtia/connect-mcp-server
             description: "Manage events and attendees on Eventtia from any AI"
+          - url: https://github.com/pareen/raisekit-claude-plugin
+            description: "Finds investors and tracks a fundraising pipeline"
       - name: ERP
         repos:
           - url: https://github.com/ivnvxd/mcp-server-odoo
