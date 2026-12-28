@@ -7922,6 +7922,8 @@ categories:
         repos:
           - url: https://github.com/alexey-pelykh/lhremote
             description: "Drive LinkedHelper LinkedIn outreach from an assistant"
+          - url: https://github.com/Coherta/cursor
+            description: "Compares LinkedIn post engagement and reviews B2B sales campaigns"
           - url: https://github.com/D4umak/linkedin-outreach-mcp
             description: "HeyLead: AI agent for LinkedIn outreach"
           - url: https://github.com/Linked-API/linkedapi-mcp
