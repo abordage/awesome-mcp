@@ -885,6 +885,8 @@ categories:
             description: Agent-native API discovery, spend caps, and pay-per-call MCP gateway
           - url: https://github.com/TykTechnologies/tyk
             description: "API gateway for REST, GraphQL, gRPC, and MCP"
+          - url: https://github.com/logicplanes/kaeso
+            description: "Serves app SDKs and an MCP portal, with budgets and audit logs"
       - name: Platforms & Registries
         repos:
           - url: https://github.com/Bevel-Software/Hexis
