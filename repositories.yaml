@@ -4213,6 +4213,8 @@ categories:
             description: "Deposit by Ouroboros Apps"
           - url: https://github.com/openaccountants/openaccountants
             description: "Serves tax figures for many countries, cited to law"
+          - url: https://github.com/ricco020/vat-number-mcp
+            description: "Checks EU VAT numbers against live VIES, with company name"
           - url: https://github.com/intuit/quickbooks-online-mcp-server
             description: "Reads and updates QuickBooks Online"
           - url: https://github.com/ignaciohermosillacornejo/copilot-money-mcp
