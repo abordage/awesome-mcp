@@ -3576,6 +3576,8 @@ categories:
             description: "Queries robotics, drone, and IoT logs in plain language"
           - url: https://github.com/vishalmysore/choturobo
             description: "Drives motors and servos on an Arduino or ESP32 robot"
+          - url: https://github.com/abdumutalipabay0/itwalks
+            description: "Makes a 3D-printable robot dog and finds gaits for legged robots"
           - url: https://github.com/stack-chan/stack-chan
             description: "Ships JavaScript firmware and mods for an M5Stack robot"
           - url: https://github.com/johannesPettersson80/codesys-mcp-toolkit
