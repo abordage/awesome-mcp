@@ -5760,6 +5760,8 @@ categories:
             description: "Catalogs Chroma Audio VST3/AU plugins, CC0 packs, and tools"
       - name: Image Generation
         repos:
+          - url: https://github.com/tengbot/claude-motion-mcp
+            description: "Plans 60fps motion graphics storyboards and HTML/CSS/JS animation snippets"
           - url: https://github.com/BAESY2/adclaw-mcp
             description: "Generates product shots, ad creatives, and campaign packs"
           - url: https://github.com/heyalizaid/thumblifyai-plugin
