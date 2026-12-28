@@ -8375,6 +8375,8 @@ categories:
         description: "Shopify product prices, stock, and drift"
       - url: https://github.com/xozxro/dropify-mcp
         description: "Reads merch prices, stock, restocks, and new drops"
+      - url: https://github.com/nick-vanslooten/statedprice-mcp
+        description: "Compares phone-verified local service prices online"
   - name: Legal
     repos:
       - url: https://github.com/onesixbrands/biznamechecker-mcp
