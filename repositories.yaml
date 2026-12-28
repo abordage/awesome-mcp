@@ -6409,6 +6409,8 @@ categories:
             description: "Lists Anki decks and adds notes through AnkiConnect"
           - url: https://github.com/jasperket/clanki
             description: "Creates and searches Anki notes, including cloze cards"
+          - url: https://github.com/h3bp6d/lernoa-mcp
+            description: "Builds courses and spaced-repetition flashcard decks from PDFs or topics"
       - name: Microsoft 365
         repos:
           - url: https://github.com/InditexTech/mcp-teams-server
