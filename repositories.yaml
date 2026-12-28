@@ -5594,6 +5594,8 @@ categories:
             description: "Compare ad spend and conversions over hosted OAuth MCP."
           - url: https://github.com/LinkedCamp/linkedcamp-mcp
             description: "Runs LinkedIn and email outreach: campaigns, inbox and reports."
+          - url: https://github.com/Coherta/cursor
+            description: "Reviews B2B sales campaigns, lead lists, and LinkedIn post engagement"
   - name: Media Processing
     subcategories:
       - name: 3D & Animation
@@ -7922,8 +7924,6 @@ categories:
         repos:
           - url: https://github.com/alexey-pelykh/lhremote
             description: "Drive LinkedHelper LinkedIn outreach from an assistant"
-          - url: https://github.com/Coherta/cursor
-            description: "Compares LinkedIn post engagement and reviews B2B sales campaigns"
           - url: https://github.com/D4umak/linkedin-outreach-mcp
             description: "HeyLead: AI agent for LinkedIn outreach"
           - url: https://github.com/Linked-API/linkedapi-mcp
