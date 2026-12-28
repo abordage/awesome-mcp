@@ -5594,6 +5594,8 @@ categories:
             description: "Compare ad spend and conversions over hosted OAuth MCP."
           - url: https://github.com/LinkedCamp/linkedcamp-mcp
             description: "Runs LinkedIn and email outreach: campaigns, inbox and reports."
+          - url: https://github.com/Coherta/cursor
+            description: "Reviews B2B sales campaigns, lead lists, and LinkedIn post engagement"
   - name: Media Processing
     subcategories:
       - name: 3D & Animation
