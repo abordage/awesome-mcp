@@ -2449,6 +2449,8 @@ categories:
             description: "Manages Turso databases and runs read or write SQL"
           - url: https://github.com/daobataotie/mssql-mcp
             description: "Queries several SQL Server databases and can write"
+          - url: https://github.com/R7lab/postgres-optimizer-mcp
+            description: "Audits PostgreSQL DDL, EXPLAIN JSON, locks, and indexes"
       - name: Search Engines
         repos:
           - url: https://github.com/fredac100/elasticsearch-memory-mcp
