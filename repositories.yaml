@@ -5498,6 +5498,10 @@ categories:
         repos:
           - url: https://github.com/IRL-MCPs/submit-my-dir-mcp
             description: "Submits a product listing to startup and AI directories"
+          - url: https://github.com/rbreen983/stepthrough-mcp
+            description: "Submits an AI tool to a free directory; finds launch directories"
+          - url: https://github.com/rbreen983/stepthrough-saas-mcp
+            description: "Submits a SaaS product to a free directory listing"
           - url: https://github.com/IRL-MCPs/human-secret-shop-mcp
             description: "Has shoppers audit competitor funnels and demos"
           - url: https://github.com/heyalizaid/supermacaw-plugin
