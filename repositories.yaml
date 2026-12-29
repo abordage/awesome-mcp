@@ -2008,6 +2008,8 @@ categories:
             description: "Looks up papers, grants, leads and domain security"
           - url: https://github.com/dataroute-dev/dataroute-mcp
             description: "Fetches social, site, web capture and Google SERP data"
+          - url: https://github.com/Sumora/people-api
+            description: "Finds who runs a company, its facts and recent news, with sources"
       - name: Data Exploration
         repos:
           - url: https://github.com/phisanti/MCPR
