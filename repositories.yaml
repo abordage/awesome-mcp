@@ -4261,6 +4261,8 @@ categories:
             description: "Searches Canadian tax law, CRA guidance and dated tax rates"
           - url: https://github.com/jeremy665/au-compliance-mcp
             description: "Validates Australian ABN, GST and Privacy Act ADM rules"
+          - url: https://github.com/xwdeshenghuo/shuka-price
+            description: "Compares AI subscription prices across Chinese market samples"
       - name: Crypto & Blockchain
         repos:
           - url: https://github.com/satohubai/sato-agent
