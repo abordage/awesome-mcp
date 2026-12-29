@@ -4260,9 +4260,9 @@ categories:
           - url: https://github.com/Etchedy/acquill-canadian-tax
             description: "Searches Canadian tax law, CRA guidance and dated tax rates"
           - url: https://github.com/Etchedy/acquill-australian-tax
-            description: "Searches Australian tax law, ATO rulings and dated tax rates"
+            description: "Searches Australian tax law, ATO rulings and dated rates"
           - url: https://github.com/Etchedy/acquill-new-zealand-tax
-            description: "Searches Inland Revenue rulings, guidance and dated tax rates"
+            description: "Searches Inland Revenue rulings, guidance and dated rates"
           - url: https://github.com/jeremy665/au-compliance-mcp
             description: "Validates Australian ABN, GST and Privacy Act ADM rules"
       - name: Crypto & Blockchain
