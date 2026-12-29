@@ -5604,6 +5604,8 @@ categories:
             description: "Runs LinkedIn and email outreach: campaigns, inbox and reports."
           - url: https://github.com/Coherta/cursor
             description: "Reviews B2B sales campaigns, lead lists, and LinkedIn post engagement"
+          - url: https://github.com/plindacom/plinda-mcp
+            description: "Checks whether AI assistants recommend a brand and whom they cite"
   - name: Media Processing
     subcategories:
       - name: 3D & Animation
