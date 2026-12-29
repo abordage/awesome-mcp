@@ -8018,7 +8018,7 @@ categories:
           - url: https://github.com/cameronrye/activitypub-mcp
             description: Fediverse browsing and interaction via ActivityPub
           - url: https://github.com/SocialScraper/socialscrape-mcp
-            description: "Social posts, comments, ads and transcripts"
+            description: "Reads profiles, posts, comments, ads, and transcripts"
           - url: https://github.com/groundsocial/groundsocial-mcp
             description: "Hosted MCP for public social data, 70+ platforms"
           - url: https://github.com/GeminiGeorge22/publicrecords-mcp
