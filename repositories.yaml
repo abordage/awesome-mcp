@@ -1553,6 +1553,8 @@ categories:
             description: "Estimates Databricks, Snowflake, Redshift, Glue and AWS monthly costs"
           - url: https://github.com/apidly-ltd/apidly-mcp
             description: "Launches and manages GPU servers on Apidly Cloud"
+          - url: https://github.com/motsell/vps-catalog-mcp
+            description: "Filters KVM VPS plans by CPU, RAM, disk, and rental term"
       - name: Kubernetes
         repos:
           - url: https://github.com/alexei-led/k8s-mcp-server
