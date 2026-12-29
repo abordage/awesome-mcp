@@ -7920,6 +7920,8 @@ categories:
             description: "Fetch and analyze Reddit posts and comments"
           - url: https://github.com/Pocketaigc/seedtopic-mcp
             description: "Prechecks Reddit rules and verifies logged-out visibility"
+          - url: https://github.com/upvotepulse/upvotepulse-mcp
+            description: "Read-only public Reddit posts, comments, search, and users"
       - name: Instagram
         repos:
           - url: https://github.com/trypeggy/instagram_dm_mcp
