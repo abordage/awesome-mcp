@@ -8284,6 +8284,8 @@ categories:
           - url: https://github.com/pskill9/website-downloader
           - url: https://github.com/ananddtyagi/webpage-screenshot-mcp
             description: MCP server for webpage screenshot capture
+          - url: https://github.com/pagefacet/pagefacet-mcp
+            description: "Captures screenshots, Markdown, design tokens and site checks"
           - url: https://github.com/apify/apify-mcp-server
             description: MCP server for Apify web scraping and data extraction
           - url: https://github.com/apify/mcp-server-rag-web-browser
