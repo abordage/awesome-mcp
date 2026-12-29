@@ -4261,8 +4261,6 @@ categories:
             description: "Searches Canadian tax law, CRA guidance and dated tax rates"
           - url: https://github.com/jeremy665/au-compliance-mcp
             description: "Validates Australian ABN, GST and Privacy Act ADM rules"
-          - url: https://github.com/xwdeshenghuo/shuka-price
-            description: "Compares AI subscription prices across Chinese market samples"
       - name: Crypto & Blockchain
         repos:
           - url: https://github.com/satohubai/sato-agent
@@ -8407,6 +8405,8 @@ categories:
         description: "Reads merch prices, stock, restocks, and new drops"
       - url: https://github.com/nick-vanslooten/statedprice-mcp
         description: "Compares phone-verified local service prices online"
+      - url: https://github.com/xwdeshenghuo/shuka-price
+        description: "Compares AI subscription prices across Chinese market samples"
   - name: Legal
     repos:
       - url: https://github.com/onesixbrands/biznamechecker-mcp
