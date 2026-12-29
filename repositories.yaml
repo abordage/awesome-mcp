@@ -2004,8 +2004,6 @@ categories:
             description: "England & Wales company credit risk, accounts, CCJs"
           - url: https://github.com/pandadad0214/panda-federation-tools
             description: "Looks up papers, grants, leads and domain security"
-          - url: https://github.com/transcriptfeed/transcriptfeed-mcp
-            description: "Fetches YouTube transcripts, RAG chunks, and metadata"
           - url: https://github.com/dataroute-dev/dataroute-mcp
             description: "Fetches social, site, web capture and Google SERP data"
       - name: Data Exploration
@@ -5954,6 +5952,8 @@ categories:
             description: "Model Context Protocol (MCP) server"
           - url: https://github.com/ZeroPointRepo/youtube-mcp
             description: "YouTube transcripts and video discovery for AI agents"
+          - url: https://github.com/transcriptfeed/transcriptfeed-mcp
+            description: "Fetches YouTube transcripts, RAG chunks, and metadata"
           - url: https://github.com/video-gen/videogen-mcp
             description: "Create editable videos from storyboards and scripts"
           - url: https://github.com/abhiemj/manim-mcp-server
