@@ -5840,6 +5840,8 @@ categories:
             description: "Generates images and GIF animations in the Codex app from Claude"
           - url: https://github.com/samkostabi/3dstudio-ai-render-mcp
             description: "Renders SketchUp, Revit, Rhino, Archicad, 3ds Max views"
+          - url: https://github.com/outprinted/outprinted
+            description: "Local-first parametric CAD workbench and MCP server (build123d, printability checks, OrcaSlicer)"
           - url: https://github.com/ZheLogic/muart-mcp
             description: "Generates images, videos, speech and music through Muart API"
       - name: Image Processing
