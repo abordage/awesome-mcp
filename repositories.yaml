@@ -8017,6 +8017,8 @@ categories:
             description: "Hosted MCP server that posts and schedules to social networks."
           - url: https://github.com/cameronrye/activitypub-mcp
             description: Fediverse browsing and interaction via ActivityPub
+          - url: https://github.com/SocialScraper/socialscrape-mcp
+            description: "Reads profiles, posts, comments, ads, and transcripts"
           - url: https://github.com/groundsocial/groundsocial-mcp
             description: "Hosted MCP for public social data, 70+ platforms"
           - url: https://github.com/GeminiGeorge22/publicrecords-mcp
