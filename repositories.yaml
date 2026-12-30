@@ -7665,6 +7665,8 @@ categories:
             description: "Drafts egress policy from a tool's sandboxed run"
       - name: Pentesting & OSINT
         repos:
+          - url: https://github.com/ScanSearch/scansearch-mcp
+            description: "Runs passive DNS, WHOIS, SSL, header, DMARC and CVE lookups"
           - url: https://github.com/renduples/sitepassport-mcp
             description: "Live-checks whether a WordPress site is ready"
           - url: https://github.com/emirmrkaljevic/iotaudit
@@ -8514,6 +8516,8 @@ categories:
         description: "Searches US Federal Register and FDA, CPSC, NHTSA recalls"
   - name: Real Estate
     repos:
+      - url: https://github.com/blureshot/courtequity-mcp
+        description: "Searches US sheriff sale and foreclosure auction data"
       - url: https://github.com/HasData/redfin-mcp
         description: "MCP server for Redfin: search for-sale"
       - url: https://github.com/HasData/zillow-mcp
