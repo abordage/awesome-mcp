@@ -3741,8 +3741,6 @@ categories:
             description: "Sample agent that orders burgers"
           - url: https://github.com/microsoft/mcp-dotnet-samples
             description: "Samples of MCP servers and clients in .NET"
-          - url: https://github.com/openfate-ai/openfate-mcp
-            description: "Casts local BaZi, Zi Wei, and Western natal charts"
           - url: https://github.com/sammcj/mcp-devtools
             description: "Bundles search, memory, and utility tools in one Go binary"
           - url: https://github.com/pzfreo/build123d-mcp
@@ -6922,8 +6920,6 @@ categories:
         description: "Guides an agent through phased research with templates"
       - url: https://github.com/yusong652/yade-mcp
         description: "Runs YADE simulations and looks up the API"
-      - url: https://github.com/simpolism/AstroMCP
-        description: "An MCP server for querying astrological data."
       - url: https://github.com/dhamma-seeker/tripitaka-mcp
         description: "MCP server for the full Pāli Tipiṭaka"
       - url: https://github.com/sh-patterson/legiscan-mcp
@@ -6962,6 +6958,11 @@ categories:
         name: HUMANOIDS.ORG
         description: "Remote MCP for humanoid robot dossiers, robotics firms, parts & sizing tools"
   - name: Astrology
+    repos:
+      - url: https://github.com/simpolism/AstroMCP
+        description: "An MCP server for querying astrological data."
+      - url: https://github.com/openfate-ai/openfate-mcp
+        description: "Casts local BaZi, Zi Wei, and Western natal charts"
   - name: Sandboxing & Execution
     subcategories:
       - name: Containers
