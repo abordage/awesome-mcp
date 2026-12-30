@@ -7675,6 +7675,8 @@ categories:
             description: "Drafts egress policy from a tool's sandboxed run"
       - name: Pentesting & OSINT
         repos:
+          - url: https://github.com/Secably/secably-mcp
+            description: "Runs SSL, header, DNS and DMARC checks, scans attack surface"
           - url: https://github.com/ScanSearch/scansearch-mcp
             description: "Runs passive DNS, WHOIS, SSL, header, DMARC and CVE lookups"
           - url: https://github.com/renduples/sitepassport-mcp
