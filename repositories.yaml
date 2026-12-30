@@ -8187,7 +8187,7 @@ categories:
       - url: https://github.com/60db-ai/mcp
         description: "Synthesizes speech, transcribes audio, clones voices and places calls"
       - url: https://github.com/hehehai/AudioSmith
-        description: "Runs local text-to-speech, voice cloning, dubbing and transcription on a Mac"
+        description: "Runs local text-to-speech, voice cloning and dubbing on a Mac"
   - name: Translation
     repos:
       - url: https://github.com/mmntm/weblate-mcp
