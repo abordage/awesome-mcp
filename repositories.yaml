@@ -4267,6 +4267,10 @@ categories:
             description: "Searches Australian tax law, ATO rulings and dated rates"
           - url: https://github.com/Etchedy/acquill-new-zealand-tax
             description: "Searches Inland Revenue rulings, guidance and dated rates"
+          - url: https://github.com/Etchedy/acquill-uk-tax
+            description: "Searches UK tax law, HMRC manuals and dated rates"
+          - url: https://github.com/Etchedy/acquill-us-tax
+            description: "Searches the US tax code, regulations and IRS guidance"
           - url: https://github.com/jeremy665/au-compliance-mcp
             description: "Validates Australian ABN, GST and Privacy Act ADM rules"
       - name: Crypto & Blockchain
