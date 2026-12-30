@@ -6222,6 +6222,8 @@ categories:
             description: "Queries Zabbix problems, triggers and history and acknowledges events"
       - name: Uptime
         repos:
+          - url: https://github.com/blureshot/uppinger-mcp
+            description: "Checks uptime, SSL expiry and TCP ports, manages monitors"
           - url: https://github.com/IRL-MCPs/stayed-live-mcp
             description: "Watches sites, competitors, restocks, and backlinks"
           - url: https://github.com/prodbat/prodbat
