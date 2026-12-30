@@ -6877,8 +6877,6 @@ categories:
         description: "Local finite-element project creation, validation"
       - url: https://github.com/Sivan22/mcp-sefaria-server
         description: "Reads Jewish texts from the Sefaria API"
-      - url: https://github.com/AskKumptenchen/libo-mcp
-        description: "Remote BaZi, Zi Wei Dou Shu, Qi Men and Liu Yao MCP server (OAuth 2.1)"
       - url: https://github.com/thinkchainai/agentinterviews_mcp
       - url: https://github.com/Pantheon-Security/notebooklm-mcp-secure
         description: "Queries and creates NotebookLM notebooks"
@@ -6965,6 +6963,8 @@ categories:
         description: "An MCP server for querying astrological data."
       - url: https://github.com/openfate-ai/openfate-mcp
         description: "Casts local BaZi, Zi Wei, and Western natal charts"
+      - url: https://github.com/AskKumptenchen/libo-mcp
+        description: "Casts BaZi, Zi Wei Dou Shu, Qi Men and Liu Yao charts"
   - name: Sandboxing & Execution
     subcategories:
       - name: Containers
