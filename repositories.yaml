@@ -7260,6 +7260,8 @@ categories:
             description: "MCP server for RSS feed aggregation and article content extraction"
           - url: https://github.com/wangdada8208/finhot-mcp
             description: "Serves bilingual financial news and daily market briefings"
+          - url: https://github.com/LVTD-LLC/citeguild
+            description: "Finds relevant articles across sitemap-indexed sites for writing agents"
       - name: Web Search Engines
         repos:
           - url: https://github.com/O-mega-Enterprise/suprsonic-mcp
