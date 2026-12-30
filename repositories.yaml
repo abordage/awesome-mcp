@@ -6961,6 +6961,7 @@ categories:
       - url: https://github.com/FlicLabs/humanoids-mcp
         name: HUMANOIDS.ORG
         description: "Remote MCP for humanoid robot dossiers, robotics firms, parts & sizing tools"
+  - name: Astrology
   - name: Sandboxing & Execution
     subcategories:
       - name: Containers
