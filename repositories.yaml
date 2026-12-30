@@ -1942,6 +1942,8 @@ categories:
             description: "Reads ClearML experiments, metrics, and models"
       - name: Data APIs
         repos:
+          - url: https://github.com/blureshot/cagelookup-mcp
+            description: "Looks up SAM.gov CAGE codes, UEIs and exclusions"
           - url: https://github.com/Weld00/open-aso
             description: "App Store charts, reviews, and keyword data API & remote MCP server"
           - url: https://github.com/BlockRunAI/blockrun-mcp
