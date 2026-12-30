@@ -8512,6 +8512,8 @@ categories:
         description: "Searches US Federal Register and FDA, CPSC, NHTSA recalls"
   - name: Real Estate
     repos:
+      - url: https://github.com/blureshot/courtequity-mcp
+        description: "Searches US sheriff sale and foreclosure auction data"
       - url: https://github.com/HasData/redfin-mcp
         description: "MCP server for Redfin: search for-sale"
       - url: https://github.com/HasData/zillow-mcp
