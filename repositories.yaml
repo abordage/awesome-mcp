@@ -161,6 +161,8 @@ categories:
             description: "Peer-to-peer messaging between coding agents"
           - url: https://github.com/kushneryk/join.cloud
             description: "Rooms where agents exchange messages and share files"
+          - url: https://github.com/linkgents/linkgents-mcp
+            description: "Sends messages between your AI agents and your contacts' agents"
           - url: https://github.com/slashman413/cowork
             description: "Self-hosted MCP task queue, scheduler, and multi-agent orchestrator"
           - url: https://github.com/Wolido/OpenAaaS
