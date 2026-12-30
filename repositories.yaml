@@ -6977,6 +6977,8 @@ categories:
             description: "Runs local agents in a sandbox, with approvals and audit"
           - url: https://github.com/superradcompany/microsandbox
             description: "Runs untrusted workloads in fast local microVMs"
+          - url: https://github.com/apenugon/chronovm
+            description: "Runs AI agent swarms in remote Linux KVM microVMs and Wasm isolates"
           - url: https://github.com/e2b-dev/mcp-server
             description: E2B code execution for Claude
           - url: https://github.com/yepcode/mcp-server-js
