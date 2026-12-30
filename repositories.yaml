@@ -8053,6 +8053,8 @@ categories:
             description: "Schedules posts and tracks results on TikTok and Instagram"
           - url: https://github.com/krug-mikhail/warmr-mcp
             description: "Plans and schedules Instagram, TikTok, LinkedIn and YouTube posts"
+          - url: https://github.com/HUHANWEN09/zhitong-agent-plugins
+            description: "Drafts, schedules and publishes posts to social networks"
   - name: Sports
     subcategories:
       - name: Odds
