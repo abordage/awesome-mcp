@@ -6696,6 +6696,8 @@ categories:
             description: "Codebeamer ALM: read and write work items, trackers, projects, associations, references, comments and risk management data via the REST API."
           - url: https://github.com/nulab/backlog-mcp-server
             description: "Manages Backlog projects, issues, wiki, and Git"
+          - url: https://github.com/exhibitday/exhibitday-mcp
+            description: "Plans trade shows: events, tasks, travel, shipments, and budgets"
       - name: Jobs
         repos:
           - url: https://github.com/IRL-MCPs/overseas-salary-mcp
