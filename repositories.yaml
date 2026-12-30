@@ -6875,6 +6875,8 @@ categories:
         description: "Local finite-element project creation, validation"
       - url: https://github.com/Sivan22/mcp-sefaria-server
         description: "Reads Jewish texts from the Sefaria API"
+      - url: https://github.com/AskKumptenchen/libo-mcp
+        description: "Remote BaZi, Zi Wei Dou Shu, Qi Men and Liu Yao MCP server (OAuth 2.1)"
       - url: https://github.com/thinkchainai/agentinterviews_mcp
       - url: https://github.com/Pantheon-Security/notebooklm-mcp-secure
         description: "Queries and creates NotebookLM notebooks"
