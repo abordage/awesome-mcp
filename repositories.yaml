@@ -4551,6 +4551,8 @@ categories:
             description: "Handles Antom payments and refunds"
           - url: https://github.com/atharvagupta2003/mcp-stripe
             description: "Handles Stripe payments, customers, and refunds"
+          - url: https://github.com/dheerajitbhu/chargebackdesk-plugin
+            description: "Inspects Stripe chargebacks and gathers evidence"
           - url: https://github.com/madupay/mcp-sanctions
           - url: https://github.com/paracetamol951/caisse-enregistreuse-mcp-server
           - url: https://github.com/icyberdeveloper/tbank-mcp
