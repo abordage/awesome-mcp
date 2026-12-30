@@ -6304,7 +6304,7 @@ categories:
       - name: Documents
         repos:
           - url: https://github.com/lang-d/agentpulse-office-mcp
-            description: "Generates PPTX, XLSX, OMML DOCX, API & DB docs locally"
+            description: "Generates PowerPoint, Excel, Word, API and database docs"
           - url: https://github.com/IRL-MCPs/share-my-report-mcp
             description: "Publishes HTML and Markdown reports as tracked pages"
           - url: https://github.com/IRL-MCPs/file-it-mcp
