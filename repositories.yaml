@@ -1905,6 +1905,8 @@ categories:
             description: "Sends and receives faxes with exact quotes and human approval"
           - url: https://github.com/MCPNumberPhone/number9-mcp-server
             description: "Buys SMS and voice OTP numbers and temp email"
+          - url: https://github.com/blureshot/smsrec-mcp
+            description: "Checks SMS test number prices, availability and success rates"
           - url: https://github.com/emreocell/Open-Translate-Meet
             description: "Hosts translated video meetings that AI agents can join"
   - name: Data & Analytics
@@ -3604,8 +3606,6 @@ categories:
             description: "Edits and compiles Structured Text in CODESYS"
       - name: Testing & QA
         repos:
-          - url: https://github.com/blureshot/smsrec-mcp
-            description: "Checks SMS test number prices, availability and success rates"
           - url: https://github.com/cameroncooke/reloaderoo
             description: "Inspects an MCP server and hot-reloads it"
           - url: https://github.com/muppet-dev/kit
