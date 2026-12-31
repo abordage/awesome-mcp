@@ -7654,6 +7654,8 @@ categories:
             description: "Checks unsigned Web3 transactions and EIP-712 signatures before agents sign"
           - url: https://github.com/sangop-dev/sangop
             description: "Masks Indian IDs and API keys in tool results and blocks risky SQL"
+          - url: https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp
+            description: "Moderates text and screens short videos"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
