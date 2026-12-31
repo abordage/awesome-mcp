@@ -1909,6 +1909,8 @@ categories:
             description: "Checks SMS test number prices, availability and success rates"
           - url: https://github.com/emreocell/Open-Translate-Meet
             description: "Hosts translated video meetings that AI agents can join"
+          - url: https://github.com/infinite-inference/voice-infra-mcp
+            description: "Builds and runs AI phone agents in 10 Indian languages"
   - name: Data & Analytics
     subcategories:
       - name: AI/ML Platforms
