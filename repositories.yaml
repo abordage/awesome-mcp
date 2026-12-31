@@ -7653,7 +7653,7 @@ categories:
           - url: https://github.com/sangop-dev/sangop
             description: "Masks Indian IDs and API keys in tool results and blocks risky SQL"
           - url: https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp
-            description: "UTS #39 jailbreak & SVG/EXIF/OCR guard"
+            description: "Moderates text and screens short videos"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
