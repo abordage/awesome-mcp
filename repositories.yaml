@@ -1428,6 +1428,8 @@ categories:
             description: "Inspects AWS databases, queues, functions, and IaC drift"
       - name: Cloud Platforms
         repos:
+          - url: https://github.com/blureshot/valebyte-mcp
+            description: "Compares VPS plans, costs and datacenter locations"
           - url: https://github.com/InsForge/insforge-mcp
             description: "Lets a coding agent add auth, a database, storage, and functions"
           - url: https://github.com/4everland/4everland-hosting-mcp
@@ -1903,6 +1905,8 @@ categories:
             description: "Sends and receives faxes with exact quotes and human approval"
           - url: https://github.com/MCPNumberPhone/number9-mcp-server
             description: "Buys SMS and voice OTP numbers and temp email"
+          - url: https://github.com/blureshot/smsrec-mcp
+            description: "Checks SMS test number prices, availability and success rates"
           - url: https://github.com/emreocell/Open-Translate-Meet
             description: "Hosts translated video meetings that AI agents can join"
   - name: Data & Analytics
@@ -1942,6 +1946,8 @@ categories:
             description: "Reads ClearML experiments, metrics, and models"
       - name: Data APIs
         repos:
+          - url: https://github.com/blureshot/webtrackly-mcp
+            description: "Lists TLD and CMS datasets, schemas and estimated costs"
           - url: https://github.com/blureshot/cagelookup-mcp
             description: "Looks up SAM.gov CAGE codes, UEIs and exclusions"
           - url: https://github.com/Weld00/open-aso
@@ -6965,6 +6971,8 @@ categories:
         description: "Remote MCP for humanoid robot dossiers, robotics firms, parts & sizing tools"
   - name: Astrology
     repos:
+      - url: https://github.com/blureshot/natalchat-mcp
+        description: "Calculates planetary positions, transits and Moon phases"
       - url: https://github.com/simpolism/AstroMCP
         description: "An MCP server for querying astrological data."
       - url: https://github.com/openfate-ai/openfate-mcp
@@ -8544,6 +8552,8 @@ categories:
         description: "Searches US Federal Register and FDA, CPSC, NHTSA recalls"
   - name: Real Estate
     repos:
+      - url: https://github.com/blureshot/subpermits-mcp
+        description: "Shows US commercial permit counts by city and trade"
       - url: https://github.com/blureshot/courtequity-mcp
         description: "Searches US sheriff sale and foreclosure auction data"
       - url: https://github.com/HasData/redfin-mcp
