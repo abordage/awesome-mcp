@@ -5218,6 +5218,8 @@ categories:
         repos:
           - url: https://github.com/jagan-shanmugam/open-streetmap-mcp
             description: "Geocodes places and finds nearby points"
+          - url: https://github.com/blureshot/easymapleads-mcp
+            description: "Estimates Google Maps business counts by city and category"
           - url: https://github.com/kukapay/nearby-search-mcp
             description: "Finds nearby Google Places from the current IP location"
           - url: https://github.com/stadiamaps/stadiamaps-mcp-server-ts
