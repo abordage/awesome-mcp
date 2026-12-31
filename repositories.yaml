@@ -6548,6 +6548,8 @@ categories:
             description: "MCP server for Apple Notes"
           - url: https://github.com/brentmid/evernote-mcp-server
             description: "Searches and reads notes in Evernote"
+          - url: https://github.com/krug-mikhail/retenu-for-agents
+            description: "Searches your notes from saved Instagram and TikTok videos"
       - name: Notion
         repos:
           - url: https://github.com/Badhansen/notion-mcp
