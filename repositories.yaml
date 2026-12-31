@@ -6704,6 +6704,8 @@ categories:
             description: "Plans trade shows: events, tasks, travel, shipments, and budgets"
       - name: Jobs
         repos:
+          - url: https://github.com/thejobsapi/mcp-server
+            description: "Searches job postings by title, city and remote status"
           - url: https://github.com/IRL-MCPs/overseas-salary-mcp
             description: "Estimates offshore salaries and drafts hiring plans"
           - url: https://github.com/Hire-Overseas/hire-overseas-mcp
