@@ -3420,6 +3420,8 @@ categories:
             description: "Creates Python tools from a prompt; unfinished, Windows only"
           - url: https://github.com/MCP-UI-Org/mcp-ui
             description: "Creates MCP app interfaces in TypeScript, Python, and Ruby"
+          - url: https://github.com/techfreaque/next-vibe
+            description: "One TypeScript definition becomes MCP tool, CLI and web page"
       - name: Mobile Development
         repos:
           - url: https://github.com/hyperb1iss/droidmind
