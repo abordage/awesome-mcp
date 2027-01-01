@@ -740,6 +740,8 @@ categories:
             description: "Routes requests across multiple LLM providers through one"
           - url: https://github.com/ZerouterAI/zerouter-mcp
             description: "AI API gateway for Claude, GPT, Gemini"
+          - url: https://github.com/yanstd888/9routerx
+            description: "Self-hosted Go LLM gateway with built-in 10-tool MCP server"
           - url: https://github.com/wojtyniak/mcp-mcp
             description: "Suggests an MCP server when a tool is missing"
           - url: https://github.com/VeriTeknik/pluggedin-mcp
