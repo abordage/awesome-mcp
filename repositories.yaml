@@ -4301,6 +4301,8 @@ categories:
             description: "Masks personal data in bank CSV and OFX files locally"
       - name: Crypto & Blockchain
         repos:
+          - url: https://github.com/0motionguy/pnl-trader-kit
+            description: "Reads named crypto traders, leaderboards and memecoin calls"
           - url: https://github.com/satohubai/sato-agent
             description: "Gives an agent a wallet, token swaps, and Hyperliquid perps"
           - url: https://github.com/staccDOTsol/holosol-iaas
