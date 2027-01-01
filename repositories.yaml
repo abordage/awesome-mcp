@@ -1106,6 +1106,8 @@ categories:
             description: Web scraping with AI-driven interaction handling
           - url: https://github.com/jae-jae/fetcher-mcp
             description: Playwright web page content fetching
+          - url: https://github.com/mthburnsbarber-web/black-label-plugins
+            description: "Runs a hidden browser and audits a public website"
       - name: Cloud Services
         repos:
           - url: https://github.com/browserbase/mcp-server-browserbase
@@ -3300,6 +3302,8 @@ categories:
           - url: https://github.com/mumez/pharo-smalltalk-interop-mcp-server
           - url: https://github.com/tachyonmcp/tachyon
             description: "Runs Java and Kotlin MCP servers on Netty, with optional sessions"
+          - url: https://github.com/mthburnsbarber-web/gated-mcp
+            description: "Builds stdio servers whose risky tools dry-run first"
 
           - url: https://github.com/modelcontextprotocol/python-sdk
             description: "Official Python SDK for MCP servers and clients"
