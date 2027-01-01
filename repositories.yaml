@@ -5222,6 +5222,8 @@ categories:
           - url: https://github.com/ipfred/aiwen-mcp-server-geoip
           - url: https://github.com/iplocate/mcp-server-iplocate
             description: "Looks up IP location, proxies, and abuse contacts"
+          - url: https://github.com/hproxy-com/hproxy-mcp
+            description: "Lists live public proxies, tests proxies and looks up IP locations"
           - url: https://github.com/jackyang25/geolocation-mcp-server
           - url: https://github.com/IPGeolocation/ipgeolocation-io-mcp
             description: "Official IPGeolocation.io MCP server"
