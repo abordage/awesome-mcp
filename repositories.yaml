@@ -7841,6 +7841,8 @@ categories:
             description: "Gives an agent a local pentest tool set"
           - url: https://github.com/coderockers/netapi-mcp
             description: "Domain and IP blocklist checks, new domains, popularity ranks"
+          - url: https://github.com/LiveApiSec/liveapisec-mcp
+            description: "Runs and reads API security scans from an AI agent"
       - name: Reverse Engineering
         repos:
           - url: https://github.com/morluto/rea
