@@ -3678,6 +3678,8 @@ categories:
             description: "Sample MCP Server for Spira by Inflectra (supports SpiraTest"
       - name: Utilities
         repos:
+          - url: https://github.com/techfreaque/next-vibe
+            description: "One TypeScript definition becomes MCP tool, CLI and web page"
           - url: https://github.com/JangYS0/nerdkit-mcp
             description: "Scrubs HAR 1.2 secrets, analyzes Postgres EXPLAIN and sizes VRAM"
           - url: https://github.com/knewstimek/agent-tool
