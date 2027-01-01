@@ -7529,6 +7529,8 @@ categories:
           - url: https://github.com/bitwarden/mcp-server
       - name: MCP Security
         repos:
+          - url: https://github.com/banderBR/mcp-score
+            description: "Audits MCP servers and scores them out of 100"
           - url: https://github.com/Sophon-LLC/sophon-mcp
             description: "Audits PDF redaction leaks and voice-agent benchmarks"
           - url: https://github.com/tidybytetools/mcp-tool-lint
