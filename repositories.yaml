@@ -772,7 +772,7 @@ categories:
             description: "Budget-aware AI gateway for preflight routing, local inference, and memory"
           - url: https://github.com/KOLAYDER69/veselo-ai
             name: Veselo AI
-            description: "OAuth 2.1 remote MCP & SDKs for 304 multimodal AI models (video, image, audio)"
+            description: "Runs video, image, voice and chat tools on a remote MCP server"
           - url: https://github.com/HelpCode-ai/anythingmcp
             description: Self-hosted gateway from REST, SOAP, GraphQL, and SQL
           - url: https://github.com/fastn-ai/fastn-mcp
