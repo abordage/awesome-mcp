@@ -3425,8 +3425,6 @@ categories:
             description: "Creates Python tools from a prompt; unfinished, Windows only"
           - url: https://github.com/MCP-UI-Org/mcp-ui
             description: "Creates MCP app interfaces in TypeScript, Python, and Ruby"
-          - url: https://github.com/techfreaque/next-vibe
-            description: "One TypeScript definition becomes MCP tool, CLI and web page"
       - name: Mobile Development
         repos:
           - url: https://github.com/hyperb1iss/droidmind
@@ -3680,6 +3678,8 @@ categories:
             description: "Sample MCP Server for Spira by Inflectra (supports SpiraTest"
       - name: Utilities
         repos:
+          - url: https://github.com/techfreaque/next-vibe
+            description: "One TypeScript definition becomes MCP tool, CLI and web page"
           - url: https://github.com/JangYS0/nerdkit-mcp
             description: "Scrubs HAR 1.2 secrets, analyzes Postgres EXPLAIN and sizes VRAM"
           - url: https://github.com/knewstimek/agent-tool
