@@ -7675,6 +7675,8 @@ categories:
             description: "Masks Indian IDs and API keys in tool results and blocks risky SQL"
           - url: https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp
             description: "Moderates text and screens short videos"
+          - url: https://github.com/treecreeper-dev/check
+            description: "Checks agent skills and MCP servers against a hosted change history"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
