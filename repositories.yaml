@@ -1433,6 +1433,8 @@ categories:
             description: "Inspects AWS databases, queues, functions, and IaC drift"
       - name: Cloud Platforms
         repos:
+          - url: https://github.com/blureshot/nodovps-mcp
+            description: "Sizes Linux VPS workloads and compares plans and locations"
           - url: https://github.com/blureshot/valebyte-mcp
             description: "Compares VPS plans, costs and datacenter locations"
           - url: https://github.com/InsForge/insforge-mcp
@@ -2159,6 +2161,10 @@ categories:
     subcategories:
       - name: Analytics & Warehouses
         repos:
+          - url: https://github.com/blureshot/aintai-mcp
+            description: "Measures readability, sentence rhythm and lexical diversity"
+          - url: https://github.com/blureshot/abygen-mcp
+            description: "Plans A/B tests and estimates lift and confidence intervals"
           - url: https://github.com/ClickHouse/mcp-clickhouse
             description: "Queries ClickHouse and can write when that is enabled"
           - url: https://github.com/ergut/mcp-bigquery-server
@@ -4234,6 +4240,8 @@ categories:
     subcategories:
       - name: Accounting & Budgeting
         repos:
+          - url: https://github.com/blureshot/biiztools-mcp
+            description: "Calculates cash runway, break-even sales and invoice tax"
           - url: https://github.com/IMBAwallet/agent-mcp
             description: "Keyless docs & Ed25519 spend MCP for cards, eSIM, gift cards"
           - url: https://github.com/akutishevsky/lunchmoney-mcp
@@ -5757,6 +5765,8 @@ categories:
             description: "Builds parametric CAD parts and slices them for 3D printing"
       - name: Audio & Music
         repos:
+          - url: https://github.com/blureshot/wavstock-mcp
+            description: "Estimates WAV file sizes and totals cue sheet durations"
           - url: https://github.com/BumpIntoPresent/bump-tools-mcp
             description: "Masters audio, measures LUFS, and finds BPM and key"
           - url: https://github.com/Tommertom/sonos-ts-mcp
@@ -5882,6 +5892,8 @@ categories:
             description: "Generates images, videos, speech and music through Muart API"
       - name: Image Processing
         repos:
+          - url: https://github.com/blureshot/erapic-mcp
+            description: "Calculates photo print sizes, scan resolution and crop dimensions"
           - url: https://github.com/Siddhant-K-code/memory-journal-mcp-server
             description: "Searches an iCloud Photos library"
           - url: https://github.com/stass/exif-mcp
