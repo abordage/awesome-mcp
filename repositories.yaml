@@ -1909,6 +1909,8 @@ categories:
             description: "Checks SMS test number prices, availability and success rates"
           - url: https://github.com/emreocell/Open-Translate-Meet
             description: "Hosts translated video meetings that AI agents can join"
+          - url: https://github.com/infinite-inference/voice-infra-mcp
+            description: "Builds and runs AI phone agents for Indian businesses"
   - name: Data & Analytics
     subcategories:
       - name: AI/ML Platforms
@@ -2020,6 +2022,9 @@ categories:
             description: "Fetches social, site, web capture and Google SERP data"
           - url: https://github.com/Sumora/people-api
             description: "Finds who runs a company, its facts and recent news, with sources"
+          - url: https://github.com/Git2TheChoppa/public-data-desk-examples
+            name: Public Data Desk
+            description: "Searches US federal contracts, grants, and healthcare providers"
       - name: Data Exploration
         repos:
           - url: https://github.com/phisanti/MCPR
@@ -3673,6 +3678,8 @@ categories:
             description: "Sample MCP Server for Spira by Inflectra (supports SpiraTest"
       - name: Utilities
         repos:
+          - url: https://github.com/JangYS0/nerdkit-mcp
+            description: "Scrubs HAR 1.2 secrets, analyzes Postgres EXPLAIN and sizes VRAM"
           - url: https://github.com/knewstimek/agent-tool
             description: "Edits files without breaking their encoding"
           - url: https://github.com/gornskew/cyborg-whisperer
@@ -4281,6 +4288,8 @@ categories:
             description: "Searches the US tax code, regulations and IRS guidance"
           - url: https://github.com/jeremy665/au-compliance-mcp
             description: "Validates Australian ABN, GST and Privacy Act ADM rules"
+          - url: https://github.com/jimmyhype/csvcloak-cli
+            description: "Masks personal data in bank CSV and OFX files locally"
       - name: Crypto & Blockchain
         repos:
           - url: https://github.com/satohubai/sato-agent
@@ -7526,6 +7535,8 @@ categories:
           - url: https://github.com/bitwarden/mcp-server
       - name: MCP Security
         repos:
+          - url: https://github.com/banderBR/mcp-score
+            description: "Audits MCP servers and scores them out of 100"
           - url: https://github.com/Sophon-LLC/sophon-mcp
             description: "Audits PDF redaction leaks and voice-agent benchmarks"
           - url: https://github.com/tidybytetools/mcp-tool-lint
@@ -7670,6 +7681,8 @@ categories:
             description: "Masks Indian IDs and API keys in tool results and blocks risky SQL"
           - url: https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp
             description: "Moderates text and screens short videos"
+          - url: https://github.com/treecreeper-dev/check
+            description: "Checks agent skills and MCP servers against a hosted change history"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
@@ -7838,6 +7851,8 @@ categories:
             description: "Gives an agent a local pentest tool set"
           - url: https://github.com/coderockers/netapi-mcp
             description: "Domain and IP blocklist checks, new domains, popularity ranks"
+          - url: https://github.com/LiveApiSec/liveapisec-mcp
+            description: "Runs and reads API security scans from an AI agent"
       - name: Reverse Engineering
         repos:
           - url: https://github.com/morluto/rea
@@ -8295,6 +8310,8 @@ categories:
             description: "Award Travel Finder MCP server"
           - url: https://github.com/DPWonder/pointsandstays-mcp
             description: "Queries travel fees, tourist taxes, and transfer bonuses"
+          - url: https://github.com/CYSCYS14/seoulshelf-mcp
+            description: "Day-by-day trip plans in Korea, 21 countries, and duty-free rules"
   - name: Web Scraping
     subcategories:
       - name: Crawl
