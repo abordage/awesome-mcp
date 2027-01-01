@@ -4281,6 +4281,8 @@ categories:
             description: "Searches the US tax code, regulations and IRS guidance"
           - url: https://github.com/jeremy665/au-compliance-mcp
             description: "Validates Australian ABN, GST and Privacy Act ADM rules"
+          - url: https://github.com/jimmyhype/csvcloak-cli
+            description: "Masks bank CSV and OFX PII locally and rehydrates to disk"
       - name: Crypto & Blockchain
         repos:
           - url: https://github.com/satohubai/sato-agent
