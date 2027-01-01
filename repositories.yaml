@@ -2020,6 +2020,9 @@ categories:
             description: "Fetches social, site, web capture and Google SERP data"
           - url: https://github.com/Sumora/people-api
             description: "Finds who runs a company, its facts and recent news, with sources"
+          - url: https://github.com/Git2TheChoppa/public-data-desk-examples
+            name: Public Data Desk
+            description: "Searches US federal contracts, grants, and healthcare providers"
       - name: Data Exploration
         repos:
           - url: https://github.com/phisanti/MCPR
