@@ -7837,7 +7837,7 @@ categories:
           - url: https://github.com/coderockers/netapi-mcp
             description: "Domain and IP blocklist checks, new domains, popularity ranks"
           - url: https://github.com/LiveApiSec/liveapisec-mcp
-            description: "API security scanning from AI agents: scans, findings, CI verdict, compliance, certificates (read-only by default; write tools opt-in)"
+            description: "Runs and reads API security scans from an AI agent"
       - name: Reverse Engineering
         repos:
           - url: https://github.com/morluto/rea
