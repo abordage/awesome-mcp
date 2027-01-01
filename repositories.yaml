@@ -7537,6 +7537,8 @@ categories:
           - url: https://github.com/rsdouglas/janee
             description: "Secrets management for AI agents via MCP • @janeesecure"
           - url: https://github.com/bitwarden/mcp-server
+          - url: https://github.com/gavin1995hitchen-eng/accessledger-cli
+            description: "Exports SOC 2 and ISO 27001 access review lists"
       - name: MCP Security
         repos:
           - url: https://github.com/banderBR/mcp-score
