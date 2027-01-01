@@ -1104,7 +1104,7 @@ categories:
           - url: https://github.com/jae-jae/fetcher-mcp
             description: Playwright web page content fetching
           - url: https://github.com/mthburnsbarber-web/black-label-plugins
-            description: "Runs agent web tasks in a hidden macOS browser"
+            description: "Runs a hidden browser and audits a public website"
       - name: Cloud Services
         repos:
           - url: https://github.com/browserbase/mcp-server-browserbase
