@@ -7698,6 +7698,8 @@ categories:
             description: "Moderates text and screens short videos"
           - url: https://github.com/treecreeper-dev/check
             description: "Checks agent skills and MCP servers against a hosted change history"
+          - url: https://github.com/remmapai/remmap
+            description: "Audits MCP configurations and agent skills for security issues"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
