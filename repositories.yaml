@@ -1433,6 +1433,8 @@ categories:
             description: "Inspects AWS databases, queues, functions, and IaC drift"
       - name: Cloud Platforms
         repos:
+          - url: https://github.com/blureshot/nodovps-mcp
+            description: "Sizes Linux VPS workloads and compares plans and locations"
           - url: https://github.com/blureshot/valebyte-mcp
             description: "Compares VPS plans, costs and datacenter locations"
           - url: https://github.com/InsForge/insforge-mcp
@@ -2032,6 +2034,8 @@ categories:
             description: "Searches US federal contracts, grants, and healthcare providers"
       - name: Data Exploration
         repos:
+          - url: https://github.com/blureshot/aintai-mcp
+            description: "Measures readability, sentence rhythm and lexical diversity"
           - url: https://github.com/phisanti/MCPR
             description: "Runs R code in a stateful session and can show plots"
           - url: https://github.com/kdqed/zaturn
@@ -4234,6 +4238,8 @@ categories:
     subcategories:
       - name: Accounting & Budgeting
         repos:
+          - url: https://github.com/blureshot/biiztools-mcp
+            description: "Calculates cash runway, break-even sales and invoice tax"
           - url: https://github.com/IMBAwallet/agent-mcp
             description: "Keyless docs & Ed25519 spend MCP for cards, eSIM, gift cards"
           - url: https://github.com/akutishevsky/lunchmoney-mcp
@@ -4301,6 +4307,8 @@ categories:
             description: "Masks personal data in bank CSV and OFX files locally"
       - name: Crypto & Blockchain
         repos:
+          - url: https://github.com/0motionguy/pnl-trader-kit
+            description: "Reads named crypto traders, leaderboards and memecoin calls"
           - url: https://github.com/satohubai/sato-agent
             description: "Gives an agent a wallet, token swaps, and Hyperliquid perps"
           - url: https://github.com/staccDOTsol/holosol-iaas
@@ -5556,6 +5564,8 @@ categories:
             description: "Estimates Google Maps business counts by city and category"
       - name: Analytics
         repos:
+          - url: https://github.com/blureshot/abygen-mcp
+            description: "Plans A/B tests and estimates lift and confidence intervals"
           - url: https://github.com/mackenly/mcp-fathom-analytics
           - url: https://github.com/posthog/mcp
           - url: https://github.com/surendranb/google-analytics-mcp
@@ -5757,6 +5767,8 @@ categories:
             description: "Builds parametric CAD parts and slices them for 3D printing"
       - name: Audio & Music
         repos:
+          - url: https://github.com/blureshot/wavstock-mcp
+            description: "Estimates WAV file sizes and totals cue sheet durations"
           - url: https://github.com/BumpIntoPresent/bump-tools-mcp
             description: "Masters audio, measures LUFS, and finds BPM and key"
           - url: https://github.com/Tommertom/sonos-ts-mcp
@@ -5882,6 +5894,8 @@ categories:
             description: "Generates images, videos, speech and music through Muart API"
       - name: Image Processing
         repos:
+          - url: https://github.com/blureshot/erapic-mcp
+            description: "Calculates photo print sizes, scan resolution and crop dimensions"
           - url: https://github.com/Siddhant-K-code/memory-journal-mcp-server
             description: "Searches an iCloud Photos library"
           - url: https://github.com/stass/exif-mcp
@@ -7696,6 +7710,8 @@ categories:
             description: "Moderates text and screens short videos"
           - url: https://github.com/treecreeper-dev/check
             description: "Checks agent skills and MCP servers against a hosted change history"
+          - url: https://github.com/remmapai/remmap
+            description: "Audits MCP configurations and agent skills for security issues"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
@@ -8325,6 +8341,10 @@ categories:
             description: "Queries travel fees, tourist taxes, and transfer bonuses"
           - url: https://github.com/CYSCYS14/seoulshelf-mcp
             description: "Day-by-day trip plans in Korea, 21 countries, and duty-free rules"
+          - url: https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp            
+            description: "Checks visas, arrival cards and delay rights"
+
+
   - name: Web Scraping
     subcategories:
       - name: Crawl
@@ -8586,6 +8606,10 @@ categories:
         description: "Searches US Federal Register and FDA, CPSC, NHTSA recalls"
   - name: Real Estate
     repos:
+      - url: https://github.com/blureshot/deedlots-mcp
+        description: "Searches US tax deed and delinquent tax lists"
+      - url: https://github.com/blureshot/munialert-mcp
+        description: "Searches US municipal code violations"
       - url: https://github.com/blureshot/subpermits-mcp
         description: "Shows US commercial permit counts by city and trade"
       - url: https://github.com/blureshot/courtequity-mcp
