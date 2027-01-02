@@ -8584,6 +8584,10 @@ categories:
         description: "Searches US Federal Register and FDA, CPSC, NHTSA recalls"
   - name: Real Estate
     repos:
+      - url: https://github.com/blureshot/deedlots-mcp
+        description: "Searches US tax deed and delinquent tax lists"
+      - url: https://github.com/blureshot/munialert-mcp
+        description: "Searches US municipal code violations"
       - url: https://github.com/blureshot/subpermits-mcp
         description: "Shows US commercial permit counts by city and trade"
       - url: https://github.com/blureshot/courtequity-mcp
