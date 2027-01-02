@@ -7427,6 +7427,8 @@ categories:
             description: "Searches, then crawls pages to Markdown"
           - url: https://github.com/ScrapeGraphAI/scrapegraph-mcp
             description: "Scrapes pages through the ScrapeGraph API"
+          - url: https://github.com/crawlapi-dev/crawl
+            description: "Scrapes public web pages, JS sites, and PDFs into markdown or JSON"
           - url: https://github.com/zoharbabin/web-researcher-mcp
             description: "Searches the web, reads pages, and checks citations"
           - url: https://github.com/goesByhc/cn-scraper-mcp
