@@ -1407,6 +1407,8 @@ categories:
             description: "Gives agents access to Odoo, with writes that need approval"
           - url: https://github.com/infaton/MCP35
             description: "Reads and edits records in a 1C:Enterprise database"
+          - url: https://github.com/SpaceCorps/obop
+            description: "Reads sales leads and requests approval to post invoices"
   - name: Cloud & Infrastructure
     subcategories:
       - name: AWS
