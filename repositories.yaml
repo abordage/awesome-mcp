@@ -5527,6 +5527,8 @@ categories:
             description: "Calls the DataForSEO API and reads its docs"
       - name: SEO
         repos:
+          - url: https://github.com/WooodHead/windseed-site-audit-mcp
+            description: "Checks SPF/DMARC DNS, technical SEO, and Shopify CRO"
           - url: https://github.com/aliarifsoydas/gsc-pap-claude-plugin
             description: "Reads Search Console, GA4, Bing, and PageSpeed"
           - url: https://github.com/IRL-MCPs/post-escrow-mcp
