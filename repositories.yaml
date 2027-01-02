@@ -2981,6 +2981,8 @@ categories:
             description: "Reads MasterGo files as DSL for an agent"
           - url: https://github.com/grab/cursor-talk-to-figma-mcp
             description: "Reads and edits a Figma file through its plugin"
+          - url: https://github.com/mishafyi/OpenFigma-MCP
+            description: "Reads and edits the Figma files open in the desktop app"
           - url: https://github.com/paulvandermeijs/figma-mcp
           - url: https://github.com/starwind-ui/starwind-ui-mcp
             description: "Guides Starwind UI v3 in Astro, React, Vue, and Svelte"
