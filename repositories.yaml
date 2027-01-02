@@ -1409,6 +1409,8 @@ categories:
             description: "Gives agents access to Odoo, with writes that need approval"
           - url: https://github.com/infaton/MCP35
             description: "Reads and edits records in a 1C:Enterprise database"
+          - url: https://github.com/SpaceCorps/obop
+            description: "Reads sales leads and requests approval to post invoices"
   - name: Cloud & Infrastructure
     subcategories:
       - name: AWS
@@ -5527,6 +5529,8 @@ categories:
             description: "Calls the DataForSEO API and reads its docs"
       - name: SEO
         repos:
+          - url: https://github.com/WooodHead/windseed-site-audit-mcp
+            description: "Checks SPF/DMARC DNS, technical SEO, and Shopify CRO"
           - url: https://github.com/aliarifsoydas/gsc-pap-claude-plugin
             description: "Reads Search Console, GA4, Bing, and PageSpeed"
           - url: https://github.com/IRL-MCPs/post-escrow-mcp
@@ -8546,7 +8550,8 @@ categories:
       - url: https://github.com/xozxro/dropify-mcp
         description: "Reads merch prices, stock, restocks, and new drops"
       - url: https://github.com/nick-vanslooten/statedprice-mcp
-        description: "Compares phone-verified local service prices online"
+        name: StatedPrice
+        description: "Books phone-verified home services with a card hold"
       - url: https://github.com/xwdeshenghuo/shuka-price
         description: "Compares AI subscription prices across Chinese market samples"
       - url: https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp
