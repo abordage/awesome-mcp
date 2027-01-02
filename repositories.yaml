@@ -8544,7 +8544,8 @@ categories:
       - url: https://github.com/xozxro/dropify-mcp
         description: "Reads merch prices, stock, restocks, and new drops"
       - url: https://github.com/nick-vanslooten/statedprice-mcp
-        description: "Compares phone-verified local service prices online"
+        name: StatedPrice
+        description: "Books phone-verified home services with a card hold"
       - url: https://github.com/xwdeshenghuo/shuka-price
         description: "Compares AI subscription prices across Chinese market samples"
       - url: https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp
