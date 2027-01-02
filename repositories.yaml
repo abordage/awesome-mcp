@@ -8529,6 +8529,8 @@ categories:
         description: "Compares phone-verified local service prices online"
       - url: https://github.com/xwdeshenghuo/shuka-price
         description: "Compares AI subscription prices across Chinese market samples"
+      - url: https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp
+        description: "Lists IPL and LED device specs, MOQ and quote access"
   - name: Legal
     repos:
       - url: https://github.com/onesixbrands/biznamechecker-mcp
