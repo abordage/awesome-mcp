@@ -4303,6 +4303,8 @@ categories:
             description: "Masks personal data in bank CSV and OFX files locally"
       - name: Crypto & Blockchain
         repos:
+          - url: https://github.com/0motionguy/pnl-trader-kit
+            description: "Reads named crypto traders, leaderboards and memecoin calls"
           - url: https://github.com/satohubai/sato-agent
             description: "Gives an agent a wallet, token swaps, and Hyperliquid perps"
           - url: https://github.com/staccDOTsol/holosol-iaas
@@ -7698,6 +7700,8 @@ categories:
             description: "Moderates text and screens short videos"
           - url: https://github.com/treecreeper-dev/check
             description: "Checks agent skills and MCP servers against a hosted change history"
+          - url: https://github.com/remmapai/remmap
+            description: "Audits MCP configurations and agent skills for security issues"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
@@ -8327,6 +8331,10 @@ categories:
             description: "Queries travel fees, tourist taxes, and transfer bonuses"
           - url: https://github.com/CYSCYS14/seoulshelf-mcp
             description: "Day-by-day trip plans in Korea, 21 countries, and duty-free rules"
+          - url: https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp            
+            description: "Checks visas, arrival cards and delay rights"
+
+
   - name: Web Scraping
     subcategories:
       - name: Crawl
@@ -8586,6 +8594,10 @@ categories:
         description: "Searches US Federal Register and FDA, CPSC, NHTSA recalls"
   - name: Real Estate
     repos:
+      - url: https://github.com/blureshot/deedlots-mcp
+        description: "Searches US tax deed and delinquent tax lists"
+      - url: https://github.com/blureshot/munialert-mcp
+        description: "Searches US municipal code violations"
       - url: https://github.com/blureshot/subpermits-mcp
         description: "Shows US commercial permit counts by city and trade"
       - url: https://github.com/blureshot/courtequity-mcp
