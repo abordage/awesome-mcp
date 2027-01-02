@@ -1957,6 +1957,9 @@ categories:
             description: "Reads ClearML experiments, metrics, and models"
       - name: Data APIs
         repos:
+          - url: https://github.com/propilot-ai/propilot-skill
+            name: Propilot
+            description: "Looks up Chile public records and LatAm macro indicators"
           - url: https://github.com/blureshot/webtrackly-mcp
             description: "Lists TLD and CMS datasets, schemas and estimated costs"
           - url: https://github.com/blureshot/cagelookup-mcp
