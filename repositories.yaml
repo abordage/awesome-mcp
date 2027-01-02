@@ -8545,7 +8545,7 @@ categories:
         description: "Reads merch prices, stock, restocks, and new drops"
       - url: https://github.com/nick-vanslooten/statedprice-mcp
         name: StatedPrice
-        description: "Books local home services at stated prices in DFW and Chicago with card hold"
+        description: "Books phone-verified home services with a card hold"
       - url: https://github.com/xwdeshenghuo/shuka-price
         description: "Compares AI subscription prices across Chinese market samples"
       - url: https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp
