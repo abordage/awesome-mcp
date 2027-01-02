@@ -4627,6 +4627,8 @@ categories:
             description: Zero-dep Python MCP and HTTP 402 SDK with spend caps and SQLite WAL
       - name: Stock Data & Analytics
         repos:
+          - url: https://github.com/sidechairhq/sidechair-mcp
+            description: "Reads price bars, options levels and lessons; no order tools"
           - url: https://github.com/BergerBerger/visionboard-finance-mcp
             description: "Reads US macro, oil spreads, trials, and options"
           - url: https://github.com/OpenByteInc/QuantDinger
@@ -4881,8 +4883,6 @@ categories:
             description: "BNB Chain perp DEX MCP for BTC, ETH, and 24/7 Gold"
           - url: https://github.com/zerodha/kite-mcp-server
             description: "Official Zerodha Kite server for data, holdings, and orders"
-          - url: https://github.com/sidechairhq/sidechair-mcp
-            description: "Reads price bars, options levels and lessons; no order tools"
       - name: Prediction Markets
         repos:
           - url: https://github.com/caiovicentino/polymarket-mcp-server
