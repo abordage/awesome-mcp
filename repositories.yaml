@@ -7714,6 +7714,8 @@ categories:
             description: "Checks agent skills and MCP servers against a hosted change history"
           - url: https://github.com/remmapai/remmap
             description: "Audits MCP configurations and agent skills for security issues"
+          - url: https://github.com/vovanmix-oss/agent-config-guard
+            description: "Scans MCP configs for secrets, hooks and Unicode"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
