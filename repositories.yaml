@@ -1920,6 +1920,9 @@ categories:
     subcategories:
       - name: AI/ML Platforms
         repos:
+          - url: https://github.com/propilot-ai/propilot-skill
+            name: Propilot
+            description: "Remote Streamable HTTP MCP server (https://propilot.ai/mcp) for structured public data in Chile and 6-country LatAm macro indicators via five compact meta-tools; no account required for public reads today."
           - url: https://github.com/arrismo/kaggle-mcp
             description: "Searches and downloads Kaggle datasets"
           - url: https://github.com/ChronulusAI/chronulus-mcp
