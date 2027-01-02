@@ -4878,7 +4878,7 @@ categories:
           - url: https://github.com/zerodha/kite-mcp-server
             description: "Official Zerodha Kite server for data, holdings, and orders"
           - url: https://github.com/sidechairhq/sidechair-mcp
-            description: "Reads price bars, options levels and trading lessons; no order tools"
+            description: "Reads price bars, options levels and lessons; no order tools"
       - name: Prediction Markets
         repos:
           - url: https://github.com/caiovicentino/polymarket-mcp-server
