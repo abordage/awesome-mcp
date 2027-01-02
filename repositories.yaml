@@ -8506,6 +8506,8 @@ categories:
       - url: https://github.com/nick-vanslooten/statedprice-mcp
         description: "Compares phone-verified local service prices online"
       - url: https://github.com/xwdeshenghuo/shuka-price
+      - url: https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp
+        description: "B2B sourcing MCP for home-use IPL and LED light-therapy devices: keyless catalogue tools plus key-issued quoting tools"
         description: "Compares AI subscription prices across Chinese market samples"
   - name: Legal
     repos:
