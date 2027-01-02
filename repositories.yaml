@@ -1922,9 +1922,6 @@ categories:
     subcategories:
       - name: AI/ML Platforms
         repos:
-          - url: https://github.com/propilot-ai/propilot-skill
-            name: Propilot
-            description: "Chile and LatAm public data via MCP: companies, housing, meds, schools."
           - url: https://github.com/arrismo/kaggle-mcp
             description: "Searches and downloads Kaggle datasets"
           - url: https://github.com/ChronulusAI/chronulus-mcp
@@ -1958,6 +1955,9 @@ categories:
             description: "Reads ClearML experiments, metrics, and models"
       - name: Data APIs
         repos:
+          - url: https://github.com/propilot-ai/propilot-skill
+            name: Propilot
+            description: "Looks up Chile public records and LatAm macro indicators"
           - url: https://github.com/blureshot/webtrackly-mcp
             description: "Lists TLD and CMS datasets, schemas and estimated costs"
           - url: https://github.com/blureshot/cagelookup-mcp
