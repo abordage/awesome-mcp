@@ -270,6 +270,8 @@ categories:
     subcategories:
       - name: Memory
         repos:
+          - url: https://github.com/Artificial-Persona/artificial-persona-local
+            description: "Keeps local personas, skills and private notes"
           - url: https://github.com/shiyue1250/nuttle
             description: "Searches posts, chats and videos you opened, on X, Reddit, Bilibili"
           - url: https://github.com/Kylrix/kylrix
