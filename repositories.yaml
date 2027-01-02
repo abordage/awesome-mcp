@@ -995,7 +995,7 @@ categories:
           - url: https://github.com/isaac-levine/forage
             description: "Lets an agent find and install other MCP tools"
           - url: https://github.com/ambayme-a11y/neolit-world-mcp
-            description: "Zero-auth MCP server for builders, AI agents, freelance tenders, and courses"
+            description: "Zero-auth MCP for builders, AI agents, tenders & courses"
   - name: Browser Automation
     subcategories:
       - name: Browser Tools
