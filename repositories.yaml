@@ -2960,6 +2960,8 @@ categories:
             description: "Lists and installs shadcn/ui components and blocks"
           - url: https://github.com/Jpisnice/shadcn-ui-mcp-server
             description: "Reads shadcn/ui source, demos, and blocks"
+          - url: https://github.com/mishafyi/OpenDesign-MCP
+            description: "Searches 200,000 UI components and shows them side by side"
           - url: https://github.com/public-ui/kolibri
             description: "Adds accessible web components on top of HTML"
           - url: https://github.com/storybookjs/mcp
