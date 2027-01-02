@@ -7696,6 +7696,8 @@ categories:
             description: "Moderates text and screens short videos"
           - url: https://github.com/treecreeper-dev/check
             description: "Checks agent skills and MCP servers against a hosted change history"
+          - url: https://github.com/vovanmix-oss/agent-config-guard
+            description: "Scans MCP configs and agent rules for hidden Unicode"
       - name: Network & Firewall
         repos:
           - url: https://github.com/vespo92/OPNSenseMCP
