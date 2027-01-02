@@ -4877,6 +4877,8 @@ categories:
             description: "BNB Chain perp DEX MCP for BTC, ETH, and 24/7 Gold"
           - url: https://github.com/zerodha/kite-mcp-server
             description: "Official Zerodha Kite server for data, holdings, and orders"
+          - url: https://github.com/sidechairhq/sidechair-mcp
+            description: "Reads price bars, options levels and trading lessons; no order tools"
       - name: Prediction Markets
         repos:
           - url: https://github.com/caiovicentino/polymarket-mcp-server
