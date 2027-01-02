@@ -8297,6 +8297,8 @@ categories:
         description: MCP server for Lingo localization platform
       - url: https://github.com/GeunwooH/korean-romanize
         description: "Romanizes Korean addresses and place names (Revised Romanization)"
+      - url: https://github.com/Tomedes-Org/machinetranslation.com-mcp
+        description: Translates text with Tomedes multi-model consensus
   - name: Travel & Transport
     subcategories:
       - name: Flights
