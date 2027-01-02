@@ -8098,6 +8098,8 @@ categories:
             description: Bridge Substack writings to Claude
           - url: https://github.com/taisly/agent
             description: "Publish video to TikTok, Reels, Shorts, X and Facebook"
+          - url: https://github.com/shiyue1250/nuttle
+            description: "Searches posts, chats and videos you opened, on X, Reddit, Bilibili"
           - url: https://github.com/conorbronsdon/substack-mcp
             description: "Draft Substack posts, Notes and consented subscriber tasks"
           - url: https://github.com/AstaBlackClove/posthive
