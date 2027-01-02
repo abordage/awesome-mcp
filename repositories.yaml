@@ -6770,6 +6770,8 @@ categories:
             description: "Plans trade shows: events, tasks, travel, shipments, and budgets"
       - name: Jobs
         repos:
+          - url: https://github.com/ambayme-a11y/neolit-world-mcp
+            description: "Searches public builders, agents, tenders and courses"
           - url: https://github.com/thejobsapi/mcp-server
             description: "Searches job postings by title, city and remote status"
           - url: https://github.com/IRL-MCPs/overseas-salary-mcp
