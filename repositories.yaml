@@ -767,6 +767,8 @@ categories:
             description: "Infrastructure for building apps and AI agents with integrations"
       - name: Gateways & Proxies
         repos:
+          - url: https://github.com/yanstd888/9routerx
+            description: "Routes LLM requests across providers with failover"
           - url: https://github.com/antofallea/nexus-ai
             name: NEXUS AI
             description: "Budget-aware AI gateway for preflight routing, local inference, and memory"
