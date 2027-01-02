@@ -8329,6 +8329,10 @@ categories:
             description: "Queries travel fees, tourist taxes, and transfer bonuses"
           - url: https://github.com/CYSCYS14/seoulshelf-mcp
             description: "Day-by-day trip plans in Korea, 21 countries, and duty-free rules"
+          - url: https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp            
+            description: "Checks visas, arrival cards and delay rights"
+
+
   - name: Web Scraping
     subcategories:
       - name: Crawl
